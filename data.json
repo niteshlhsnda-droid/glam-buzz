@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 21:54 UTC",
+  "generated_at": "2026-12-14 22:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "15 Dec 2026, 03:39 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "15 Dec 2026, 03:39 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 59,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "15 Dec 2026, 03:34 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 64,
+      "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "15 Dec 2026, 03:34 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:21 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:21 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:21 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "15 Dec 2026, 03:54 AM IST",
+      "newest_age_hours": -0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:19 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:10 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "15 Dec 2026, 03:31 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 02:32 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:01 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 6.3,
+      "newest_age_hours": 6.8,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 03:24 AM IST",
-  "story_count": 11,
-  "us_count": 7,
+  "generated_at_ist": "15 Dec 2026, 03:54 AM IST",
+  "story_count": 12,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 4,
   "category_counts": {
+    "red-carpet": 5,
     "fashion-week": 1,
-    "red-carpet": 4,
     "celebrity-style": 3,
     "beauty": 1,
     "editorial": 2
@@ -163,14 +163,14 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
-      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
+      "id": "ida-brooke-rewears-zendaya-s-couture-gown-for-dune-part-thre",
+      "headline": "Ida Brooke Rewears Zendaya’s Couture Gown for 'Dune: Part Three' - Red Carpet Fashion Awards",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
-      "category": "fashion-week",
+      "region": "US",
+      "category": "red-carpet",
       "topics": [
-        "fashion-week"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -182,7 +182,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWFVZ3ZqUG9RT185M1dJZHYtVV9rdGxtbkkxeWhSZnJnSlJOb2VIdkhzRmFPNzlCdTZnQ1lMWXRiZ2dZclhvWkdjRFZORmtJVDg3a0tyYVMxeVI5LUh5MURUOXVzU3o1a25lVl9ReW0ySG1oMjdueHZqbHNNdG1xTUJSbkh1TGQ1ek9IdjJjTm9ZanR2ckFlZXR3amVaYXVTZWUxUzZBU3V5V1kxSUNFVW0wVUJPaDFuVU14czFMbmY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGk1NW5xX21nMzQ2a3NJcGhQQ1NFWnNhcGNKRmZlYWlKRmdzZTFuMGptR2x5VHR0SEpEbXhBRWpuX0Y3b2c3RExnbTNkSDZZOUJzSTZfRXM3OEg5S2ZiOXhxamt5dGJwMXFlN1JaajBMRW8xejQ4N1paaGlGWUhCZ1FUMHVLNkhBQ1pHVlF1YUdRTUF3N2NicUpmSzQ0MkhTcWRlMDE4eW1xX0lYcFA4VlV3Rlo0WXRCSDNzN0lDVmp6UXRVdmxVSg?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -198,11 +198,6 @@
           "outlet": "Grazia Singapore",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUtTSkVTaEMwRFV1VDR3NUdXMXg4amhSUmZpdzdsZHE3Y0YwamVLTVB6SUk0Ti1MNG4xRzc0Q0RmLTlHaFZsdjNnX0pEWjFPX1hfMFNLSEoySjlNQVlERmF4RUY3Q0ZjZEw4U0VhZUZPZWFlSVZUZWlNZzUxZktad1F4UDNLNnZSNG01VjNJTEVHbUVtZFBkUW9NY2U1UXlP?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -225,21 +220,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xbnlneldweHU2T0NaX0tqdHJqT0FWaEhac3hLWmJHZzdycEEwSjdZZjJDZnpneGhDSHMzblBydTZjYnNTd0ZxVExDQjQyTXl0STJMM0hpXzl1b3dIRUJzMnB6S1d2RmNSUFkzTWRDODVBc2JvZFgtemZUZkltalk?oc=5"
         },
         {
-          "outlet": "GMA Network",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUFYRlBMVmdNbkItb1dXdUR3NkRqTzNYMVdkV1Y4WjFGLWNhc256dWpUZkJSMlhoQ3phSm56NW9jSDlLWlVzSDl1Zm9oNXdidmZnQzVGZGZiek9CUzJEQVVxRWRPbjdJV2lHR3hFcTd4bDRtTXR6a0loblJJQ0VmdTNZOTBtX1lnZ2N1cUZTNktBQURaVTBKSkVHdFhPRWwtd2JXazdXX0gzcE1FV3pxXw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2thOXFRcTR0WG9ya19HZVA5QXI4SEptNTZUZkkxSFlxV1o0dUthM2twT0t5ZHc1bjY1bE1zOFVGUGczYzI1VmRnZFZvM3daVkQzUXdzY0RJd19Sdk5PU0d3bC0zVGFILWRiZVppV0ZfcHNNTVJpY0EyX3dnZ25wNkswSVc3UWExLUZQQlA5T09sZXRHYmc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/anti-ai-fashion-trend-human-craft-2"
@@ -248,7 +228,61 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXhpSkhZQmN5ckMtTUJFUVZpRkdFVWFxSFpkdUJfRnJOMkFLN1NCdEF0ZTVoNm5OY3pua002SUxSUk51UXpmdHMyX08xN0RzRV81cThTRG4zZ2tuX2FZUm4yU1EzdG41d0kwMVRZeGFaLU1xTjZjczM3aFlUQ0pzb1VVdkl5M283TUEyOTdlZ0FKdHR4aGs4dUhXd1VPcVBQTXVrUmV2eGVSUFl1?oc=5"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "15 Dec 2026, 02:55 AM IST",
+      "brief": "Ida Brooke Rewears Zendaya’s Couture Gown for 'Dune: Part Three'. Covered by 6 outlets, including Red Carpet Fashion Awards and IMDb.",
+      "image_credit": "Vogue",
+      "image": "images/ida-brooke-rewears-zendaya-s-couture-gown-for-dune-part-thre.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording",
+      "headline": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles - The Journal News | lohud.com",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Journal News | lohud.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczVKQzZtanFZdVhnZ181Xy1ZSlJheWdXWEJIOFoyOXpHMF9LdXBiNGF2cnJyOUZBLVFYVG5ZY1ZQVFhabWlCWGdxYUpURjdVX3I5Y1BISnRVMnROd05Wak5kb3N6cGcwLUx2VnY2T1VCT0kwbjVBX2ZQLWZSUFVZYWM3UFhMU3d6Vk5yZ3hYNjlfT3dpSnVtaGVidVhZLU56Tkw1ZXV3X09Kc2xxZzNKSHhKNEUwQU1DdVJwcTZWYlZiaV9aZmRJTURsM2JOR0ZvRFlZeUthYmhGV2V5aTBFbXNoSkhNejh5UG5Fd3dmZkxSWlVpMXB0TDZR?oc=5"
         },
+        {
+          "outlet": "EIN News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlZhYVdoeUl0NHlHYzAwbjRiOWRJaDV4ek1rYlVudnF1WVNrUVZWdWN0UUlzbEZXMm1qalJ6YzVBS2dIVDBuUzR5ejFDU25vY09OWk11OXZsd0FLb1gxSVNMQnNfRjA2S3RFbGlkcHFIZ3JSOURpcnNTOWFnSjJpcHVISU1YM0pjUTI4Zi1rY19Jam1SaG81aWtWQjJaTXNXalFHcnZjWGdJaWE4bklUMmRFX21tbGtadEtzYUUzN0F0Y3k0NF9od3MzazFQR0h1bS10NXlYOE84VkdHTDdVMlVTVVZ3OUp2bjhLZmF1RVY?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 02:26 AM IST",
+      "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by The Journal News | lohud.com and EIN News.",
+      "image": "images/melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
+      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
           "outlet": "The Impression",
           "type": "news",
@@ -280,14 +314,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
         },
         {
-          "outlet": "goSkagit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
-        },
-        {
           "outlet": "Daily News-Record",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
+        },
+        {
+          "outlet": "goSkagit",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
         },
         {
           "outlet": "Ottumwa Courier",
@@ -315,19 +349,9 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEtVZ082YjZ1YVk3M2lVOC1NOXFzbTR4cXFwZlJYeXJXZTNSR1VFUXA3UzdhUG5lX0NSSnl6dERUMlF2dmNFQ3EyekFqdDdmb1NzZGxPcmVfc19GSFVjNVVpRXBsY0JRU3c1NkNOUS1XZjdrRG9lLXI0ZDRscVFvWlNLSkJfQ25pV1lVdXg3Z0U5Q1EycUJ6TTNFOFdfTEwzdGdXdDZxMG5yRHpFNVhIUGNTRGdZcVYyUFVPS05ueUxVZTljMEJkN1dJTGQzZzlLQ2ZCSEowdDVHdVhyZ0lhNXR5S2JPTjh0Vlp5NEdONFppZjA?oc=5"
         },
         {
-          "outlet": "The Batesville Daily Guard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTXRRbWJzNG40VXRMQ2NveDVhaW11OHR3bU5EQm5JVlBuV1kxYzAtOHkyeHh3THB6a1FtSFdZTU9xUGo1d1Jtd2pBU3RQWjBvVEMzd0dUQ041SURwcmtkb3VybjZhY0V3cGVvTHY0QU94R0w1WXRMcmttcWJCcnpiM25UbWl2Y3g3WDFWVWFhOWI4TFFldFp1LXQ4QUxZRDZ2WUdVTjdYUzhqU2hUeE9aQlNUa1dVTDRMOUIyN1c0UjRydmw1MjBpNms5UDE0QWhuaWo1aU5iLWN0THZrMl9pcFI4UkJOVVk?oc=5"
-        },
-        {
           "outlet": "CT Insider",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmJtLWVhRWdYSlRJWWh2QzJzMU9Dd0M3WUxtWUtHbVlzV0xkcFdqX2pJdmF1bDUxZXdQcExzNWN2VUdvRFhKM3J4djBEVUNGZmJhMjVhOW8yVmNZN1ludklFYW1RN2V6M0w3eElTSXh4MktPWncyekExMnBySHRsMU9yTlZ0bXBPT1FtNjZDZ1ZwWWFJQ19XdVBRSlA5VXVHTzBn?oc=5"
-        },
-        {
-          "outlet": "Big Rapids Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1BYRkEwS0ZlelF4OEpaaUEwMW9vRU1od21KQnZTbmV1T01QUGRiRXVpaTdURnRHUVkxeVJSNnJlcVNlYVNGNnZaM2E0UUF5WHlfcFYxTS1oeEtWRkZfVHVrUDFTTE5NdTFVemFUQl95R1RvRmZnT1NSMGRvVmlNWWZuRUpRcFBLOE5pTG41VFJrd3JtNnBqRUx1bE1TNGRQLWNfSm0tb0I?oc=5"
         },
         {
           "outlet": "巴士的報",
@@ -335,9 +359,9 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
         },
         {
-          "outlet": "Madison Courier",
+          "outlet": "The Batesville Daily Guard",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
         },
         {
           "outlet": "Rocky Mount Telegram",
@@ -355,9 +379,19 @@
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVVwSnhFYjB4LWVqM0hnd3hiQnR0dDUxWWpqdnRJbVhaeGxxWUZNcVFObkVRNUwwbGI5MUNTdmlZeUV5bnB3d2J4WmhaM0haem1uUFY3R2JjY0RvbUdGVW15eTdiRkNKMnpScTlaSWtYaGYxekEtaVhET2Z5bFZfNGEtTlJ5ZEYzSXJxS25BblRLZTBSTVlaZVRpRGpBdERubDJncnB0Z0FWZHladzFpdFJGdy03dWxlVU1xSERmd3d0bVVydXJfdC1mWVFLWDh5ZFpvVTZrMjZaZkxSVjVDV0lndnlNNEl3aFQ5UmZ5SQ?oc=5"
         },
         {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
+        },
+        {
           "outlet": "seMissourian",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
+        },
+        {
+          "outlet": "Big Rapids Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1BYRkEwS0ZlelF4OEpaaUEwMW9vRU1od21KQnZTbmV1T01QUGRiRXVpaTdURnRHUVkxeVJSNnJlcVNlYVNGNnZaM2E0UUF5WHlfcFYxTS1oeEtWRkZfVHVrUDFTTE5NdTFVemFUQl95R1RvRmZnT1NSMGRvVmlNWWZuRUpRcFBLOE5pTG41VFJrd3JtNnBqRUx1bE1TNGRQLWNfSm0tb0I?oc=5"
         },
         {
           "outlet": "Yakima Herald-Republic",
@@ -370,50 +404,29 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYVhiMVpmOFJNZGVzLUc2RHdBZkFSbm9fc0ZBU1BOR3MwR2ZCR21Bb3F5VkZPcHVHbUE0VXBHdzU1bVVYV2V6Y0dnUkc1X3dwaUlUV2ZYbDB4THdSdkVJZHNfaU1QUkdxR3d2MTNfZVdyZnMtUXlGMEFlVmI5RUhmYk16eVNia2JNZElVWDdDUjFLaXlMRXAwZG5ENHdWQjYxRjRONlBuRXpDN2haNVRVaFJSbnFvNEd0RlNsUnJ3bDVoUVJnZUZsRzJaRUhSOWhTUkV3UEk0bTZnX0VJRUM5VE5BNlFUM0VwQnNNdA?oc=5"
         },
         {
+          "outlet": "Idaho Press",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVno5LXEzdUEyc1VEUmFfak1hQjdYYk4yMnFvU2tSWjVGMVA2ZUtZQmZVVk1Bc0NWcVJRRzBGT3RFbFNoak05Nm82WUc0dEFIbVZZdHBwWnRCMV9PX3hRMG5EdzZ2M1hPZzhvTlFSLUlsQ3ZEcnlRSnJWQ1hXQlFqVVcxM1pUUTRwLVhzNHQ1elpjbHZGMmZwdVR1M2licE5FaFktTWFXbFItY2ZkV2ltNWh6N2NfaDZWM3ZkbWNXZ1Q3cW56ekN1RUZSNl9mbWJnUkU3ckg4XzByUkRPSlBnbVBaUzdXNlha?oc=5"
+        },
+        {
+          "outlet": "Madison Courier",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
+        },
+        {
           "outlet": "The Bakersfield Californian",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmZsM2ZSTmNqRU9sdzhxVWJ1ajlHWmRTS1FjNkJHU0VWZnZ6ZW9YSXZCZ0dvRkgwckYyRTl4TThKZ2J1aWxLM0QtME5FbEV4QkEzOGhBQ3hCUUgwRGZrNGpSVkF3TW9FSXMtWUFvbzNqR2tKdHpQdXVQTFJJRkJ3ZmU3bExLdWh6ZEJBVVE1a09nVWVOcHFSenItZ1pVcUxmTE1KeUxKMUNlN2JMR3dqeGNXdkY1dm1YQjVndzFzeDRzLUI5TVp6Ql9NNUo5bXBpR2FJUkJYSS1lY0VWa0tMRDVHaG1xeW54SmVv?oc=5"
         }
       ],
-      "source_count": 32,
+      "source_count": 27,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 02:55 AM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 32 outlets, including Red Carpet Fashion Awards and IMDb.",
+      "published_at_ist": "15 Dec 2026, 02:19 AM IST",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 27 outlets, including The Impression and dscene magazine.",
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording",
-      "headline": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles - The Journal News | lohud.com",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Journal News | lohud.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczVKQzZtanFZdVhnZ181Xy1ZSlJheWdXWEJIOFoyOXpHMF9LdXBiNGF2cnJyOUZBLVFYVG5ZY1ZQVFhabWlCWGdxYUpURjdVX3I5Y1BISnRVMnROd05Wak5kb3N6cGcwLUx2VnY2T1VCT0kwbjVBX2ZQLWZSUFVZYWM3UFhMU3d6Vk5yZ3hYNjlfT3dpSnVtaGVidVhZLU56Tkw1ZXV3X09Kc2xxZzNKSHhKNEUwQU1DdVJwcTZWYlZiaV9aZmRJTURsM2JOR0ZvRFlZeUthYmhGV2V5aTBFbXNoSkhNejh5UG5Fd3dmZkxSWlVpMXB0TDZR?oc=5"
-        },
-        {
-          "outlet": "EIN News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlZhYVdoeUl0NHlHYzAwbjRiOWRJaDV4ek1rYlVudnF1WVNrUVZWdWN0UUlzbEZXMm1qalJ6YzVBS2dIVDBuUzR5ejFDU25vY09OWk11OXZsd0FLb1gxSVNMQnNfRjA2S3RFbGlkcHFIZ3JSOURpcnNTOWFnSjJpcHVISU1YM0pjUTI4Zi1rY19Jam1SaG81aWtWQjJaTXNXalFHcnZjWGdJaWE4bklUMmRFX21tbGtadEtzYUUzN0F0Y3k0NF9od3MzazFQR0h1bS10NXlYOE84VkdHTDdVMlVTVVZ3OUp2bjhLZmF1RVY?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 02:26 AM IST",
-      "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by The Journal News | lohud.com and EIN News.",
-      "image": "images/melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b",
