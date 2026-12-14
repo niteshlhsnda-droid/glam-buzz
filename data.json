@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 15:37 UTC",
+  "generated_at": "2026-12-14 15:46 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 07:15 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "14 Dec 2026, 08:12 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:56 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -27,34 +27,34 @@
       "items": 55,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:27 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 53,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:27 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:03 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:03 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:03 PM IST",
+      "newest_ist": "14 Dec 2026, 09:13 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:02 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:52 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 08:58 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "14 Dec 2026, 09:11 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "13 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 24.1,
+      "newest_age_hours": 24.3,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 06:40 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_ist": "14 Dec 2026, 08:05 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 08:49 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "14 Dec 2026, 09:05 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 16,
+      "items": 17,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 05:24 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:10 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.1,
       "error": null
     }
   ],
-  "generated_at_ist": "14 Dec 2026, 09:07 PM IST",
-  "story_count": 13,
+  "generated_at_ist": "14 Dec 2026, 09:16 PM IST",
+  "story_count": 12,
   "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 5,
+  "us_uk_count": 4,
   "category_counts": {
     "celebrity-style": 2,
     "red-carpet": 4,
-    "fashion-week": 3,
+    "fashion-week": 2,
     "editorial": 2,
     "beauty": 2
   },
@@ -232,11 +232,11 @@
       "image_credit": "Elle"
     },
     {
-      "id": "milan-men-s-fashion-week-confirms-fall-winter-2027-calendar-",
-      "headline": "Milan Men’s Fashion Week Confirms Fall Winter 2027 Calendar - dscene magazine",
+      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
+      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -244,9 +244,54 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "dscene magazine",
+          "outlet": "Fashion United",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
+        },
+        {
+          "outlet": "WV News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWx2d3N4UmlWbUJMRDF1THpXc3o2Vl9KT1lhMWhiR0tLN19rVE05aDh1a1pmczN5TkI5eV9sQXI0UHBxaEpyVDVQYi00VDQ2alNSRTJieHZaUEtLUGpmVGpZYUYxNUl0VHc4Qi01WC1ONkxvanlpZjcxRDllLXZvcTdIcUZuUEZBT1NsUGlIN2RSSU9KdlN3a0RnQ1lBSy1rWkJBcE1wYTZtXzBTTGl6ZUpYV2pKQm1TTmdmT0EzSXNwQ0JRUjVwR2Fac3NPREhrbVJzeHlSLXk1aDlBbkEyeHdYMlFjcTNw?oc=5"
+        },
+        {
+          "outlet": "The Batesville Daily Guard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
+        },
+        {
+          "outlet": "WINK News - Southwest Florida",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQkJRbmZqX2RTb1NySEpRMGtYek9KT0YydWJiYzE1UWJ1UXFhWXpSZEJmYUpnQ3llRGtwdUZqcE42Y2pQRU5BbW1rU1BaUnNqV2hIQUZ3WXVESnZNNi05MWVMWldkLUxGRXJQdlFRalhqSkU1a1Bmc2ctNjMwZmFVamQtWWU4X2xCWWdfcDhFamhzZ001TFF3SHd6UU9teWp0bEVFZWpnS1RramZBeEhGUENPVVVUZHdjdC1rRV9ncFpKYnF5bzYxbVNTNzd3YVh6SEdrSC1acV9XcWJmSm1pMEhsN19CbHUtWGZFMklUREM?oc=5"
+        },
+        {
+          "outlet": "Eagle-Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMVRPWk9Gc3k4UU12UWJOeGcxM0tsZDRyRkNKcXRpNUVnNk1sckJiTXgyVFBSM2JiRWlpOGRaUWR6M3lTeXUzcVN5SnIwSEVNdDFjd3hPWjN3eTlGc0lYOUhMb2NCVUlDcV9rR1pJelBqMWZOc3k5ZXJucjFkR085VzV2SUNvUTJIdHBKbWo4R2FGZ0UyRUtBemMwQjVxRjhMOW1mNFdqTDdXTURlOFhBeU5DSEZuMUJ5aVdyNlZFR1E2eDBCZFN4MzBzZURVWVdydkhhQnJKOWF4ZjJrUDlzZ2wtc0h1Zw?oc=5"
+        },
+        {
+          "outlet": "The Alabama News Wire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEtVZ082YjZ1YVk3M2lVOC1NOXFzbTR4cXFwZlJYeXJXZTNSR1VFUXA3UzdhUG5lX0NSSnl6dERUMlF2dmNFQ3EyekFqdDdmb1NzZGxPcmVfc19GSFVjNVVpRXBsY0JRU3c1NkNOUS1XZjdrRG9lLXI0ZDRscVFvWlNLSkJfQ25pV1lVdXg3Z0U5Q1EycUJ6TTNFOFdfTEwzdGdXdDZxMG5yRHpFNVhIUGNTRGdZcVYyUFVPS05ueUxVZTljMEJkN1dJTGQzZzlLQ2ZCSEowdDVHdVhyZ0lhNXR5S2JPTjh0Vlp5NEdONFppZjA?oc=5"
+        },
+        {
+          "outlet": "Jacksonville Journal-Courier",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVRCTVdSUWw3WG9GZE1pUUd3U2lqRkFFRXFpSlhERmN3azc2bjZtaC0wWHRVLTRrdDJOTEJaR252Y3JTalVCeVVDSkk0M2ZvSFNIWmoybHpOanlDMFltVlZYOS1XZDRidlRUTl9aX29hUVVWYm1xcGJlOERzX21JN19HcDFMdW1FWldmSFhDeUNrbjlja0xkTzM2QjhERU1mRnhEOU5WcUVnU2pU?oc=5"
+        },
+        {
+          "outlet": "巴士的報",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
+        },
+        {
+          "outlet": "Madison Courier",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -254,19 +299,49 @@
           "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
         },
         {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        },
+        {
+          "outlet": "seMissourian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
+        },
+        {
+          "outlet": "Yakima Herald-Republic",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORWNBV0lxTVhwVmFuMFVDcHhwOFJHX3JPTVpKWmFGbTZKMVpad1hUd1puZW1tNTJuOXNaUURPQXR1bXFXME42dm9HT3VZZG9DaWo5THpDVXZNVEFVbDRTLUlSV1QxZEVvWFBSRS1UQzJGUk16cC1WVTg2NWcycWxiQ3A2dWlqVi1Fb09WczZxc2d1ZVNVUDVhb0lCUXVYbG1fb3RBMW5JeHNMLW1RelVJUnhVc3F4NEI1ZktCQmptWG00eFVYM0trUUhPZWM2dTRZMzBGZUxZUlVJZ2NtZHRrX1JoZldJdXZHc2o1aTZxLV9OTk04cVUxT1RyQWxCWjFneVHSAYcCQVVfeXFMTTI0OFRYVnppOGF3c2JEdVZPNWZSYmFjeGN4TFNyVXdRa3cyWkowc3A2MVA3dV9BSDlacEdOQ3NSazYwTm82Y2g1dzBkdFl4cTBnbDlFVDM2RVBtQWJHN2hRdmxHUXZNQkxkTmd5Zk9pa0tlMHR1N1U1YllKQ25EMDZWaE5LTmltaXFqQTA0NWJJWWV2dDRyc2ZmWDlvRWdtXzNkSXRrMmJGN0pseGlJa1Y3c2xqUVltSHFscFQtYzU4UVJZZjYwQ21lWDZncGs1NjZLVHZ2TDdyNG9nZUlrb3JUOVR6aGU4dXlsN3QyWG8xeXMyRm9IWTZaaGlHV2NFTVJoVndDYlk?oc=5"
+        },
+        {
+          "outlet": "Ottumwa Courier",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQm9vZy1nY3QtVWJkQTU0QjEzWkVhTUVFLUxkQU13TGU5d0dqX3BMRUJtQjRyYmRsZnNIZzUyNVI3VDdtZC00YUlIOHdLNDFWcmNqS0hJT0FOOXdxMjBLNTh3WnVkYkNyZHFxdEp1ejFjTDdsQ1FXZ2VWdjJQNlBSU2lucmRxYmlSUmM3aHpPbGNwV3NmOU5Qd2FmOG9vdjRZb3owcV9feUpBTXJvZmU4cjA5ZUdKWVF5R1J6Smx5VTRINUtUc1dybnRuQmhkQTNPMmVkc1R1a25COWp3Yks0UnV3UVU3SWpmS1p6b3hITUl1NXVGTVZ5bQ?oc=5"
+        },
+        {
+          "outlet": "Daily News-Record",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
+        },
+        {
+          "outlet": "Herald Bulletin",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
+        },
+        {
           "outlet": "GMA Network",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUFYRlBMVmdNbkItb1dXdUR3NkRqTzNYMVdkV1Y4WjFGLWNhc256dWpUZkJSMlhoQ3phSm56NW9jSDlLWlVzSDl1Zm9oNXdidmZnQzVGZGZiek9CUzJEQVVxRWRPbjdJV2lHR3hFcTd4bDRtTXR6a0loblJJQ0VmdTNZOTBtX1lnZ2N1cUZTNktBQURaVTBKSkVHdFhPRWwtd2JXazdXX0gzcE1FV3pxXw?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 18,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "14 Dec 2026, 07:59 PM IST",
-      "brief": "Milan Men’s Fashion Week Confirms Fall Winter 2027 Calendar - dscene magazine. Covered by 3 outlets, including dscene magazine and Vogue.",
-      "image": "images/milan-men-s-fashion-week-confirms-fall-winter-2027-calendar-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 18 outlets, including Fashion United and FashionNetwork - The World's Fashion Business News.",
+      "image_credit": "Vogue",
+      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "taylor-s-starry-birthday-party-has-all-the-christmas-outfit-",
@@ -331,97 +406,6 @@
       "image": "images/basketball-s-best-dressed-coach-has-a-new-play-beauty-forbes.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
-      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - WINK News - Southwest Florida",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "seMissourian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
-        },
-        {
-          "outlet": "Yakima Herald-Republic",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORWNBV0lxTVhwVmFuMFVDcHhwOFJHX3JPTVpKWmFGbTZKMVpad1hUd1puZW1tNTJuOXNaUURPQXR1bXFXME42dm9HT3VZZG9DaWo5THpDVXZNVEFVbDRTLUlSV1QxZEVvWFBSRS1UQzJGUk16cC1WVTg2NWcycWxiQ3A2dWlqVi1Fb09WczZxc2d1ZVNVUDVhb0lCUXVYbG1fb3RBMW5JeHNMLW1RelVJUnhVc3F4NEI1ZktCQmptWG00eFVYM0trUUhPZWM2dTRZMzBGZUxZUlVJZ2NtZHRrX1JoZldJdXZHc2o1aTZxLV9OTk04cVUxT1RyQWxCWjFneVHSAYcCQVVfeXFMTTI0OFRYVnppOGF3c2JEdVZPNWZSYmFjeGN4TFNyVXdRa3cyWkowc3A2MVA3dV9BSDlacEdOQ3NSazYwTm82Y2g1dzBkdFl4cTBnbDlFVDM2RVBtQWJHN2hRdmxHUXZNQkxkTmd5Zk9pa0tlMHR1N1U1YllKQ25EMDZWaE5LTmltaXFqQTA0NWJJWWV2dDRyc2ZmWDlvRWdtXzNkSXRrMmJGN0pseGlJa1Y3c2xqUVltSHFscFQtYzU4UVJZZjYwQ21lWDZncGs1NjZLVHZ2TDdyNG9nZUlrb3JUOVR6aGU4dXlsN3QyWG8xeXMyRm9IWTZaaGlHV2NFTVJoVndDYlk?oc=5"
-        },
-        {
-          "outlet": "Idaho Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVno5LXEzdUEyc1VEUmFfak1hQjdYYk4yMnFvU2tSWjVGMVA2ZUtZQmZVVk1Bc0NWcVJRRzBGT3RFbFNoak05Nm82WUc0dEFIbVZZdHBwWnRCMV9PX3hRMG5EdzZ2M1hPZzhvTlFSLUlsQ3ZEcnlRSnJWQ1hXQlFqVVcxM1pUUTRwLVhzNHQ1elpjbHZGMmZwdVR1M2licE5FaFktTWFXbFItY2ZkV2ltNWh6N2NfaDZWM3ZkbWNXZ1Q3cW56ekN1RUZSNl9mbWJnUkU3ckg4XzByUkRPSlBnbVBaUzdXNlha?oc=5"
-        },
-        {
-          "outlet": "Ottumwa Courier",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQm9vZy1nY3QtVWJkQTU0QjEzWkVhTUVFLUxkQU13TGU5d0dqX3BMRUJtQjRyYmRsZnNIZzUyNVI3VDdtZC00YUlIOHdLNDFWcmNqS0hJT0FOOXdxMjBLNTh3WnVkYkNyZHFxdEp1ejFjTDdsQ1FXZ2VWdjJQNlBSU2lucmRxYmlSUmM3aHpPbGNwV3NmOU5Qd2FmOG9vdjRZb3owcV9feUpBTXJvZmU4cjA5ZUdKWVF5R1J6Smx5VTRINUtUc1dybnRuQmhkQTNPMmVkc1R1a25COWp3Yks0UnV3UVU3SWpmS1p6b3hITUl1NXVGTVZ5bQ?oc=5"
-        },
-        {
-          "outlet": "Madison Courier",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
-        },
-        {
-          "outlet": "Daily News-Record",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
-        },
-        {
-          "outlet": "Herald Bulletin",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
-        },
-        {
-          "outlet": "WV News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWx2d3N4UmlWbUJMRDF1THpXc3o2Vl9KT1lhMWhiR0tLN19rVE05aDh1a1pmczN5TkI5eV9sQXI0UHBxaEpyVDVQYi00VDQ2alNSRTJieHZaUEtLUGpmVGpZYUYxNUl0VHc4Qi01WC1ONkxvanlpZjcxRDllLXZvcTdIcUZuUEZBT1NsUGlIN2RSSU9KdlN3a0RnQ1lBSy1rWkJBcE1wYTZtXzBTTGl6ZUpYV2pKQm1TTmdmT0EzSXNwQ0JRUjVwR2Fac3NPREhrbVJzeHlSLXk1aDlBbkEyeHdYMlFjcTNw?oc=5"
-        },
-        {
-          "outlet": "The Batesville Daily Guard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
-        },
-        {
-          "outlet": "WINK News - Southwest Florida",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQkJRbmZqX2RTb1NySEpRMGtYek9KT0YydWJiYzE1UWJ1UXFhWXpSZEJmYUpnQ3llRGtwdUZqcE42Y2pQRU5BbW1rU1BaUnNqV2hIQUZ3WXVESnZNNi05MWVMWldkLUxGRXJQdlFRalhqSkU1a1Bmc2ctNjMwZmFVamQtWWU4X2xCWWdfcDhFamhzZ001TFF3SHd6UU9teWp0bEVFZWpnS1RramZBeEhGUENPVVVUZHdjdC1rRV9ncFpKYnF5bzYxbVNTNzd3YVh6SEdrSC1acV9XcWJmSm1pMEhsN19CbHUtWGZFMklUREM?oc=5"
-        },
-        {
-          "outlet": "Eagle-Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMVRPWk9Gc3k4UU12UWJOeGcxM0tsZDRyRkNKcXRpNUVnNk1sckJiTXgyVFBSM2JiRWlpOGRaUWR6M3lTeXUzcVN5SnIwSEVNdDFjd3hPWjN3eTlGc0lYOUhMb2NCVUlDcV9rR1pJelBqMWZOc3k5ZXJucjFkR085VzV2SUNvUTJIdHBKbWo4R2FGZ0UyRUtBemMwQjVxRjhMOW1mNFdqTDdXTURlOFhBeU5DSEZuMUJ5aVdyNlZFR1E2eDBCZFN4MzBzZURVWVdydkhhQnJKOWF4ZjJrUDlzZ2wtc0h1Zw?oc=5"
-        },
-        {
-          "outlet": "The Alabama News Wire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEtVZ082YjZ1YVk3M2lVOC1NOXFzbTR4cXFwZlJYeXJXZTNSR1VFUXA3UzdhUG5lX0NSSnl6dERUMlF2dmNFQ3EyekFqdDdmb1NzZGxPcmVfc19GSFVjNVVpRXBsY0JRU3c1NkNOUS1XZjdrRG9lLXI0ZDRscVFvWlNLSkJfQ25pV1lVdXg3Z0U5Q1EycUJ6TTNFOFdfTEwzdGdXdDZxMG5yRHpFNVhIUGNTRGdZcVYyUFVPS05ueUxVZTljMEJkN1dJTGQzZzlLQ2ZCSEowdDVHdVhyZ0lhNXR5S2JPTjh0Vlp5NEdONFppZjA?oc=5"
-        },
-        {
-          "outlet": "Jacksonville Journal-Courier",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdVRCTVdSUWw3WG9GZE1pUUd3U2lqRkFFRXFpSlhERmN3azc2bjZtaC0wWHRVLTRrdDJOTEJaR252Y3JTalVCeVVDSkk0M2ZvSFNIWmoybHpOanlDMFltVlZYOS1XZDRidlRUTl9aX29hUVVWYm1xcGJlOERzX21JN19HcDFMdW1FWldmSFhDeUNrbjlja0xkTzM2QjhERU1mRnhEOU5WcUVnU2pU?oc=5"
-        },
-        {
-          "outlet": "巴士的報",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
-        }
-      ],
-      "source_count": 14,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "14 Dec 2026, 05:11 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - WINK News. Covered by 14 outlets, including seMissourian and Yakima Herald-Republic.",
-      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "sophie-turner-just-got-back-from-the-most-creatively-inspiri",
@@ -529,7 +513,7 @@
       "headline": "Best Directional Red Carpet Looks of 2026 [PHOTOS] - WWD",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -537,14 +521,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
-        },
-        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -556,9 +540,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "14 Dec 2026, 01:22 PM IST",
-      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by WWD and IMDb.",
+      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by IMDb and WWD.",
       "image": "images/best-directional-red-carpet-looks-of-2026-photos-wwd.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "how-emily-blunt-s-style-has-evolved-through-the-years-wwd",
