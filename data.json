@@ -1,10 +1,8 @@
 {
-  "generated_at": "2026-12-14 16:16 UTC",
-  "feeds_ok": 13,
+  "generated_at": "2026-12-14 16:21 UTC",
+  "feeds_ok": 15,
   "feeds_failed": [
-    "Google News — UK Fashion Week",
-    "Google News — UK Celebrity Style",
-    "Vogue UK"
+    "Google News — US Celebrity Style"
   ],
   "feed_health": [
     {
@@ -12,7 +10,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:20 PM IST",
+      "newest_ist": "14 Dec 2026, 09:29 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -22,20 +20,29 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 54,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:27 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
+      "ok": true,
+      "items": 54,
+      "undated_dropped": 0,
+      "newest_ist": "14 Dec 2026, 08:27 PM IST",
+      "newest_age_hours": 1.4,
+      "error": null
+    },
+    {
+      "feed": "Google News — US Celebrity Style",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -44,29 +51,20 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "feed": "Google News — US Celebrity Style",
+      "feed": "Google News — UK Celebrity Style",
       "ok": true,
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:21 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.5,
       "error": null
-    },
-    {
-      "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
-      "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:41 PM IST",
+      "newest_ist": "14 Dec 2026, 09:47 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -76,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -85,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:27 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -94,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -103,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -112,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "13 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 24.8,
+      "newest_age_hours": 24.9,
       "error": null
     },
     {
@@ -121,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:03 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -135,12 +133,12 @@
     },
     {
       "feed": "Vogue UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 18,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "14 Dec 2026, 09:08 PM IST",
+      "newest_age_hours": 0.7,
+      "error": null
     },
     {
       "feed": "Elle UK",
@@ -148,19 +146,20 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:10 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 1.7,
       "error": null
     }
   ],
-  "generated_at_ist": "14 Dec 2026, 09:46 PM IST",
-  "story_count": 9,
-  "us_count": 9,
-  "uk_count": 0,
-  "us_uk_count": 0,
+  "generated_at_ist": "14 Dec 2026, 09:51 PM IST",
+  "story_count": 11,
+  "us_count": 6,
+  "uk_count": 1,
+  "us_uk_count": 4,
   "category_counts": {
     "designer": 1,
     "red-carpet": 3,
     "fashion-week": 2,
+    "editorial": 2,
     "beauty": 2,
     "celebrity-style": 1
   },
@@ -204,9 +203,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "14 Dec 2026, 09:23 PM IST",
       "brief": "Taylor Swift's High-Low Birthday Look Included a $120 Necklace and $10,000 Prada Dress. Covered by 4 outlets, including Marie Claire and WWD.",
-      "image_credit": "WWD",
       "image": "images/taylor-swift-s-high-low-birthday-look-included-a-120-necklac.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "WWD"
     },
     {
       "id": "zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo",
@@ -250,7 +249,7 @@
       "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -293,6 +292,16 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTXRRbWJzNG40VXRMQ2NveDVhaW11OHR3bU5EQm5JVlBuV1kxYzAtOHkyeHh3THB6a1FtSFdZTU9xUGo1d1Jtd2pBU3RQWjBvVEMzd0dUQ041SURwcmtkb3VybjZhY0V3cGVvTHY0QU94R0w1WXRMcmttcWJCcnpiM25UbWl2Y3g3WDFWVWFhOWI4TFFldFp1LXQ4QUxZRDZ2WUdVTjdYUzhqU2hUeE9aQlNUa1dVTDRMOUIyN1c0UjRydmw1MjBpNms5UDE0QWhuaWo1aU5iLWN0THZrMl9pcFI4UkJOVVk?oc=5"
         },
         {
+          "outlet": "巴士的報",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
+        },
+        {
+          "outlet": "Union-Bulletin",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdHVKa2lVeG4xbmh5dl9uVjZpS2h2WGlHS3ZLSGM3MWQwb3UwNHFSZUNZdFJFUDlaenVtaFJSd0hXbHVJRFB0c0Z2M3BzU0Ewd1pmWWJRdEJJdnh6UXY5WnlrTy1yTUI5b25nTVBkTnMxUWljWnhRM2Mzb2wwNnljam9ncl9XMkJCdXhlSTQ2c25DWXBKbGZpODFENm54UkpQc1pLX3NSVmo4dXdRRm5lMy12Y2tEQWRUSG5mWGMxazJhUVphYlgtWDVraUNNNUFnaC1yWVlINS1wN0FudDJfZ2JVbUNTcjBtcm1mLWpR?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
@@ -308,9 +317,14 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
         },
         {
-          "outlet": "Yakima Herald-Republic",
+          "outlet": "Idaho Press",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORWNBV0lxTVhwVmFuMFVDcHhwOFJHX3JPTVpKWmFGbTZKMVpad1hUd1puZW1tNTJuOXNaUURPQXR1bXFXME42dm9HT3VZZG9DaWo5THpDVXZNVEFVbDRTLUlSV1QxZEVvWFBSRS1UQzJGUk16cC1WVTg2NWcycWxiQ3A2dWlqVi1Fb09WczZxc2d1ZVNVUDVhb0lCUXVYbG1fb3RBMW5JeHNMLW1RelVJUnhVc3F4NEI1ZktCQmptWG00eFVYM0trUUhPZWM2dTRZMzBGZUxZUlVJZ2NtZHRrX1JoZldJdXZHc2o1aTZxLV9OTk04cVUxT1RyQWxCWjFneVHSAYcCQVVfeXFMTTI0OFRYVnppOGF3c2JEdVZPNWZSYmFjeGN4TFNyVXdRa3cyWkowc3A2MVA3dV9BSDlacEdOQ3NSazYwTm82Y2g1dzBkdFl4cTBnbDlFVDM2RVBtQWJHN2hRdmxHUXZNQkxkTmd5Zk9pa0tlMHR1N1U1YllKQ25EMDZWaE5LTmltaXFqQTA0NWJJWWV2dDRyc2ZmWDlvRWdtXzNkSXRrMmJGN0pseGlJa1Y3c2xqUVltSHFscFQtYzU4UVJZZjYwQ21lWDZncGs1NjZLVHZ2TDdyNG9nZUlrb3JUOVR6aGU4dXlsN3QyWG8xeXMyRm9IWTZaaGlHV2NFTVJoVndDYlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVno5LXEzdUEyc1VEUmFfak1hQjdYYk4yMnFvU2tSWjVGMVA2ZUtZQmZVVk1Bc0NWcVJRRzBGT3RFbFNoak05Nm82WUc0dEFIbVZZdHBwWnRCMV9PX3hRMG5EdzZ2M1hPZzhvTlFSLUlsQ3ZEcnlRSnJWQ1hXQlFqVVcxM1pUUTRwLVhzNHQ1elpjbHZGMmZwdVR1M2licE5FaFktTWFXbFItY2ZkV2ltNWh6N2NfaDZWM3ZkbWNXZ1Q3cW56ekN1RUZSNl9mbWJnUkU3ckg4XzByUkRPSlBnbVBaUzdXNlha?oc=5"
+        },
+        {
+          "outlet": "Madison Courier",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
         },
         {
           "outlet": "Daily News-Record",
@@ -338,14 +352,76 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUFYRlBMVmdNbkItb1dXdUR3NkRqTzNYMVdkV1Y4WjFGLWNhc256dWpUZkJSMlhoQ3phSm56NW9jSDlLWlVzSDl1Zm9oNXdidmZnQzVGZGZiek9CUzJEQVVxRWRPbjdJV2lHR3hFcTd4bDRtTXR6a0loblJJQ0VmdTNZOTBtX1lnZ2N1cUZTNktBQURaVTBKSkVHdFhPRWwtd2JXazdXX0gzcE1FV3pxXw?oc=5"
         }
       ],
-      "source_count": 16,
+      "source_count": 19,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "14 Dec 2026, 07:59 PM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 16 outlets, including Fashion United and FashionNetwork - The World's Fashion Business News.",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 19 outlets, including Fashion United and FashionNetwork - The World's Fashion Business News.",
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "taylor-s-starry-birthday-party-has-all-the-christmas-outfit-",
+      "headline": "Taylor’s Starry Birthday Party Has All The Christmas Outfit Inspiration You Need - British Vogue",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US+UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/taylor-swift-starry-birthday-party-outfits"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fSF9GWkszbFFQbW8wOEh2QkxEenJ3OU01a2VoSi1vSGlURmFhc2pDM1NJb01zMGt1LXJCcmN6NF9KMk5XaXNqOVdFalZQQVdGOGxQVWdYY1NydzJ0a2l4SXZkOHFzOVFDLUJRSVFNUTJfLTQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "14 Dec 2026, 07:48 PM IST",
+      "brief": "Taylor’s Starry Birthday Party Has All The Christmas Outfit Inspiration You Need. Covered by Vogue and British Vogue.",
+      "image": "images/taylor-s-starry-birthday-party-has-all-the-christmas-outfit-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "sophie-turner-just-got-back-from-the-most-creatively-inspiri",
+      "headline": "Sophie Turner Just Got Back From The Most “Creatively Inspiring” Trip Of Her Life - British Vogue",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNamtLZVFFZGVyZUhGVmdQa05VVlRKendhcEctQWxFd253ZWctWW9jaFhGOFphLWtzSmMyazdNU2JsRDZSank1NWpNUlpTaW40WVpmdFNmc3o5OEhKa3RmdzFwOUNHVDB1RnVZWnpPb0RkWTEwTjBrcV9uTmJYRnpULUpMOGVBbTl6ZmExZXB3?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHZnVsems1bjRROVN4VUktUU5nMGMwZk1PVlRiVHZ2LTl0b0RGU0ZfQ0w2MzRPQkd4c19QNHM4bDkxWEdYZHk1MTRXbVYydlZ4RnBxemtlcnNlOFZFZ3p5bU1RQ1hvS1p1VGNEdUhIb3pNN29Da2t5Tg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "14 Dec 2026, 04:36 PM IST",
+      "brief": "Sophie Turner Just Got Back From The Most “Creatively Inspiring” Trip Of Her Life. Covered by Vogue and British Vogue.",
+      "image": "images/sophie-turner-just-got-back-from-the-most-creatively-inspiri.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "the-best-makeup-for-women-over-50-a-guide-from-beauty-expert",
@@ -421,7 +497,7 @@
       "headline": "Best Directional Red Carpet Looks of 2026 [PHOTOS] - WWD",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -429,14 +505,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9maFhONElGY3Nud2w5dmVJTTN2RkM1dUx3S1hoZlloMlZ4bTNmVFN3WFJZS3RRTXQ2QUFId3gtN19TY2lTRTZLRUprVlFsV3V5NnpMZXVhbDdmVXJYRENCa1dDYXV4MWJ6YkhSUnZUNDR3aFllT2ZDcw?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -447,8 +523,8 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "14 Dec 2026, 12:53 PM IST",
-      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by IMDb and WWD.",
+      "published_at_ist": "14 Dec 2026, 01:22 PM IST",
+      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by WWD and IMDb.",
       "image": "images/best-directional-red-carpet-looks-of-2026-photos-wwd.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -458,7 +534,7 @@
       "headline": "How Emily Blunt's Style Has Evolved Through the Years - WWD",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
