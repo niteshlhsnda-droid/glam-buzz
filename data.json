@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-14 16:21 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Celebrity Style"
-  ],
+  "generated_at": "2026-12-14 16:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -19,14 +17,14 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "14 Dec 2026, 09:20 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 54,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:27 PM IST",
       "newest_age_hours": 1.4,
@@ -43,12 +41,12 @@
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "14 Dec 2026, 09:21 PM IST",
+      "newest_age_hours": 0.5,
+      "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:47 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "14 Dec 2026, 09:53 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -82,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 09:27 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "14 Dec 2026, 09:53 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -128,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:31 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -137,24 +135,24 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 19,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:10 PM IST",
       "newest_age_hours": 1.7,
       "error": null
     }
   ],
-  "generated_at_ist": "14 Dec 2026, 09:51 PM IST",
+  "generated_at_ist": "14 Dec 2026, 09:54 PM IST",
   "story_count": 11,
-  "us_count": 6,
-  "uk_count": 1,
-  "us_uk_count": 4,
+  "us_count": 8,
+  "uk_count": 0,
+  "us_uk_count": 3,
   "category_counts": {
     "designer": 1,
     "red-carpet": 3,
@@ -327,14 +325,14 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
         },
         {
-          "outlet": "Daily News-Record",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
-        },
-        {
           "outlet": "Ottumwa Courier",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQm9vZy1nY3QtVWJkQTU0QjEzWkVhTUVFLUxkQU13TGU5d0dqX3BMRUJtQjRyYmRsZnNIZzUyNVI3VDdtZC00YUlIOHdLNDFWcmNqS0hJT0FOOXdxMjBLNTh3WnVkYkNyZHFxdEp1ejFjTDdsQ1FXZ2VWdjJQNlBSU2lucmRxYmlSUmM3aHpPbGNwV3NmOU5Qd2FmOG9vdjRZb3owcV9feUpBTXJvZmU4cjA5ZUdKWVF5R1J6Smx5VTRINUtUc1dybnRuQmhkQTNPMmVkc1R1a25COWp3Yks0UnV3UVU3SWpmS1p6b3hITUl1NXVGTVZ5bQ?oc=5"
+        },
+        {
+          "outlet": "Daily News-Record",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
         },
         {
           "outlet": "Herald Bulletin",
@@ -390,14 +388,15 @@
       "published_at_ist": "14 Dec 2026, 07:48 PM IST",
       "brief": "Taylor’s Starry Birthday Party Has All The Christmas Outfit Inspiration You Need. Covered by Vogue and British Vogue.",
       "image": "images/taylor-s-starry-birthday-party-has-all-the-christmas-outfit-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "sophie-turner-just-got-back-from-the-most-creatively-inspiri",
       "headline": "Sophie Turner Just Got Back From The Most “Creatively Inspiring” Trip Of Her Life - British Vogue",
       "summary": "",
       "date": "2026-12-14",
-      "region": "UK",
+      "region": "US+UK",
       "category": "editorial",
       "topics": [
         "editorial"
@@ -421,7 +420,8 @@
       "published_at_ist": "14 Dec 2026, 04:36 PM IST",
       "brief": "Sophie Turner Just Got Back From The Most “Creatively Inspiring” Trip Of Her Life. Covered by Vogue and British Vogue.",
       "image": "images/sophie-turner-just-got-back-from-the-most-creatively-inspiri.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-best-makeup-for-women-over-50-a-guide-from-beauty-expert",
@@ -497,7 +497,7 @@
       "headline": "Best Directional Red Carpet Looks of 2026 [PHOTOS] - WWD",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -505,14 +505,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
-        },
-        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -524,7 +524,7 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "14 Dec 2026, 01:22 PM IST",
-      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by WWD and IMDb.",
+      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by IMDb and WWD.",
       "image": "images/best-directional-red-carpet-looks-of-2026-photos-wwd.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -534,7 +534,7 @@
       "headline": "How Emily Blunt's Style Has Evolved Through the Years - WWD",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
