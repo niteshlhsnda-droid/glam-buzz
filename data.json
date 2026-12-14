@@ -1,44 +1,42 @@
 {
-  "generated_at": "2026-12-14 21:24 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Red Carpet"
-  ],
+  "generated_at": "2026-12-14 21:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "15 Dec 2026, 02:55 AM IST",
+      "newest_age_hours": 0.5,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:25 AM IST",
+      "newest_ist": "15 Dec 2026, 02:55 AM IST",
       "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 02:26 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 02:26 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -46,17 +44,17 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:46 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "15 Dec 2026, 03:21 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:46 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "15 Dec 2026, 03:21 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "15 Dec 2026, 03:21 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -73,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:15 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "15 Dec 2026, 03:19 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -82,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:38 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "15 Dec 2026, 03:10 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -91,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:53 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "15 Dec 2026, 03:13 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:03 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "15 Dec 2026, 02:32 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -127,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 02:22 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "15 Dec 2026, 03:01 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -137,7 +135,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 5.8,
+      "newest_age_hours": 6.3,
       "error": null
     },
     {
@@ -146,20 +144,20 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 02:54 AM IST",
-  "story_count": 10,
-  "us_count": 5,
-  "uk_count": 2,
-  "us_uk_count": 3,
+  "generated_at_ist": "15 Dec 2026, 03:24 AM IST",
+  "story_count": 11,
+  "us_count": 7,
+  "uk_count": 0,
+  "us_uk_count": 4,
   "category_counts": {
     "fashion-week": 1,
+    "red-carpet": 4,
     "celebrity-style": 3,
     "beauty": 1,
-    "red-carpet": 3,
     "editorial": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -177,9 +175,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1NRVmM1SVIxaTRXVlNsVnFTamxPS0s2elNfejhpVkxfT1RJb2tGS01OWjBaZ2NEWFJyOVN2eWFZRVgyN3k1TjBnNWE4ektRZmlWeHZObXpxYVFjOVhPRk5KRzNwaXVxb1c0Ukw0RXZFRnBvd05McjZqWkVpZW1xd181WS1rMmxScW5WeHdNNEJ0cmxHc09uR29pbXFXOGVKOHdvZGpicDhJWnd2dTdaN3UzUlJmRmhkdnNVeTBKeU5ObGU0elh6Mk1rcGtacExfSFQ5ekNB?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWQ0MjdJeTdHZWFESzlXY3lDbUpHa2dDOUZqSmp5aUVzRXF2WXBPT1lNRW1DMDhiTDYtR0lXUDZ3ZmxOSzFXU2hBR3FpXzBTUTF1U3BseTJkNjhEOW9nc1M1OXB0aDNISTFpelBzVjBIV1hUaUlnUXhYQkFsZEJvcFlLYzBXTjFFU2FTTHk5aEFFMWkyMDNQSUlGMnA1Sm42cjQ4NEo2V2RQSFQ0QVVGQTlEOU1xQmpkY2E3NER0RTVXS1U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWFVZ3ZqUG9RT185M1dJZHYtVV9rdGxtbkkxeWhSZnJnSlJOb2VIdkhzRmFPNzlCdTZnQ1lMWXRiZ2dZclhvWkdjRFZORmtJVDg3a0tyYVMxeVI5LUh5MURUOXVzU3o1a25lVl9ReW0ySG1oMjdueHZqbHNNdG1xTUJSbkh1TGQ1ek9IdjJjTm9ZanR2ckFlZXR3amVaYXVTZWUxUzZBU3V5V1kxSUNFVW0wVUJPaDFuVU14czFMbmY?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -242,6 +245,11 @@
           "url": "https://fashionista.com/2026/12/anti-ai-fashion-trend-human-craft-2"
         },
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXhpSkhZQmN5ckMtTUJFUVZpRkdFVWFxSFpkdUJfRnJOMkFLN1NCdEF0ZTVoNm5OY3pua002SUxSUk51UXpmdHMyX08xN0RzRV81cThTRG4zZ2tuX2FZUm4yU1EzdG41d0kwMVRZeGFaLU1xTjZjczM3aFlUQ0pzb1VVdkl5M283TUEyOTdlZ0FKdHR4aGs4dUhXd1VPcVBQTXVrUmV2eGVSUFl1?oc=5"
+        },
+        {
           "outlet": "The Impression",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
@@ -272,14 +280,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
         },
         {
-          "outlet": "Daily News-Record",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
-        },
-        {
           "outlet": "goSkagit",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
+        },
+        {
+          "outlet": "Daily News-Record",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
         },
         {
           "outlet": "Ottumwa Courier",
@@ -370,11 +378,42 @@
       "source_count": 32,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 02:19 AM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 32 outlets, including IMDb and Red Carpet Fashion Awards.",
+      "published_at_ist": "15 Dec 2026, 02:55 AM IST",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 32 outlets, including Red Carpet Fashion Awards and IMDb.",
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording",
+      "headline": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles - The Journal News | lohud.com",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Journal News | lohud.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczVKQzZtanFZdVhnZ181Xy1ZSlJheWdXWEJIOFoyOXpHMF9LdXBiNGF2cnJyOUZBLVFYVG5ZY1ZQVFhabWlCWGdxYUpURjdVX3I5Y1BISnRVMnROd05Wak5kb3N6cGcwLUx2VnY2T1VCT0kwbjVBX2ZQLWZSUFVZYWM3UFhMU3d6Vk5yZ3hYNjlfT3dpSnVtaGVidVhZLU56Tkw1ZXV3X09Kc2xxZzNKSHhKNEUwQU1DdVJwcTZWYlZiaV9aZmRJTURsM2JOR0ZvRFlZeUthYmhGV2V5aTBFbXNoSkhNejh5UG5Fd3dmZkxSWlVpMXB0TDZR?oc=5"
+        },
+        {
+          "outlet": "EIN News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlZhYVdoeUl0NHlHYzAwbjRiOWRJaDV4ek1rYlVudnF1WVNrUVZWdWN0UUlzbEZXMm1qalJ6YzVBS2dIVDBuUzR5ejFDU25vY09OWk11OXZsd0FLb1gxSVNMQnNfRjA2S3RFbGlkcHFIZ3JSOURpcnNTOWFnSjJpcHVISU1YM0pjUTI4Zi1rY19Jam1SaG81aWtWQjJaTXNXalFHcnZjWGdJaWE4bklUMmRFX21tbGtadEtzYUUzN0F0Y3k0NF9od3MzazFQR0h1bS10NXlYOE84VkdHTDdVMlVTVVZ3OUp2bjhLZmF1RVY?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 02:26 AM IST",
+      "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by The Journal News | lohud.com and EIN News.",
+      "image": "images/melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b",
@@ -487,7 +526,7 @@
       "headline": "'Everybody smile!': Trump rolls out red carpet for G20 leaders at his Doral resort in Florida - The Economic Times",
       "summary": "",
       "date": "2026-12-14",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -519,7 +558,7 @@
       "headline": "Zendaya and Anya Taylor-Joy love red carpet dressing - AP News",
       "summary": "",
       "date": "2026-12-14",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
