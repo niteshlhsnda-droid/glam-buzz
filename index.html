@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glam Buzz | Fashion &amp; Red Carpet — Daily Glam Looks, Newest First</title>
+<meta name="description" content="Daily fashion and red-carpet glamour from the US &amp; UK — celebrity looks, designer outfits, fashion-week highlights and best-dressed moments, newest first, with sources.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Glam Buzz | Fashion &amp; Red Carpet">
+<meta property="og:title" content="Glam Buzz | Fashion &amp; Red Carpet">
+<meta property="og:description" content="Daily glam looks — red carpet, designer outfits, fashion week and celebrity style from the US &amp; UK, with sources on every card.">
+<meta property="og:url" content="https://niteshlhsnda-droid.github.io/glam-buzz/">
+<meta property="og:image" content="https://niteshlhsnda-droid.github.io/glam-buzz/profile-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/png" href="profile-logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✨</span>
+      <div>
+        <h1>Glam <span>Buzz</span></h1>
+        <p class="tagline">Fashion · Red Carpet · Celebrity Style — US &amp; UK, newest first</p>
+      </div>
+    </div>
+    <div class="masthead-meta">
+      <span class="updated">Updated <strong id="last-updated">…</strong></span>
+      <span class="story-count" id="story-count"></span>
+      <span class="share-row" id="site-share"></span>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <section class="follow-cta" aria-label="Follow Glam Buzz">
+    <p><strong>✨ Daily glam looks, every day.</strong> Follow <strong>@glambuzz.post</strong> on Instagram for red-carpet moments, designer outfits and best-dressed breakdowns.</p>
+    <div class="cta-btns">
+      <a class="follow-btn" href="https://www.instagram.com/glambuzz.post/?utm_source=glam-buzz-site&amp;utm_medium=web&amp;utm_campaign=follow-cta" target="_blank" rel="noopener">📸 Follow @glambuzz.post</a>
+      <a class="wa-btn" href="https://wa.me/?text=Glam%20Buzz%20%E2%9C%A8%20Daily%20fashion%20%26%20red-carpet%20glam%20looks%20%E2%80%94%20https%3A%2F%2Fniteshlhsnda-droid.github.io%2Fglam-buzz%2F%3Futm_source%3Dshare%26utm_medium%3Dwhatsapp%26utm_campaign%3Dsite" target="_blank" rel="noopener">📤 Send on WhatsApp</a>
+    </div>
+  </section>
+  <section class="how" aria-label="How to read this page">
+    <p><strong>How to read this page:</strong> each story carries a genuineness badge based on <em>how many independent outlets</em> reported it —
+      <span class="badge b-verified">Verified</span> (3+ outlets),
+      <span class="badge b-corroborated">Corroborated</span> (2 outlets),
+      <span class="badge b-single">Single source</span> (1 outlet — treat with caution).
+      Region badges show where the look is buzzing: <span class="badge b-us">🇺🇸 US</span> <span class="badge b-uk">🇬🇧 UK</span> <span class="badge b-usuk">🇺🇸🇬🇧 US+UK</span>.
+      Corroboration is <strong>not</strong> proof a story is true. Always open the source links and judge for yourself.
+      18+ glamour &amp; style — fashion journalism only, tasteful and advertiser-friendly.</p>
+  </section>
+  <section class="controls" aria-label="Filters">
+    <input id="search" type="search" placeholder="Search red carpet, designers, celebrity style…" aria-label="Search stories">
+    <div class="chip-row" id="topic-chips" role="group" aria-label="Filter by topic"></div>
+    <div class="chip-row" id="region-chips" role="group" aria-label="Filter by region">
+      <button class="chip active" data-region="all">All regions</button>
+      <button class="chip" data-region="US">🇺🇸 US</button>
+      <button class="chip" data-region="UK">🇬🇧 UK</button>
+      <button class="chip" data-region="US+UK">🇺🇸🇬🇧 US+UK</button>
+    </div>
+    <div class="chip-row" id="badge-chips" role="group" aria-label="Filter by genuineness">
+      <button class="chip active" data-badge="all">All badges</button>
+      <button class="chip" data-badge="verified">✓ Verified</button>
+      <button class="chip" data-badge="corroborated">◐ Corroborated</button>
+      <button class="chip" data-badge="single">○ Single source</button>
+    </div>
+  </section>
+  <main id="lead" aria-label="Top story"></main>
+  <main id="stories" aria-live="polite" aria-label="All stories"></main>
+  <p id="empty" class="empty" hidden>No stories match your filters.</p>
+  <footer class="site-footer">
+    <p>Glam Buzz | Fashion &amp; Red Carpet · auto-generated static page · <a href="https://github.com/niteshlhsnda-droid/glam-buzz">source on GitHub</a> · 📸 <a href="https://www.instagram.com/glambuzz.post/?utm_source=glam-buzz-site&amp;utm_medium=web&amp;utm_campaign=footer">Follow @glambuzz.post on Instagram</a></p>
+    <p class="fine">News, headlines, photos and thumbnails belong to their publishers; every card links out to the original sources and credits the outlet. Corroboration counts are a heuristic, not fact-checking. Nothing on this page is invented — every card links to real, retrievable sources. 18+ glamour &amp; style; fashion journalism only — no explicit content.</p>
+  </footer>
+</div>
+<div id="modal-root"></div>
+<script src="app.js"></script>
+</body>
+</html>
