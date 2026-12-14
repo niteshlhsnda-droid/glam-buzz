@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 17:54 UTC",
+  "generated_at": "2026-12-14 18:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "14 Dec 2026, 11:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "14 Dec 2026, 11:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 58,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 55,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 11:14 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 11:14 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 11:20 PM IST",
+      "newest_ist": "14 Dec 2026, 11:49 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "14 Dec 2026, 11:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 11:17 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "14 Dec 2026, 11:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 11:22 PM IST",
+      "newest_ist": "14 Dec 2026, 11:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "13 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 26.4,
+      "newest_age_hours": 26.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 10:20 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "14 Dec 2026, 10:42 PM IST",
+      "newest_ist": "14 Dec 2026, 11:10 PM IST",
       "newest_age_hours": 0.7,
       "error": null
     },
@@ -135,33 +135,65 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 08:10 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     }
   ],
-  "generated_at_ist": "14 Dec 2026, 11:24 PM IST",
-  "story_count": 12,
-  "us_count": 8,
+  "generated_at_ist": "14 Dec 2026, 11:54 PM IST",
+  "story_count": 13,
+  "us_count": 10,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
+    "beauty": 2,
     "red-carpet": 5,
     "celebrity-style": 3,
     "fashion-week": 1,
-    "editorial": 2,
-    "beauty": 1
+    "editorial": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "bella-hadid-is-back-to-brunette-and-we-got-the-scoop-on-her-",
+      "headline": "Bella Hadid is back to brunette, and we got the scoop on her 7-hour hair transformation - Page Six",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/hair/a74696274/bella-hadid-chocolate-suede-brunette-hair-details/"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX08tSlVNdS1KUGZPVU92WGM0cWNNZElERkNKMzlfT3NjYUdXakY3WndRWDhrcUJyanpDZTZ0ZGFRZFJfd0tKNFpSZWxWX2JGa0lrUnFTN1FwZDhZallqNEJxcDVOVzdoejhTc1JDT3ZRMmh0cFFLbVR1LTQtbk5aS045SlBsSjlQWU1sb3BzM3Q4V0hUU0VXVUJ4MWxkai1YN0tzNUFEQnE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "14 Dec 2026, 11:52 PM IST",
+      "brief": "Bella Hadid is back to brunette, and we got the scoop on her 7-hour hair transformation. Covered by Harper's Bazaar and Page Six.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/bella-hadid-is-back-to-brunette-and-we-got-the-scoop-on-her-.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "everybody-smile-trump-rolls-out-red-carpet-for-g20-leaders-a",
       "headline": "'Everybody smile!': Trump rolls out red carpet for G20 leaders at his Doral resort in Florida - The Economic Times",
@@ -177,7 +209,7 @@
         {
           "outlet": "The Economic Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRXBXZVN4NjFoM2o1aEkzUnNPT24yNWsySV96VElOZ3dSaFMxLWh4OVRKemczdTRjcThHYjFlVjYyXzlUVTB0MjdZbnVna0FXR0FDOW9LTUpCWW5kVWQwNFNFc0Z6djZYSThqVDJKeGNfbURyOG5MakhqdUprNGo1MnA4eHBSNkRnLURVcm9HZThwVWE2WEc3dEpLRGcyU0MzQXVlOF9mVnNQdnp0OTAwREM2dzk3dHA2TVowYklnN2xpaVFvQU5OUU5LY1Bhb2ViVW9BMEVZUWxNczVwTnhiT0xhWHhGbnFIb3JRWFZiYzZsSHhvWThOdU4xczVHX29T0gGGAkFVX3lxTFBNejVvUlVjd2Y3eURMTDZrdTJxd3B1WERja2FYZ3lKeUhzVGFSenJ6VHpKYVdVRkpqUWpjeFVRTWc3bW9POWxkQWpKdy03RFVEa2d3U01VMHQyaHBPVnNRZmsyVkpwVTBaNGVwT19Nd2RHakowbGlkVS1zYXJ4cThMSElzOVhFSmhvOFBYZS1OV3plZmFMVV9JUDhWcXZkNGVVSFRlcnpGRVU4U3UtT2VYRU5kbjRFT3YtU0lodldvR0x4bkFXdHkyZEtEZXdjWlZ1UkRSQ1N5Wi1QVEJseWZnWGxiWEcta3dWUWk2MWJ5bW5PTS1jQm03M0s5SWhEMk5qNU80MkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRW9pSlFYbThWNk4xUjBkMVlWNVVvMm1PWDBGTlhiRU5ndVF0TFZNcUNxTmlHLW1rYng5N0MyelFUOGx2WndiMTlpZG9PWkY5X1ZSUUxhTjFEZk1OUlFXZ1lKXzQtQ0NPOERsOVpIaDJOR3NaMmVpUjM0ZnpEeU5zMUpqZENUWjRmUDBkTVRkTFpuSDRhQXFMY3ZJb0I1TEVNNktDSy1iRlltcnZ1Y0lmRVphMWJ3azRsTXJzU0tHSnRUYUZHZ0tsckVhUmk2V2FSd2tPOUM2N2dPTEZGcGh1bHRyTzNQel9QSDlyTktzVmpGbENI?oc=5"
         },
         {
           "outlet": "Washington Times",
@@ -188,10 +220,11 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "14 Dec 2026, 11:02 PM IST",
+      "published_at_ist": "14 Dec 2026, 10:58 PM IST",
       "brief": "'Everybody smile!': Trump rolls out red carpet for G20 leaders at his Doral resort in Florida. Covered by The Economic Times and Washington Times.",
       "image": "images/everybody-smile-trump-rolls-out-red-carpet-for-g20-leaders-a.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b",
@@ -216,11 +249,6 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmZnbjBaajMwX0hVMzBLc18zTkRTeUEwN0ZJbXNSV1FYTk0xbUdQVFhNMDZ0ZC1WcGxPaVJjUzV2RkNISGZVSmZvb0tObmVVTV9PMFYwNndKdGNhWDRGVzR5ZUE0WC0yR1Jtd1FlNVRiOUVnQmFtQ1ZvYk9uRURmcjZVSTd1SEEzMml2eWJ0UXJvdlRnbXpYY1p2S1VPdw?oc=5"
         },
         {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-birthday-aquazzura-shoes-1239496569/"
-        },
-        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXY0TE1tdXdQRGpaUG1JcGRNMkVCNHJSQkZ0Q05TWmp5VHNxRFV3NWNFMndtU1VNNkxzb0Z2a0Mydk9hQm9mRFM3N2FUbHlBR3lCZ1p4el84UDZScUltM3A1SDdTQjBaT3hGRlJYbWJxa1dIQ2MyYnBsZ1daYzBzTzY2NFJiYVM1NHFnZGo0WWl2VTVKZmJPVV92akw5dE5YZlpaZHJsNEFLUQ?oc=5"
@@ -231,14 +259,14 @@
           "url": "https://www.elle.com/culture/celebrities/a74696028/taylor-swift-prada-birthday-dress-album-easter-egg-explained/"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "14 Dec 2026, 10:53 PM IST",
-      "brief": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party. Covered by 4 outlets, including Marie Claire and WWD.",
-      "image_credit": "WWD",
+      "brief": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party. Covered by 3 outlets, including Marie Claire and Page Six.",
       "image": "images/gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "WWD"
     },
     {
       "id": "must-read-the-biggest-marketing-trends-of-2026-buyer-of-prin",
@@ -317,6 +345,16 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
+        },
+        {
           "outlet": "Fashion United",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
@@ -330,11 +368,6 @@
           "outlet": "WV News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWx2d3N4UmlWbUJMRDF1THpXc3o2Vl9KT1lhMWhiR0tLN19rVE05aDh1a1pmczN5TkI5eV9sQXI0UHBxaEpyVDVQYi00VDQ2alNSRTJieHZaUEtLUGpmVGpZYUYxNUl0VHc4Qi01WC1ONkxvanlpZjcxRDllLXZvcTdIcUZuUEZBT1NsUGlIN2RSSU9KdlN3a0RnQ1lBSy1rWkJBcE1wYTZtXzBTTGl6ZUpYV2pKQm1TTmdmT0EzSXNwQ0JRUjVwR2Fac3NPREhrbVJzeHlSLXk1aDlBbkEyeHdYMlFjcTNw?oc=5"
-        },
-        {
-          "outlet": "The Batesville Daily Guard",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
         },
         {
           "outlet": "WINK News - Southwest Florida",
@@ -357,6 +390,16 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEtVZ082YjZ1YVk3M2lVOC1NOXFzbTR4cXFwZlJYeXJXZTNSR1VFUXA3UzdhUG5lX0NSSnl6dERUMlF2dmNFQ3EyekFqdDdmb1NzZGxPcmVfc19GSFVjNVVpRXBsY0JRU3c1NkNOUS1XZjdrRG9lLXI0ZDRscVFvWlNLSkJfQ25pV1lVdXg3Z0U5Q1EycUJ6TTNFOFdfTEwzdGdXdDZxMG5yRHpFNVhIUGNTRGdZcVYyUFVPS05ueUxVZTljMEJkN1dJTGQzZzlLQ2ZCSEowdDVHdVhyZ0lhNXR5S2JPTjh0Vlp5NEdONFppZjA?oc=5"
         },
         {
+          "outlet": "The Batesville Daily Guard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTXRRbWJzNG40VXRMQ2NveDVhaW11OHR3bU5EQm5JVlBuV1kxYzAtOHkyeHh3THB6a1FtSFdZTU9xUGo1d1Jtd2pBU3RQWjBvVEMzd0dUQ041SURwcmtkb3VybjZhY0V3cGVvTHY0QU94R0w1WXRMcmttcWJCcnpiM25UbWl2Y3g3WDFWVWFhOWI4TFFldFp1LXQ4QUxZRDZ2WUdVTjdYUzhqU2hUeE9aQlNUa1dVTDRMOUIyN1c0UjRydmw1MjBpNms5UDE0QWhuaWo1aU5iLWN0THZrMl9pcFI4UkJOVVk?oc=5"
+        },
+        {
+          "outlet": "GMA Network",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUFYRlBMVmdNbkItb1dXdUR3NkRqTzNYMVdkV1Y4WjFGLWNhc256dWpUZkJSMlhoQ3phSm56NW9jSDlLWlVzSDl1Zm9oNXdidmZnQzVGZGZiek9CUzJEQVVxRWRPbjdJV2lHR3hFcTd4bDRtTXR6a0loblJJQ0VmdTNZOTBtX1lnZ2N1cUZTNktBQURaVTBKSkVHdFhPRWwtd2JXazdXX0gzcE1FV3pxXw?oc=5"
+        },
+        {
           "outlet": "巴士的報",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
@@ -365,16 +408,6 @@
           "outlet": "The Daily Corinthian",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVVwSnhFYjB4LWVqM0hnd3hiQnR0dDUxWWpqdnRJbVhaeGxxWUZNcVFObkVRNUwwbGI5MUNTdmlZeUV5bnB3d2J4WmhaM0haem1uUFY3R2JjY0RvbUdGVW15eTdiRkNKMnpScTlaSWtYaGYxekEtaVhET2Z5bFZfNGEtTlJ5ZEYzSXJxS25BblRLZTBSTVlaZVRpRGpBdERubDJncnB0Z0FWZHladzFpdFJGdy03dWxlVU1xSERmd3d0bVVydXJfdC1mWVFLWDh5ZFpvVTZrMjZaZkxSVjVDV0lndnlNNEl3aFQ5UmZ5SQ?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
-        },
-        {
-          "outlet": "dscene magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
         },
         {
           "outlet": "seMissourian",
@@ -412,19 +445,60 @@
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
         },
         {
-          "outlet": "GMA Network",
+          "outlet": "goSkagit",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUFYRlBMVmdNbkItb1dXdUR3NkRqTzNYMVdkV1Y4WjFGLWNhc256dWpUZkJSMlhoQ3phSm56NW9jSDlLWlVzSDl1Zm9oNXdidmZnQzVGZGZiek9CUzJEQVVxRWRPbjdJV2lHR3hFcTd4bDRtTXR6a0loblJJQ0VmdTNZOTBtX1lnZ2N1cUZTNktBQURaVTBKSkVHdFhPRWwtd2JXazdXX0gzcE1FV3pxXw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
         }
       ],
-      "source_count": 20,
+      "source_count": 21,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "14 Dec 2026, 07:59 PM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 20 outlets, including Fashion United and FashionNetwork - The World's Fashion Business News.",
+      "published_at_ist": "14 Dec 2026, 08:18 PM IST",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 21 outlets, including dscene magazine and Vogue.",
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "the-best-red-carpet-looks-by-the-women-of-dune-part-three-gr",
+      "headline": "The Best Red Carpet Looks By The Women Of 'Dune: Part Three' - Grazia Singapore",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Grazia Singapore",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUtTSkVTaEMwRFV1VDR3NUdXMXg4amhSUmZpdzdsZHE3Y0YwamVLTVB6SUk0Ti1MNG4xRzc0Q0RmLTlHaFZsdjNnX0pEWjFPX1hfMFNLSEoySjlNQVlERmF4RUY3Q0ZjZEw4U0VhZUZPZWFlSVZUZWlNZzUxZktad1F4UDNLNnZSNG01VjNJTEVHbUVtZFBkUW9NY2U1UXlP?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmZYajEtT1lhS0staTBqbExYWTRMT3dsY3pzcnVFZWxZNWF6ZjFWbnFIQWc0RHZVU0NoQ0hiYkdJTFdTcTNzck8tSkZhM2dESFJCMVhtOFJ1SVJqV0hlQnRRbHRjYzZCSVZpS1VZVDFrS0FxWXBuQjVKdTUzb3pjREN6dXBPREQ3X1RCaUR5TzZsLTJVU1E?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "14 Dec 2026, 08:18 PM IST",
+      "brief": "The Best Red Carpet Looks By The Women Of 'Dune: Part Three'. Covered by 3 outlets, including Grazia Singapore and WWD.",
+      "image": "images/the-best-red-carpet-looks-by-the-women-of-dune-part-three-gr.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "taylor-s-starry-birthday-party-has-all-the-christmas-outfit-",
@@ -532,7 +606,7 @@
       "headline": "Angelina Jolie, Alia Bhatt and others bring glamour to TIME100 next India Gala red carpet - OnlineKhabar English News",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -556,43 +630,6 @@
       "published_at_ist": "14 Dec 2026, 02:09 PM IST",
       "brief": "Angelina Jolie, Alia Bhatt and others bring glamour to TIME100 next India Gala red carpet. Covered by India Today and OnlineKhabar English News.",
       "image": "images/angelina-jolie-alia-bhatt-and-others-bring-glamour-to-time10.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "best-directional-red-carpet-looks-of-2026-photos-wwd",
-      "headline": "Best Directional Red Carpet Looks of 2026 [PHOTOS] - WWD",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1waGtnQ2kwY29VMmJRajhMUW03Mk9hNWhtbzd1OGRrUWhpYVowSDVoeHVrUmZQMVZtclhleHlRUk5pa0hHb3V4RUx0bWx2c1J6cGt4WjFIMGk2dUNveFYtTUo0ZVNlTW9sN3R5WHgzcEhYdS1UejRXU3pzR3E?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQm45LXc5Z0wyWnZYYjhLVWxDVl81ODJwa3NReDBZNmFaUDBMVHBUdXVWcDBXY3FfaWZybmotYnFXMnl1UFVIOVdfMmVKQXpLNXNSZzJYMTBuZHNWRWh4S3JQVUFrOVdnWnQ4bTk3Y2RqTzFjRlpETFBLYlNxY2h4VHlMNjhESFQwV0xLc1RlUlVZWUV4dnMxSUhhVWZPbnZfWUkya2VZd1pqcFU?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmZYajEtT1lhS0staTBqbExYWTRMT3dsY3pzcnVFZWxZNWF6ZjFWbnFIQWc0RHZVU0NoQ0hiYkdJTFdTcTNzck8tSkZhM2dESFJCMVhtOFJ1SVJqV0hlQnRRbHRjYzZCSVZpS1VZVDFrS0FxWXBuQjVKdTUzb3pjREN6dXBPREQ3X1RCaUR5TzZsLTJVU1E?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "14 Dec 2026, 01:22 PM IST",
-      "brief": "Best Directional Red Carpet Looks of 2026 [PHOTOS]. Covered by IMDb and WWD.",
-      "image": "images/best-directional-red-carpet-looks-of-2026-photos-wwd.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
