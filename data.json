@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 22:54 UTC",
+  "generated_at": "2026-12-14 23:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 04:07 AM IST",
+      "newest_ist": "15 Dec 2026, 04:33 AM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 04:07 AM IST",
+      "newest_ist": "15 Dec 2026, 04:33 AM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 64,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:34 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:34 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:21 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "15 Dec 2026, 04:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:21 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "15 Dec 2026, 04:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 04:23 AM IST",
+      "newest_ist": "15 Dec 2026, 04:52 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:19 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:10 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 04:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "15 Dec 2026, 04:46 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:14 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "15 Dec 2026, 03:56 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -144,36 +144,41 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 04:24 AM IST",
-  "story_count": 11,
-  "us_count": 6,
+  "generated_at_ist": "15 Dec 2026, 04:54 AM IST",
+  "story_count": 12,
+  "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 5,
   "category_counts": {
     "red-carpet": 5,
     "fashion-week": 1,
-    "celebrity-style": 2,
+    "celebrity-style": 3,
     "beauty": 1,
     "editorial": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "fashion-commentators-rate-charly-d-among-best-dressed-stars-",
-      "headline": "Fashion Commentators Rate Charly D Among Best-Dressed Stars at Reffa Awards 2026 Red Carpet - GhanaWeb",
+      "id": "zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo",
+      "headline": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
       "summary": "",
       "date": "2026-12-14",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbi1zcWN2Q3lVY05SdGF2Z2tQMkl5ZEM4WWZMNHg2U2tzSVNVUjd2TTdPd1EtWVBrT010ZmVFRS1UbzM2UHdyZWZCc0YtX1Z2THY0WW5LQklmd0FtZUhKUkpWeDJPZEpJM3R1a2hHdEsyNk9EUGtYVFIxZlJCa1JBS2QzWXNTSS12VDF6T3NvaUE1c0tZRXR0TmNqeUpXUmVKTFVDLTZ4eDZ6NkloNExURThIUXJ3LWNmY1RwRlZ6ZFY1bTE0a2hoa2pxVFU?oc=5"
+        },
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
@@ -192,6 +197,11 @@
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM25ERVFwM09EUkFLUGVVbzVzcEhZWmpoaV9FUkRoRWpVSUdEU2hXeGJUQnU1ZG9MRmhDdnFyVjJqajVyUnlkMGJzQ1pIc3duZzQ5WC1USXNycEN4bGlFU2ZMVGdIanlyaGtvaks2aHdiTDFkTU1GTjBnU0xWRG9oYnpTbXJRLWs?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeUliS2FOZ2hUTzJoaEMwdVFVbDRvNUpZZ3NQZThWcEx5RXV6NHo4V1E5YVlKaEhKZzVabmd3SWt4a1JGU2syQmNkbEtxQ1lOeTQteTk1TVY5VmE3cGp4VFp4THVJRFlVNkp4RzBQQTlLckRjZ3RNWGh4alFlV1B4MmxEYWEtYks3TkVhRUJkbHNCNWpRNGM5cnRnYXczSzdKWVdoTG9hZExRN1QzTEE?oc=5"
         },
         {
@@ -200,29 +210,24 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUtTSkVTaEMwRFV1VDR3NUdXMXg4amhSUmZpdzdsZHE3Y0YwamVLTVB6SUk0Ti1MNG4xRzc0Q0RmLTlHaFZsdjNnX0pEWjFPX1hfMFNLSEoySjlNQVlERmF4RUY3Q0ZjZEw4U0VhZUZPZWFlSVZUZWlNZzUxZktad1F4UDNLNnZSNG01VjNJTEVHbUVtZFBkUW9NY2U1UXlP?oc=5"
         },
         {
+          "outlet": "EVOKE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xbnlneldweHU2T0NaX0tqdHJqT0FWaEhac3hLWmJHZzdycEEwSjdZZjJDZnpneGhDSHMzblBydTZjYnNTd0ZxVExDQjQyTXl0STJMM0hpXzl1b3dIRUJzMnB6S1d2RmNSUFkzTWRDODVBc2JvZFgtemZUZkltalk?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/best-and-most-memorable-red-carpet-looks-2026"
         },
         {
-          "outlet": "Vogue",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUm9kQWpNQzE2VGZ4MndHeGdPc0tkS3RiMFNES2huN3BjVE81b0hYMG9qeF9aVjNaN1FrbmpQbUxja3N6WHRpaDdmTWxkc2NaLUhlWkpEZElCZkxDckxGa09ZZEFpRmFGaVU4QVVreGxrNWxBQXRnM3gxR3dLbFIxdA?oc=5"
+          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM25ERVFwM09EUkFLUGVVbzVzcEhZWmpoaV9FUkRoRWpVSUdEU2hXeGJUQnU1ZG9MRmhDdnFyVjJqajVyUnlkMGJzQ1pIc3duZzQ5WC1USXNycEN4bGlFU2ZMVGdIanlyaGtvaks2aHdiTDFkTU1GTjBnU0xWRG9oYnpTbXJRLWs?oc=5"
-        },
-        {
-          "outlet": "GhanaWeb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFE5WlA4cmJxbFE1Qm5hTjVxUXlKdUVlWFQ2UGFNTl9xQnJfYzE2OWo5ekN2QXpyajA1c2QtRnJKTE1VNWJrZ1VrMGVnb05oUm1haEtzbVNJazZpa1JkZG5SWnFHWnFfd2djZm93TGhtRE44clRoTHBUV3hPaGppdWgzbWh0WG5MTHVMQzdRXzZqaUxPUjk3WUVCVUdMS2Zvc0pDZEVaZzY5Um5keWgyYm5jQTJYWVByc2xRQVdsMDhCOXUzckUzX2RZb0M2NS1qNmIxMUJB?oc=5"
-        },
-        {
-          "outlet": "EVOKE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xbnlneldweHU2T0NaX0tqdHJqT0FWaEhac3hLWmJHZzdycEEwSjdZZjJDZnpneGhDSHMzblBydTZjYnNTd0ZxVExDQjQyTXl0STJMM0hpXzl1b3dIRUJzMnB6S1d2RmNSUFkzTWRDODVBc2JvZFgtemZUZkltalk?oc=5"
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/"
         },
         {
           "outlet": "Fashionista",
@@ -233,20 +238,56 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXhpSkhZQmN5ckMtTUJFUVZpRkdFVWFxSFpkdUJfRnJOMkFLN1NCdEF0ZTVoNm5OY3pua002SUxSUk51UXpmdHMyX08xN0RzRV81cThTRG4zZ2tuX2FZUm4yU1EzdG41d0kwMVRZeGFaLU1xTjZjczM3aFlUQ0pzb1VVdkl5M283TUEyOTdlZ0FKdHR4aGs4dUhXd1VPcVBQTXVrUmV2eGVSUFl1?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUm9kQWpNQzE2VGZ4MndHeGdPc0tkS3RiMFNES2huN3BjVE81b0hYMG9qeF9aVjNaN1FrbmpQbUxja3N6WHRpaDdmTWxkc2NaLUhlWkpEZElCZkxDckxGa09ZZEFpRmFGaVU4QVVreGxrNWxBQXRnM3gxR3dLbFIxdA?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 02:55 AM IST",
-      "brief": "Fashion Commentators Rate Charly D Among Best-Dressed Stars at Reffa Awards 2026 Red Carpet. Covered by 7 outlets, including Red Carpet Fashion Awards and IMDb.",
-      "image_credit": "Vogue",
-      "image": "images/fashion-commentators-rate-charly-d-among-best-dressed-stars-.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "15 Dec 2026, 04:29 AM IST",
+      "brief": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour. Covered by 8 outlets, including Red Carpet Fashion Awards and IMDb.",
+      "image": "images/zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo.jpg",
+      "image_kind": "photo",
+      "image_credit": "Elle"
+    },
+    {
+      "id": "modern-family-s-aubrey-anderson-emmons-makes-rare-red-carpet",
+      "headline": "Modern Family's Aubrey Anderson-Emmons Makes Rare Red Carpet Appearance After Name Change - E! News",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWnBHRVlFeVdDTlNvMXpVRWVYMWJrOHpiZHUwQlpYRHFBTWhpTENjZHhsWXdWMnFucy11RkdjYzZzTWhSRzB3bWFES1BZMG5IYkpZNHUyelVqSjRaNjF5VXVRWEpVZEdRc292b3h0NFRYQmQzVUxXdDhDLWNyMmc5R0Mta1hBUzg5RTJYLWxNZHVPZ1lHY2VGOWxYVXRReG1IUHFTeC1DamRIWHVad1NYNjdDeFRsNUlZY1RzUFBaQnYzRVNRZjREdHFaN254S2VOZVZTWFRESi1Ya3FGN2RCNk1zemhFUWc?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVFYc2ozeUJTaW1WenZJcVNEbFJaN3VGWkdTcjk2eTJpVmtJc0d3OEZvMmdHSlVaOXBhTmJ2WHZvWjdHZVpFdmFsNEl0eGRWRUJCVmdJdEpjWkdvbkRtclN5bjhITHhIdXJ1RGxQWnVhR2ItYXRuOU1qWEM4ZEwyVWExT2R0TVpwbHBlUXRKM0hFQjc0Tk83Vnl3WjZJY2hhR1Rz?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 03:33 AM IST",
+      "brief": "Modern Family's Aubrey Anderson-Emmons Makes Rare Red Carpet Appearance After Name Change - E! News. Covered by E! News and Yahoo.",
+      "image": "images/modern-family-s-aubrey-anderson-emmons-makes-rare-red-carpet.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording",
-      "headline": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles - Kitsap Sun",
+      "headline": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles - The Journal News | lohud.com",
       "summary": "",
       "date": "2026-12-14",
       "region": "US+UK",
@@ -262,16 +303,21 @@
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ1RzNDNsNzMyX1lTNWh3ZGMtNjZGN2hCeDhMNXdpX1ZOSTVPR2prSXNyRXBBOE1jdTk4clpYTF9reUlMUkdKWW9LM0xEelBvV2dXVjNIMmVyQVRSMjFEZDhzbGVjS2xLX1RNcWZTdHBzWm1PNEoyLW5uWWN0RFBzU3ZrRGZXZUpHZlVFN1BVSTRVakZqdkFHQjcyUnBuRlplcWVmUHlqYVlxb0lHZzFVZE96bTBrT1k0UkFENmxjM1dRWUs2VGRBWl9VVDlMRDhwQ3V1ZHhrSFlwM0ZOdjBfcEdTaHVlSzBEb2JvZkFqT2ozbXgwSHN0REMtcklnUTg?oc=5"
         },
         {
+          "outlet": "The Journal News | lohud.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOczVKQzZtanFZdVhnZ181Xy1ZSlJheWdXWEJIOFoyOXpHMF9LdXBiNGF2cnJyOUZBLVFYVG5ZY1ZQVFhabWlCWGdxYUpURjdVX3I5Y1BISnRVMnROd05Wak5kb3N6cGcwLUx2VnY2T1VCT0kwbjVBX2ZQLWZSUFVZYWM3UFhMU3d6Vk5yZ3hYNjlfT3dpSnVtaGVidVhZLU56Tkw1ZXV3X09Kc2xxZzNKSHhKNEUwQU1DdVJwcTZWYlZiaV9aZmRJTURsM2JOR0ZvRFlZeUthYmhGV2V5aTBFbXNoSkhNejh5UG5Fd3dmZkxSWlVpMXB0TDZR?oc=5"
+        },
+        {
           "outlet": "EIN News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlZhYVdoeUl0NHlHYzAwbjRiOWRJaDV4ek1rYlVudnF1WVNrUVZWdWN0UUlzbEZXMm1qalJ6YzVBS2dIVDBuUzR5ejFDU25vY09OWk11OXZsd0FLb1gxSVNMQnNfRjA2S3RFbGlkcHFIZ3JSOURpcnNTOWFnSjJpcHVISU1YM0pjUTI4Zi1rY19Jam1SaG81aWtWQjJaTXNXalFHcnZjWGdJaWE4bklUMmRFX21tbGtadEtzYUUzN0F0Y3k0NF9od3MzazFQR0h1bS10NXlYOE84VkdHTDdVMlVTVVZ3OUp2bjhLZmF1RVY?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 02:26 AM IST",
-      "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by Kitsap Sun and EIN News.",
+      "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by 3 outlets, including Kitsap Sun and The Journal News | lohud.com.",
       "image": "images/melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -319,14 +365,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
         },
         {
-          "outlet": "goSkagit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
-        },
-        {
           "outlet": "Daily News-Record",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
+        },
+        {
+          "outlet": "goSkagit",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb0M2T1VPWTBhTHBVX1ptSTR2UlZnd2JSSGdUMDJWb01vSDhOSUFHRTlfRVoyZ1J5YWh0YXk5Q2N2UVFHTGdDOE5kdjVlS0xLSDJBNFNHbENoRVZBSGNSbWRFeGdyd2U1bjZ0cEhTQTBuaXlHb2ljSy1QS09yTEVyZ0hTb0xsdGxaVGJOa1puRWhhbWpCWVpUR3htSHAzblc3ZjRFRjhOOFRpczJFUlhlUTB2Ym4ycGNsWUk0X08yQlJoSmZWRE8yRW1lb0t1YWloU1o1NkhWU1dLamtXSXhJc0s2THA?oc=5"
         },
         {
           "outlet": "Ottumwa Courier",
@@ -339,11 +385,6 @@
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQkJRbmZqX2RTb1NySEpRMGtYek9KT0YydWJiYzE1UWJ1UXFhWXpSZEJmYUpnQ3llRGtwdUZqcE42Y2pQRU5BbW1rU1BaUnNqV2hIQUZ3WXVESnZNNi05MWVMWldkLUxGRXJQdlFRalhqSkU1a1Bmc2ctNjMwZmFVamQtWWU4X2xCWWdfcDhFamhzZ001TFF3SHd6UU9teWp0bEVFZWpnS1RramZBeEhGUENPVVVUZHdjdC1rRV9ncFpKYnF5bzYxbVNTNzd3YVh6SEdrSC1acV9XcWJmSm1pMEhsN19CbHUtWGZFMklUREM?oc=5"
         },
         {
-          "outlet": "Caledonian Record",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb2RVbnd1Z21ZeXhzczVwMUxaYk9Cc20tQVNwUkVpVHRKWmVVVFhJcG5sNTdpZk80UUNLa21GZy1aTXUzV19iOWMtM2lKR3NvT2JfWHc4UFpxN09KaWV6YW4wNDNLQ25ncmc4ekNycFc4b0haejFOUFFPRk5SeHJvM1RNTXVZZXdqR1VsMWRxTFFDYm9UWXlIV1M5QmlzaE5lc1FVMUVlZG5lSUNvVWRwR2xfSXJ6dDlEMF9XZVduUmE3NktvX3BxQTlJV01rdWRoenJ3YkYzMEFUYWNIbG8yWG1pSGllQzNfZzdHNndHWUY?oc=5"
-        },
-        {
           "outlet": "Eagle-Tribune",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMVRPWk9Gc3k4UU12UWJOeGcxM0tsZDRyRkNKcXRpNUVnNk1sckJiTXgyVFBSM2JiRWlpOGRaUWR6M3lTeXUzcVN5SnIwSEVNdDFjd3hPWjN3eTlGc0lYOUhMb2NCVUlDcV9rR1pJelBqMWZOc3k5ZXJucjFkR085VzV2SUNvUTJIdHBKbWo4R2FGZ0UyRUtBemMwQjVxRjhMOW1mNFdqTDdXTURlOFhBeU5DSEZuMUJ5aVdyNlZFR1E2eDBCZFN4MzBzZURVWVdydkhhQnJKOWF4ZjJrUDlzZ2wtc0h1Zw?oc=5"
@@ -352,6 +393,16 @@
           "outlet": "The Alabama News Wire",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaEtVZ082YjZ1YVk3M2lVOC1NOXFzbTR4cXFwZlJYeXJXZTNSR1VFUXA3UzdhUG5lX0NSSnl6dERUMlF2dmNFQ3EyekFqdDdmb1NzZGxPcmVfc19GSFVjNVVpRXBsY0JRU3c1NkNOUS1XZjdrRG9lLXI0ZDRscVFvWlNLSkJfQ25pV1lVdXg3Z0U5Q1EycUJ6TTNFOFdfTEwzdGdXdDZxMG5yRHpFNVhIUGNTRGdZcVYyUFVPS05ueUxVZTljMEJkN1dJTGQzZzlLQ2ZCSEowdDVHdVhyZ0lhNXR5S2JPTjh0Vlp5NEdONFppZjA?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdF8xOFUwVnZnZFN4ZnprVWFObndqUW5BWnpIVUxhNXF6dHBJOVFiN2JSWldFLXYtWXluYkNUU3k1MV90SDlOb0tvWXBnbGpxY2xORVRrTmFPck5yYVQwY0l3RWF5VjdZSzV2UFlWRlBrS002T2c2RGx0OXhacjJUMjZ1NTVidUFKdnc?oc=5"
+        },
+        {
+          "outlet": "The Batesville Daily Guard",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTXRRbWJzNG40VXRMQ2NveDVhaW11OHR3bU5EQm5JVlBuV1kxYzAtOHkyeHh3THB6a1FtSFdZTU9xUGo1d1Jtd2pBU3RQWjBvVEMzd0dUQ041SURwcmtkb3VybjZhY0V3cGVvTHY0QU94R0w1WXRMcmttcWJCcnpiM25UbWl2Y3g3WDFWVWFhOWI4TFFldFp1LXQ4QUxZRDZ2WUdVTjdYUzhqU2hUeE9aQlNUa1dVTDRMOUIyN1c0UjRydmw1MjBpNms5UDE0QWhuaWo1aU5iLWN0THZrMl9pcFI4UkJOVVk?oc=5"
         },
         {
           "outlet": "CT Insider",
@@ -364,9 +415,9 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmNGeXhHXzZlTWJvdlFid204U3BfTXZyNXBqbDFVR0RuQ1g5X3BsM2xRcEpYSHZTWnBscXk1N2p6eWpCTUdTaVZ6V3J6M0l1bzBxa1BOcmZTeHdPRlQ5dVd0MWlVal9NSG1iR00tcU0xY0sydDdVU0Y1N1NPM0w2SV9PWWt3dzNBZGZFOXB1cHE5dkV5QUtMM1hQYURGNTk0bVo2SmFLd0hBWkpfUHlmTkRSbW1ZMTQ5?oc=5"
         },
         {
-          "outlet": "The Batesville Daily Guard",
+          "outlet": "Madison Courier",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
         },
         {
           "outlet": "Rocky Mount Telegram",
@@ -377,6 +428,11 @@
           "outlet": "Temple Daily Telegram",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1dXcWx4TnZoMHdwYzIwOHpYbXA5UXBhVHFYNHFid1hjS0hkYW1JM2tQMDQ1ZFlMRG95aE1wU05KRnFGVHAyeHQ1dUlCSjA2VWlXaXZGcVpsUkplMXhRWFVHczRfc01kb1d2WFJkNnFFcHNMRGllcHlwZ1hWTjlkVEZpNm5SR1ktRHFzTEZXeC1fVGRDWmc?oc=5"
+        },
+        {
+          "outlet": "The Daily Corinthian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVVwSnhFYjB4LWVqM0hnd3hiQnR0dDUxWWpqdnRJbVhaeGxxWUZNcVFObkVRNUwwbGI5MUNTdmlZeUV5bnB3d2J4WmhaM0haem1uUFY3R2JjY0RvbUdGVW15eTdiRkNKMnpScTlaSWtYaGYxekEtaVhET2Z5bFZfNGEtTlJ5ZEYzSXJxS25BblRLZTBSTVlaZVRpRGpBdERubDJncnB0Z0FWZHladzFpdFJGdy03dWxlVU1xSERmd3d0bVVydXJfdC1mWVFLWDh5ZFpvVTZrMjZaZkxSVjVDV0lndnlNNEl3aFQ5UmZ5SQ?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -404,19 +460,9 @@
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVno5LXEzdUEyc1VEUmFfak1hQjdYYk4yMnFvU2tSWjVGMVA2ZUtZQmZVVk1Bc0NWcVJRRzBGT3RFbFNoak05Nm82WUc0dEFIbVZZdHBwWnRCMV9PX3hRMG5EdzZ2M1hPZzhvTlFSLUlsQ3ZEcnlRSnJWQ1hXQlFqVVcxM1pUUTRwLVhzNHQ1elpjbHZGMmZwdVR1M2licE5FaFktTWFXbFItY2ZkV2ltNWh6N2NfaDZWM3ZkbWNXZ1Q3cW56ekN1RUZSNl9mbWJnUkU3ckg4XzByUkRPSlBnbVBaUzdXNlha?oc=5"
         },
         {
-          "outlet": "Madison Courier",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
-        },
-        {
           "outlet": "The Bakersfield Californian",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmZsM2ZSTmNqRU9sdzhxVWJ1ajlHWmRTS1FjNkJHU0VWZnZ6ZW9YSXZCZ0dvRkgwckYyRTl4TThKZ2J1aWxLM0QtME5FbEV4QkEzOGhBQ3hCUUgwRGZrNGpSVkF3TW9FSXMtWUFvbzNqR2tKdHpQdXVQTFJJRkJ3ZmU3bExLdWh6ZEJBVVE1a09nVWVOcHFSenItZ1pVcUxmTE1KeUxKMUNlN2JMR3dqeGNXdkY1dm1YQjVndzFzeDRzLUI5TVp6Ql9NNUo5bXBpR2FJUkJYSS1lY0VWa0tMRDVHaG1xeW54SmVv?oc=5"
-        },
-        {
-          "outlet": "The Daily Reflector",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamk4WFQ0MlBZbzUyZXFJQk5HWUY2MEgwRnFudXRXZjNXQjlvaW1Nak84THg4czY4MU1sZy15VzhHSWgwZkgyQk5iMmN6WjBJOHlpeVB0QUlzcjdhQWVVaWNCc1ZjOFhseWRRZjd2TXhOdzN5V19LYzZ0bk1tVDdhcDV2dm5QTGh0ZUltNk9XN3N0NWoyM2RUcGlhTm4ySlRZVXR6RFRmeTlvUVI5LUVCMk5qSVRtdFRXcXN0QV8zeHhaUVhEc3VzVmstb2lISV84dGtfRWh2TnhDaUk5S2p1M0ZMQ0p4QmNrbTlr?oc=5"
         }
       ],
       "source_count": 26,
@@ -427,6 +473,47 @@
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b",
+      "headline": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party - Marie Claire",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlNiRTJqN2lQaTdxb2dyWVJvOG5TaUtPQnVVbm1lS0owSVZ1aElkYUJ5U3k4bkhLYTFsblg1cDNfNXc1RWI1eDNOWVpFRnFQUWhmVG5mclhXdGhPa0lUWDRXcUhxajcxSzdVUHJXQzdjODFqYnhaRW81Q2RkcUhaV1ZybXJ3WE1wWjU3Z0dSY2VMUkxDNW5RUTQxSm5iVUVKMVFzU0xmOWxaUEVleFJURWItbnd4QzBmdGVUVS13?oc=5"
+        },
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmZnbjBaajMwX0hVMzBLc18zTkRTeUEwN0ZJbXNSV1FYTk0xbUdQVFhNMDZ0ZC1WcGxPaVJjUzV2RkNISGZVSmZvb0tObmVVTV9PMFYwNndKdGNhWDRGVzR5ZUE0WC0yR1Jtd1FlNVRiOUVnQmFtQ1ZvYk9uRURmcjZVSTd1SEEzMml2eWJ0UXJvdlRnbXpYY1p2S1VPdw?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXY0TE1tdXdQRGpaUG1JcGRNMkVCNHJSQkZ0Q05TWmp5VHNxRFV3NWNFMndtU1VNNkxzb0Z2a0Mydk9hQm9mRFM3N2FUbHlBR3lCZ1p4el84UDZScUltM3A1SDdTQjBaT3hGRlJYbWJxa1dIQ2MyYnBsZ1daYzBzTzY2NFJiYVM1NHFnZGo0WWl2VTVKZmJPVV92akw5dE5YZlpaZHJsNEFLUQ?oc=5"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74696028/taylor-swift-prada-birthday-dress-album-easter-egg-explained/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "15 Dec 2026, 01:37 AM IST",
+      "brief": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party. Covered by 3 outlets, including Marie Claire and Page Six.",
+      "image": "images/gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "gigi-hadid-proves-red-boots-are-the-new-red-dress-this-winte",
@@ -656,38 +743,6 @@
       "image": "images/how-emily-blunt-s-style-has-evolved-through-the-years-wwd.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo",
-      "headline": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
-      "summary": "",
-      "date": "2026-12-12",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "13 Dec 2026, 12:45 AM IST",
-      "brief": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour. Covered by Elle and Harper's Bazaar.",
-      "image": "images/zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
     }
   ]
 }
