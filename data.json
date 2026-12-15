@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 02:24 UTC",
+  "generated_at": "2026-12-15 02:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 07:05 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "15 Dec 2026, 08:17 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 07:05 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "15 Dec 2026, 08:17 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 05:57 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 63,
+      "items": 66,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 05:57 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 05:14 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 05:14 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 07:53 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "15 Dec 2026, 08:21 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:19 AM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:10 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 05:36 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "15 Dec 2026, 07:30 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 06:05 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "15 Dec 2026, 06:45 AM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "14 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 10.8,
+      "newest_age_hours": 11.3,
       "error": null
     },
     {
@@ -144,24 +144,75 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 07:54 AM IST",
-  "story_count": 11,
-  "us_count": 7,
+  "generated_at_ist": "15 Dec 2026, 08:24 AM IST",
+  "story_count": 9,
+  "us_count": 5,
   "uk_count": 1,
   "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 4,
-    "fashion-week": 1,
     "celebrity-style": 3,
-    "beauty": 1,
+    "red-carpet": 3,
+    "fashion-week": 1,
     "editorial": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "taylor-swift-s-icy-birthday-dress-has-us-rethinking-our-wint",
+      "headline": "Taylor Swift’s Icy Birthday Dress Has Us Rethinking Our Winter Neutrals — Inspired Styles Start at $32 - People.com",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlNiRTJqN2lQaTdxb2dyWVJvOG5TaUtPQnVVbm1lS0owSVZ1aElkYUJ5U3k4bkhLYTFsblg1cDNfNXc1RWI1eDNOWVpFRnFQUWhmVG5mclhXdGhPa0lUWDRXcUhxajcxSzdVUHJXQzdjODFqYnhaRW81Q2RkcUhaV1ZybXJ3WE1wWjU3Z0dSY2VMUkxDNW5RUTQxSm5iVUVKMVFzU0xmOWxaUEVleFJURWItbnd4QzBmdGVUVS13?oc=5"
+        },
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmZnbjBaajMwX0hVMzBLc18zTkRTeUEwN0ZJbXNSV1FYTk0xbUdQVFhNMDZ0ZC1WcGxPaVJjUzV2RkNISGZVSmZvb0tObmVVTV9PMFYwNndKdGNhWDRGVzR5ZUE0WC0yR1Jtd1FlNVRiOUVnQmFtQ1ZvYk9uRURmcjZVSTd1SEEzMml2eWJ0UXJvdlRnbXpYY1p2S1VPdw?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXY0TE1tdXdQRGpaUG1JcGRNMkVCNHJSQkZ0Q05TWmp5VHNxRFV3NWNFMndtU1VNNkxzb0Z2a0Mydk9hQm9mRFM3N2FUbHlBR3lCZ1p4el84UDZScUltM3A1SDdTQjBaT3hGRlJYbWJxa1dIQ2MyYnBsZ1daYzBzTzY2NFJiYVM1NHFnZGo0WWl2VTVKZmJPVV92akw5dE5YZlpaZHJsNEFLUQ?oc=5"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74696028/taylor-swift-prada-birthday-dress-album-easter-egg-explained/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdzgzb2Qza1ZNUUsxYlN5ZnZCSFBhRjBhNUIwS05LQ2cxWUdMVG5qdzl2LUhoVlgyc2otcXdIZlB2bWZLbThKNU03UGh6NUFHaUhnZ3dhZmxXcU40V0h2bkpRQXpRcVNKd2tSZ2tMODhaZ29haWFlTVhESjdpaVU?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1cxRzhkS2FuY25VckhDUU1XUHgyeFY0bmFNcURNSkhUaF9wYklvdTQwaGE1WDBnTWlTZTBzbHFBSk00Mjlwa212c3d0eUwtb3lSVmowMTJDN21GTDd1QU5ReDkxSk42SDJqLXh5a0E4VXFEUjNXRXQydEVaLWFTRlZnSHh1eXQya0twS05SaEFVQV9nRXFMUHBxSHpfV3lFQmlpQy01TXlhZw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "15 Dec 2026, 07:30 AM IST",
+      "brief": "Taylor Swift’s Icy Birthday Dress Has Us Rethinking Our Winter Neutrals. Covered by 4 outlets, including Marie Claire and Page Six.",
+      "image_credit": "Elle",
+      "image": "images/taylor-swift-s-icy-birthday-dress-has-us-rethinking-our-wint.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "avengers-doomsday-la-premiere-photos-best-of-the-red-carpet-",
       "headline": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome - Deadline",
@@ -191,7 +242,8 @@
       "published_at_ist": "15 Dec 2026, 07:05 AM IST",
       "brief": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome. Covered by Deadline and Mashable.",
       "image": "images/avengers-doomsday-la-premiere-photos-best-of-the-red-carpet-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
@@ -276,11 +328,6 @@
           "url": "https://fashionista.com/2026/12/anti-ai-fashion-trend-human-craft-2"
         },
         {
-          "outlet": "GhanaWeb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFE5WlA4cmJxbFE1Qm5hTjVxUXlKdUVlWFQ2UGFNTl9xQnJfYzE2OWo5ekN2QXpyajA1c2QtRnJKTE1VNWJrZ1VrMGVnb05oUm1haEtzbVNJazZpa1JkZG5SWnFHWnFfd2djZm93TGhtRE44clRoTHBUV3hPaGppdWgzbWh0WG5MTHVMQzdRXzZqaUxPUjk3WUVCVUdMS2Zvc0pDZEVaZzY5Um5keWgyYm5jQTJYWVByc2xRQVdsMDhCOXUzckUzX2RZb0M2NS1qNmIxMUJB?oc=5"
-        },
-        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXhpSkhZQmN5ckMtTUJFUVZpRkdFVWFxSFpkdUJfRnJOMkFLN1NCdEF0ZTVoNm5OY3pua002SUxSUk51UXpmdHMyX08xN0RzRV81cThTRG4zZ2tuX2FZUm4yU1EzdG41d0kwMVRZeGFaLU1xTjZjczM3aFlUQ0pzb1VVdkl5M283TUEyOTdlZ0FKdHR4aGs4dUhXd1VPcVBQTXVrUmV2eGVSUFl1?oc=5"
@@ -304,11 +351,6 @@
           "outlet": "WV News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWx2d3N4UmlWbUJMRDF1THpXc3o2Vl9KT1lhMWhiR0tLN19rVE05aDh1a1pmczN5TkI5eV9sQXI0UHBxaEpyVDVQYi00VDQ2alNSRTJieHZaUEtLUGpmVGpZYUYxNUl0VHc4Qi01WC1ONkxvanlpZjcxRDllLXZvcTdIcUZuUEZBT1NsUGlIN2RSSU9KdlN3a0RnQ1lBSy1rWkJBcE1wYTZtXzBTTGl6ZUpYV2pKQm1TTmdmT0EzSXNwQ0JRUjVwR2Fac3NPREhrbVJzeHlSLXk1aDlBbkEyeHdYMlFjcTNw?oc=5"
-        },
-        {
-          "outlet": "The Daily Reflector",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamk4WFQ0MlBZbzUyZXFJQk5HWUY2MEgwRnFudXRXZjNXQjlvaW1Nak84THg4czY4MU1sZy15VzhHSWgwZkgyQk5iMmN6WjBJOHlpeVB0QUlzcjdhQWVVaWNCc1ZjOFhseWRRZjd2TXhOdzN5V19LYzZ0bk1tVDdhcDV2dm5QTGh0ZUltNk9XN3N0NWoyM2RUcGlhTm4ySlRZVXR6RFRmeTlvUVI5LUVCMk5qSVRtdFRXcXN0QV8zeHhaUVhEc3VzVmstb2lISV84dGtfRWh2TnhDaUk5S2p1M0ZMQ0p4QmNrbTlr?oc=5"
         },
         {
           "outlet": "Herald Bulletin",
@@ -371,19 +413,14 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0xlQTNzWDQ2VUJtenFqQzcwd184cTNCSDBJRVNfcjBDMkJEamRUb2c3VTktQWpXd2gwNXJTZXNmekVUdEVEWHZSeWYtSFpmaEhMZWpLTWJvaHljVkNnM1pqZWNXV1BKZFZlQko0blNMXzBTaHRrRWhBNzZOOFo1MVg0cVEyb0o3VE5MdXNUY0pNMHUtMFRZMTUtbkJrWWRSU2pxMUNPa0YzLTBoM0hKQWpZZ1phQ3dPVlhpWkJRY1piaFVYWlkzNE9nakRIMGNEM0tMUHFJWHpBMnV2Q1AzS1dTNFRGSmNRSHc?oc=5"
         },
         {
+          "outlet": "The Daily Reflector",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQamk4WFQ0MlBZbzUyZXFJQk5HWUY2MEgwRnFudXRXZjNXQjlvaW1Nak84THg4czY4MU1sZy15VzhHSWgwZkgyQk5iMmN6WjBJOHlpeVB0QUlzcjdhQWVVaWNCc1ZjOFhseWRRZjd2TXhOdzN5V19LYzZ0bk1tVDdhcDV2dm5QTGh0ZUltNk9XN3N0NWoyM2RUcGlhTm4ySlRZVXR6RFRmeTlvUVI5LUVCMk5qSVRtdFRXcXN0QV8zeHhaUVhEc3VzVmstb2lISV84dGtfRWh2TnhDaUk5S2p1M0ZMQ0p4QmNrbTlr?oc=5"
+        },
+        {
           "outlet": "Rocky Mount Telegram",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNmVaMWhoSmptOEhJM0NiS0M0cjNFQXlkQ282bEg5Q19qRXRRX3lFV1lyWHNYOWxZcXItT04zMFpDVUx5VzBNX0hwbnlzY2ZhOUcwV2gtRTlSQkxPYXJaWjRIcDlYZEVOYTVDTmhfTmpkQmVNUlEyRVFEakxTZlJKSEU2OUlSc1I4Y091dGRVNm1qX21FSEJXU2R1ZmxhTHRfdERBY3c1dF9hVWJFeWl6WWZQakx1bUpZZjhwUmg5SjhGdnpoVmJuTmJUTXRNbmxxMGQwSWlaXzg3c19FMUpiV1lRaHBDQVU2U0luZlBUZGdRZw?oc=5"
-        },
-        {
-          "outlet": "Temple Daily Telegram",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc1dXcWx4TnZoMHdwYzIwOHpYbXA5UXBhVHFYNHFid1hjS0hkYW1JM2tQMDQ1ZFlMRG95aE1wU05KRnFGVHAyeHQ1dUlCSjA2VWlXaXZGcVpsUkplMXhRWFVHczRfc01kb1d2WFJkNnFFcHNMRGllcHlwZ1hWTjlkVEZpNm5SR1ktRHFzTEZXeC1fVGRDWmc?oc=5"
-        },
-        {
-          "outlet": "The Daily Corinthian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVVVwSnhFYjB4LWVqM0hnd3hiQnR0dDUxWWpqdnRJbVhaeGxxWUZNcVFObkVRNUwwbGI5MUNTdmlZeUV5bnB3d2J4WmhaM0haem1uUFY3R2JjY0RvbUdGVW15eTdiRkNKMnpScTlaSWtYaGYxekEtaVhET2Z5bFZfNGEtTlJ5ZEYzSXJxS25BblRLZTBSTVlaZVRpRGpBdERubDJncnB0Z0FWZHladzFpdFJGdy03dWxlVU1xSERmd3d0bVVydXJfdC1mWVFLWDh5ZFpvVTZrMjZaZkxSVjVDV0lndnlNNEl3aFQ5UmZ5SQ?oc=5"
         },
         {
           "outlet": "FashionNetwork - The World's Fashion Business News",
@@ -411,11 +448,11 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmZsM2ZSTmNqRU9sdzhxVWJ1ajlHWmRTS1FjNkJHU0VWZnZ6ZW9YSXZCZ0dvRkgwckYyRTl4TThKZ2J1aWxLM0QtME5FbEV4QkEzOGhBQ3hCUUgwRGZrNGpSVkF3TW9FSXMtWUFvbzNqR2tKdHpQdXVQTFJJRkJ3ZmU3bExLdWh6ZEJBVVE1a09nVWVOcHFSenItZ1pVcUxmTE1KeUxKMUNlN2JMR3dqeGNXdkY1dm1YQjVndzFzeDRzLUI5TVp6Ql9NNUo5bXBpR2FJUkJYSS1lY0VWa0tMRDVHaG1xeW54SmVv?oc=5"
         }
       ],
-      "source_count": 33,
+      "source_count": 30,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 06:36 AM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 33 outlets, including Red Carpet Fashion Awards and IMDb.",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 30 outlets, including Red Carpet Fashion Awards and IMDb.",
       "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -533,112 +570,6 @@
       "published_at_ist": "15 Dec 2026, 02:56 AM IST",
       "brief": "Melis by Sahar Al Aufi Creates Bespoke Couture for Recording Artist's Red Carpet and Stage Appearances in Los Angeles. Covered by 4 outlets, including Kitsap Sun and Milwaukee Journal Sentinel.",
       "image": "images/melis-by-sahar-al-aufi-creates-bespoke-couture-for-recording.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b",
-      "headline": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party - Marie Claire",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Marie Claire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYlNiRTJqN2lQaTdxb2dyWVJvOG5TaUtPQnVVbm1lS0owSVZ1aElkYUJ5U3k4bkhLYTFsblg1cDNfNXc1RWI1eDNOWVpFRnFQUWhmVG5mclhXdGhPa0lUWDRXcUhxajcxSzdVUHJXQzdjODFqYnhaRW81Q2RkcUhaV1ZybXJ3WE1wWjU3Z0dSY2VMUkxDNW5RUTQxSm5iVUVKMVFzU0xmOWxaUEVleFJURWItbnd4QzBmdGVUVS13?oc=5"
-        },
-        {
-          "outlet": "Marie Claire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmZnbjBaajMwX0hVMzBLc18zTkRTeUEwN0ZJbXNSV1FYTk0xbUdQVFhNMDZ0ZC1WcGxPaVJjUzV2RkNISGZVSmZvb0tObmVVTV9PMFYwNndKdGNhWDRGVzR5ZUE0WC0yR1Jtd1FlNVRiOUVnQmFtQ1ZvYk9uRURmcjZVSTd1SEEzMml2eWJ0UXJvdlRnbXpYY1p2S1VPdw?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXY0TE1tdXdQRGpaUG1JcGRNMkVCNHJSQkZ0Q05TWmp5VHNxRFV3NWNFMndtU1VNNkxzb0Z2a0Mydk9hQm9mRFM3N2FUbHlBR3lCZ1p4el84UDZScUltM3A1SDdTQjBaT3hGRlJYbWJxa1dIQ2MyYnBsZ1daYzBzTzY2NFJiYVM1NHFnZGo0WWl2VTVKZmJPVV92akw5dE5YZlpaZHJsNEFLUQ?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74696028/taylor-swift-prada-birthday-dress-album-easter-egg-explained/"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 01:37 AM IST",
-      "brief": "Gigi Hadid Styles the Tiniest Fendi Baguette With Bold Red Boots at Taylor Swift’s Birthday Party. Covered by 3 outlets, including Marie Claire and Page Six.",
-      "image": "images/gigi-hadid-styles-the-tiniest-fendi-baguette-with-bold-red-b.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "bella-hadid-is-back-to-brunette-and-we-got-the-scoop-on-her-",
-      "headline": "Bella Hadid is back to brunette, and we got the scoop on her 7-hour hair transformation - Page Six",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/hair/a74696274/bella-hadid-chocolate-suede-brunette-hair-details/"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX08tSlVNdS1KUGZPVU92WGM0cWNNZElERkNKMzlfT3NjYUdXakY3WndRWDhrcUJyanpDZTZ0ZGFRZFJfd0tKNFpSZWxWX2JGa0lrUnFTN1FwZDhZallqNEJxcDVOVzdoejhTc1JDT3ZRMmh0cFFLbVR1LTQtbk5aS045SlBsSjlQWU1sb3BzM3Q4V0hUU0VXVUJ4MWxkai1YN0tzNUFEQnE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "14 Dec 2026, 11:52 PM IST",
-      "brief": "Bella Hadid is back to brunette, and we got the scoop on her 7-hour hair transformation. Covered by Harper's Bazaar and Page Six.",
-      "image": "images/bella-hadid-is-back-to-brunette-and-we-got-the-scoop-on-her-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "zendaya-and-anya-taylor-joy-love-red-carpet-dressing-ap-news",
-      "headline": "Zendaya and Anya Taylor-Joy love red carpet dressing - AP News",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGJ1cUlXcDFLT1ptTFdmOW5zQ0ZRSUdqdG5IT2JpYTgyVFp3aVRHQWJhQmZPanFUd09WVVZxWERmTUVKSV92S0J4MGdFMU1IYnFPS2VkeFlaT2g0STNqcWdhcWtzZjlmOWNud2l0dFhBNlRLQlN5OFpsNEROZHFiTzc3Zw?oc=5"
-        },
-        {
-          "outlet": "AP News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDNhU0ZaUDlET1QwT05kLUlWUGVkaUt3Rlh4TjRRc1VIaWlrdzlfXzIwLVZOS05PaElKUk1YbGF6QXNaUEhaWE5RYXE4VlBrVGFaUXVudEFUR3R5aXNwb2drc3NIREppZk03R3kwMm03UERKLVdmWmFJTlZ2THd1bWpESXpJWUxYS1EtNl9CSlBydDlsaVRlUzhMUWNsRnlzbFVfX3ZUbzkwWTNqdTdj?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "14 Dec 2026, 10:11 PM IST",
-      "brief": "Zendaya and Anya Taylor-Joy love red carpet dressing. Covered by Yahoo and AP News.",
-      "image": "images/zendaya-and-anya-taylor-joy-love-red-carpet-dressing-ap-news.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
