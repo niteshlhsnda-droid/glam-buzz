@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:24 UTC",
+  "generated_at": "2026-12-15 10:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:12 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:12 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 70,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 73,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 03:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "15 Dec 2026, 04:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:10 AM IST",
-      "newest_age_hours": 12.7,
+      "newest_age_hours": 13.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 11.7,
+      "newest_age_hours": 12.2,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 02:17 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 7.2,
+      "newest_age_hours": 7.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 15,
+      "items": 16,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_ist": "15 Dec 2026, 04:13 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -144,27 +144,59 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:38 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 03:54 PM IST",
-  "story_count": 13,
-  "us_count": 8,
+  "generated_at_ist": "15 Dec 2026, 04:24 PM IST",
+  "story_count": 15,
+  "us_count": 10,
   "uk_count": 1,
   "us_uk_count": 4,
   "category_counts": {
+    "editorial": 2,
     "fashion-week": 1,
     "designer": 1,
-    "red-carpet": 6,
-    "celebrity-style": 4,
-    "editorial": 1
+    "red-carpet": 7,
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "asia-fashion-collection-fashion-week-fashion-shows-womenswea",
-      "headline": "Asia Fashion Collection - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2023/2024 - New York - FashionNetwork France",
+      "id": "from-the-brooklyn-museum-to-arrakis-the-story-behind-zendaya",
+      "headline": "From The Brooklyn Museum To Arrakis: The Story Behind Zendaya’s Iris Van Herpen Dress - British Vogue",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US+UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/zendaya-iris-van-herpen-dress-brooklyn-museum-2026-12-14"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeXRoZTR4dXk5NDlkVlEzYzN0U0JsU2ZWZElnWTI0U0V3Y1dHM3NiamRHcEVOYlRxSm00YnQ3S1NFYnREeWl2RjhFbmVfc3RXR04wcEQ5LUl3ZERucF8yNmNOemFYbk15TmZsRTVpdjhHaFhneU1xSnNJcXVQNzRhejhndVZ4NkdzY2c?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 04:13 PM IST",
+      "brief": "From The Brooklyn Museum To Arrakis: The Story Behind Zendaya’s Iris Van Herpen Dress. Covered by Vogue and British Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/from-the-brooklyn-museum-to-arrakis-the-story-behind-zendaya.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
+      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-15",
       "region": "US+UK",
@@ -185,11 +217,6 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
         },
         {
-          "outlet": "CT Insider",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmJtLWVhRWdYSlRJWWh2QzJzMU9Dd0M3WUxtWUtHbVlzV0xkcFdqX2pJdmF1bDUxZXdQcExzNWN2VUdvRFhKM3J4djBEVUNGZmJhMjVhOW8yVmNZN1ludklFYW1RN2V6M0w3eElTSXh4MktPWncyekExMnBySHRsMU9yTlZ0bXBPT1FtNjZDZ1ZwWWFJQ19XdVBRSlA5VXVHTzBn?oc=5"
-        },
-        {
           "outlet": "Yahoo News Canada",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUQ4VGVjS3RUS3dwN3duYzdfaGY2N0VYOEVWeXJiN2hGUzZ5T1FDa0JKdldxUTBWRG5GUVdRLWpSeWx4WU5wU2ZSZHpCNm5FRFhIRl9ZSV9acUREcGZRYzFvVXQyNjNvV01tSFlIVXhiTFRJRlpBdTZDMURuYndqbUl2RQ?oc=5"
@@ -203,6 +230,16 @@
           "outlet": "Idaho Press",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVno5LXEzdUEyc1VEUmFfak1hQjdYYk4yMnFvU2tSWjVGMVA2ZUtZQmZVVk1Bc0NWcVJRRzBGT3RFbFNoak05Nm82WUc0dEFIbVZZdHBwWnRCMV9PX3hRMG5EdzZ2M1hPZzhvTlFSLUlsQ3ZEcnlRSnJWQ1hXQlFqVVcxM1pUUTRwLVhzNHQ1elpjbHZGMmZwdVR1M2licE5FaFktTWFXbFItY2ZkV2ltNWh6N2NfaDZWM3ZkbWNXZ1Q3cW56ekN1RUZSNl9mbWJnUkU3ckg4XzByUkRPSlBnbVBaUzdXNlha?oc=5"
+        },
+        {
+          "outlet": "The Bakersfield Californian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmZsM2ZSTmNqRU9sdzhxVWJ1ajlHWmRTS1FjNkJHU0VWZnZ6ZW9YSXZCZ0dvRkgwckYyRTl4TThKZ2J1aWxLM0QtME5FbEV4QkEzOGhBQ3hCUUgwRGZrNGpSVkF3TW9FSXMtWUFvbzNqR2tKdHpQdXVQTFJJRkJ3ZmU3bExLdWh6ZEJBVVE1a09nVWVOcHFSenItZ1pVcUxmTE1KeUxKMUNlN2JMR3dqeGNXdkY1dm1YQjVndzFzeDRzLUI5TVp6Ql9NNUo5bXBpR2FJUkJYSS1lY0VWa0tMRDVHaG1xeW54SmVv?oc=5"
+        },
+        {
+          "outlet": "CT Insider",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmJtLWVhRWdYSlRJWWh2QzJzMU9Dd0M3WUxtWUtHbVlzV0xkcFdqX2pJdmF1bDUxZXdQcExzNWN2VUdvRFhKM3J4djBEVUNGZmJhMjVhOW8yVmNZN1ludklFYW1RN2V6M0w3eElTSXh4MktPWncyekExMnBySHRsMU9yTlZ0bXBPT1FtNjZDZ1ZwWWFJQ19XdVBRSlA5VXVHTzBn?oc=5"
         },
         {
           "outlet": "AOL.co.uk",
@@ -248,26 +285,15 @@
           "outlet": "dscene magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNGazdJTmVOdmFTejFEcjl2d2k5YjZ3RWhrcms5bVBZZHh4XzJDRDJJM1NucjZRVURJRmNjLVhucW96dTRDdWFXclgwZTdteVh5VDdjcUkybHM5VmlVVjNtMm53TXNoMFJDTnRyNjZlZFBLd0doTzRVM20wOGtjeHBaTUM0d2RUS2NPYQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGxpR3hIZWxwVVJwYm9HZUJWb2t6dzBqbFBBSmhXaWd4eGxEWk9STlAyeHM3YTAyS3JNUkREeXF4S1ZkQThpOUN0eTRHbHp0a0tUU0JkTW1ITF9PMF8ta0R0OEFabEtjZ1hkUUtIcXhUaVdKZElYUVZQWjNvYS1BRV9qaFdzeVpw?oc=5"
         }
       ],
       "source_count": 16,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 03:30 PM IST",
-      "brief": "Asia Fashion Collection - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2023/2024 - New York. Covered by 16 outlets, including Black Hills Pioneer and seMissourian.",
-      "image": "images/asia-fashion-collection-fashion-week-fashion-shows-womenswea.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 16 outlets, including Black Hills Pioneer and seMissourian.",
+      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "from-prada-pleats-to-saint-laurent-slips-2027-is-the-year-of",
@@ -337,9 +363,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "15 Dec 2026, 03:30 PM IST",
       "brief": "From Prada Pleats To Saint Laurent Slips, 2027 Is The Year Of The Skirt. Covered by Vogue and British Vogue.",
-      "image_credit": "Vogue",
       "image": "images/from-prada-pleats-to-saint-laurent-slips-2027-is-the-year-of.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "rebecca-romijn-s-husband-jerry-o-connell-and-their-daughters",
@@ -375,14 +401,15 @@
       "published_at_ist": "15 Dec 2026, 03:12 PM IST",
       "brief": "Rebecca Romijn’s Husband Jerry O’Connell and Their Daughters Coordinate for ‘Avengers’ Premiere. Covered by 3 outlets, including EVOKE and AOL.com.",
       "image": "images/rebecca-romijn-s-husband-jerry-o-connell-and-their-daughters.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
-      "id": "modern-family-s-aubrey-anderson-emmons-dazzles-in-rare-red-c",
-      "headline": "Modern Family's Aubrey Anderson-Emmons dazzles in rare red carpet outing - HELLO!",
+      "id": "watch-nicola-coughlan-and-jake-dunn-s-2025-red-carpet-debut-",
+      "headline": "WATCH: Nicola Coughlan and Jake Dunn's 2025 red carpet debut - Yahoo Lifestyle Canada",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -390,23 +417,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "HELLO!",
+          "outlet": "Yahoo Lifestyle Canada",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0RKYVJNMGFaU3RaMlZQdWZ4VU1ldDdrYng1VGM2T2tRV3dJbUhILTNrZWsycWJYamFGNjVGMVVEOUZUOUxRODRvc0Z1UDF0aXNqejF5ZnQyWEFwb3l4ZXJySUJ6VmNoWEtzdnBqanlLLWdPRmVINF9RVS1oa1BTdWNEMFJ1YVFZNnFUemZXZ2ItcEpZcDlPUzlPVWlfZVVISVJOZHZ0a243Q0hHbHFfdzNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRHFKUTdEYTVNdWFzVm5wRkNmU0lRaUVYQ1pVeGhDMXBaM0FvbFVWN2pvdlc2SzF6MTdCZ2U4Y21EZnRmVUN6RV9ZTExTbHUyMklMbEFlRlA0UlFvUm5mZk15QlR6Wk1pam1sZ19nWU5wdXp3UDRwc2doQkhIbU0?oc=5"
         },
         {
-          "outlet": "Demokratis.co.id",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FNm1LYi1xb3RjYzZjNzJxVFhkWUpiUGdBQ1ZUb1NpQXdlcmlBcmgyTE43ZmhqT1JnNi1qLTJNZl81QWNBUWNFOHdndzdVaVJ5U1FoUlN4WGN2RWh0NHVBeG1ETlJXREhfVENXNml3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWJQWGZEM2w2WjlTNXF6QTFndjgtZWhVMkNmUVEweTY5N2oxWndiOU1YaTByd21yR1NUbDRkOEJZNG9KNm96ZnF3ZGNzcFV1LWpsOVhodEYwZ002dmtvbTQzMDBRZGpCYlBDWUFPTmlkM0RLZ19LRW1IYS02cGtlYlNva0p1Uzc1WGg3U0ZvSQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 02:43 PM IST",
-      "brief": "Modern Family's Aubrey Anderson-Emmons dazzles in rare red carpet outing - HELLO! Covered by HELLO! and Demokratis.co.id.",
-      "image": "images/modern-family-s-aubrey-anderson-emmons-dazzles-in-rare-red-c.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "15 Dec 2026, 02:51 PM IST",
+      "brief": "WATCH: Nicola Coughlan and Jake Dunn's 2025 red carpet debut. Covered by Yahoo Lifestyle Canada and Yahoo.",
+      "image": "images/watch-nicola-coughlan-and-jake-dunn-s-2025-red-carpet-debut-.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "avengers-doomsday-world-premiere-red-carpet-robert-downey-jr",
@@ -550,24 +577,9 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbEx6VnRSR1FTa0ZqRUwzNUJ3NkhOWFpxZEVJbHRWakR5OGhpSktSX3pNY2d1U0MwcWVXbGpDem1IQ09IUWRUZnZCUEhoRG1iSng1ZDZSX0hweVlUTGVqWmc1dDM3Y0p2Y0tURWNPOUZVSV9PMlRzZ2lhU3pLeEhQcEVnWjNZazN1Snp6X3lvYzVNOTNVNDg5Z0pXc3ZyZDhjbTl4NmpGaU9jVW54TEZPRF9NX0FiV1NNWmctWlpjbXFUTnFJQTd6WVMzdDhxNnRP?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbi1zcWN2Q3lVY05SdGF2Z2tQMkl5ZEM4WWZMNHg2U2tzSVNVUjd2TTdPd1EtWVBrT010ZmVFRS1UbzM2UHdyZWZCc0YtX1Z2THY0WW5LQklmd0FtZUhKUkpWeDJPZEpJM3R1a2hHdEsyNk9EUGtYVFIxZlJCa1JBS2QzWXNTSS12VDF6T3NvaUE1c0tZRXR0TmNqeUpXUmVKTFVDLTZ4eDZ6NkloNExURThIUXJ3LWNmY1RwRlZ6ZFY1bTE0a2hoa2pxVFU?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/best-and-most-memorable-red-carpet-looks-2026"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/"
         },
         {
           "outlet": "Nine.com.au",
@@ -585,11 +597,11 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUm9kQWpNQzE2VGZ4MndHeGdPc0tkS3RiMFNES2huN3BjVE81b0hYMG9qeF9aVjNaN1FrbmpQbUxja3N6WHRpaDdmTWxkc2NaLUhlWkpEZElCZkxDckxGa09ZZEFpRmFGaVU4QVVreGxrNWxBQXRnM3gxR3dLbFIxdA?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 11:31 AM IST",
-      "brief": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets. Covered by 8 outlets, including Grazia Malaysia and FZINE Singapore.",
+      "brief": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets. Covered by 6 outlets, including Grazia Malaysia and FZINE Singapore.",
       "image": "images/florence-pugh-style-her-best-fashion-from-the-dune-part-thre.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -627,8 +639,8 @@
       "image_credit": ""
     },
     {
-      "id": "susan-boyle-65-looks-unrecognizable-in-sequins-and-festive-g",
-      "headline": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary - Yahoo",
+      "id": "susan-boyle-pairs-burgundy-sequins-with-sneakers-for-rare-re",
+      "headline": "Susan Boyle pairs burgundy sequins with sneakers for rare red carpet appearance in Glasgow - Yahoo",
       "summary": "",
       "date": "2026-12-15",
       "region": "US",
@@ -647,21 +659,15 @@
           "outlet": "People.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVHpNRmVRclZjcHh1em1reE0yZ1NEUkxlSEZNUHV1cFhPakJaNTROYmN3TVpQdFVvMjc2SWZlTGJ0RDB3RG9zWUZtbl9abkI2SUlqcnZVTmNDS2J5aEFSeTloUWNWMmNDSkFScHNkR3VMdzZvdmFFNlltMzVpZVpOaWZtd3RjMUtvSEQ0T045ZDY?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcE92YXFUNlZpMHloVVQ5alFzUk5JUzdGU1M2S2p2N2VVaFpMeGEzZDU2MElkeGltei1VQVJiTkZkUWZhSTU1ajVuSGpzTmJoUU5MQmw5REpLXzgzbHFXQldvRk5ldWlOMHVUU2ZlU2lYcTF3UGV0aTNYOEQzN2ltX2RSNThibnBtWlMxOE5memE4dGFNZlZCTG9BZFY1dkdhaGVJS1RpQmJQcUU3XzF1eUczaw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "15 Dec 2026, 10:20 AM IST",
-      "brief": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary. Covered by Yahoo and People.com.",
-      "image": "images/susan-boyle-65-looks-unrecognizable-in-sequins-and-festive-g.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "brief": "Susan Boyle pairs burgundy sequins with sneakers for rare red carpet appearance in Glasgow. Covered by Yahoo and People.com.",
+      "image": "images/susan-boyle-pairs-burgundy-sequins-with-sneakers-for-rare-re.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "gigi-hadid-wore-winter-2026-27-s-it-sweater-to-taylor-s-bday",
@@ -810,6 +816,37 @@
       "image": "images/taylor-s-starry-birthday-party-has-all-the-christmas-outfit-.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo",
+      "headline": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
+      "summary": "",
+      "date": "2026-12-12",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74684155/zendaya-timothee-chalamet-matching-black-leather-looks-photos/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "13 Dec 2026, 12:45 AM IST",
+      "brief": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour. Covered by Elle and Harper's Bazaar.",
+      "image": "images/zendaya-and-timoth-e-chalamet-coordinate-in-edgy-leather-loo.jpg",
+      "image_kind": "photo"
     }
   ]
 }
