@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 17:54 UTC",
+  "generated_at": "2026-12-15 18:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 11:15 PM IST",
+      "newest_ist": "15 Dec 2026, 11:42 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 11:15 PM IST",
+      "newest_ist": "15 Dec 2026, 11:42 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 93,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 09:43 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 96,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 09:43 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:45 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 10:45 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "15 Dec 2026, 11:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 10:32 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "15 Dec 2026, 11:27 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:41 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 10:18 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "15 Dec 2026, 11:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 10:43 PM IST",
+      "newest_ist": "15 Dec 2026, 11:11 PM IST",
       "newest_age_hours": 0.7,
       "error": null
     },
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 10:16 PM IST",
+      "newest_ist": "15 Dec 2026, 10:49 PM IST",
       "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 22,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:02 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -144,31 +144,31 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:42 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 11:24 PM IST",
-  "story_count": 12,
+  "generated_at_ist": "15 Dec 2026, 11:54 PM IST",
+  "story_count": 14,
   "us_count": 10,
   "uk_count": 2,
-  "us_uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 4,
+    "celebrity-style": 5,
     "beauty": 1,
     "fashion-week": 2,
     "designer": 1,
-    "celebrity-style": 3,
     "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c",
-      "headline": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet - Page Six",
+      "id": "viola-davis-is-all-smiles-as-she-makes-rare-red-carpet-appea",
+      "headline": "Viola Davis Is All Smiles as She Makes Rare Red Carpet Appearance with Daughter Genesis, 16, at ‘Avengers: Doomsday’ Premiere - شبكة تواصل الإخبارية",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -176,39 +176,29 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Page Six",
+          "outlet": "شبكة تواصل الإخبارية",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNTkpCblRKNUNGVXVXQnZOWkRXeDAzcHFGcXZ5cXRlazR0dEoyRWZfM2Q4U0JESzFQUFdNRmJydHpvNXhRRHZjTkNpM1FvZTBLYVNYTS04SUlxYlBILUt5cVNKNGpOcU02aW40d0Y2dGRpemRId1JiYTR1VVNWM0M5UmQ4c1ZMVUY3VWVHRklzNzNPWjBwODVuS2lBcjI2U0JidURBcEdVaHBmeW1oZF9uNF8wbmkydEdOVW5OVGw1SkExeFJhTER6UV8wVlZFUzd2RkpuZ0xwSkRadjFmVzhhNjN0VjJ3LU9seF9oMGIyNEY0QmduMWZ1QTdMZWhOX2RTS3NQR0RhX0RDUmloV2llZlNVR05MM0pGTXpLWUJfdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45NnBnLTg4WVczcjczZ1RXcEl6ak5yc3RGQV9YWnNqUmlrNU5VMnctdE1UYnZDaThsMi1RdGJna3VuOEV3UlhKSTI5SnNWekhOU0hz?oc=5"
         },
         {
-          "outlet": "Page Six",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWxYbUs1bFNPX3NQV2xub21xMUxUY3BSelZMdXJGS3pFYXZxbTNLU01WWjdOVFJ0SHZpSFJfZkVxNXpEZUp6X3k1dUlVT3ppcklwc0pERTNKQzRMV2NrT0J4aHdqUlp4V09mdjRQRGJJVHQxRENFOVQ0QWFPclpHQmYzZ3BaRDB4cS05eXFkYzdFVUFQUkZwN3Q2LTFRRFd6SHNDSkVpSkpBRGM?oc=5"
         },
         {
-          "outlet": "AOL.com",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFWazRHLXM5ZWwzRm9WNmFfbVFwcWo1TEFET1Z0dW1leklBbE5Nbi0tSlM5YmlrRTZhR2F0dHZOVTJrMG5LdjBJaGNqRF9UY180Qm5pWVNuZWVIRC1EQmFFLUp0WGVWTW1XdTVGMmw2NDJ0TkhRZnhtN2NlTG9UZQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVIwakRlbzFILVR3bWdzU3dMYllpSEFKTF9VOTVpRVpTRUFFVndwa0p1elpHRXk5MnI4R0g0RjRoODBhRWkxaXBXWXJRUy1tZ1REUzQ3RHg3cEpKQlc1ZC1JUTZHZkYwQU1CSS1YaUdfQ05PbmhwMnA3T2ZHVGp0a0Y2Sk1DYTRobWVTUW1LVk1jeUdHSlVj?oc=5"
         },
         {
-          "outlet": "InStyle",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3g2ZjAwMHVjUWNRUzFGOXZlOTV3U2l2S0FjN3cwOUYxa3VWQlphS2RJWS1lMXl3TnRWUjA3UXV6Vm5CSU9rTXp6T3VlUHJUWjRZQVpSd1p4U3dteFRwZjktVkJFOXpaWUtTTkptWXBubnlSZFlLTDFzNTItbXh5NkFHOEZPSjZuSU43eTdJNEQ1ZTBM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkFzZXdTLWVZdnFOb0VFU3pWN1ZkbmZibE1ZVURXNi1XOTRTbDNWSjBWRFNZM1lQdnVmQzIzdV91akZsUlA2SFVmaDRzeVAxZm9YeTVuUVpNRDh1T3dJb09rUmNpb05sY051X0E3M3JOMF9BTFN4RUlfd3JOZDJ6bFBTaw?oc=5"
         },
         {
-          "outlet": "E! News",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVYybnprNk9JT1RuRXBNcVZ4Z1YyMVJVd3k5Z2FrOE1XYWZESjh3UFFnRFlEdXI0ZV81MXRHX1htdjM4ck9fRkJHdERuSzVxNDNtaWxFMDJKUi1Sa0FpWTB3ZzZNM3YtQ0ZGdnBhbTU1d0Fidk53Z0h6RGRkamp0aEZRZFR0NlhveFFOQnJqaVBxaW9ZUHZNYVZsek94bVpWU1FB?oc=5"
-        },
-        {
-          "outlet": "Parade Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcU5TeXcwYmpycjBCNlpQQkZGbGNqOXV1NjJjOTlUdTg0Y1NibGdzUjZCZ2ZzcUFUWjVjMlM5bWtGYV80LWRNVUtBVlZYQW5LQ3kwVXNaOUxXQm50aXVPMm1DRlhSZ2tadU82em1ieUFiUEFXWWJRWFBTUXROUzVQRHBENmM5Rjg4eUdTeDJuTHJHcVU?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkFkZDBDZFprLWJOQlVkdUI2RWd5WVlCNE9vUVRXV3VQRWRfcXYxam9mQzczNFozeG8wVkdyRGRDY1Vra2pWUjZaSDBPWXdLS3luZ3N2QUJIcDJHZmU0bmNxVFVCNnVESlpNVlFWb1ZLbEp0ZDRWU2RQYk5EYmc3Ykw3NzBnM0xoUUhSMTV4WFpxUHc2UFBRaEVHbWhxM2pPUWtQN3NmTnJVMmN3SEgwa0RSemptYzY5ZVdHNkpnb0hOSUFtSFdQa3ZaTEZnNVR4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMUpPZUZlbVhmaXZpR3ZOR2pFcWdWWHRJTkJRYWxqc2VhaXU4djFwVFJPeG83dlJWd2ZlemxXemxKa1dyQ1hUWWNlNy1sZTVMdFJWQ1RKbGJCa1ZyTGZVSEkzdzZ1dGVWYXZFZVRCWG9Ob1dqMkQ5OTJyWHowRTdsSA?oc=5"
         },
         {
           "outlet": "Yahoo News New Zealand",
@@ -241,9 +231,24 @@
           "url": "https://wwd.com/pop-culture/celebrity-news/alan-cumming-levis-outfit-avengers-doomsday-x2-rewear-1239498769/"
         },
         {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnoxcHh1TmQ0cnJ1ZjRYRkxtV0REZTV0RzExM211WnpROEMzZkxpSk44Qy1QNzV2QlhPU1dlZjJldU9xaEc1WnFEUnByVE4tVUZqal9xeUJmemlvNkpQazhhbUFHX1AxQnVsUHJMcHZRX3EzNHM0US1QRlBxLVR5Z2lZTk5HbTI2SlR3eXRjUzBPN0tnenYwNUdHODZ5bUgzMk5XdjV2ZHdhZw?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVYwMlZZaFR6Z05GY21acngyQ1hsbXI1bjFWMEJmOUxldXE2VDVHYU40aWtXUGI4Q2w4UDlfcmlTdzJ6VVNKQ0NMalRyY2pRU2tfRWFhajRROWJkNnV6UGs4STZNV1lCWXNXdmhZTHA2SWFwWXVpQmNRZ1hPOGFZVGNZNmxTeEViWF9lOWhxQkFPUlgwYXRTaDROVHgxQl9OTzFKNWNKRDFjdi1BM1NB?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbExya19OYkg4eHctdEg2d2QtMVZMVlZSMnRoZUhvSzBhSURsZk1saXpZaXhwSW9QdnM3VVI0a2lYVlo3M2x2dE1jUnpRUHRVZFdyLXdDdXZXeUVCM1NNeF9VeFBUaFhfSXluODdSVUwwaU1XU2tiNFhsbWxtZXM?oc=5"
         },
         {
           "outlet": "USA Today",
@@ -251,14 +256,24 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzkzZkc4RGlrRVhNeG0yVnhPdUIxR3FGbFgwN1lXMG1iWjBWRS1KQW5lT3ZhTFR3UTF0ZjVibVY4X1BQN1ROSnp1TFZjLThiWGF6X0JOSG1WX1dsQXMtZVE1SFAxTmt1cTdVYklPeGNXYmdZVzdzU2lRSU55djd0VkRsT0tJOUlmTVRDZTJFSXpfZm82SUJhc2ExTk1FanFSQkFfWndpWUJGcmJCaDEtcUMxeDVlSXBhc3BpMEt4dGVsLVhVdGw4VGtzUFcxb0xj?oc=5"
         },
         {
-          "outlet": "Yahoo",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWxYbUs1bFNPX3NQV2xub21xMUxUY3BSelZMdXJGS3pFYXZxbTNLU01WWjdOVFJ0SHZpSFJfZkVxNXpEZUp6X3k1dUlVT3ppcklwc0pERTNKQzRMV2NrT0J4aHdqUlp4V09mdjRQRGJJVHQxRENFOVQ0QWFPclpHQmYzZ3BaRDB4cS05eXFkYzdFVUFQUkZwN3Q2LTFRRFd6SHNDSkVpSkpBRGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN2dmVzhPbmFXdkJ3Z0dTSVgzMGxUU2M0WFpxUFlUY3ppUGxlYTdpdkJGMENNTkx1aHh5eENNaEVOc2FLUDRONWtLUnUyWVVoekVhVzRKaU1iUW5XUlFBMkhrbU9qOFc4Q0VSWW1uVUUyS2RycGF6R0g4NG5ISDRUb1liSWJlU21HWU9OV0YxREx3MDZ3b24xbE9oc1g0TTdQblFBYVZnbXhSeV9FU2VxVmtiY1BVdDZIeGs1YU53YjBJQV9pdDJCNFhGbnNDXzJsTUg4YlNXa19NeW8?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVIwakRlbzFILVR3bWdzU3dMYllpSEFKTF9VOTVpRVpTRUFFVndwa0p1elpHRXk5MnI4R0g0RjRoODBhRWkxaXBXWXJRUy1tZ1REUzQ3RHg3cEpKQlc1ZC1JUTZHZkYwQU1CSS1YaUdfQ05PbmhwMnA3T2ZHVGp0a0Y2Sk1DYTRobWVTUW1LVk1jeUdHSlVj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iTDlUTk4yMEd1ckhWWm93STNLUVpPMmVTckNoUXdUdnRGSi10UFRrdUUzUGhXVUZmLXNKOW5uSlA1aXNYMDRVMXdmejJlRWFJajJGUzh3VXZHcmZ4RW8yczVqbVR6UlN6TG0zMkhfa25oOGFHa2tadQ?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFWazRHLXM5ZWwzRm9WNmFfbVFwcWo1TEFET1Z0dW1leklBbE5Nbi0tSlM5YmlrRTZhR2F0dHZOVTJrMG5LdjBJaGNqRF9UY180Qm5pWVNuZWVIRC1EQmFFLUp0WGVWTW1XdTVGMmw2NDJ0TkhRZnhtN2NlTG9UZQ?oc=5"
         },
         {
           "outlet": "Harper's BAZAAR",
@@ -266,24 +281,29 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWlIwNFpTNWd1Q1ZGUnhQT05iX1JZVm1rd3VZMUFYVExUQnFDRGFDUDhmVHpHM1o4bUI0clA3OFo4ZFN6RFU5cVVDRGJrWjJTMWxKMV9GZ0ltNGxjaU5IRmZmVzZXVGxNZWFtTThWYV9wZzV2b1FfSy1QRjc5b2JuWXA4VDliVEFjWUFxTXM3U0JTWkxFWC1FVVBCSkFLOEI1M0JrVEdrdzRoMlZKNTVhdkluckpzSmVfX2NtRVFVd2k2QQ?oc=5"
         },
         {
-          "outlet": "Yahoo News UK",
+          "outlet": "InStyle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYkFzZXdTLWVZdnFOb0VFU3pWN1ZkbmZibE1ZVURXNi1XOTRTbDNWSjBWRFNZM1lQdnVmQzIzdV91akZsUlA2SFVmaDRzeVAxZm9YeTVuUVpNRDh1T3dJb09rUmNpb05sY051X0E3M3JOMF9BTFN4RUlfd3JOZDJ6bFBTaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3g2ZjAwMHVjUWNRUzFGOXZlOTV3U2l2S0FjN3cwOUYxa3VWQlphS2RJWS1lMXl3TnRWUjA3UXV6Vm5CSU9rTXp6T3VlUHJUWjRZQVpSd1p4U3dteFRwZjktVkJFOXpaWUtTTkptWXBubnlSZFlLTDFzNTItbXh5NkFHOEZPSjZuSU43eTdJNEQ1ZTBM?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUhQNE1LVUlkRXRLZTlBd09mUHZnc0FBZDBDLUkxb3FvTF9CREZwYmU3cmJtSFhqSlVXTXo2QTVDcGx3YWpNUU5Bb0dheHFyQWhWenBDUE5pM1hYRHRQenRuWm1yMFRwUW9Gbl85Z1YxQno3alJoR1IyYW1peUV1OFp0Y1Q2cEktQ2pnV3dkMUVqbFJHT29kamtyYndGS3NCek5wRmJJaGQxOHY2dC1DcFVjSVlRcmFNZGVZcmJoSGhveUw5d0F0S1hFZ0Q1a2l4?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVYybnprNk9JT1RuRXBNcVZ4Z1YyMVJVd3k5Z2FrOE1XYWZESjh3UFFnRFlEdXI0ZV81MXRHX1htdjM4ck9fRkJHdERuSzVxNDNtaWxFMDJKUi1Sa0FpWTB3ZzZNM3YtQ0ZGdnBhbTU1d0Fidk53Z0h6RGRkamp0aEZRZFR0NlhveFFOQnJqaVBxaW9ZUHZNYVZsek94bVpWU1FB?oc=5"
         },
         {
           "outlet": "Parade Magazine",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLVBOZ2tZQ0FoOWFVeXNySmhvZlowblNnZkdWa0JmZ3dnX2ZSN0tsX2pQVXB6Tk9IMDFPSW5wdklkVmhXOTVCRXRNUENLVUJ6T0NJZFdOZHhlOFQ0YkZ6RVBQX2NjT2VmT0FSUVBzV00wLWNIcEtTenpNRk05OFh4RGxwQUNBb2tBMjJtYzd5SFQwOU5XX1JkZDNvTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcU5TeXcwYmpycjBCNlpQQkZGbGNqOXV1NjJjOTlUdTg0Y1NibGdzUjZCZ2ZzcUFUWjVjMlM5bWtGYV80LWRNVUtBVlZYQW5LQ3kwVXNaOUxXQm50aXVPMm1DRlhSZ2tadU82em1ieUFiUEFXWWJRWFBTUXROUzVQRHBENmM5Rjg4eUdTeDJuTHJHcVU?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXFmeGFvTTV3YTFULUNyUWJfUHN5MGhkbEtJTlZIcG9SYUwwMF9jNDI1VThqTUZuOXlqemNTSWVMR3JIeHJEN3FBY1A0eEtOM21sSHpmZzBhS2pxem1GZUFMSzNHckFOaF9VNlUtbFhGWUwyZVlnejQzQ0RmNl82azVZa01hZG9scTBjcHM0NklvYzJoMlRrUmVhTWEzVWVZTWFJQ2JYTThtWDlwNUM4WHI0T1prWmJuZ0VR?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMUpPZUZlbVhmaXZpR3ZOR2pFcWdWWHRJTkJRYWxqc2VhaXU4djFwVFJPeG83dlJWd2ZlemxXemxKa1dyQ1hUWWNlNy1sZTVMdFJWQ1RKbGJCa1ZyTGZVSEkzdzZ1dGVWYXZFZVRCWG9Ob1dqMkQ5OTJyWHowRTdsSA?oc=5"
         },
         {
           "outlet": "Nine.com.au",
@@ -296,23 +316,86 @@
           "url": "https://wwd.com/pop-culture/celebrity-news/heidi-klum-lou-samuel-mother-daughter-glam-doomsday-1239498817/"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Parade Magazine",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN2dmVzhPbmFXdkJ3Z0dTSVgzMGxUU2M0WFpxUFlUY3ppUGxlYTdpdkJGMENNTkx1aHh5eENNaEVOc2FLUDRONWtLUnUyWVVoekVhVzRKaU1iUW5XUlFBMkhrbU9qOFc4Q0VSWW1uVUUyS2RycGF6R0g4NG5ISDRUb1liSWJlU21HWU9OV0YxREx3MDZ3b24xbE9oc1g0TTdQblFBYVZnbXhSeV9FU2VxVmtiY1BVdDZIeGs1YU53YjBJQV9pdDJCNFhGbnNDXzJsTUg4YlNXa19NeW8?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUhQNE1LVUlkRXRLZTlBd09mUHZnc0FBZDBDLUkxb3FvTF9CREZwYmU3cmJtSFhqSlVXTXo2QTVDcGx3YWpNUU5Bb0dheHFyQWhWenBDUE5pM1hYRHRQenRuWm1yMFRwUW9Gbl85Z1YxQno3alJoR1IyYW1peUV1OFp0Y1Q2cEktQ2pnV3dkMUVqbFJHT29kamtyYndGS3NCek5wRmJJaGQxOHY2dC1DcFVjSVlRcmFNZGVZcmJoSGhveUw5d0F0S1hFZ0Q1a2l4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLVBOZ2tZQ0FoOWFVeXNySmhvZlowblNnZkdWa0JmZ3dnX2ZSN0tsX2pQVXB6Tk9IMDFPSW5wdklkVmhXOTVCRXRNUENLVUJ6T0NJZFdOZHhlOFQ0YkZ6RVBQX2NjT2VmT0FSUVBzV00wLWNIcEtTenpNRk05OFh4RGxwQUNBb2tBMjJtYzd5SFQwOU5XX1JkZDNvTQ?oc=5"
         }
       ],
-      "source_count": 15,
+      "source_count": 16,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 11:15 PM IST",
-      "brief": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet. Covered by 16 outlets, including Page Six and AOL.com.",
+      "published_at_ist": "15 Dec 2026, 11:42 PM IST",
+      "brief": "Viola Davis Is All Smiles as She Makes Rare Red Carpet Appearance with Daughter Genesis, 16, at ‘Avengers: Doomsday’ Premiere - شبكة تواصل الإخبارية. Covered by 17 outlets, including شبكة تواصل الإخبارية and Yahoo.",
       "image_credit": "Harper's Bazaar",
-      "image": "images/avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c.jpg",
+      "image": "images/viola-davis-is-all-smiles-as-she-makes-rare-red-carpet-appea.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "10-timeless-celebrity-engagement-rings-that-will-never-go-ou",
+      "headline": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "InStyle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cXlBRDZ2RHVlWXRsb1FjZ1JzQXBWaVZ3VThMM3R0Z1doYW5xM0pUbWQ1aGVvZ0hXN1FVeEpYTXd4ZXFEbGJKVmdDQ1ZpZC1YZHpEX0hsZnNPOWV6djJmVm9NSDJNQ0dKc3c?oc=5"
+        },
+        {
+          "outlet": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQmNubC1GNjQ1bnhncGNMUk5yQjhod2Y4WUp6NTBlUUh3dXdNX1I4M19oZVE2aVVhR3BPOGwwOU5jSVNzakVCVlQ2cXhtd3c1UkpB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 11:34 PM IST",
+      "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
+      "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso",
+      "headline": "How to Style a Balaclava, Winter's Unexpected ‘It Girl’ Accessory",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/jewelry/a74689398/how-to-style-winter-jewelry-outfits/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/how-to-style-a-balaclava-the-winter-it-girl-accessory"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/how-to-style-faux-fur-coat"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 11:24 PM IST",
+      "brief": "How to Style a Balaclava, Winter's Unexpected ‘It Girl’ Accessory. Covered by Elle and Glamour.",
+      "image_credit": "Elle",
+      "image": "images/how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso.jpg",
       "image_kind": "photo"
     },
     {
@@ -380,8 +463,8 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
-      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
+      "id": "an-anti-ai-protest-is-quietly-taking-place-on-fashion-week-r",
+      "headline": "An Anti-AI Protest Is Quietly Taking Place on Fashion Week Runways (Best of 2026)",
       "summary": "",
       "date": "2026-12-15",
       "region": "US",
@@ -397,34 +480,18 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
         },
         {
-          "outlet": "seMissourian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
-        },
-        {
-          "outlet": "Chron",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTUwRXp3U19Kc2tIalNoWFhsZ0xTMGF0Ym41RTRQU2RsN0UtZ0JSajFnc0w1VU44UTVkcjJQMng0T3V0MVJlbHIzeU9ya2hKZk8zc3A5Z29kdVJ6ZlM1MVctbFFXWjBFZ09VdGZxM0NfRHh0d3dSdUxVN2twVlJnZmt2SjZxNkNWUVlZdVB6TlQybUo2UGFtNkRmR0Vvdw?oc=5"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/anti-ai-fashion-trend-human-craft-2"
-        },
-        {
-          "outlet": "Black Hills Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
         }
       ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "15 Dec 2026, 09:43 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 5 outlets, including The Root and seMissourian.",
-      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "An Anti-AI Protest Is Quietly Taking Place on Fashion Week Runways (Best of 2026). Covered by The Root and Fashionista.",
+      "image": "images/an-anti-ai-protest-is-quietly-taking-place-on-fashion-week-r.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "rebecca-romijn-s-husband-jerry-o-connell-and-their-daughters",
@@ -630,48 +697,6 @@
       "image_credit": ""
     },
     {
-      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
-      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
-        },
-        {
-          "outlet": "Fashion United",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
-        },
-        {
-          "outlet": "The Impression",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
-        },
-        {
-          "outlet": "dscene magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 05:57 AM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 4 outlets, including FashionNetwork - The World's Fashion Business News and Fashion United.",
-      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "gigi-hadid-wore-winter-2026-27-s-it-sweater-to-taylor-s-bday",
       "headline": "Gigi Hadid Wore Winter 2026/27's It Sweater to Taylor's Bday - Who What Wear",
       "summary": "",
@@ -702,6 +727,37 @@
       "image": "images/gigi-hadid-wore-winter-2026-27-s-it-sweater-to-taylor-s-bday.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "milan-men-s-fashion-week-confirms-fall-winter-2027-calendar-",
+      "headline": "Milan Men’s Fashion Week Confirms Fall Winter 2027 Calendar - dscene magazine",
+      "summary": "",
+      "date": "2026-12-14",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Impression",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
+        },
+        {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 02:19 AM IST",
+      "brief": "Milan Men’s Fashion Week Confirms Fall Winter 2027 Calendar - dscene magazine. Covered by The Impression and dscene magazine.",
+      "image": "images/milan-men-s-fashion-week-confirms-fall-winter-2027-calendar-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "how-emily-blunt-s-style-has-evolved-through-the-years-wwd",
