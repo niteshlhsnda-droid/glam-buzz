@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 08:24 UTC",
+  "generated_at": "2026-12-15 09:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "15 Dec 2026, 02:17 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "15 Dec 2026, 02:17 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 69,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 12:04 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "15 Dec 2026, 02:36 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "15 Dec 2026, 02:36 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:26 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:26 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "15 Dec 2026, 01:49 PM IST",
+      "newest_ist": "15 Dec 2026, 02:50 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 03:10 AM IST",
-      "newest_age_hours": 10.7,
+      "newest_age_hours": 11.7,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 9.7,
+      "newest_age_hours": 10.7,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:29 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 14,
+      "items": 13,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -144,55 +144,23 @@
       "items": 12,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:38 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 3.3,
       "error": null
     }
   ],
-  "generated_at_ist": "15 Dec 2026, 01:54 PM IST",
-  "story_count": 11,
-  "us_count": 8,
+  "generated_at_ist": "15 Dec 2026, 02:54 PM IST",
+  "story_count": 9,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 3,
     "celebrity-style": 4,
     "fashion-week": 1,
     "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
-    {
-      "id": "modern-family-s-aubrey-anderson-emmons-makes-rare-red-carpet",
-      "headline": "Modern Family's Aubrey Anderson-Emmons Makes Rare Red Carpet Appearance After Name Change - E! News",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "HELLO!",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0RKYVJNMGFaU3RaMlZQdWZ4VU1ldDdrYng1VGM2T2tRV3dJbUhILTNrZWsycWJYamFGNjVGMVVEOUZUOUxRODRvc0Z1UDF0aXNqejF5ZnQyWEFwb3l4ZXJySUJ6VmNoWEtzdnBqanlLLWdPRmVINF9RVS1oa1BTdWNEMFJ1YVFZNnFUemZXZ2ItcEpZcDlPUzlPVWlfZVVISVJOZHZ0a243Q0hHbHFfdzNn?oc=5"
-        },
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnd6UllqS3haSkxuTWVoQkFhdEwtb1NveXZ0cXlGSU11LWpFYnRTb1BwZHJUUXlwdHh5eW5TeWljSHpxc3JySzA1VUE2YVpndDNUOWlwal9Qb2s5SHprSDdmdHd0MWVSbjZDa1Q5QXR1S0J6RkJBVGhEeTJqZGxBdGJCaEZXVXhtQ0taXzBxdTVnVUFhTHAtWHN0MTFNem5aa3NTRm1ITFN6Zw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 12:39 PM IST",
-      "brief": "Modern Family's Aubrey Anderson-Emmons Makes Rare Red Carpet Appearance After Name Change - E! News. Covered by HELLO! and E! News.",
-      "image": "images/modern-family-s-aubrey-anderson-emmons-makes-rare-red-carpet.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
     {
       "id": "avengers-doomsday-world-premiere-red-carpet-robert-downey-jr",
       "headline": "Avengers: Doomsday’ world premiere red carpet: Robert Downey Jr., Chris Evans, Chris Hemsworth and more - Page Six",
@@ -241,6 +209,11 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFWazRHLXM5ZWwzRm9WNmFfbVFwcWo1TEFET1Z0dW1leklBbE5Nbi0tSlM5YmlrRTZhR2F0dHZOVTJrMG5LdjBJaGNqRF9UY180Qm5pWVNuZWVIRC1EQmFFLUp0WGVWTW1XdTVGMmw2NDJ0TkhRZnhtN2NlTG9UZQ?oc=5"
         },
         {
+          "outlet": "Mashable",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG5aYzFyNUNETHU1SUI4bVlSMERLMzlLdzJjUFpiLS1KejFVb1BFMnZDUE1ENHZGNDltM3VieDMwY0p0d2lFM0kxdUtublUyV1RyUjNuN3JUa3NEckQ0ZFI4Z3ZHaVA3X3BGOXhxTUdhOFN0Y2JOMTFaXzh5VDBxNzd2b1ZwWmpfTVppZ0ln?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGUUxrWDJjR29EcjJKaWZKM0ZBWDlWVklVR0c2T0pKWWZTUW0zQjJUZ0VjWWo5dlJmNGtyYzFNRWRZM3pOMVlrTjJVVWpkdjM2clU5elJOeUNQa3BuTUZjeg?oc=5"
@@ -254,11 +227,6 @@
           "outlet": "Yahoo News Canada",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRk5IV0daUTY5cHJXcjVOVndJWGRBMk9DNDNQMGRMR2dzZWwyZ0I3VGVWYjcwbEYyUWhfdV85c3pBc1g4LVh1MGp0YzlnZlZaSnpjYk9QWnBvRmsybzhfQ1VpRUNQU0d5bEdzOThTTFVVSEpRQk9JM3RmaFRtSWVkSUtOZw?oc=5"
-        },
-        {
-          "outlet": "Mashable",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaG5aYzFyNUNETHU1SUI4bVlSMERLMzlLdzJjUFpiLS1KejFVb1BFMnZDUE1ENHZGNDltM3VieDMwY0p0d2lFM0kxdUtublUyV1RyUjNuN3JUa3NEckQ0ZFI4Z3ZHaVA3X3BGOXhxTUdhOFN0Y2JOMTFaXzh5VDBxNzd2b1ZwWmpfTVppZ0ln?oc=5"
         }
       ],
       "source_count": 11,
@@ -272,7 +240,7 @@
     },
     {
       "id": "the-spring-awakening-stars-for-a-new-generation-hit-red-carp",
-      "headline": "The ‘Spring Awakening’ Stars for a New Generation Hit Red Carpet on Opening Night of Off-Broadway Revival (Photos) - Yahoo",
+      "headline": "The ‘Spring Awakening’ Stars for a New Generation Hit Red Carpet on Opening Night of Off-Broadway Revival (Photos) - NewsBreak: Local News & Alerts",
       "summary": "",
       "date": "2026-12-15",
       "region": "US",
@@ -288,16 +256,16 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fTnJycWd5U01UVzRfWXZXenhxajFFN2dqZ1J4RHFadDIwMkJ5STh4Wjk5bXRXNTJ1bjctQl9DMTRvU210Zm9sXzJfc0k5dWVIVjBKc25Qcjh3Q3pFMTZDM25oTUdlQQ?oc=5"
         },
         {
-          "outlet": "Yahoo",
+          "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0cxY2ZnMXZOM05ldHA4MFZERk04V3poYmEtQmdsU3djeFBRQWMwTzhXMHhQUDVfeEJjZnFlN3BDb3BXOTJneTBMUklqbGQ0dGlIUmpyWHF4QU5JZmpvWnVKSDBzMWFSSHJQdW1ETzRJYmJvbXd2S3VQeVFvRzBpdzROTk53RHZ5V2RiRjFGN0MtdWlnWWgxbGQwQUhvVnlmYUlNRFltM1psckh2NlBDRHpxRFc1dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMmVLYTRtbEl4RmUyTXpQVjdJQVNNWVNFSXFhQXYtUHNuWDRmWGRwYlJiU0EzQVhxZFdMdDUtb0liZkpURkttNGRHT1k2dXY3N0gwOTBWREpzUWwyeG1qTm8yTWZzblZ6emV6M0FoUm5GS3lRTU9yRkhLX0k0b0tGUU5QN3JPY3RaWTdOSy1ENnFyQ0tHMEpzM0E3bk03VE0zMFNLRlppQlpYUVBKN0M0N3pDUmRZSnpWUEpHWlQ5cThSMEdkTHdxVzIxMENnMEhpMjhRNW9NcTRjRmdCQnF3WTdzRTFEeGVRSDZvbWFEV1dsQkNBUUdtVmFQalFnNnI5?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "15 Dec 2026, 11:54 AM IST",
-      "brief": "The ‘Spring Awakening’ Stars for a New Generation Hit Red Carpet on Opening Night of Off-Broadway Revival (Photos). Covered by IMDb and Yahoo.",
+      "brief": "The ‘Spring Awakening’ Stars for a New Generation Hit Red Carpet on Opening Night of Off-Broadway Revival (Photos) - NewsBreak: Local News & Alerts. Covered by IMDb and NewsBreak: Local News & Alerts.",
       "image": "images/the-spring-awakening-stars-for-a-new-generation-hit-red-carp.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -385,37 +353,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "infamous-icon-steals-show-on-red-carpet-the-courier-mail",
-      "headline": "Infamous icon steals show on red carpet - The Courier Mail",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "News.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZjV3NDRDMzhNenBXb2NpT2hud09fWFNTQ0EwOGl6aW1CVUxwT2pXNXVfMDRXU3FxVG44dDh3UXhfR0dqWnZLRU1VYlZjclcwVmFYRHZ5Uks0OFZReGFOSGpIV3JBWkF2eTAyclhBaUxJcUNvdkM4ZGJheG05VWJ1ckNWRjF3bi13N2ZIUEhoc1d3WFFwRVVXdURaeFlHSjR2S05rdFFnaWpSNFhSWHptUGRONFBpdEppUERZUzk3RHFiOFFBMi1aSmFtWFVJa3NKMEYxN0lHRVRvV196Z2kwYWRKOGdmVjdJMjUteVFlUQ?oc=5"
-        },
-        {
-          "outlet": "The Courier Mail",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVEs1aXFQeGhwajdrWWNhY2dwZFFsbmtJMDRTU29nYWJUMlp2NmJ0emxpb2JCaVJZX1NYUkN4bWxVbVlhV3B1WDlXLWJRMDJfeUlGRkNlZ0FrSWdUYWozV1drQ3dxVWFjQUJCM3pScVRYV19tbEZVYmFTM0lJMUpwTU9ZTDlKZU9zalZBUXhlTXYxb3Jsb1k5VHB6NWI1UjlxU0ljVk9YX0xMUHFrdkE1NWN2VjVoVXZFTmEyaG5uMVhUS2ktNDJBTWd1SklqWlhNSUlUNXY2azFvVVFoQ3AzcEQzTXFuU1Y2OEg2SExJbUthMXFnSTl6Wg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 11:12 AM IST",
-      "brief": "Infamous icon steals show on red carpet. Covered by News.com.au and The Courier Mail.",
-      "image": "images/infamous-icon-steals-show-on-red-carpet-the-courier-mail.jpg",
-      "image_kind": "placeholder"
-    },
-    {
       "id": "susan-boyle-65-looks-unrecognizable-in-sequins-and-festive-g",
       "headline": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary - Yahoo",
       "summary": "",
@@ -441,18 +378,13 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcE92YXFUNlZpMHloVVQ5alFzUk5JUzdGU1M2S2p2N2VVaFpMeGEzZDU2MElkeGltei1VQVJiTkZkUWZhSTU1ajVuSGpzTmJoUU5MQmw5REpLXzgzbHFXQldvRk5ldWlOMHVUU2ZlU2lYcTF3UGV0aTNYOEQzN2ltX2RSNThibnBtWlMxOE5memE4dGFNZlZCTG9BZFY1dkdhaGVJS1RpQmJQcUU3XzF1eUczaw?oc=5"
-        },
-        {
-          "outlet": "Parade Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOU5JQWprNHRhemRBdnNVR1lsdnZGSkM2OTA5dDFfTHdaTVM5Z0l2YUNPTXJDZ2k4OG93Y0h1X3ZHWDdVREVfaWVoYWFIRzFXQUxaa3ByUEFEVHdNSVUwOV8ydm14UHA5YVIzN2NUcnpYOGU4SVR4bTdxNkV2M0xyNm9oVjNBZ2hUOTczMTAxXzN1MGhicGpaeVlvaUI?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "15 Dec 2026, 10:20 AM IST",
-      "brief": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary. Covered by 3 outlets, including Yahoo and People.com.",
+      "brief": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary. Covered by Yahoo and People.com.",
       "image": "images/susan-boyle-65-looks-unrecognizable-in-sequins-and-festive-g.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -485,11 +417,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWx2d3N4UmlWbUJMRDF1THpXc3o2Vl9KT1lhMWhiR0tLN19rVE05aDh1a1pmczN5TkI5eV9sQXI0UHBxaEpyVDVQYi00VDQ2alNSRTJieHZaUEtLUGpmVGpZYUYxNUl0VHc4Qi01WC1ONkxvanlpZjcxRDllLXZvcTdIcUZuUEZBT1NsUGlIN2RSSU9KdlN3a0RnQ1lBSy1rWkJBcE1wYTZtXzBTTGl6ZUpYV2pKQm1TTmdmT0EzSXNwQ0JRUjVwR2Fac3NPREhrbVJzeHlSLXk1aDlBbkEyeHdYMlFjcTNw?oc=5"
         },
         {
-          "outlet": "Herald Bulletin",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWjdrVkdOY1RxckVod29HTnJucU9RNnVfOFNpbE1ITkVucDdVNG9NUXJVQ2RzT0VVRy1feVFBdGNOQVJua3VlMlZrbkU2clpGSDI0MGJ0M3JTWElQT2lRenFWVy1YTm56YjBkYmJWaXVQSXppVnRZd1RLTVpjaFNTOE5ZaE1mLVY2WmFRSjl4ZGRkb0dxeE9aaUhxd0U5ang4Sk14OEh3dnpLWVFqOWZILTBaN3M4al9UcFFqMXMwU0RiT1JnSDBKcEM5SnpmektoQU5YNlV6dHJQel92X1pHOXlhalpWQkt2Y1VGcHBCbjJRT2M4UUVR?oc=5"
-        },
-        {
           "outlet": "CT Insider",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmJtLWVhRWdYSlRJWWh2QzJzMU9Dd0M3WUxtWUtHbVlzV0xkcFdqX2pJdmF1bDUxZXdQcExzNWN2VUdvRFhKM3J4djBEVUNGZmJhMjVhOW8yVmNZN1ludklFYW1RN2V6M0w3eElTSXh4MktPWncyekExMnBySHRsMU9yTlZ0bXBPT1FtNjZDZ1ZwWWFJQ19XdVBRSlA5VXVHTzBn?oc=5"
@@ -515,11 +442,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ0pldHM2YjgyZUZDenZpbll5M1czVGFRd0d5SzM1d3U4Sy1haFBvSzBybTFsRFZneHprbWt3eXdUNVBNWVF4UjhRQ0d0RllMakhfUlJOOHhaZjBvR0tZZzFtN2E5Zy1rbWFVTG5EVkJBQktmNzA2YUppaDZsWENpTDRFcUhtUllXZkwzYktEb3prd21RdURpQTlldXV5YUwydFU3YWhJNEhDWkR1RW9kWDVFallSRXVCaUlkU2k2LXVjeFgxZ0lNSzczSWZVTUYxbHAwRDROU25veEkyZGlsOVViS2JSbFZQVGc?oc=5"
         },
         {
-          "outlet": "Daily News-Record",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSnR4RFJpcF9VQnRpS2VNN2tQaDlMQ2pGbWhmQmpXLXhMcFFkTzhCLWczVlQ1SlpBdEV1ZXhTdGtWZzBTNmFvbHYyMjhNc2JLT2kybFRtRUNRa0dVSDRMLTZFVDFKaEJTcDJkc1dQNV8ycjVJZUtNSHlEREV5SEthRTgwTDRkbmZQWkdjTGRBWDdPVVhGQ0dzRnhRcU1VOEwtMGVMNl96YWFsaE50a05pUUFvbldJQUViMk4tZGxwVm1BMjZPZWNKQ1R2Vk1GazRiZ3lSREtRdGotYjJGN29WTkpydThrREl1YUdfa1lteDNZaGtYQnpyUy0tWVkzT3ZiT2c?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/whos-showing-at-milan-fashion-week-mens-fall-winter-2027"
@@ -528,6 +450,11 @@
           "outlet": "The Impression",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNGazdJTmVOdmFTejFEcjl2d2k5YjZ3RWhrcms5bVBZZHh4XzJDRDJJM1NucjZRVURJRmNjLVhucW96dTRDdWFXclgwZTdteVh5VDdjcUkybHM5VmlVVjNtMm53TXNoMFJDTnRyNjZlZFBLd0doTzRVM20wOGtjeHBaTUM0d2RUS2NPYQ?oc=5"
         },
         {
           "outlet": "dscene magazine",
@@ -572,19 +499,14 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVNGazdJTmVOdmFTejFEcjl2d2k5YjZ3RWhrcms5bVBZZHh4XzJDRDJJM1NucjZRVURJRmNjLVhucW96dTRDdWFXclgwZTdteVh5VDdjcUkybHM5VmlVVjNtMm53TXNoMFJDTnRyNjZlZFBLd0doTzRVM20wOGtjeHBaTUM0d2RUS2NPYQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORGxpR3hIZWxwVVJwYm9HZUJWb2t6dzBqbFBBSmhXaWd4eGxEWk9STlAyeHM3YTAyS3JNUkREeXF4S1ZkQThpOUN0eTRHbHp0a0tUU0JkTW1ITF9PMF8ta0R0OEFabEtjZ1hkUUtIcXhUaVdKZElYUVZQWjNvYS1BRV9qaFdzeVpw?oc=5"
         }
       ],
-      "source_count": 21,
+      "source_count": 19,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 05:57 AM IST",
-      "brief": "Asia Fashion Collection - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2023/2024 - New York. Covered by 21 outlets, including FashionNetwork - The World's Fashion Business News and Fashion United.",
+      "brief": "Asia Fashion Collection - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2023/2024 - New York. Covered by 19 outlets, including FashionNetwork - The World's Fashion Business News and Fashion United.",
       "image": "images/asia-fashion-collection-fashion-week-fashion-shows-womenswea.jpg",
       "image_kind": "photo",
       "image_credit": ""
