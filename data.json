@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:54 UTC",
+  "generated_at": "2026-12-16 01:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:16 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:34 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:39 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "16 Dec 2026, 06:03 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:39 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "16 Dec 2026, 06:03 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:23 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "16 Dec 2026, 06:51 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:14 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:52 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:52 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "16 Dec 2026, 06:00 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:47 AM IST",
+      "newest_ist": "16 Dec 2026, 06:17 AM IST",
       "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:17 PM IST",
-      "newest_age_hours": 8.1,
+      "newest_age_hours": 8.6,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:42 PM IST",
-      "newest_age_hours": 9.7,
+      "newest_age_hours": 10.2,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 06:24 AM IST",
-  "story_count": 11,
+  "generated_at_ist": "16 Dec 2026, 06:54 AM IST",
+  "story_count": 9,
   "us_count": 7,
-  "uk_count": 1,
-  "us_uk_count": 3,
+  "uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 6,
+    "red-carpet": 5,
     "celebrity-style": 2,
     "beauty": 1,
-    "fashion-week": 2
+    "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -189,14 +189,14 @@
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45NnBnLTg4WVczcjczZ1RXcEl6ak5yc3RGQV9YWnNqUmlrNU5VMnctdE1UYnZDaThsMi1RdGJna3VuOEV3UlhKSTI5SnNWekhOU0hz?oc=5"
         },
         {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFVoLVFJblBpNGJaMU53MjNtODJtbXcxenJxbXVhSFU4eGR0eFkwU1lIYWtLUFMzMjV2LVRJcmdkQ2VYeE5FQmVQRDUxY2dSWEQ4SEdCd3NpdkNscHpzcXFhN0hyNFlFRVNjWElldXgyd09FTE8tcVZpcnFzUzQ0Wng0Y3lHVkNORFo1UnFOenRDbEFKdUVsVFByU0NxQkU?oc=5"
+        },
+        {
           "outlet": "People.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW82SDlSSTRaazZzeGh3QWRPZGxQTGlqVHRUUFZWd1pDdHFJTXhBM0ZFYzVvSjlGZ2h6eURlZXNtVTh5cnpZMlJlZkVkMTV5aENGZ3YxX0ZpZmdkSzhIWGo2bXpLeE5PYUVZaFJIZFlnRUx6SXBzQXk2SGtBUjJ3T0RFUVhIemhwQnlYM1FaZnRmMGx2Y0s3QmtrZzJVVHAyZWpXYjh3?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sTjhWaVlNZzVDTGpNb1UwVjVhNFdsY2VKcHNWZUZHQm5yWlpTaTdaYllwdEdRWU1BeDFJTzRBdGUxNHZXV0hicXBiQzVFWmpzUUNNeWZ1eVdoV0txV1Y1djN6bzY3b2J6SHJFWjIxb1ZDS3Q4TllYMQ?oc=5"
         },
         {
           "outlet": "People.com",
@@ -207,6 +207,11 @@
           "outlet": "Geo News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpFLTY3YVl4WWhVcXJwM1ZLRkJTdzRCM0hHVlpVNGFLaTd4RklkcEEwRFJQOVNGS0tFdFl6d3JxNzk2TjZGQ2IwRDBlTjJTb0FoMi1tZVlwaDdmOG84SXVhQVE0Qlo3bUZ2eUdHdTdiajhwanRKajVCTjBiZXNMWTdIQ2VFa0Z2UFd2NDJn?oc=5"
         },
         {
           "outlet": "شبكة تواصل الإخبارية",
@@ -239,14 +244,14 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlppLU9tb0x0MDVXbnJpdlBDSzczWjFxMVdQRWYzVHZUcXZJTTlWOHdBa2ZOQXB1d3N2clhWdXNsYzdzRFpqamdDYU5xdzVuZEFkUXNBZ2MtTXE4R3hpNjV4aXJBQXpHQTlUak5na3FPdmlQZGxIMHh3Q194VW1wanRjeEswWm1IV0lBUzFmN1FtVWtpN0p6d21lTFFlOGpQMnFnVkljbmxucWdteGlaOUc0YUxRQ2Vfei05WVJn?oc=5"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEhyNXVtWDNwZXh6LVBPeWFoY3dJaERDbjFMQlV5UFNudTl1ckFyNzZIMWpxdkpQLUY1amtOaGZnbzdNMVZCMVo4elVHTWZsY0VpSU1jMFhUUzM2dGdrcEtjOXNwNDdnUHFZZF8zbjg0MWdja1pIbUxQblZxNXYyVW84RENYRUt0eEdvM2Z3Zy1aeUZMZ0hhXzM0bWdXMHc4?oc=5"
-        },
-        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVYwMlZZaFR6Z05GY21acngyQ1hsbXI1bjFWMEJmOUxldXE2VDVHYU40aWtXUGI4Q2w4UDlfcmlTdzJ6VVNKQ0NMalRyY2pRU2tfRWFhajRROWJkNnV6UGs4STZNV1lCWXNXdmhZTHA2SWFwWXVpQmNRZ1hPOGFZVGNZNmxTeEViWF9lOWhxQkFPUlgwYXRTaDROVHgxQl9OTzFKNWNKRDFjdi1BM1NB?oc=5"
+        },
+        {
+          "outlet": "InStyle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcnNSdzE3MF85RUZKekFBWWpoOVBSajdtNmRaOGRoYTlGV0lRaHNmR3NkWGgxZjk0UzF6MDFubW1jcDJsV01xOUk4Nzg1blpRM2I2eS1xa3h3Q3NHdmd1QWl2bGJIdlRfMTZiNTgwUUI4X1QxdjhLODBjM045TzJPWjhtLUp1QXlMTEJpLU84WnNreUcwM0ZGZkg1ODRaWThRT09ESDRmbXZyNEFWOVhSQlZVYnBwM3NGMVE?oc=5"
         },
         {
           "outlet": "Yahoo News New Zealand",
@@ -314,11 +319,11 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVHVFdnd1UUoyZm5GQjN3YWFFaUdkT1Z5WVJDYnZoWU92bjhweGRaNjBGWUo0MzhuOXVLLUt4ZjAtTGhRWmVYT3dQeGpwSEtRRkUxWHpEdnQwNWN6TXJkYUUyY0FiZU5CbVJJUTNBTktiemhIRjVqTGdleUpSam43MkRTNEdWVzdiSXozczVacTk5elZrTkExbnl0QnJUcVk0OGFpR2R4YnRhT3ZOMzB0VXIxR0t4TW5yWWQxaVV2YlZTY0NqWG1kNzZiZmdaWXQxR0pyelQ4b3IyZUlyd0IwVG5n?oc=5"
         }
       ],
-      "source_count": 15,
+      "source_count": 16,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "16 Dec 2026, 05:34 AM IST",
-      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 15 outlets, including People.com and شبكة تواصل الإخبارية.",
+      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 16 outlets, including People.com and شبكة تواصل الإخبارية.",
       "image": "images/alan-cumming-rewears-a-23-year-old-red-carpet-look-to-the-av.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -359,37 +364,6 @@
       "image": "images/lily-from-modern-family-looks-so-grown-up-in-rare-red-carpet.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "zendaya-reveals-the-secret-behind-her-show-stopping-red-carp",
-      "headline": "Zendaya Reveals the Secret Behind Her Show-Stopping Red Carpet Poses - ComingSoon.net",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDVkeXU2cXZEaHNfTm41RWlOOG1ON085blp4YWRuUUZjSjNyMllEZ3NMWmQ0TUgzOWFVM0ZqSGdHSDZNWEw2QTBSa3JtYm5TZlN2VjR1bW8zNHZsai1fVXJKdy05U2J5a1dINlhXeUZ5ejhaYkJSV2hEb0ZLb1BVOVFQZw?oc=5"
-        },
-        {
-          "outlet": "ComingSoon.net",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUjNqNUVVdWlIODRkcWtncUtBN1lfeGljTzRiN2RyMnNvUlhjck5lczVPam5xc3BSR2EtR1prNklDMDdaTThfdmRvMm5penktcnFSMmhGdHd1bG1ackkxeV96LXBNakhNOU1TZ19hVUN2RE51T2pFVkhoY3NnTTFHYlJqTEMtNWNmckNWS0Fn0gGTAUFVX3lxTE04U2VlYWV0R1c4cmlGaFRfUjM1MGZhVVdBRXdPVnI5LUc2RHF5dmlTSlh0V0llUEV3cm90REYwSmtBeWxxaDl5Y0ZPQkkxWlBCZ3duU20zTXRHSEFoNjBQOXV3dGtuTXNuem9aZjdMdXgwMVdIVVJRcTRWVlEzRERRTTBRcXFQb18wREVjaW81clFZMA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "16 Dec 2026, 03:32 AM IST",
-      "brief": "Zendaya Reveals the Secret Behind Her Show-Stopping Red Carpet Poses. Covered by AOL.com and ComingSoon.net.",
-      "image": "images/zendaya-reveals-the-secret-behind-her-show-stopping-red-carp.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "holland-roden-makes-red-carpet-debut-with-new-boyfriend-afte",
@@ -580,38 +554,8 @@
       "published_at_ist": "15 Dec 2026, 09:27 PM IST",
       "brief": "Philippine Leroy-Beaulieu Looks Magnificent on the Red Carpet Yet Again. Covered by Yahoo and Harper's Bazaar.",
       "image": "images/philippine-leroy-beaulieu-looks-magnificent-on-the-red-carpe.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
-      "headline": "York Fashion Week announces landmark catwalk show at York Minster - The York Press",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Tab",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXp4d2RKNHpDSElVdjdHdldwc1JKWm9yaVZpYlVraVBfMHp2ZzZzS3VnQklkZ3NnSE1kOHJaQW1lQXJhVjBna0dfSU5CaDhZaGstalVHby0tMFF4ZXdhczBjVkRvR0tpZXhDMFJGanB5LTc2M3BEYkZLZlFfUFo5YktZLUxhdTNKUGJ5M2VB?oc=5"
-        },
-        {
-          "outlet": "The York Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLURuWkQwNHhjOEpia3gzbFdUQWVzcXJDd0gybXB6cXNnT0pTeEw4SWhNdTNoQ1VmcVZ3NndGM3VDdkVfd202SmRNVXk3M01tWjlJRVVKeE5HQ3l3eXp0UjZxQTlMQ0hrblRTVzQwTlFfQnpkdnhwczVWaG5kOG1hS0Q2azlUZmN1N2lhUGlFMlpjaTQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 07:09 PM IST",
-      "brief": "York Fashion Week announces landmark catwalk show at York Minster. Covered by The Tab and The York Press.",
-      "image": "images/york-fashion-week-announces-landmark-catwalk-show-at-york-mi.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "how-emily-blunt-s-style-has-evolved-through-the-years-wwd",
