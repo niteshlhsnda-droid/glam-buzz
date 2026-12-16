@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-16 19:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-16 19:54 UTC",
+  "feeds_ok": 12,
+  "feeds_failed": [
+    "Google News — UK Fashion Week",
+    "People Style",
+    "Vogue UK",
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +14,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -18,26 +23,26 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 77,
+      "items": 83,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 11:39 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "17 Dec 2026, 01:04 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 75,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 11:39 PM IST",
-      "newest_age_hours": 1.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Celebrity Style",
@@ -45,7 +50,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:22 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -54,7 +59,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:22 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -62,7 +67,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:53 AM IST",
+      "newest_ist": "17 Dec 2026, 01:23 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +77,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:16 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -81,7 +86,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:03 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -89,8 +94,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "17 Dec 2026, 01:19 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +104,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -108,60 +113,131 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:50 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 11:13 PM IST",
-      "newest_age_hours": 1.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Page Six Style",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 11:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "17 Dec 2026, 12:46 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": true,
-      "items": 27,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 7.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 22,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 09:18 PM IST",
-      "newest_age_hours": 3.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 12:54 AM IST",
-  "story_count": 11,
+  "generated_at_ist": "17 Dec 2026, 01:24 AM IST",
+  "story_count": 10,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
+    "fashion-week": 2,
     "red-carpet": 3,
-    "designer": 2,
+    "designer": 1,
     "celebrity-style": 2,
-    "fashion-week": 3,
-    "beauty": 1
+    "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
+      "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "StreetInsider",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV082c240eTl2aXJXMU9UZGMxY1FhWXh3dkx6dFo0Z0hPTjhpYlA0ZUFYSFFYUE10NTgxR3lybUJXTjNUcFpKOFVFTlZVNFFrT21Pa1hxbFpvSHF4S0RiWmwyU2JiVU9nTTBSc3lfSHJ3enotaXVWNGdhQWNyb1I2VFZUdDhDNjAzU3ZyUkpnT0FtSG1neDJtS3o2T0xPeEhFRnJfVU5ZMm9Ma3FoSHhNX0tHSXFYSHNLNHN2ZTlCZjdYMmZZd1prYzVwY19JN3VYa1U5T09RTFJwNmsxaF9RcWFaOVNtRmNZRzdkOUx3MmdmZ3VrSUMw?oc=5"
+        },
+        {
+          "outlet": "Fashion United",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
+        },
+        {
+          "outlet": "The Impression",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
+        },
+        {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnhtcmFDODR2LTVrcnJQWkdxYWZ1YmtCVjZaOXNOUkhXcS1KQjhSSEUzU0JQUXZwNU5qS1BfZWVhZUF6Y3VUbXJpQW16LTFYMUtsbWFJZUFENlBpbDNmZDV0WmQwMGtrcERnT1V3OUd6VXhuU3k1NWh6TnlfdGJLZ1QzYk1ZSUt0ekh5VWNnNXk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
+        },
+        {
+          "outlet": "Oui Speak Fashion",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkMVZod3JhM2dpMUU2NFF2T0tYUXJZSnBEUzZ0Y2FORzFLanYwLTNKNEFldTRFODR0Ykg2WVZvRktIcTFJZEh1TW9DVkg2ZUVFR0NEWmRKNW90ZUExdXAwY0E2RllBdkRNYVFGWW5sRXV0RGMwdGJFZQ?oc=5"
+        },
+        {
+          "outlet": "Oui Speak Fashion",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
+        }
+      ],
+      "source_count": 7,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 01:04 AM IST",
+      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 7 outlets, including StreetInsider and Fashion United.",
+      "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-",
       "headline": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty) - Facebook",
@@ -210,6 +286,11 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2g4YzYwZm5BR1QtbWdLd0JhSXJuZ3k4TG5CdF9jWjF1LUc0dnItS29rT05GVHExT0RKQWJxWExQSTJXUjg5WnNweUE5enlab0R3ZmR3OVlSUzFuU3N6V2oxbE0yeExUVURGT0hlNDl0NkFCeGhrQ3lsUGdGLUZUZDRyRXpNOGpWNTFpRlE5b1NtWEU5TjNBZ2E0cTJ1QQ?oc=5"
         },
         {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMGV1VXpYZ2ZkV2JmZ1BBV1pRZGNmdmJQWUxVRzhKaUhLdTQ5a0J3X1dBR3d2WTFJUkVWa215Z05KMkRXdHZIdmtkT2E3UXF6ZWtLRFlsWG9SZ19CbFQ0WVdjRVpmS193eTF6Y2lJR1EzWmlCV3JZX1hBcXBBWnVHYVd4bXEwcTRtMmFGclk4Q0ZDR3FVX0dHbXpVQVlncHBKNzNVVVFn?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHV6Slc2akE2QUl6QndRRmNCOFp0MzF3MmtIdFJoMmNEZjE1TndxdEFndFpaVWNoMnNYc0ZyRDhGanM4aDFpS2J5aUZ5bDZJUmFjaWRBSWtNU3FjcDMyaVBsQXJ5d1FGTFNWOElVSTFReEp0eGd3dkJQQVpNWHQ5NW1OaDgyYmRCd25V?oc=5"
@@ -220,31 +301,16 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFF6REVnZUJNbkdvUVpDNmpUU29mVWJlckktUEdybi14TUFRUTk1YlZpMVg5VmFCWDJmN3FmVTB1d2FKZEI1dTVFUTB2cWRmUFQwY0RCOF9MSmJuX3psWnNFLV93aU9CQ2o5VkQ2YXpKTWFvX3NjZXFPZHZjZlhRSWgzSVl3c21wYnJPQ2JRX1R5TTla?oc=5"
-        },
-        {
           "outlet": "Facebook",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa05zRE9jQlpsbGQ4NFdGRHBFWUhhS0R2dGlaSGlXTWNzX1I3bl9BZFRSLTlWbW1XY18wdFlBeUd1WTlXT3QxbzhaMnlOZTAyOC13MmN2MW9TV2xaR0hJTFhlTlE0RlpBSmtlYlpZXzJvaG43b1lxRV9yZ3NaOHlBWGZrRnpGOGRCRE9rdDNfX1VJVER6WVVwLXh4MWVGVk85VV9DUFRpV0JQNXRMTWQtZ2dzSWdiYWRCRDEyVHVjRk5NM2dZX29xc2dqY0c3V1g0SUF1UQ?oc=5"
-        },
-        {
-          "outlet": "www.mcgoo.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2IzVXNmMU4wbk5ub2VzcHNhc1VIb1NERVFHa2VXSkhyOGdrSmZsT0dsYmtlRE4yLUY1dmNnVmlIM0EtR2tJWGFCSEZlaXM1YS1rTl96d2RjdHFqUElKbkhNR1M3UnloVk0zSUNXOEVubHJiWjZ2ZVl0WUVyeGlCSThLV2lhX0ZoVUJYNGZCLU9feUNRbkxWTF9rbTRRV3B1LS1IZTVXMi1aY3dlbTc0azMzMFdhdFBTRHRWeGpjWUQ3d3lHMzVhaWlGZWZ6MWNLUFE2eVdzRDZJODRnOGk4ODVZWjZUelE?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 12:49 AM IST",
-      "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 8 outlets, including Red Carpet Fashion Awards and NOW Toronto.",
+      "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 7 outlets, including Red Carpet Fashion Awards and NOW Toronto.",
       "image": "images/the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -351,68 +417,6 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
-      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnhtcmFDODR2LTVrcnJQWkdxYWZ1YmtCVjZaOXNOUkhXcS1KQjhSSEUzU0JQUXZwNU5qS1BfZWVhZUF6Y3VUbXJpQW16LTFYMUtsbWFJZUFENlBpbDNmZDV0WmQwMGtrcERnT1V3OUd6VXhuU3k1NWh6TnlfdGJLZ1QzYk1ZSUt0ekh5VWNnNXk?oc=5"
-        },
-        {
-          "outlet": "Oui Speak Fashion",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkMVZod3JhM2dpMUU2NFF2T0tYUXJZSnBEUzZ0Y2FORzFLanYwLTNKNEFldTRFODR0Ykg2WVZvRktIcTFJZEh1TW9DVkg2ZUVFR0NEWmRKNW90ZUExdXAwY0E2RllBdkRNYVFGWW5sRXV0RGMwdGJFZQ?oc=5"
-        },
-        {
-          "outlet": "Oui Speak Fashion",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
-        },
-        {
-          "outlet": "The Impression",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
-        },
-        {
-          "outlet": "dscene magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
-        },
-        {
-          "outlet": "Fashion United",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 11:39 PM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 6 outlets, including Vogue and Oui Speak Fashion.",
-      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "10-adorable-times-celebrity-dads-brought-their-daughters-as-",
       "headline": "10 Adorable Times Celebrity Dads Brought Their Daughters as Their Red Carpet Dates - شبكة تواصل الإخبارية",
       "summary": "",
@@ -445,14 +449,14 @@
       "image_credit": ""
     },
     {
-      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
-      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
+      "id": "10-times-kate-middleton-switched-up-her-hairstyle",
+      "headline": "10 Times Kate Middleton Switched Up Her Hairstyle",
       "summary": "",
       "date": "2026-12-16",
-      "region": "US+UK",
-      "category": "designer",
+      "region": "US",
+      "category": "beauty",
       "topics": [
-        "designer"
+        "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -465,81 +469,15 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/beauty/hair/a74711538/kate-middleton-hairstyles-transformations/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zNDl4cEY4UFJxTzVJbXktaFdKRkFjZ1h2VDdXMFVCTjJJcE9Iazd1UXZUYTFtbS10WXpBODlmUUVXWkZrR1owd0tKUjFuVm9EOGwwcmJsWk93YnN5SGF0ZlF6cGxDRjM3QWRydmZtcw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nSkJNZElyenNWYkxXOWxyVWRkd1hQaXhqdURCR2wzYm11eUQ4ak9WZnE4WGZ4SmlEemVqZVJnUHFyVjd5TWdtRXJzQkJQZExjdFRjc0dreFQ5a1RYQl9OUVNn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zTElDeFY3OS1nbllNVVVDOXV1UmlZWFJFVzdFcjAtNzZYdUdiS3lzaHZXcjJJbUdPbUZIdlZ4UFhLOEFiWmRzYTFIQTBwMUdFcjNXMWNrRUJHR1UyRVlRa3laamdnUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BblNJeDQ1TS1NYlRReVlzVGhNazZQZGVwQUY0ZFRIQWJmMUtHUjR3RFd0UGFiRWVMekhIcDJfbEJobXRsZzRVak1Pbm9iUmEtSTFTbk5qdnU?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3RWhnUWJjeWgtdTNnQktBUUtrQUV1cGJyUll4M1Q3a3Z5UmR6RnJsMVc3dnoxNXBVQWJJV2xJZl9vM1pYTTN2TnFVZjhBVlAta0puWl9aUm5Kb3pzNjJR?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdTVnUzlRNjNEek1OamdyVktwYlhqa0hYZEFVR1ZuRmROVGJOM3labWctblZGdzNxUGZDZElFdDFzblVTSnJtc2xVQTVHdXFQMEpmVmh0MkRBMmNOREFObnlCS184UjkwdDBDN2VadlNweVk?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LNzNuWWl2UWF6eC05OWtZZC1TeHJKQkE2dklZWGhzMjRGQXdYVjZWRnlFY2psRS13Vi1aRWNqb3lGLW1HNi1fZGZsRTQ2NzZhYkliWUdCVV8tWi1WckM0clZRMWQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80MGRxaDlDdFo2bThkT21aNmp4dG4tYnVHRnVLYnBaeDNxenhxNFQxX0cwQmdUYU1KVlduVzhwb1VlMmRsY0lzaFQxV2d6OC1GdUN2eGdXRjFnMVpZOWU5S0NWQmR6VHZQZDNIWQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rUnpESlRRY091aHNwRzljTmZtcFhOYnpMeTRMS3RYNEhmZjNBSTE2OVg0UnpYM0hMa2ZOWU5EWVFCTVJBLU9Xekh4TFZnTGdiOWxJanlYSVFzS1dKY2w4VlFjbzA1dFU?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 05:44 PM IST",
-      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
-      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "16 Dec 2026, 03:31 PM IST",
+      "brief": "10 Times Kate Middleton Switched Up Her Hairstyle. Covered by Vogue and Harper's Bazaar.",
+      "image": "images/10-times-kate-middleton-switched-up-her-hairstyle.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "10-timeless-celebrity-engagement-rings-that-will-never-go-ou",
@@ -604,43 +542,6 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
-      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Root",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
-        },
-        {
-          "outlet": "seMissourian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
-        },
-        {
-          "outlet": "Black Hills Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 3 outlets, including The Root and seMissourian.",
-      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
