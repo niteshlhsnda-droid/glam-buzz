@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 11:54 UTC",
+  "generated_at": "2026-12-16 12:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:21 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "16 Dec 2026, 05:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:41 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "16 Dec 2026, 05:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 83,
+      "items": 82,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "16 Dec 2026, 05:53 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 13.3,
+      "newest_age_hours": 13.8,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "16 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 18.3,
+      "newest_age_hours": 18.8,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 17.0,
+      "newest_age_hours": 17.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -126,29 +126,29 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 08:05 AM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 26,
+      "items": 25,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:14 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 19,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 12:38 PM IST",
-      "newest_age_hours": 4.8,
+      "newest_ist": "16 Dec 2026, 05:43 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 05:24 PM IST",
+  "generated_at_ist": "16 Dec 2026, 05:54 PM IST",
   "story_count": 11,
   "us_count": 11,
   "uk_count": 0,
@@ -174,9 +174,29 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "스포츠조선",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjdvVTR4YWVLbjZhYjFqcjd1cXRkc05ZMnpjaTdpQlhqM25Qcml3Rkh4LXoxblFEN2lFczZ3R0VVYUhBNzdUUVYxdTlENkVRVG9kUVdMMHloRG5yZGVvbWx1V3diTS1iaDhJZGl0YktsMUVqVlRpVTNiWHozZTh6dnBrbw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1lyNWxTWGV2NmhqbENZdmJUbnoyQkFkT0Jvdm1hN1k0YXVDa080X1lnelNwcERfcHljTEdmYk1qcFBzellNaTVUSkEzVER4cDhkQUZfZTdZeDZGdV85S1pkZU9mdXdnMXFpMjJuZ2pjTGRabjVQd3psNjAyVDB1R1NWaUhWNTdaQjBweg?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbExya19OYkg4eHctdEg2d2QtMVZMVlZSMnRoZUhvSzBhSURsZk1saXpZaXhwSW9QdnM3VVI0a2lYVlo3M2x2dE1jUnpRUHRVZFdyLXdDdXZXeUVCM1NNeF9VeFBUaFhfSXluODdSVUwwaU1XU2tiNFhsbWxtZXM?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
         },
         {
           "outlet": "WWD",
@@ -199,39 +219,14 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUtvUjJmVTdMY3pSQ2xNc0J2M2J3UEtKdF9ZOExrbWVyQmp0Ty1VelhnSWZmUFpsWXo2R0ppaHZyRWtOYWtYZmdfajFxQXkycjNhMTVTbHRvQWpSMm0zS0pTNXJqaV9XWXBMU0ZHOW42UnlMbHZLS1k1YW4yV0JURmJFWWJvNUdhNGVSakpxQ2cxNEw3OXhlX3ZSTEt1X1M5VnVyajFmb2w4TUk?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbExya19OYkg4eHctdEg2d2QtMVZMVlZSMnRoZUhvSzBhSURsZk1saXpZaXhwSW9QdnM3VVI0a2lYVlo3M2x2dE1jUnpRUHRVZFdyLXdDdXZXeUVCM1NNeF9VeFBUaFhfSXluODdSVUwwaU1XU2tiNFhsbWxtZXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjdvVTR4YWVLbjZhYjFqcjd1cXRkc05ZMnpjaTdpQlhqM25Qcml3Rkh4LXoxblFEN2lFczZ3R0VVYUhBNzdUUVYxdTlENkVRVG9kUVdMMHloRG5yZGVvbWx1V3diTS1iaDhJZGl0YktsMUVqVlRpVTNiWHozZTh6dnBrbw?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "Geo News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVIwakRlbzFILVR3bWdzU3dMYllpSEFKTF9VOTVpRVpTRUFFVndwa0p1elpHRXk5MnI4R0g0RjRoODBhRWkxaXBXWXJRUy1tZ1REUzQ3RHg3cEpKQlc1ZC1JUTZHZkYwQU1CSS1YaUdfQ05PbmhwMnA3T2ZHVGp0a0Y2Sk1DYTRobWVTUW1LVk1jeUdHSlVj?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejVLZjMtNFVEMWpVVWFWZ2xIM2tlNEIwSmJJR0lsRE5qdTNSX2pQRXFSb2VKNjl3dFp5NUFVVkpHa2RWZ0taRndwNFViQmxjbjZmQzlmZ0VMRHh0RmlwWUhHTlpZalI0eDkyQ0J2RUZWM1BMTUFxY1FxTXNIWVgxamFLMlNhTEhFN0FteGRjcWlVTzlERFZQNXFMZ0c4S04xMDNKZTkzN3NGU0E?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSVlwTG9PM201cnVPeUtsenpOOGhLRXctNjY1TVhlZE5zQ3FpR1lJQUp2WWlwRmZUZm1TYjBSS28xOV9jMkVyUEhDV21JTWI0bHJGZ1k5Z1Q2N2UtQzFQZXBGYVQ4MnNGSHp6YlZQUXM1YTE3ekF6aXIzYXVFY1BNSnRVdzlaaWd0ZWRkcWxTZzZlNUVZUlFkRmpSalBHN25TSW5MMk5yVUluejZGVXJjV1B3QXRKZXJEeS1FeU9qcw?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
         },
         {
           "outlet": "Yahoo News New Zealand",
@@ -244,21 +239,16 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpFLTY3YVl4WWhVcXJwM1ZLRkJTdzRCM0hHVlpVNGFLaTd4RklkcEEwRFJQOVNGS0tFdFl6d3JxNzk2TjZGQ2IwRDBlTjJTb0FoMi1tZVlwaDdmOG84SXVhQVE0Qlo3bUZ2eUdHdTdiajhwanRKajVCTjBiZXNMWTdIQ2VFa0Z2UFd2NDJn?oc=5"
         },
         {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE15cWFydGg0OXJNWWRURFJxczg4dWJzUnpvZVZKRzJmWmV0d1E1by11c2JtekU0NjBNeE5DNS1PLUxPYTRaTENTMF81ZVVyQkl0cEYzRXV6ZWU5Q3J4ek9vOW9sazJfa05SME0wa1kxSEFmcloxVnl5cDFJR3VxVy1USmQ2bnhVSU9iTHcxU1JaVlA0R2FXbmF2UkhWOFlQT3g0emN0RkpWN0E2?oc=5"
         }
       ],
-      "source_count": 10,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 02:02 PM IST",
-      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 10 outlets, including 스포츠조선 and WWD.",
+      "published_at_ist": "16 Dec 2026, 05:45 PM IST",
+      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 8 outlets, including People.com and Page Six.",
       "image": "images/alan-cumming-rewears-a-23-year-old-red-carpet-look-to-the-av.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -535,11 +525,6 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
         },
         {
-          "outlet": "Chron",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTUwRXp3U19Kc2tIalNoWFhsZ0xTMGF0Ym41RTRQU2RsN0UtZ0JSajFnc0w1VU44UTVkcjJQMng0T3V0MVJlbHIzeU9ya2hKZk8zc3A5Z29kdVJ6ZlM1MVctbFFXWjBFZ09VdGZxM0NfRHh0d3dSdUxVN2twVlJnZmt2SjZxNkNWUVlZdVB6TlQybUo2UGFtNkRmR0Vvdw?oc=5"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/anti-ai-fashion-trend-human-craft-2"
@@ -550,11 +535,11 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "15 Dec 2026, 09:43 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 5 outlets, including The Root and seMissourian.",
+      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 4 outlets, including The Root and seMissourian.",
       "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
       "image_kind": "photo",
       "image_credit": ""
