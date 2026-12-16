@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-16 15:54 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "People Style"
-  ],
+  "generated_at": "2026-12-16 16:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "16 Dec 2026, 09:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -19,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "16 Dec 2026, 09:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 80,
+      "items": 81,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 5.2,
+      "newest_ist": "16 Dec 2026, 03:33 PM IST",
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
@@ -47,7 +45,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_ist": "16 Dec 2026, 08:46 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 09:21 PM IST",
+      "newest_ist": "16 Dec 2026, 09:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -73,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "16 Dec 2026, 09:40 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 09:03 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -91,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 09:13 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "16 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -100,8 +98,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "16 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -110,25 +108,25 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 09:14 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "16 Dec 2026, 08:16 PM IST",
+      "newest_age_hours": 1.6,
+      "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:04 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "16 Dec 2026, 09:16 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -137,32 +135,166 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 09:18 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 09:24 PM IST",
-  "story_count": 11,
-  "us_count": 10,
+  "generated_at_ist": "16 Dec 2026, 09:54 PM IST",
+  "story_count": 10,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 3,
   "category_counts": {
+    "red-carpet": 5,
     "beauty": 2,
-    "red-carpet": 3,
-    "fashion-week": 4,
-    "celebrity-style": 2
+    "fashion-week": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "robert-downey-jr-s-son-indio-33-joins-him-for-rare-red-carpe",
+      "headline": "Robert Downey Jr.’s Son Indio, 33, Joins Him for Rare Red Carpet Moment at Hollywood Walk of Fame - Just Jared",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rdG5VN0d0WHRkVGtDZVhJX3FWZnlLOTJ2a0VWR29mel8wYmp3YnplSzFmNG9zSVlIUFhJWm5Nd04tcFM1RDdUazVxRmotVVlGZllDei1YYXJzTVpMcjcyY2piYXFmUQ?oc=5"
+        },
+        {
+          "outlet": "Just Jared",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObG5zamQ5U2xHcnB3ZHY0NXpJd25qVzdfb3dqa0ZWdklRN0VTdExFSG9nV3lqTUxSZnMzbmp3SmIyS29oWTlrTG5aX3BlZWlXMWhSb1VUWFZPeVdjdk1NMUVpWVZZUG4tQURqS1dxUDVpbnFaSnNEMjc1UV9PTXdkSDV6ejBlVmhKNzVjM25lcHZkMVlLUk92N3ZjZHplMVhuekE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "16 Dec 2026, 09:25 PM IST",
+      "brief": "Robert Downey Jr.’s Son Indio, 33, Joins Him for Rare Red Carpet Moment at Hollywood Walk of Fame. Covered by IMDb and Just Jared.",
+      "image": "images/robert-downey-jr-s-son-indio-33-joins-him-for-rare-red-carpe.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "zendaya-surprises-with-a-trio-of-understated-looks-to-promot",
+      "headline": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjFSRUMydUwxNkluYWpMZkRXUVdQdXVyRXEtaTdvRVpoRmM5bmJMZDhPX3dIOTFwSGNnd0FwUUduNk1Pd3VxVmdCZFY5NVhERnRPdF9FanVCZmJuc2Vwa2cycHNfSXJUX1hHWGdsWDZ1NWRVUGN6UFRkVEo5U0FMbU0wUmFfS3F2bEtrdnpFZF9zTVdJOGc?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlFkVzg1MmRRNzh2eUhaSlk3NW5UVEVyU1Vha0N2WU41RE1oY0F3OVQ0cTdkdm1VYXc0cDllQ2RuN0RhM2xLelp5NklOV2FWQ2RHN083cTB2T1V0WmVfVVkyNDlnNVJza29QVHFMM1lkbFhxSU0xRHlUYlhjVkVlTmtMSnNNSmlfa0ZPaW95Nlc1MEFMMDE5TXJ3UFp3WGUtdnpiYUF3?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "16 Dec 2026, 09:03 PM IST",
+      "brief": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three. Covered by 3 outlets, including IMDb and WWD.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/zendaya-surprises-with-a-trio-of-understated-looks-to-promot.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "heidi-klum-brought-daughter-lou-samuel-to-the-avengers-dooms",
+      "headline": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "www.mcgoo.com.au",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2IzVXNmMU4wbk5ub2VzcHNhc1VIb1NERVFHa2VXSkhyOGdrSmZsT0dsYmtlRE4yLUY1dmNnVmlIM0EtR2tJWGFCSEZlaXM1YS1rTl96d2RjdHFqUElKbkhNR1M3UnloVk0zSUNXOEVubHJiWjZ2ZVl0WUVyeGlCSThLV2lhX0ZoVUJYNGZCLU9feUNRbkxWTF9rbTRRV3B1LS1IZTVXMi1aY3dlbTc0azMzMFdhdFBTRHRWeGpjWUQ3d3lHMzVhaWlGZWZ6MWNLUFE2eVdzRDZJODRnOGk4ODVZWjZUelE?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "16 Dec 2026, 08:00 PM IST",
+      "brief": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au. Covered by 3 outlets, including www.mcgoo.com.au and Harper's Bazaar.",
+      "image": "images/heidi-klum-brought-daughter-lou-samuel-to-the-avengers-dooms.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "hollywood-nepo-baby-walks-red-carpet-with-a-list-dad-after-l",
+      "headline": "Hollywood nepo-baby walks red carpet with A-list dad after landing movie role - but can you guess his famous parent? - The Irish Sun",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Sun",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1dlbE5tTkROc0o1SVQ2am90SUdILVdLNXh6UGJsNG80SGZEOGc5TVFldFB3RFprdUhjXzh1bXdTZm4xUTFxSTZieGZodktuQ0dZU3RrbGtBaUhjU0wzWmlkSG5rcF9HbURGUVd1SnR1bU04dkZMUTk0dHEzX0FlRWVQaGR1OENFRGFQVmJCWkV2TG1LRERvSldn?oc=5"
+        },
+        {
+          "outlet": "The Irish Sun",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmlCdFByUllVXzNYUGpaOGpSMC1Gc0JlSmRwSENTS2dob3BaRGJUNDdRLWNOTFdRVF9XeDlPQUozYTRCM1BtdFRxZmJLdENuVndtMmR1OEV5aHFjTk02MHF4Zk9wdmFMakh2UEZmZEdiZXdlbVpPX0dxQm9iNld4dnpQVW1hMHFvbzM4TnVRZFYzRS1x?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "16 Dec 2026, 03:48 PM IST",
+      "brief": "Hollywood nepo-baby walks red carpet with A-list dad after landing movie role - but can you guess his famous parent? Covered by The Sun and The Irish Sun.",
+      "image": "images/hollywood-nepo-baby-walks-red-carpet-with-a-list-dad-after-l.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "10-times-kate-middleton-switched-up-her-hairstyle",
       "headline": "10 Times Kate Middleton Switched Up Her Hairstyle",
@@ -196,123 +328,8 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "jimmy-kimmel-and-sons-kevin-billy-make-rare-red-carpet-appea",
-      "headline": "Jimmy Kimmel and Sons Kevin & Billy Make Rare Red Carpet Appearance - AOL.com",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0Q1hZNVQ3bTByVnBmMFVXcHRlNWhjNER1dTJQaHZ0MTFxRGg3YkJ0b2V5MnVvaXRCVFVmTVgwNEdhQ1VRM05xM1N1TkVMSDUxbHVKUVFOVDdNVzVrSmFVTTJPYm4xdw?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94U1RPOVl4TDdlSlBkYldLNk1wejFEbGk2Sl81ZjBfZUs1cW1DYkpfbWdPTzRxUURHb1pKbU9aTC1oOS1XQVNQcW1PbHlYbWd4cm9sMG5reURWMnpQODV2YXl0dWRCam1YYWFMRHRwQTdNWS1wZldYaFBjRmR4Zw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "16 Dec 2026, 12:04 PM IST",
-      "brief": "Jimmy Kimmel and Sons Kevin & Billy Make Rare Red Carpet Appearance. Covered by IMDb and AOL.com.",
-      "image": "images/jimmy-kimmel-and-sons-kevin-billy-make-rare-red-carpet-appea.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "red-carpet-welcome-kicks-off-49th-lakota-nation-invitational",
-      "headline": "Red carpet welcome kicks off 49th Lakota Nation Invitational in Rapid City - KOTA Territory News",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsCenter1",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTV9lRXpvZEdydzJJQk8wS2VESzRnbXloMTFvSUhITGNLWUZPb3hoQlpwZXV5MzJDUS1LR3VaMWE4eVQ3bkZ0QVdPeURnaDhVY3pyX0RuZjNSdF9xWWlPSlg3aWk4M0o4TkpQcG9rUERYc3c3NTJWbGVheXBKam5TVXdTMFJoUkwxSlBuVzU3ZW42N20tckR1WFBfMlhUYWtNajNfdTFJYi1Qa1RXTy1r?oc=5"
-        },
-        {
-          "outlet": "KOTA Territory News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3dVdW0zVlNoMDJST3FlYnFEcE1ZOWd2cXlOWGRDR1NZa2dEcjhvZFlQS2RIT1N0Z052Sloza3FUUlU3Q2xUN3VmSkhLTWVPcmNKZ0xoZ2xTT3lXX2Q1VGFwTlFlWmZzazYxZVdqOXVkTV9BTEtiV2lHYXF5SG9GSWRiWC1jRUt6YWNoM0JXSDVwSVZSSXQ0MTN5WFBmSkRGOE44cE1ERjVxZ9IBvgFBVV95cUxNWmdZWFpBZ3MyOU14VFJuRGJmWk5BcTN4UUVwZUpFNDJ3T1c3R1NldnJvZGtpd0RZb1BVdmFQQ3pOQ19paDZ0TGxvNEJCa2NkNTlSWjRCbHRpVHRHRWpPc3FwTlZIN0tnZzZtQV91VWR0RUM0aXFrUEh0Y3diaFlCTE4yTnl3RVpuZHZaVlZYWEpydkdZQkpYaGh0a2FEcU5FWng3cmJ5MDI4QUxOZk4zN1JtYzh6aS1ydjVLU0Nn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "16 Dec 2026, 11:16 AM IST",
-      "brief": "Red carpet welcome kicks off 49th Lakota Nation Invitational in Rapid City. Covered by NewsCenter1 and KOTA Territory News.",
-      "image": "images/red-carpet-welcome-kicks-off-49th-lakota-nation-invitational.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c",
-      "headline": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet - Page Six",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE15cWFydGg0OXJNWWRURFJxczg4dWJzUnpvZVZKRzJmWmV0d1E1by11c2JtekU0NjBNeE5DNS1PLUxPYTRaTENTMF81ZVVyQkl0cEYzRXV6ZWU5Q3J4ek9vOW9sazJfa05SME0wa1kxSEFmcloxVnl5cDFJR3VxVy1USmQ2bnhVSU9iTHcxU1JaVlA0R2FXbmF2UkhWOFlQT3g0emN0RkpWN0E2?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 05:34 AM IST",
-      "brief": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet. Covered by 5 outlets, including Geo News and People.com.",
-      "image": "images/avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "milan-fashion-week-men-s-fall-winter-2027-28-official-schedu",
-      "headline": "Milan Fashion Week Men’s Fall/Winter 2027-28: Official Schedule and Brand Lineup - Oui Speak Fashion",
+      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
+      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-15",
       "region": "US",
@@ -341,79 +358,56 @@
           "outlet": "dscene magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        },
+        {
+          "outlet": "Fashion United",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "16 Dec 2026, 01:54 AM IST",
-      "brief": "Milan Fashion Week Men’s Fall/Winter 2027-28: Official Schedule and Brand Lineup. Covered by 3 outlets, including Oui Speak Fashion and The Impression.",
-      "image": "images/milan-fashion-week-men-s-fall-winter-2027-28-official-schedu.jpg",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 5 outlets, including Oui Speak Fashion and The Impression.",
+      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "10-timeless-celebrity-engagement-rings-that-will-never-go-ou",
-      "headline": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cXlBRDZ2RHVlWXRsb1FjZ1JzQXBWaVZ3VThMM3R0Z1doYW5xM0pUbWQ1aGVvZ0hXN1FVeEpYTXd4ZXFEbGJKVmdDQ1ZpZC1YZHpEX0hsZnNPOWV6djJmVm9NSDJNQ0dKc3c?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQmNubC1GNjQ1bnhncGNMUk5yQjhod2Y4WUp6NTBlUUh3dXdNX1I4M19oZVE2aVVhR3BPOGwwOU5jSVNzakVCVlQ2cXhtd3c1UkpB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 11:34 PM IST",
-      "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
-      "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso",
-      "headline": "How to Style a Balaclava, Winter's Unexpected ‘It Girl’ Accessory",
+      "id": "jerry-o-connell-and-rebecca-romijn-s-twin-daughters-17-put-o",
+      "headline": "Jerry O’Connell and Rebecca Romijn’s twin daughters, 17, put on statuesque display at ‘Avengers: Doomsday’ premiere - Page Six",
       "summary": "",
       "date": "2026-12-15",
       "region": "US",
-      "category": "celebrity-style",
+      "category": "red-carpet",
       "topics": [
-        "celebrity-style"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Elle",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://www.elle.com/fashion/jewelry/a74689398/how-to-style-winter-jewelry-outfits/"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXlNUlV1NjVSWm5jUFBtdGdXOGZwTVdVOXA3b2h0aGNmUUhxYkhrQVFtNm1WMDczc3ZqVEhpS3BKZ2ZxYXdvVngyZlNKajN1bHBvOEoySndIRDFYRVVUVlUzdFFtMlhVZG9Wb0JEYU9ocVJ5N3A3ODN0UERLWk9kNDluNldXQ0RZaERTaDFHemZZdEdxOW8yaUNn?oc=5"
         },
         {
-          "outlet": "Glamour",
+          "outlet": "Page Six",
           "type": "news",
-          "url": "https://www.glamour.com/story/how-to-style-a-balaclava-the-winter-it-girl-accessory"
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVHVFdnd1UUoyZm5GQjN3YWFFaUdkT1Z5WVJDYnZoWU92bjhweGRaNjBGWUo0MzhuOXVLLUt4ZjAtTGhRWmVYT3dQeGpwSEtRRkUxWHpEdnQwNWN6TXJkYUUyY0FiZU5CbVJJUTNBTktiemhIRjVqTGdleUpSam43MkRTNEdWVzdiSXozczVacTk5elZrTkExbnl0QnJUcVk0OGFpR2R4YnRhT3ZOMzB0VXIxR0t4TW5yWWQxaVV2YlZTY0NqWG1kNzZiZmdaWXQxR0pyelQ4b3IyZUlyd0IwVG5n?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 11:24 PM IST",
-      "brief": "How to Style a Balaclava, Winter's Unexpected ‘It Girl’ Accessory. Covered by Elle and Glamour.",
-      "image": "images/how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
+      "published_at_ist": "16 Dec 2026, 12:19 AM IST",
+      "brief": "Jerry O’Connell and Rebecca Romijn’s twin daughters, 17, put on statuesque display at ‘Avengers: Doomsday’ premiere. Covered by People.com and Page Six.",
+      "image": "images/jerry-o-connell-and-rebecca-romijn-s-twin-daughters-17-put-o.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally",
@@ -446,42 +440,6 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
-      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Root",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
-        },
-        {
-          "outlet": "seMissourian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
-        },
-        {
-          "outlet": "Black Hills Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 3 outlets, including The Root and seMissourian.",
-      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "milan-men-s-fashion-week-january-2027-all-the-latest-updates",
