@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 02:24 UTC",
+  "generated_at": "2026-12-16 02:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:14 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "16 Dec 2026, 07:22 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 06:18 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:50 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "16 Dec 2026, 08:21 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:14 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:52 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 8.8,
+      "newest_age_hours": 9.3,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "16 Dec 2026, 06:03 AM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 06:17 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:17 PM IST",
-      "newest_age_hours": 9.6,
+      "newest_age_hours": 10.1,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:42 PM IST",
-      "newest_age_hours": 11.2,
+      "newest_age_hours": 11.7,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 07:54 AM IST",
-  "story_count": 9,
-  "us_count": 6,
+  "generated_at_ist": "16 Dec 2026, 08:24 AM IST",
+  "story_count": 8,
+  "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 4,
-    "celebrity-style": 3,
+    "celebrity-style": 2,
     "beauty": 1,
     "fashion-week": 1
   },
@@ -229,19 +229,9 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXpxY0xyT3o1cDVaUk9zXzJVb0QxTUZkeGJPdklOaDhSRU1nbWw5VUdVNDBxWXU3ZmNxb244Z245MTI5UFpQTzhnVk80WFZhMEN1OFpheEhvOVlpYXppQ1d4ZFZYdUdNU2NLdUZHb0VWT1pIVkpWTFJwc0E1a0hTbzBHZm5ZaW9ueTROLWYwaERocnVHN3ZfQlFuQ3BmMkNuY3J5eDRvOXlZdDBIb2sxVXd5ZVVGcHo1WnBuaXFJUWpCU3h2VHFrTVZRZDBYWWNETVdZb1JB?oc=5"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpFLTY3YVl4WWhVcXJwM1ZLRkJTdzRCM0hHVlpVNGFLaTd4RklkcEEwRFJQOVNGS0tFdFl6d3JxNzk2TjZGQ2IwRDBlTjJTb0FoMi1tZVlwaDdmOG84SXVhQVE0Qlo3bUZ2eUdHdTdiajhwanRKajVCTjBiZXNMWTdIQ2VFa0Z2UFd2NDJn?oc=5"
-        },
-        {
           "outlet": "شبكة تواصل الإخبارية",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfZkctdXJDeUVGSVJlZ3J3TmRVY0tYNG1UZ3pPSjhETXJHQkJsbktWcVFBNUhwUld1azJNU05OVnpGZUZQak5TQklWRUU5NWstYzU0?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45NnBnLTg4WVczcjczZ1RXcEl6ak5yc3RGQV9YWnNqUmlrNU5VMnctdE1UYnZDaThsMi1RdGJna3VuOEV3UlhKSTI5SnNWekhOU0hz?oc=5"
         },
         {
           "outlet": "USA Today",
@@ -282,6 +272,11 @@
           "outlet": "People.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlppLU9tb0x0MDVXbnJpdlBDSzczWjFxMVdQRWYzVHZUcXZJTTlWOHdBa2ZOQXB1d3N2clhWdXNsYzdzRFpqamdDYU5xdzVuZEFkUXNBZ2MtTXE4R3hpNjV4aXJBQXpHQTlUak5na3FPdmlQZGxIMHh3Q194VW1wanRjeEswWm1IV0lBUzFmN1FtVWtpN0p6d21lTFFlOGpQMnFnVkljbmxucWdteGlaOUc0YUxRQ2Vfei05WVJn?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnoxcHh1TmQ0cnJ1ZjRYRkxtV0REZTV0RzExM211WnpROEMzZkxpSk44Qy1QNzV2QlhPU1dlZjJldU9xaEc1WnFEUnByVE4tVUZqal9xeUJmemlvNkpQazhhbUFHX1AxQnVsUHJMcHZRX3EzNHM0US1QRlBxLVR5Z2lZTk5HbTI2SlR3eXRjUzBPN0tnenYwNUdHODZ5bUgzMk5XdjV2ZHdhZw?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -360,7 +355,7 @@
       "headline": "Holland Roden Makes Red Carpet Debut with New Boyfriend After Premiere of Her 2 New Hallmark Movies - Just Jared",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -384,7 +379,8 @@
       "published_at_ist": "16 Dec 2026, 03:15 AM IST",
       "brief": "Holland Roden Makes Red Carpet Debut with New Boyfriend After Premiere of Her 2 New Hallmark Movies. Covered by IMDb and Just Jared.",
       "image": "images/holland-roden-makes-red-carpet-debut-with-new-boyfriend-afte.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-cast-of-dune-part-three-turned-the-global-red-carpet-int",
@@ -447,7 +443,8 @@
       "published_at_ist": "15 Dec 2026, 11:34 PM IST",
       "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
       "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso",
@@ -542,38 +539,6 @@
       "published_at_ist": "15 Dec 2026, 09:43 PM IST",
       "brief": "An Anti-AI Protest Is Quietly Taking Place on Fashion Week Runways (Best of 2026). Covered by The Root and Fashionista.",
       "image": "images/an-anti-ai-protest-is-quietly-taking-place-on-fashion-week-r.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "how-emily-blunt-s-style-has-evolved-through-the-years-wwd",
-      "headline": "How Emily Blunt's Style Has Evolved Through the Years - WWD",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlhERW9IeHdWbjljLTRlN1NHMEMxMmdldEx4RlpWQlI2VkVUelBuNWlLcGtDWnRiWWIwa1JyQWl6c2syTVBjbXl6cVNDT3RobkxITElMeV84ZW5WTHlyTm9rSVBtX2ljZTFkVDBLa1pINkpjVHFrNlllWkw0ZURtaTFER25vblc4dDQwQUVEV25hTGN1?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/g71309753/taylor-swift-complete-style-fashion-evolution/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 01:50 AM IST",
-      "brief": "How Emily Blunt's Style Has Evolved Through the Years. Covered by WWD and Harper's Bazaar.",
-      "image": "images/how-emily-blunt-s-style-has-evolved-through-the-years-wwd.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
