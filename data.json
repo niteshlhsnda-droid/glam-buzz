@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 23:54 UTC",
+  "generated_at": "2026-12-16 00:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:16 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:16 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 03:58 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "16 Dec 2026, 05:39 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -35,17 +35,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 03:58 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "16 Dec 2026, 05:39 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:19 AM IST",
+      "newest_ist": "16 Dec 2026, 05:48 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:14 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:37 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "16 Dec 2026, 05:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 6.3,
+      "newest_age_hours": 6.8,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:19 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "16 Dec 2026, 04:52 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "16 Dec 2026, 04:52 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 10:17 PM IST",
-      "newest_age_hours": 7.1,
+      "newest_age_hours": 7.6,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 08:42 PM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 05:24 AM IST",
-  "story_count": 13,
-  "us_count": 9,
+  "generated_at_ist": "16 Dec 2026, 05:54 AM IST",
+  "story_count": 9,
+  "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 6,
-    "celebrity-style": 4,
+    "red-carpet": 5,
+    "celebrity-style": 2,
     "beauty": 1,
-    "fashion-week": 2
+    "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -195,14 +195,15 @@
       "published_at_ist": "16 Dec 2026, 05:16 AM IST",
       "brief": "Lily From Modern Family Looks So Grown Up In Rare Red Carpet Appearance. Covered by IMDb and Yahoo.",
       "image": "images/lily-from-modern-family-looks-so-grown-up-in-rare-red-carpet.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "alan-cumming-rewears-a-23-year-old-red-carpet-look-to-the-av",
       "headline": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler - Yahoo News New Zealand",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -210,24 +211,44 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "شبكة تواصل الإخبارية",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xZUJqbDg3OGJ4Nnd0ZWtUQVFaVUZ0RTNWTkQ2VV8xZFdJU1hIb3hDWG5UQS01ODdyeDcwYTlILUhTWFFIQU5zdXZwTE5PSk9DUzJJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkZ1YTFRMXRpN3F6cUpvQWFPempuSkltTnlDOEpiX3ZTNmdtcC1oRGVOa0F4d1IyWGtUWDBhcEZIUExVRXZzZTRGTnM1RXhmZ2hjblBkVFJLWmJWUU16bE1ST09XbG9VTEdwOVZlcGJ6Y1pSRFpyUGgzWHNFWWl1VnFNd1ZGZFkyN3JMeGtLVXAwMWpMYjltNVUzd25ITUlUU0pZWnVyWTFqZWxsS0J6bTlmN2JXYWlqNzhHN0YtQmxaVGYzdXlOZnQzc0RqNHJWVVlV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUtvUjJmVTdMY3pSQ2xNc0J2M2J3UEtKdF9ZOExrbWVyQmp0Ty1VelhnSWZmUFpsWXo2R0ppaHZyRWtOYWtYZmdfajFxQXkycjNhMTVTbHRvQWpSMm0zS0pTNXJqaV9XWXBMU0ZHOW42UnlMbHZLS1k1YW4yV0JURmJFWWJvNUdhNGVSakpxQ2cxNEw3OXhlX3ZSTEt1X1M5VnVyajFmb2w4TUk?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN2dmVzhPbmFXdkJ3Z0dTSVgzMGxUU2M0WFpxUFlUY3ppUGxlYTdpdkJGMENNTkx1aHh5eENNaEVOc2FLUDRONWtLUnUyWVVoekVhVzRKaU1iUW5XUlFBMkhrbU9qOFc4Q0VSWW1uVUUyS2RycGF6R0g4NG5ISDRUb1liSWJlU21HWU9OV0YxREx3MDZ3b24xbE9oc1g0TTdQblFBYVZnbXhSeV9FU2VxVmtiY1BVdDZIeGs1YU53YjBJQV9pdDJCNFhGbnNDXzJsTUg4YlNXa19NeW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sTjhWaVlNZzVDTGpNb1UwVjVhNFdsY2VKcHNWZUZHQm5yWlpTaTdaYllwdEdRWU1BeDFJTzRBdGUxNHZXV0hicXBiQzVFWmpzUUNNeWZ1eVdoV0txV1Y1djN6bzY3b2J6SHJFWjIxb1ZDS3Q4TllYMQ?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW82SDlSSTRaazZzeGh3QWRPZGxQTGlqVHRUUFZWd1pDdHFJTXhBM0ZFYzVvSjlGZ2h6eURlZXNtVTh5cnpZMlJlZkVkMTV5aENGZ3YxX0ZpZmdkSzhIWGo2bXpLeE5PYUVZaFJIZFlnRUx6SXBzQXk2SGtBUjJ3T0RFUVhIemhwQnlYM1FaZnRmMGx2Y0s3QmtrZzJVVHAyZWpXYjh3?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbExya19OYkg4eHctdEg2d2QtMVZMVlZSMnRoZUhvSzBhSURsZk1saXpZaXhwSW9QdnM3VVI0a2lYVlo3M2x2dE1jUnpRUHRVZFdyLXdDdXZXeUVCM1NNeF9VeFBUaFhfSXluODdSVUwwaU1XU2tiNFhsbWxtZXM?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpFLTY3YVl4WWhVcXJwM1ZLRkJTdzRCM0hHVlpVNGFLaTd4RklkcEEwRFJQOVNGS0tFdFl6d3JxNzk2TjZGQ2IwRDBlTjJTb0FoMi1tZVlwaDdmOG84SXVhQVE0Qlo3bUZ2eUdHdTdiajhwanRKajVCTjBiZXNMWTdIQ2VFa0Z2UFd2NDJn?oc=5"
         },
         {
           "outlet": "شبكة تواصل الإخبارية",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfZkctdXJDeUVGSVJlZ3J3TmRVY0tYNG1UZ3pPSjhETXJHQkJsbktWcVFBNUhwUld1azJNU05OVnpGZUZQak5TQklWRUU5NWstYzU0?oc=5"
+        },
+        {
+          "outlet": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45NnBnLTg4WVczcjczZ1RXcEl6ak5yc3RGQV9YWnNqUmlrNU5VMnctdE1UYnZDaThsMi1RdGJna3VuOEV3UlhKSTI5SnNWekhOU0hz?oc=5"
         },
         {
           "outlet": "WWD",
@@ -257,17 +278,7 @@
         {
           "outlet": "Page Six",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVYwMlZZaFR6Z05GY21acngyQ1hsbXI1bjFWMEJmOUxldXE2VDVHYU40aWtXUGI4Q2w4UDlfcmlTdzJ6VVNKQ0NMalRyY2pRU2tfRWFhajRROWJkNnV6UGs4STZNV1lCWXNXdmhZTHA2SWFwWXVpQmNRZ1hPOGFZVGNZNmxTeEViWF9lOWhxQkFPUlgwYXRTaDROVHgxQl9OTzFKNWNKRDFjdi1BM1NB?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZTBybnBhVVU2WWwyeGE1YnQycjViZTVoNzBGd1Z0a3FsbjJ6TmhpYlVkU2VCRmxVTFU0R3VCVmZfSTVHVE9JRkN5Ri1ENjlpa2FZ?oc=5"
         },
         {
           "outlet": "Yahoo News New Zealand",
@@ -275,39 +286,24 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01bU5HNEJvcWFGRWllV0JJa0lySzk2UndZaFR2QTBFVWRscWJNRDYwa2oxd1owUXpWbXpBZlU3cGEtVDhYclpmMEhOalJ0NHo2Z3VaMnVmaUpMLUE4ZGxHVW03WHA3V2M3czVBbVVUVEdFVlJ0YWlF?oc=5"
         },
         {
+          "outlet": "Us Weekly",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEgwVDhEYXlTZnhqNmYwUTdsVmxmNFpQTG9IM3V2dDJDRTF1OXJWLWtxamhDX2hoa1N0RnBsQnNYaFB6TXJxZTltSzNpanlROW5HNTVaUldIeU8xa29Xc0FtTnNEaU9zcHdFNkNGMkE5ZGVleWhwMHJ5Q2NSRHg3dkplN19ITHQ2X2RYd0NOU2ZiZnpzc3VJVW1YWTdFdFIweFpia3p6RQ?oc=5"
+        },
+        {
           "outlet": "Glam",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTBLQThpNVVZa29mRmhGU3BlVEZLUXNMTlFESE9ZMW5seE9LOTZrdXFiMU9iOWNvNmoxbjFvQkhUbC1pV0g3c01TVmp3TUhhb0s5a2Njei1GUm0zdm92MTZieGpRYmdqS0ZObVZlOFBhMV9KWUs2ZTVnUFZNNldYNFVDYw?oc=5"
         },
         {
-          "outlet": "People.com",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUtvUjJmVTdMY3pSQ2xNc0J2M2J3UEtKdF9ZOExrbWVyQmp0Ty1VelhnSWZmUFpsWXo2R0ppaHZyRWtOYWtYZmdfajFxQXkycjNhMTVTbHRvQWpSMm0zS0pTNXJqaV9XWXBMU0ZHOW42UnlMbHZLS1k1YW4yV0JURmJFWWJvNUdhNGVSakpxQ2cxNEw3OXhlX3ZSTEt1X1M5VnVyajFmb2w4TUk?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45NnBnLTg4WVczcjczZ1RXcEl6ak5yc3RGQV9YWnNqUmlrNU5VMnctdE1UYnZDaThsMi1RdGJna3VuOEV3UlhKSTI5SnNWekhOU0hz?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sTjhWaVlNZzVDTGpNb1UwVjVhNFdsY2VKcHNWZUZHQm5yWlpTaTdaYllwdEdRWU1BeDFJTzRBdGUxNHZXV0hicXBiQzVFWmpzUUNNeWZ1eVdoV0txV1Y1djN6bzY3b2J6SHJFWjIxb1ZDS3Q4TllYMQ?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW82SDlSSTRaazZzeGh3QWRPZGxQTGlqVHRUUFZWd1pDdHFJTXhBM0ZFYzVvSjlGZ2h6eURlZXNtVTh5cnpZMlJlZkVkMTV5aENGZ3YxX0ZpZmdkSzhIWGo2bXpLeE5PYUVZaFJIZFlnRUx6SXBzQXk2SGtBUjJ3T0RFUVhIemhwQnlYM1FaZnRmMGx2Y0s3QmtrZzJVVHAyZWpXYjh3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkZ1YTFRMXRpN3F6cUpvQWFPempuSkltTnlDOEpiX3ZTNmdtcC1oRGVOa0F4d1IyWGtUWDBhcEZIUExVRXZzZTRGTnM1RXhmZ2hjblBkVFJLWmJWUU16bE1ST09XbG9VTEdwOVZlcGJ6Y1pSRFpyUGgzWHNFWWl1VnFNd1ZGZFkyN3JMeGtLVXAwMWpMYjltNVUzd25ITUlUU0pZWnVyWTFqZWxsS0J6bTlmN2JXYWlqNzhHN0YtQmxaVGYzdXlOZnQzc0RqNHJWVVlV?oc=5"
         },
         {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CbExya19OYkg4eHctdEg2d2QtMVZMVlZSMnRoZUhvSzBhSURsZk1saXpZaXhwSW9QdnM3VVI0a2lYVlo3M2x2dE1jUnpRUHRVZFdyLXdDdXZXeUVCM1NNeF9VeFBUaFhfSXluODdSVUwwaU1XU2tiNFhsbWxtZXM?oc=5"
         },
         {
           "outlet": "WWD",
@@ -318,6 +314,11 @@
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzkzZkc4RGlrRVhNeG0yVnhPdUIxR3FGbFgwN1lXMG1iWjBWRS1KQW5lT3ZhTFR3UTF0ZjVibVY4X1BQN1ROSnp1TFZjLThiWGF6X0JOSG1WX1dsQXMtZVE1SFAxTmt1cTdVYklPeGNXYmdZVzdzU2lRSU55djd0VkRsT0tJOUlmTVRDZTJFSXpfZm82SUJhc2ExTk1FanFSQkFfWndpWUJGcmJCaDEtcUMxeDVlSXBhc3BpMEt4dGVsLVhVdGw4VGtzUFcxb0xj?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN2dmVzhPbmFXdkJ3Z0dTSVgzMGxUU2M0WFpxUFlUY3ppUGxlYTdpdkJGMENNTkx1aHh5eENNaEVOc2FLUDRONWtLUnUyWVVoekVhVzRKaU1iUW5XUlFBMkhrbU9qOFc4Q0VSWW1uVUUyS2RycGF6R0g4NG5ISDRUb1liSWJlU21HWU9OV0YxREx3MDZ3b24xbE9oc1g0TTdQblFBYVZnbXhSeV9FU2VxVmtiY1BVdDZIeGs1YU53YjBJQV9pdDJCNFhGbnNDXzJsTUg4YlNXa19NeW8?oc=5"
         },
         {
           "outlet": "People.com",
@@ -333,18 +334,13 @@
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVHVFdnd1UUoyZm5GQjN3YWFFaUdkT1Z5WVJDYnZoWU92bjhweGRaNjBGWUo0MzhuOXVLLUt4ZjAtTGhRWmVYT3dQeGpwSEtRRkUxWHpEdnQwNWN6TXJkYUUyY0FiZU5CbVJJUTNBTktiemhIRjVqTGdleUpSam43MkRTNEdWVzdiSXozczVacTk5elZrTkExbnl0QnJUcVk0OGFpR2R4YnRhT3ZOMzB0VXIxR0t4TW5yWWQxaVV2YlZTY0NqWG1kNzZiZmdaWXQxR0pyelQ4b3IyZUlyd0IwVG5n?oc=5"
-        },
-        {
-          "outlet": "Us Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEgwVDhEYXlTZnhqNmYwUTdsVmxmNFpQTG9IM3V2dDJDRTF1OXJWLWtxamhDX2hoa1N0RnBsQnNYaFB6TXJxZTltSzNpanlROW5HNTVaUldIeU8xa29Xc0FtTnNEaU9zcHdFNkNGMkE5ZGVleWhwMHJ5Q2NSRHg3dkplN19ITHQ2X2RYd0NOU2ZiZnpzc3VJVW1YWTdFdFIweFpia3p6RQ?oc=5"
         }
       ],
       "source_count": 12,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 04:56 AM IST",
-      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 12 outlets, including شبكة تواصل الإخبارية and Red Carpet Fashion Awards.",
+      "published_at_ist": "16 Dec 2026, 04:52 AM IST",
+      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 12 outlets, including People.com and Yahoo News UK.",
       "image": "images/alan-cumming-rewears-a-23-year-old-red-carpet-look-to-the-av.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -354,7 +350,7 @@
       "headline": "Holland Roden Makes Red Carpet Debut with New Boyfriend After Premiere of Her 2 New Hallmark Movies - Just Jared",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -378,7 +374,8 @@
       "published_at_ist": "16 Dec 2026, 03:15 AM IST",
       "brief": "Holland Roden Makes Red Carpet Debut with New Boyfriend After Premiere of Her 2 New Hallmark Movies. Covered by IMDb and Just Jared.",
       "image": "images/holland-roden-makes-red-carpet-debut-with-new-boyfriend-afte.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-cast-of-dune-part-three-turned-the-global-red-carpet-int",
@@ -411,37 +408,6 @@
       "image": "images/the-cast-of-dune-part-three-turned-the-global-red-carpet-int.jpg",
       "image_kind": "photo",
       "image_credit": "WWD"
-    },
-    {
-      "id": "10-timeless-celebrity-engagement-rings-that-will-never-go-ou",
-      "headline": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cXlBRDZ2RHVlWXRsb1FjZ1JzQXBWaVZ3VThMM3R0Z1doYW5xM0pUbWQ1aGVvZ0hXN1FVeEpYTXd4ZXFEbGJKVmdDQ1ZpZC1YZHpEX0hsZnNPOWV6djJmVm9NSDJNQ0dKc3c?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQmNubC1GNjQ1bnhncGNMUk5yQjhod2Y4WUp6NTBlUUh3dXdNX1I4M19oZVE2aVVhR3BPOGwwOU5jSVNzakVCVlQ2cXhtd3c1UkpB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 11:34 PM IST",
-      "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
-      "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso",
@@ -568,101 +534,6 @@
       "published_at_ist": "15 Dec 2026, 09:43 PM IST",
       "brief": "An Anti-AI Protest Is Quietly Taking Place on Fashion Week Runways (Best of 2026). Covered by The Root and Fashionista.",
       "image": "images/an-anti-ai-protest-is-quietly-taking-place-on-fashion-week-r.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "philippine-leroy-beaulieu-looks-magnificent-on-the-red-carpe",
-      "headline": "Philippine Leroy-Beaulieu Looks Magnificent on the Red Carpet Yet Again - Yahoo",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOElkNVB1dF8xcDNZVzBJQ1NBTkY4MDVNSVBFdmhNMm81OW5NZDZMNkp4NUF1dVJvVXdXMEV3OEhvVk9leVFrdUlUaHR5RFhFUHl6QTBJTzkxZXdqYUdxTDVuOXlGQWV6akRiRXM3MnhvSi1JcExYVmMyamNaOEFWZVBxcWtxQkRPTEdvS01OdEk1TG1BanNidjVrT2RyN1FIbmlWcUVJa0M4N1dNUWJhZXhKYTE2ejMwRUZESUNB?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708888/philippine-leroy-beaulieu-conner-ives-dress-emily-in-paris-season-six-premiere/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 09:27 PM IST",
-      "brief": "Philippine Leroy-Beaulieu Looks Magnificent on the Red Carpet Yet Again. Covered by Yahoo and Harper's Bazaar.",
-      "image": "images/philippine-leroy-beaulieu-looks-magnificent-on-the-red-carpe.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
-      "headline": "York Fashion Week announces landmark catwalk show at York Minster - The York Press",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Tab",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXp4d2RKNHpDSElVdjdHdldwc1JKWm9yaVZpYlVraVBfMHp2ZzZzS3VnQklkZ3NnSE1kOHJaQW1lQXJhVjBna0dfSU5CaDhZaGstalVHby0tMFF4ZXdhczBjVkRvR0tpZXhDMFJGanB5LTc2M3BEYkZLZlFfUFo5YktZLUxhdTNKUGJ5M2VB?oc=5"
-        },
-        {
-          "outlet": "The York Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLURuWkQwNHhjOEpia3gzbFdUQWVzcXJDd0gybXB6cXNnT0pTeEw4SWhNdTNoQ1VmcVZ3NndGM3VDdkVfd202SmRNVXk3M01tWjlJRVVKeE5HQ3l3eXp0UjZxQTlMQ0hrblRTVzQwTlFfQnpkdnhwczVWaG5kOG1hS0Q2azlUZmN1N2lhUGlFMlpjaTQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 07:09 PM IST",
-      "brief": "York Fashion Week announces landmark catwalk show at York Minster. Covered by The Tab and The York Press.",
-      "image": "images/york-fashion-week-announces-landmark-catwalk-show-at-york-mi.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "gigi-hadid-wore-winter-2026-27-s-it-sweater-to-taylor-s-bday",
-      "headline": "Gigi Hadid Wore Winter 2026/27's It Sweater to Taylor's Bday - Who What Wear",
-      "summary": "",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNG81WE83T084SEJWc2o3LUJlN1oyRTcxd3EtOWNYamRyUVh0ZjNZOWw3aVYwbjRYbUM2SXVzM1FySVpNZDdBZDlOdS1mNzRoNVZiZFlZQmc5dHlOX3YyTVV3dHRRWEYtT2N5bThqaWtkazBGWWp2TXR1eWM3RmplbXM5OXpxWjUzdWVR?oc=5"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/gigi-hadid-red-boots-how-to-style"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 05:07 AM IST",
-      "brief": "Gigi Hadid Wore Winter 2026/27's It Sweater to Taylor's Bday. Covered by Who What Wear and Glamour.",
-      "image": "images/gigi-hadid-wore-winter-2026-27-s-it-sweater-to-taylor-s-bday.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
