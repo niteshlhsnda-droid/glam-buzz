@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-16 14:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-16 15:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:18 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "16 Dec 2026, 08:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,17 +19,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:18 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "16 Dec 2026, 08:32 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 80,
+      "items": 82,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -36,7 +38,7 @@
       "items": 84,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:20 PM IST",
+      "newest_ist": "16 Dec 2026, 08:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -71,8 +73,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "16 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -80,8 +82,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "16 Dec 2026, 08:28 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "16 Dec 2026, 08:37 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -107,8 +109,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "16 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -116,8 +118,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:00 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "16 Dec 2026, 08:02 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +127,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:21 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "16 Dec 2026, 08:04 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -135,28 +137,28 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 21,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:23 PM IST",
-      "newest_age_hours": 1.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 08:24 PM IST",
-  "story_count": 13,
-  "us_count": 11,
+  "generated_at_ist": "16 Dec 2026, 08:54 PM IST",
+  "story_count": 11,
+  "us_count": 10,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 4,
     "beauty": 2,
-    "fashion-week": 4,
+    "fashion-week": 3,
     "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -166,7 +168,7 @@
       "headline": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au",
       "summary": "",
       "date": "2026-12-16",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -182,11 +184,6 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFREMDltMDdHNFduelYwQTgybzlyTXU3QmFkeHVFNkN0MnRERWVmNzE0RU5aRmMzc2hrQ3JBVEZEamZka0twU2V0MUFaekI5d1JfcmFmMEo5VXBNcExfeDlldXNFdV8wb3RRUDlKbFlYOUFxM1NwNjFfMXZsYnc4WEd5MGVFa1JTOFpwOEZSd1N3N3NHQjNySVN1VkMwRTg5c0tpQ0NXR2dTc3M?oc=5"
-        },
-        {
-          "outlet": "Outlook Luxe",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTZ5TE1kN2cyOGNaMEo1MVI0UHVKaTJUcmJreXZLWkgyRGlVSVJuQ2xxNHhzLWp0cnBCcXoxQjVpRzA0ODFqVHp2Qkc1c0kzZXUyLWN5WmJBMGcwb0s1T1BRREJ5dWl2Zmd4d2Z4UFROcTVDUEZLUXdIVzFBaXhFUXlncHktckxGLW41TkExZTFBRXF5cVFtZ0RrX2k5N2V6SWpJZ1F6ek5kUUczQWxRRndBOGlOUk1ZalNxQW43SnNLUEY0TTM40gHUAUFVX3lxTE5LTFl6czc3QzNiU2dUdWNnUXpuS0FfdzlLU0xWN1pickFSMmdEWUQ2MnI4UGw4bnJWa21YaFZmcWFoblJMVW0zSHhzUW1BcERPQnFlbjBhTGpqQzBTellvMW5idWZLeGVOclJJODB2QlV5S0dlaUxDaTg4TVUtdGc1bDE4NDA3NXRJcFE1QkxOazU4STdLVlphNF9jbmoyYXFMV1RQRE9RVndQel81anNPZ2REN2JlUEZYc1d2TjE4OFRVMVhDN0lfUm40TEVIZVJWZFkt?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -209,6 +206,11 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGZPZjczYVFaX1JXbVlXWmdxMnFndW5OWWpyVFl5YWx0dFNoV251Rm9CUEJnQlNrVm5rRFVnTldXTExhY0RwZm1YOVhtendzcEdQaEFsOWZvZU1SOTlfZTY1M3Y5eFJyUzhpeXhlWGFOcmNVNjdUTkZPZGZzdGE5RUo4LU9vNTJsSDJIb3dqaHdOV3l2STM2R0Z1eFZYUndfZ2dNWFNzYzVmajBKTkFhUmlnQk8?oc=5"
         },
         {
+          "outlet": "Geo News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
+        },
+        {
           "outlet": "People.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
@@ -217,6 +219,11 @@
           "outlet": "www.mcgoo.com.au",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2IzVXNmMU4wbk5ub2VzcHNhc1VIb1NERVFHa2VXSkhyOGdrSmZsT0dsYmtlRE4yLUY1dmNnVmlIM0EtR2tJWGFCSEZlaXM1YS1rTl96d2RjdHFqUElKbkhNR1M3UnloVk0zSUNXOEVubHJiWjZ2ZVl0WUVyeGlCSThLV2lhX0ZoVUJYNGZCLU9feUNRbkxWTF9rbTRRV3B1LS1IZTVXMi1aY3dlbTc0azMzMFdhdFBTRHRWeGpjWUQ3d3lHMzVhaWlGZWZ6MWNLUFE2eVdzRDZJODRnOGk4ODVZWjZUelE?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE15cWFydGg0OXJNWWRURFJxczg4dWJzUnpvZVZKRzJmWmV0d1E1by11c2JtekU0NjBNeE5DNS1PLUxPYTRaTENTMF81ZVVyQkl0cEYzRXV6ZWU5Q3J4ek9vOW9sazJfa05SME0wa1kxSEFmcloxVnl5cDFJR3VxVy1USmQ2bnhVSU9iTHcxU1JaVlA0R2FXbmF2UkhWOFlQT3g0emN0RkpWN0E2?oc=5"
         }
       ],
       "source_count": 7,
@@ -224,9 +231,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "16 Dec 2026, 08:00 PM IST",
       "brief": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au. Covered by 7 outlets, including 스포츠조선 and WWD.",
-      "image_credit": "Harper's Bazaar",
       "image": "images/heidi-klum-brought-daughter-lou-samuel-to-the-avengers-dooms.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "10-times-kate-middleton-switched-up-her-hairstyle",
@@ -256,9 +263,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "16 Dec 2026, 03:31 PM IST",
       "brief": "10 Times Kate Middleton Switched Up Her Hairstyle. Covered by Vogue and Harper's Bazaar.",
-      "image_credit": "Harper's Bazaar",
       "image": "images/10-times-kate-middleton-switched-up-her-hairstyle.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "jimmy-kimmel-and-sons-kevin-billy-make-rare-red-carpet-appea",
@@ -323,38 +330,6 @@
       "image": "images/red-carpet-welcome-kicks-off-49th-lakota-nation-invitational.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "the-cast-of-dune-part-three-turned-the-global-red-carpet-int",
-      "headline": "The cast of Dune Part Three turned the global red carpet into an Arrakis high-fashion show - https://latination.com/",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXh5UHRSbnpZZTJ3azRnZDQzSGtLWVRaTTk0M204Y094NFdaNF80SkQ0QVhvZ1liT0htV2VvN0JWNk4yb19tdldQeS10VnhFX0JUUUpnR0JhazV1VWx6Umxta3dnc2Z3MDFwS1FHeVBDYW1UbnpaOTNQSk5zX3RyQjRraXBBTG1PTXFEMWl2aEdXM2lCY2dJ?oc=5"
-        },
-        {
-          "outlet": "https://latination.com/",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNndnYTN0NkhzNkIwMkdhR3hONThOX3dPeWg1bWcwdFNPR3d1cXdRc0RsMGdGSkEtbnd4bGpwWFVjQmdPWVVjZWY0bjVjUjNYdmJ2RHdqQkdNeFpPYmN0aW5NWWRBWVh1bVFGelU4UnN5RnVzbXVraE5MNHB1RDA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "16 Dec 2026, 03:04 AM IST",
-      "brief": "The cast of Dune Part Three turned the global red carpet into an Arrakis high-fashion show - https://latination.com/. Covered by Red Carpet Fashion Awards and https://latination.com/.",
-      "image": "images/the-cast-of-dune-part-three-turned-the-global-red-carpet-int.jpg",
-      "image_kind": "photo",
-      "image_credit": "WWD"
     },
     {
       "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
@@ -535,42 +510,6 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
-      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Root",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
-        },
-        {
-          "outlet": "seMissourian",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
-        },
-        {
-          "outlet": "Black Hills Pioneer",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
-      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 3 outlets, including The Root and seMissourian.",
-      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "milan-men-s-fashion-week-january-2027-all-the-latest-updates",
