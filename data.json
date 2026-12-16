@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 12:24 UTC",
+  "generated_at": "2026-12-16 12:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 84,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "16 Dec 2026, 06:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 13.8,
+      "newest_age_hours": 14.3,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "15 Dec 2026, 11:07 PM IST",
-      "newest_age_hours": 18.8,
+      "newest_age_hours": 19.3,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 17.5,
+      "newest_age_hours": 18.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "16 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 08:05 AM IST",
-      "newest_age_hours": 9.8,
+      "newest_ist": "16 Dec 2026, 05:35 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 25,
+      "items": 26,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 04:14 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "16 Dec 2026, 05:44 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -143,18 +143,19 @@
       "ok": true,
       "items": 19,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "16 Dec 2026, 06:04 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 05:54 PM IST",
-  "story_count": 11,
+  "generated_at_ist": "16 Dec 2026, 06:24 PM IST",
+  "story_count": 12,
   "us_count": 11,
-  "uk_count": 0,
+  "uk_count": 1,
   "us_uk_count": 0,
   "category_counts": {
     "red-carpet": 5,
+    "designer": 1,
     "fashion-week": 4,
     "celebrity-style": 1,
     "beauty": 1
@@ -214,19 +215,9 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUtvUjJmVTdMY3pSQ2xNc0J2M2J3UEtKdF9ZOExrbWVyQmp0Ty1VelhnSWZmUFpsWXo2R0ppaHZyRWtOYWtYZmdfajFxQXkycjNhMTVTbHRvQWpSMm0zS0pTNXJqaV9XWXBMU0ZHOW42UnlMbHZLS1k1YW4yV0JURmJFWWJvNUdhNGVSakpxQ2cxNEw3OXhlX3ZSTEt1X1M5VnVyajFmb2w4TUk?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSjdvVTR4YWVLbjZhYjFqcjd1cXRkc05ZMnpjaTdpQlhqM25Qcml3Rkh4LXoxblFEN2lFczZ3R0VVYUhBNzdUUVYxdTlENkVRVG9kUVdMMHloRG5yZGVvbWx1V3diTS1iaDhJZGl0YktsMUVqVlRpVTNiWHozZTh6dnBrbw?oc=5"
-        },
-        {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
         },
         {
           "outlet": "Yahoo News New Zealand",
@@ -234,24 +225,106 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01bU5HNEJvcWFGRWllV0JJa0lySzk2UndZaFR2QTBFVWRscWJNRDYwa2oxd1owUXpWbXpBZlU3cGEtVDhYclpmMEhOalJ0NHo2Z3VaMnVmaUpMLUE4ZGxHVW03WHA3V2M3czVBbVVUVEdFVlJ0YWlF?oc=5"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEpFLTY3YVl4WWhVcXJwM1ZLRkJTdzRCM0hHVlpVNGFLaTd4RklkcEEwRFJQOVNGS0tFdFl6d3JxNzk2TjZGQ2IwRDBlTjJTb0FoMi1tZVlwaDdmOG84SXVhQVE0Qlo3bUZ2eUdHdTdiajhwanRKajVCTjBiZXNMWTdIQ2VFa0Z2UFd2NDJn?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE15cWFydGg0OXJNWWRURFJxczg4dWJzUnpvZVZKRzJmWmV0d1E1by11c2JtekU0NjBNeE5DNS1PLUxPYTRaTENTMF81ZVVyQkl0cEYzRXV6ZWU5Q3J4ek9vOW9sazJfa05SME0wa1kxSEFmcloxVnl5cDFJR3VxVy1USmQ2bnhVSU9iTHcxU1JaVlA0R2FXbmF2UkhWOFlQT3g0emN0RkpWN0E2?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "16 Dec 2026, 05:45 PM IST",
-      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 8 outlets, including People.com and Page Six.",
+      "brief": "Alan Cumming Rewears a 23-Year-Old Red Carpet Look to the “Avengers: Doomsday” Premiere to Honor His Reprisal of Nightcrawler. Covered by 7 outlets, including People.com and Page Six.",
       "image": "images/alan-cumming-rewears-a-23-year-old-red-carpet-look-to-the-av.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
+      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "UK",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-work-bags-for-women"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nSkJNZElyenNWYkxXOWxyVWRkd1hQaXhqdURCR2wzYm11eUQ4ak9WZnE4WGZ4SmlEemVqZVJnUHFyVjd5TWdtRXJzQkJQZExjdFRjc0dreFQ5a1RYQl9OUVNn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zTElDeFY3OS1nbllNVVVDOXV1UmlZWFJFVzdFcjAtNzZYdUdiS3lzaHZXcjJJbUdPbUZIdlZ4UFhLOEFiWmRzYTFIQTBwMUdFcjNXMWNrRUJHR1UyRVlRa3laamdnUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BblNJeDQ1TS1NYlRReVlzVGhNazZQZGVwQUY0ZFRIQWJmMUtHUjR3RFd0UGFiRWVMekhIcDJfbEJobXRsZzRVak1Pbm9iUmEtSTFTbk5qdnU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3RWhnUWJjeWgtdTNnQktBUUtrQUV1cGJyUll4M1Q3a3Z5UmR6RnJsMVc3dnoxNXBVQWJJV2xJZl9vM1pYTTN2TnFVZjhBVlAta0puWl9aUm5Kb3pzNjJR?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HdTVnUzlRNjNEek1OamdyVktwYlhqa0hYZEFVR1ZuRmROVGJOM3labWctblZGdzNxUGZDZElFdDFzblVTSnJtc2xVQTVHdXFQMEpmVmh0MkRBMmNOREFObnlCS184UjkwdDBDN2VadlNweVk?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LNzNuWWl2UWF6eC05OWtZZC1TeHJKQkE2dklZWGhzMjRGQXdYVjZWRnlFY2psRS13Vi1aRWNqb3lGLW1HNi1fZGZsRTQ2NzZhYkliWUdCVV8tWi1WckM0clZRMWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80MGRxaDlDdFo2bThkT21aNmp4dG4tYnVHRnVLYnBaeDNxenhxNFQxX0cwQmdUYU1KVlduVzhwb1VlMmRsY0lzaFQxV2d6OC1GdUN2eGdXRjFnMVpZOWU5S0NWQmR6VHZQZDNIWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rUnpESlRRY091aHNwRzljTmZtcFhOYnpMeTRMS3RYNEhmZjNBSTE2OVg0UnpYM0hMa2ZOWU5EWVFCTVJBLU9Xekh4TFZnTGdiOWxJanlYSVFzS1dKY2w4VlFjbzA1dFU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "16 Dec 2026, 05:44 PM IST",
+      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "jimmy-kimmel-and-sons-kevin-billy-make-rare-red-carpet-appea",
