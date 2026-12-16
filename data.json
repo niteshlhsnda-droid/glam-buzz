@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 14:24 UTC",
+  "generated_at": "2026-12-16 14:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:54 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "16 Dec 2026, 08:18 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:54 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "16 Dec 2026, 08:18 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 80,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:07 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:49 PM IST",
+      "newest_ist": "16 Dec 2026, 08:20 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "16 Dec 2026, 06:00 PM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 06:38 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "16 Dec 2026, 07:21 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -144,60 +144,29 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:23 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     }
   ],
-  "generated_at_ist": "16 Dec 2026, 07:54 PM IST",
-  "story_count": 12,
+  "generated_at_ist": "16 Dec 2026, 08:24 PM IST",
+  "story_count": 13,
   "us_count": 11,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 6,
-    "fashion-week": 3,
-    "celebrity-style": 2,
-    "beauty": 1
+    "red-carpet": 5,
+    "beauty": 2,
+    "fashion-week": 4,
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "hollywood-nepo-baby-walks-red-carpet-with-a-list-dad-after-l",
-      "headline": "Hollywood nepo-baby walks red carpet with A-list dad after landing movie role - but can you guess his famous parent? - The Irish Sun",
+      "id": "heidi-klum-brought-daughter-lou-samuel-to-the-avengers-dooms",
+      "headline": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au",
       "summary": "",
       "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Irish Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmlCdFByUllVXzNYUGpaOGpSMC1Gc0JlSmRwSENTS2dob3BaRGJUNDdRLWNOTFdRVF9XeDlPQUozYTRCM1BtdFRxZmJLdENuVndtMmR1OEV5aHFjTk02MHF4Zk9wdmFMakh2UEZmZEdiZXdlbVpPX0dxQm9iNld4dnpQVW1hMHFvbzM4TnVRZFYzRS1x?oc=5"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1dlbE5tTkROc0o1SVQ2am90SUdILVdLNXh6UGJsNG80SGZEOGc5TVFldFB3RFprdUhjXzh1bXdTZm4xUTFxSTZieGZodktuQ0dZU3RrbGtBaUhjU0wzWmlkSG5rcF9HbURGUVd1SnR1bU04dkZMUTk0dHEzX0FlRWVQaGR1OENFRGFQVmJCWkV2TG1LRERvSldn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "16 Dec 2026, 03:48 PM IST",
-      "brief": "Hollywood nepo-baby walks red carpet with A-list dad after landing movie role - but can you guess his famous parent? Covered by The Irish Sun and The Sun.",
-      "image": "images/hollywood-nepo-baby-walks-red-carpet-with-a-list-dad-after-l.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c",
-      "headline": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet - Page Six",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -225,6 +194,11 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
         },
         {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTUtvUjJmVTdMY3pSQ2xNc0J2M2J3UEtKdF9ZOExrbWVyQmp0Ty1VelhnSWZmUFpsWXo2R0ppaHZyRWtOYWtYZmdfajFxQXkycjNhMTVTbHRvQWpSMm0zS0pTNXJqaV9XWXBMU0ZHOW42UnlMbHZLS1k1YW4yV0JURmJFWWJvNUdhNGVSakpxQ2cxNEw3OXhlX3ZSTEt1X1M5VnVyajFmb2w4TUk?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaGNBMGNNU0NTUVpIcjNtUlFtZlB6a0tvNlR4dm96OXUzdDZwbU1odG1pOFk3TzI1UmpJbEp6WE5ud19KOHZBVW95TGZmM0JBeFlVNG1LNkQ2N1RVRHFYd0Mtb2JYdXhkMi1LZ0JVblREamowMWs1dEdaaHd0WloxaHBMRl9oTmMtOFFOT3c5N0tnbFctRk1VQXc4Y3lVY1VZNjBTSzVqdm0zYjVXbVduWWhrbFNNWTB0OUJmWnJBcmZEcGY2MkFDbFNvQjYyWDNmMklHb1pZQUI2dHdkTjg0MEtYc1lQWXEz?oc=5"
@@ -240,22 +214,50 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdXJPMkN1aVdDd1FfMWlzeGpSREhVM1JaYU1LWE5QT0tZVi1oUTV3ckNBUnN3MllNSWw2VWpYdTQ1c05QV2tUV0pXbmJBT2ZnYy1pcUo3R3hWNDlHOUJwc1Y2SlVYQVc4TnA4NXBsS3Q2TlZJTlRpSmFrdFR2bWthTDc3bGMzLVlRcVFqbFRHVGNWb0NfSldMdW9vVGFJMHdjck41SXpyRmk5a3pla1ZqRg?oc=5"
         },
         {
-          "outlet": "Geo News",
+          "outlet": "www.mcgoo.com.au",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFdYY0lfY1NyM1hCSy1Yb0dCSG5pQnJJQmxnMEtoXzA0REJUTlhlOW1Ha3hsTXIwMTV0enVoS0pFOVl4NEg5UzFLT2F3dl82RkZ2OXJVQVhGQ2ZzN3hiX2xjSmdjVEN5QlRVZjY5Z2s2YnlGZnh4Tmx2MFZFNm9vOVRhSV9OR3UyTWExVUJEai14NzFZUDNZZ09sV2dRZmlYbVRNSzBlVUVYYXc?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeE15cWFydGg0OXJNWWRURFJxczg4dWJzUnpvZVZKRzJmWmV0d1E1by11c2JtekU0NjBNeE5DNS1PLUxPYTRaTENTMF81ZVVyQkl0cEYzRXV6ZWU5Q3J4ek9vOW9sazJfa05SME0wa1kxSEFmcloxVnl5cDFJR3VxVy1USmQ2bnhVSU9iTHcxU1JaVlA0R2FXbmF2UkhWOFlQT3g0emN0RkpWN0E2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2IzVXNmMU4wbk5ub2VzcHNhc1VIb1NERVFHa2VXSkhyOGdrSmZsT0dsYmtlRE4yLUY1dmNnVmlIM0EtR2tJWGFCSEZlaXM1YS1rTl96d2RjdHFqUElKbkhNR1M3UnloVk0zSUNXOEVubHJiWjZ2ZVl0WUVyeGlCSThLV2lhX0ZoVUJYNGZCLU9feUNRbkxWTF9rbTRRV3B1LS1IZTVXMi1aY3dlbTc0azMzMFdhdFBTRHRWeGpjWUQ3d3lHMzVhaWlGZWZ6MWNLUFE2eVdzRDZJODRnOGk4ODVZWjZUelE?oc=5"
         }
       ],
       "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "16 Dec 2026, 02:02 PM IST",
-      "brief": "'Avengers: Doomsday' world premiere: Channing Tatum, Heidi Klum, Chris Hemsworth, and more bring their kids to red carpet. Covered by 7 outlets, including 스포츠조선 and WWD.",
-      "image": "images/avengers-doomsday-world-premiere-channing-tatum-heidi-klum-c.jpg",
+      "published_at_ist": "16 Dec 2026, 08:00 PM IST",
+      "brief": "Heidi Klum Brought Daughter Lou Samuel to the Avengers: Doomsday Premiere and Their Opposite Dresses Set the Red Carpet Talking - www.mcgoo.com.au. Covered by 7 outlets, including 스포츠조선 and WWD.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/heidi-klum-brought-daughter-lou-samuel-to-the-avengers-dooms.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "10-times-kate-middleton-switched-up-her-hairstyle",
+      "headline": "10 Times Kate Middleton Switched Up Her Hairstyle",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlVTNUlLb2lUT3pwaGNQcXI4OUROQXoxVTVfeTE5ZEI3V1BfMDNZaER0MnBXZXRNNWstblFwMlE2UTlTcEs3QWVxVFREcmN1WVdIeUx1dVZTYmpoZVFQTnpwQ0N0RENGdGJRWUdvemZYQk9zUi1TRkQ5S29pOVdROHFjeHNuN0k?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/hair/a74711538/kate-middleton-hairstyles-transformations/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "16 Dec 2026, 03:31 PM IST",
+      "brief": "10 Times Kate Middleton Switched Up Her Hairstyle. Covered by Vogue and Harper's Bazaar.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/10-times-kate-middleton-switched-up-her-hairstyle.jpg",
       "image_kind": "photo"
     },
     {
@@ -467,7 +469,8 @@
       "published_at_ist": "15 Dec 2026, 11:34 PM IST",
       "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
       "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "how-to-style-a-balaclava-winter-s-unexpected-it-girl-accesso",
@@ -532,6 +535,42 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
+      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "seMissourian",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGFYbU50Sy1CeUtRZHpXUl9sVTVJYnFSWGFTeG5FSm9YYWNfVEFFZnAxM3Jpald3N2oybWtiZFhIV1F5aVg3ZlgyNXpDUlRiSWJUVlRGa3dDTW5vcnZ1N0p6cTVIczMxNFdkcUxCXzdBZG5xYVplNFc4RzJJbEZSek5XQV8zVENKOTRSX2YxYnV0bDdYM3BzdG9iMnZFZUZwcEtaUWQtUXBpMk13UkE?oc=5"
+        },
+        {
+          "outlet": "Black Hills Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
+      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 3 outlets, including The Root and seMissourian.",
+      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "milan-men-s-fashion-week-january-2027-all-the-latest-updates",
