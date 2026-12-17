@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 07:54 UTC",
+  "generated_at": "2026-12-17 08:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "17 Dec 2026, 01:20 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "17 Dec 2026, 01:26 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 70,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 01:22 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "17 Dec 2026, 01:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 10.5,
+      "newest_age_hours": 11.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 14.9,
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 11.3,
+      "newest_age_hours": 11.8,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 06:30 AM IST",
-      "newest_age_hours": 6.9,
+      "newest_ist": "17 Dec 2026, 10:45 AM IST",
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:59 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:31 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:43 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 01:24 PM IST",
-  "story_count": 16,
-  "us_count": 14,
+  "generated_at_ist": "17 Dec 2026, 01:54 PM IST",
+  "story_count": 17,
+  "us_count": 13,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 4,
   "category_counts": {
     "red-carpet": 7,
-    "fashion-week": 2,
+    "fashion-week": 3,
     "celebrity-style": 4,
     "editorial": 1,
     "beauty": 2
@@ -247,6 +247,11 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
         },
         {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here"
@@ -267,11 +272,11 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:09 AM IST",
-      "brief": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano. Covered by 5 outlets, including The Daily Scrum News and StreetInsider.",
+      "brief": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano. Covered by 6 outlets, including The Daily Scrum News and StreetInsider.",
       "image": "images/super-chic-milan-fashion-week-2026-showcases-international-f.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -420,11 +425,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
         },
         {
-          "outlet": "MuggleNet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHV6Slc2akE2QUl6QndRRmNCOFp0MzF3MmtIdFJoMmNEZjE1TndxdEFndFpaVWNoMnNYc0ZyRDhGanM4aDFpS2J5aUZ5bDZJUmFjaWRBSWtNU3FjcDMyaVBsQXJ5d1FGTFNWOElVSTFReEp0eGd3dkJQQVpNWHQ5NW1OaDgyYmRCd25V?oc=5"
@@ -438,6 +438,11 @@
           "outlet": "azcentral.com and The Arizona Republic",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWJJbnhyOVJvVGtHMGNGcU45TXhBcjBNLWZuZ2pXaWN6cm5sME1jaFZ2cDVYbWFvQmd1ckpGTjRBbEpCT014NXBXNHR3VG1hRUpaMHQ3dkZzeHJabDJPcHVrQWFzRWxoZVlzdGVCR09tQ1VHMHFqZXl4T3pfREZoVEdBejVFZ3l5b0xfeC1lMmdNUjBZWTNQOXVrQkY4dl9ETUFfaWZQWmV0eGZxSnI0NHhhb284Zkx0M0JTMDUyN0FrV1hlZnd0bnNCOGhkU2RFQWttYXZFUnAyaEJkdGRwYWVDUVZLV1E?oc=5"
+        },
+        {
+          "outlet": "MuggleNet",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
         },
         {
           "outlet": "Forbes",
@@ -502,9 +507,46 @@
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 07:32 AM IST",
       "brief": "Anya Taylor-Joy’s Reptilian Mugler Look for the ‘Dune’ Press Tour. Covered by 4 outlets, including Red Carpet Fashion Awards and WWD.",
-      "image_credit": "Harper's Bazaar",
       "image": "images/anya-taylor-joy-s-reptilian-mugler-look-for-the-dune-press-t.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
+      "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "HuffPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTc0SmQwQXNPbzI0Y0Fxd3h5RTM1ekF0akRnZ3huM0NqYzhlY2I0U2VQRVpUbS01S2VHNnMyX0xyUmFzeHl3RktHaXZZenBUZlUxOUlXd21TZTZ6dWZFSDQzeThwOTE2OS02dVJvSHJfZVVDZEc3NXpEUGVWLXgwYTdKT29NVmlnbGRKTnFUNlNPaHJMbUN6VVc0SU1nWW5YRG9vVVVXcjN4V2F60gGyAUFVX3lxTFBjQURrSWJJbVM5NDF0X1QxcUhVX2o5VHk4SHp4RVNncTRhbFoxcmJYM1pJc2tZNkNRS0pOZlplS3BJRFVKN0RxTURjdE5XVlE4Nmd1WDhrY096dTIyaWxjTmFXa2liblJjalkySER1RHdIaTFpeGxjbjE4WjBhXzItTWY3STZZQ05Wci0zaUhqX05DNEFIODdpRWNVenJDd21meXRoV0l6NjBEei1hRG9KR2c?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
+        },
+        {
+          "outlet": "Limapagi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mQnlnbk1OblZSTU16eXFfaFVkay1QVFRja0s3WjZQVzhuQWIxWmViT0VTUTZITloydjd1ZmNpNldLaGNkY1NLbV9oZS1aZVd6VVFXUjgzd2dCcURHaEJDYmxkMlhFa1lzc0I1RWxkNnZUQQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 05:04 AM IST",
+      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by 3 outlets, including HuffPost and Yahoo.",
+      "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "world-leader-58-earns-best-dressed-title-at-global-summit-ne",
@@ -600,38 +642,6 @@
       "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by Who What Wear and Page Six.",
       "image": "images/karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
-      "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "HuffPost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTc0SmQwQXNPbzI0Y0Fxd3h5RTM1ekF0akRnZ3huM0NqYzhlY2I0U2VQRVpUbS01S2VHNnMyX0xyUmFzeHl3RktHaXZZenBUZlUxOUlXd21TZTZ6dWZFSDQzeThwOTE2OS02dVJvSHJfZVVDZEc3NXpEUGVWLXgwYTdKT29NVmlnbGRKTnFUNlNPaHJMbUN6VVc0SU1nWW5YRG9vVVVXcjN4V2F60gGyAUFVX3lxTFBjQURrSWJJbVM5NDF0X1QxcUhVX2o5VHk4SHp4RVNncTRhbFoxcmJYM1pJc2tZNkNRS0pOZlplS3BJRFVKN0RxTURjdE5XVlE4Nmd1WDhrY096dTIyaWxjTmFXa2liblJjalkySER1RHdIaTFpeGxjbjE4WjBhXzItTWY3STZZQ05Wci0zaUhqX05DNEFIODdpRWNVenJDd21meXRoV0l6NjBEei1hRG9KR2c?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 02:23 AM IST",
-      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by HuffPost and Yahoo.",
-      "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
-      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
@@ -761,6 +771,37 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
+      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - CTPost",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "CTPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktTYU9mX241cFZkWm1ibzZSOEZkYVMzS25wTVVhbTcweVdlXzlIbjdweHBVUkFEMWJRel9WQXk3RERxU2hzV1BGVVBCalhTbW9IWUE3aktWMk03ZkRfNEgwWndGLV91d24xUlRhRDFOVGdlY2xfdjlSZ3A1TENEYTlBR29xcTlhV3hTNmh1YmJTaTdRc0NQXzVyUTFrbWs?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
+      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by The Root and CTPost.",
+      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
