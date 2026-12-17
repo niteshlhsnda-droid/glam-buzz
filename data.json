@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 22:54 UTC",
+  "generated_at": "2026-12-17 23:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 04:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "18 Dec 2026, 04:21 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 04:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "18 Dec 2026, 04:21 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 48,
+      "items": 49,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:56 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 47,
+      "items": 52,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 01:44 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_ist": "18 Dec 2026, 01:56 AM IST",
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "18 Dec 2026, 03:47 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:58 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 04:09 AM IST",
+      "newest_ist": "18 Dec 2026, 04:41 AM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:08 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 02:28 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "18 Dec 2026, 04:18 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:29 PM IST",
-      "newest_age_hours": 9.9,
+      "newest_age_hours": 10.4,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:38 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 04:24 AM IST",
+  "generated_at_ist": "18 Dec 2026, 04:54 AM IST",
   "story_count": 10,
-  "us_count": 7,
+  "us_count": 8,
   "uk_count": 1,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 4,
     "celebrity-style": 3,
@@ -166,7 +166,7 @@
       "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Parade Magazine",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -174,29 +174,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "AOL.com",
+          "outlet": "InStyle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YMmx4TDI4ODRVSkZYdF9tWnhZRlk4Rmw2aC1TNGFfeHJkMGduNnVlRzlXUU5yc3JRdnByeWZoZnJ4MjhnZHR4NHRsakQ5SGdrdW42Y2YzcmVLcmRQVm5GNVNvWkRGaEJ4clVjOXdpUU43RkxRbnZFRXlMLWY?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5wczhsVVRfd0dSN3dLMHI3RXVUdHNaWENoT1Qta3JyYXV4c3ZBU2RLRkltbTRfM01JZGlNeHFnRTdyb3NJQ0xSbDN0STZ1d1NFSjR1TG8ybkY1ZmhoblNqV25YSGw3RjUyMDJGQXZ0MnBVMnVIcFdzVzk3cTNBdmh3RTVKX2ZEUUpmbzgxSTdrX2s2bFliQXFjTUpSVkdZRE1zUkNVRFp0VG8?oc=5"
-        },
-        {
-          "outlet": "Parade Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHFNWkdzcmNXelpuZjZmOXAtY2lSSE05dnhTVlBXWmNZa09lWVZpOFB0b1BteEpTY0hXZUNMekdMbUk5T25GVFlneVgyVGFZbnNWZUQ2RV9UcGlzWmItUUFQNGI1NW9LNU9EWmFIUG4wQTQ4RUp4VU1zRktGSWhDVXpkRzBEenhhdWdNbC1vQ2ROcjY0aXZSWW54b1N6dU5pbk9CWFdya09DWkQ1MVI1SGRYaG9SVXJzSFFiejRxQTU5Vi1yaG1NdF9HQ1B6SjMtOS1RRXE4c1RvTU9DMURsd3VoWFk4Nl8zYTM1RFRyTmdwLXJWSUE?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRUZnOUpLYmh5UUxzLUc1VlR6TlpTQ2FtdTJXQ01rMWt0dzlPdDNPdjI4RjBzRDNZbnBTbS1Sc0syQlZCQ3ZYZ3UxdzlnY3E2UUptN2JMNXFUbFp3R3cxSVlZVnc3ZTZMM3ZuVHZPRzRNUzdvWndVa0lR?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dRQUxBZjhnSnc0cXFkemM1cXRMdFQ3TFdWc3lLXzdRSm90Z1BIRzNhSFZfTkFxR0d2YWZFRVRQTEpoV2VlTkY0R3ZDQXZzbWt2QmMzNDB4cGNZNHR2X0FmeHlMOGkwMUZIdDBrakgtb1NoMmYyOGxidTE3b29YTlpHanJSamhyUDg1aVF1OHZldElEYURv?oc=5"
         },
         {
           "outlet": "Entertainment Weekly",
@@ -219,6 +199,11 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFY4WE5Ib01JRUZFQUh3cTF2RldFNFlMdEctaEhJYWtOV0U3c2hXdHlCdTFpZlplT2ZPSVVWeW93U3U4RUFnYWwwcURmbE5OVk9LTUtYZ01EamZQdXN2eW54Y3RYdGczWUw3ZGJMXzB3VEdpTEpZbVBnWWdPVzMxOVdid0Jmd0RLVktYTDZQeWxJQ3BUMlNpNW1MVnZWZw?oc=5"
         },
         {
+          "outlet": "Parade Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHFNWkdzcmNXelpuZjZmOXAtY2lSSE05dnhTVlBXWmNZa09lWVZpOFB0b1BteEpTY0hXZUNMekdMbUk5T25GVFlneVgyVGFZbnNWZUQ2RV9UcGlzWmItUUFQNGI1NW9LNU9EWmFIUG4wQTQ4RUp4VU1zRktGSWhDVXpkRzBEenhhdWdNbC1vQ2ROcjY0aXZSWW54b1N6dU5pbk9CWFdya09DWkQ1MVI1SGRYaG9SVXJzSFFiejRxQTU5Vi1yaG1NdF9HQ1B6SjMtOS1RRXE4c1RvTU9DMURsd3VoWFk4Nl8zYTM1RFRyTmdwLXJWSUE?oc=5"
+        },
+        {
           "outlet": "People.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemR5ajNsVjhpYTVZam9VNmpkSHVtdnJtOHFNWno1NlJaS2g1NE52TDFUN3hfSnh4MDNuLWNKTlppcElwel9KdWF4QUoxQ25xVFhNd2ZfZFgzOGlGQ2FkUnNjRWZaemhWTUktb1piS19PQnlYYlEtNnpwY2JOZ1gyWUx3?oc=5"
@@ -234,6 +219,21 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
         },
         {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5wczhsVVRfd0dSN3dLMHI3RXVUdHNaWENoT1Qta3JyYXV4c3ZBU2RLRkltbTRfM01JZGlNeHFnRTdyb3NJQ0xSbDN0STZ1d1NFSjR1TG8ybkY1ZmhoblNqV25YSGw3RjUyMDJGQXZ0MnBVMnVIcFdzVzk3cTNBdmh3RTVKX2ZEUUpmbzgxSTdrX2s2bFliQXFjTUpSVkdZRE1zUkNVRFp0VG8?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkRmMkhCenpJV1dqNGRNazNMeThLM2t1TVlLNzgyZkd4V0dJUnBWNXlmNjN1RGItd3hJVmdVam9HR3NKMHI4cHlyNHNNYUR4TGtzNlczcnlkRXFSUDBacGN0ZUk3SUZMMUV0QlJ4SzBsWU5lTGI2NlpxZ2R4M0dqQQ?oc=5"
+        },
+        {
           "outlet": "Parade Magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2x3RnRkREVxcEtod0hpRk11T1E5VjdIUW0xNl9OWUQ2bFJNcHhJeEYxQnFGcERmb0t6aGYxSW14Z2VHQWhwaDQ5SmVlY0QxcFhtZlhNMTZjdWZjWFcySS1ZYjRrXzlzRkc5YXQzalZsOGYxN0V1N1hUN1NhemQ3Y3RraVNPVFNmNk9PaUduR2lIbEJiV0tyTzFwTWZfV1VWcUhNZ1pMdlM0V19rNmRwTG05VUxXa21JSWlKNnpzeDM2MGEtX3BFQlVDOGIzdUZra0phM3BR?oc=5"
@@ -242,13 +242,18 @@
           "outlet": "HELLO!",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFYSXkwa1EzM1ZFQm82Tl8tNnNpN1lLTGZMMTNDQTduTVdsX09OWlE0dWhCOWhwbDRGenRyNkkxN2NqM3ZjaGlEYUdneF9OUk1qM3dsSEF5cTROS0twSU92TXgzSEV6YzFnR2dXWFhOcG5YcmNNc0pUWkxvUjYza0k1OFlXemp1M2lmdmx0SGxJUGxLaXZxMWJsekI?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YMmx4TDI4ODRVSkZYdF9tWnhZRlk4Rmw2aC1TNGFfeHJkMGduNnVlRzlXUU5yc3JRdnByeWZoZnJ4MjhnZHR4NHRsakQ5SGdrdW42Y2YzcmVLcmRQVm5GNVNvWkRGaEJ4clVjOXdpUU43RkxRbnZFRXlMLWY?oc=5"
         }
       ],
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 04:04 AM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 9 outlets, including AOL.com and People.com.",
+      "published_at_ist": "18 Dec 2026, 04:21 AM IST",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 9 outlets, including InStyle and Entertainment Weekly.",
       "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -281,9 +286,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "18 Dec 2026, 03:49 AM IST",
       "brief": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More. Covered by Yahoo News Singapore and WWD.",
-      "image_credit": "WWD",
       "image": "images/wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "WWD"
     },
     {
       "id": "aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t",
@@ -338,11 +343,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjQ4dndubDkxYUxYNHVwdV9qdUJDcV94RjJEQlh0Sm9fTXJWUnp4Nlljd3V3VEJueDd5eEJzbDNadEIyQy1xMkhnYndGeXdsZWR2dXJMOTRZaC1LMENEenhfRnhhY2F6LVMyODRyWGV4cWF5Z2E2Q0MybW9lZ2E4cHMtekp6YU11S3RpVjh3?oc=5"
         },
         {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGhQUTA4V2dqVFl5TzlVdFZ5ZkFiYjNrOG4wODhydlZmcFhSYzlVVjVHMUJybjgxWHZsdm5LUl9rMk41bFhxWGtSMVJSc0ExV05BbFlLQUViemNPU2hLeE5VWVFDT0FxWUdEd2lRd2Y2c2w0cWpHUlJoN09zYzdlUUJDeHBwcTB4THFqcGFR?oc=5"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
@@ -395,16 +395,21 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbmhGQTkxZFJzLTFDcm9RTEFMaXVFa0ZQc3VlX3hUaDJsWFZWbm1SX3ZXSXdXTnF0QVp0Wmkyd0dFWDZGbGlGWmxUSEVoOU01TWRnNk42M2hMcDdWN1FJcHpsNy04bDBFOVExbkdPR3hQQ20ybFUxYnMweEd5RmluZnlSUTJRdWY2dU9F?oc=5"
         },
         {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTJKNy1qQ3pQYXctT1F2blROZGJIX3ZnYWhtTGlvdi0wbGs2anZHZjRfRXZOLThfY0I1dWZNUkJxdW1rakFrellwSnNmOHM2SnlIRDQ5QVFWTVZIaFhreVZXR2tkNy1wZ0VHVnBESGlSdTN5TlpyMWlsY3h0WDRsMlotZ0J5X2F0ZlIzUnB4TnBDLUlleExhZll3M2ZHekFHQUg0c1J2QVoxYWxaZW1USjduaw?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXc5bFk5Z3NpTTVqbXJNeXNLUVV5ckpIbmFNYTM1MGlEenQ2RVEwR19OdW1BN1U1ZmxaejdhV3RGX2E4RUhsS2RHWFVGMUpiUy1QT3k2enhJZFMwb2V5cHV6VlpycnFaQ0NwZXJ6TV9PUERsWk9UUWhNenVtT1dQOWJCRHNNVS0yaEREbDU4aXJLTkZGV3J0RWNyZWlBdnEwUnQ3bWpFZFZYZlMyS3dwNGJCbnNpNUQ0bFVmcU1taXZoVzNhbE9ySmRzemVNczFP?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:06 PM IST",
-      "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by OK! Magazine USA and Page Six.",
+      "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by 3 outlets, including OK! Magazine USA and People.com.",
       "image": "images/karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -618,9 +623,19 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWxQeWFxMUdyemsyRGV6Q1hLYS1fMTFSOFRDWHJ6ckZycGZ5WnVyZVRCYlI2ZU80SWItUW1XakZoTng1Rjh6WjlnQ2JUbEptT084djlrYjBhUEZYa2M0Z2toRFU1MzI3NURZNVhGbFFsdWNzREhCUi1Gd0hkQThnODJjMU81alNmTGZnVnRhSQ?oc=5"
+        },
+        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNem5RdEhfcWJ3ck01ZThycXRuc2czZ3M4WW84S0NoSVFhUmRGNlU0UG9nRVZqY0djUmdvQjM0NWFFX0pwSnVheGRzWDgzTUtlSDk1WTROT2JZWmNQM0xabjZJRndxdFBLdGFITkxJcHRGMTBqQzV3ZTBVTHRnQmtsZTMyQVRNYWRwMVd2d3VLNA?oc=5"
         }
       ],
       "source_count": 2,
@@ -629,7 +644,8 @@
       "published_at_ist": "17 Dec 2026, 06:57 PM IST",
       "brief": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three. Covered by IMDb and Harper's Bazaar.",
       "image": "images/zendaya-surprises-with-a-trio-of-understated-looks-to-promot.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "for-sustainable-fashion-2026-was-a-year-of-contradictions",
