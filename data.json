@@ -1,14 +1,17 @@
 {
-  "generated_at": "2026-12-17 09:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-17 10:24 UTC",
+  "feeds_ok": 14,
+  "feeds_failed": [
+    "Google News — UK Celebrity Style",
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:15 PM IST",
+      "newest_ist": "17 Dec 2026, 03:42 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -17,17 +20,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:15 PM IST",
+      "newest_ist": "17 Dec 2026, 03:42 PM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 53,
+      "items": 55,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -36,7 +39,7 @@
       "items": 55,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -44,25 +47,25 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_ist": "17 Dec 2026, 03:10 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 60,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 2.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:19 PM IST",
+      "newest_ist": "17 Dec 2026, 03:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +75,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -81,7 +84,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.0,
       "error": null
     },
     {
@@ -90,7 +93,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -99,7 +102,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -108,7 +111,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 13.3,
+      "newest_age_hours": 13.8,
       "error": null
     },
     {
@@ -117,7 +120,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:27 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -126,29 +129,29 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:59 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 26,
+      "items": 25,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:31 PM IST",
-      "newest_age_hours": 19.9,
+      "newest_age_hours": 20.4,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 25,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 02:57 PM IST",
-      "newest_age_hours": 0.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 03:24 PM IST",
+  "generated_at_ist": "17 Dec 2026, 03:54 PM IST",
   "story_count": 17,
   "us_count": 15,
   "uk_count": 0,
@@ -200,11 +203,12 @@
       "published_at_ist": "17 Dec 2026, 03:15 PM IST",
       "brief": "Cha Joo-young turns heads on red carpet at Seoul International Film Awards. Covered by 조선일보 and Chosunbiz.",
       "image": "images/cha-joo-young-turns-heads-on-red-carpet-at-seoul-internation.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party",
-      "headline": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - AOL.co.uk",
+      "headline": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -230,16 +234,16 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         },
         {
-          "outlet": "AOL.co.uk",
+          "outlet": "شبكة تواصل الإخبارية",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vOWlONFhpTWI3MzVnTDR3YVJoM0NHNXJYcnF4NTVQYmJaNTctSlBnQlYtT3c0N2Uya1lIQnBOU0VLTk5OcmUzSzZaNlgxN200ZjQxdmdrUFBfenk1clU2dG1jU1Q1WW9LR1FGYmZKQXV6UTZnUG9PdGVJTGlOUlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:52 AM IST",
-      "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party. Covered by 4 outlets, including The Rockaway Times and Harper's Bazaar.",
+      "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية. Covered by 4 outlets, including The Rockaway Times and Harper's Bazaar.",
       "image": "images/how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -293,7 +297,8 @@
       "published_at_ist": "17 Dec 2026, 11:27 AM IST",
       "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 6 outlets, including Facebook and IMDb.",
       "image": "images/the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
@@ -420,13 +425,18 @@
           "outlet": "Deadline",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqOHlTQWxtNHJZc1JiUUNUVzY1ZlNwQkVpUlpsMFg0X214SzhmbGVJd1R0OUx1UUI1NUZXLXNfU05WcEJ6bDFFTHJKNWh1b1Z1cWJIYXJ4QVBYNjZicHQwRHZTbldfZURkaDc4bk5ON0drVFd6?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWhEUTdZLXRfakZQLXZya1FmVmpONVVSVjYxbDBiSm5LTUZadVZMSjZ0UGEtM2haMGRnWkdVWGlmLUkzWnAxcHdBU0N4OUFmRTZIWGx4ZjE5aG9UNm01TFA2LTBrRE51V1FCQ3FXRXdkdG5fbDJmdENJWTJBcHRIOWpn?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 09:38 AM IST",
-      "brief": "'Jumanji: Open World' LA premiere red carpet: Dwayne Johnson, Jack Black, Kevin Hart and more. Covered by 3 outlets, including Page Six and IMDb.",
+      "published_at_ist": "17 Dec 2026, 09:39 AM IST",
+      "brief": "'Jumanji: Open World' LA premiere red carpet: Dwayne Johnson, Jack Black, Kevin Hart and more. Covered by 4 outlets, including Page Six and IMDb.",
       "image": "images/jumanji-open-world-la-premiere-red-carpet-dwayne-johnson-jac.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -536,6 +546,16 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmlrd0xwZ2ZRSFhMSnVsZU1HLVRLLXVMYUd2OHZQaVJrWHlEWjZfRmdrUDZWQWNBZEx4MVlOVmFkVzZFVTFrUEhLUzFoYkpuVXZIejQ2MEhlbXJwYk5KdlJyNGVvZmxUVmltUjlVWTBWS2lCWG1qTDYxWXBneWdCS1R5NmtSYU5BWnNnOVJUVnk5ZXlKTVE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wUDhuMlQyZm9SeEZuQ2txZzRJaE1ocjlISjFMa1JaSkFobW5uZjFBR3doWnBxNE1PM0NoalBSTU5VeXZZc1ItbTV2Unpza0hRWGVNS2RydUtlZl9rdVhzUThDOXR4ZHRRN1JYN2c3RkFsWG9sLTNxWFpn?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2U0ZlVwT2RhQU9iNjhIa2FBZkMwUmlUb21yclFzQ09PSHNjeGNxNkV5dUVTMkRoQlRrc2dvQW81NVUtODFxMktmR0ZmWjZKckszNjNTeTFUZ1lEQ3dJSU5od0FfT0M1aERIVEV6S2piQ21hOURnUmZVamFFeXBPOFAzc0pqNnJ0emM0Wkgwcw?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
