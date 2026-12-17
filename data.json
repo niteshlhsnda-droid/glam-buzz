@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 06:24 UTC",
+  "generated_at": "2026-12-17 06:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:27 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "17 Dec 2026, 11:52 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:27 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "17 Dec 2026, 11:52 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 80,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:09 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:09 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:34 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:34 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:50 AM IST",
+      "newest_ist": "17 Dec 2026, 12:20 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 8.3,
+      "newest_age_hours": 8.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 9.0,
+      "newest_age_hours": 9.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 13.4,
+      "newest_age_hours": 13.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 9.8,
+      "newest_age_hours": 10.3,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 10:45 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "17 Dec 2026, 06:30 AM IST",
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 28,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:31 PM IST",
-      "newest_age_hours": 16.4,
+      "newest_age_hours": 16.9,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:43 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 11:54 AM IST",
-  "story_count": 16,
-  "us_count": 13,
+  "generated_at_ist": "17 Dec 2026, 12:24 PM IST",
+  "story_count": 17,
+  "us_count": 14,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 7,
-    "fashion-week": 2,
+    "fashion-week": 3,
     "celebrity-style": 4,
     "editorial": 1,
     "beauty": 2
@@ -163,11 +163,58 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
+      "id": "how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party",
+      "headline": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Rockaway Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVEJMUjRzeUgya3pRZ0loY09QOUh6TXV6VlNQT2M1SE9STXpraHBJQWVTN3k5V1NHQk5wNW02SnRKUmo0Vy1VQ0daaXBNMk9SdzNpT183c1V2RGYwUjduMEJMSUk0ZnFDMHhHSTBKOWRlcGs?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
+          "outlet": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vOWlONFhpTWI3MzVnTDR3YVJoM0NHNXJYcnF4NTVQYmJaNTctSlBnQlYtT3c0N2Uya1lIQnBOU0VLTk5OcmUzSzZaNlgxN200ZjQxdmdrUFBfenk1clU2dG1jU1Q1WW9LR1FGYmZKQXV6UTZnUG9PdGVJTGlOUlk?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 11:52 AM IST",
+      "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية. Covered by 5 outlets, including The Rockaway Times and Harper's Bazaar.",
+      "image": "images/how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-",
       "headline": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty) - Facebook",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -183,11 +230,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdjhENFhqN09NRjB3dU9QRVJZTENURzJGV25IeGJJU2V0VU00Q0lQbDhZOVBkUTk4c3lCVFRueWgzSng0elVSX2stM052elg5YnQ0QXg3c1dTUnpZdGZHVw?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
         },
         {
           "outlet": "azcentral.com and The Arizona Republic",
@@ -215,6 +257,11 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQVV4QUtjbThFNVJzVkZ3NDFQaktlRXhJZmpTbDNtc2lSV2hwLU5meGlYYUJyUTZNSWhnWkxvYlQ1YWJEbXpHTUw5Y2ZDWGFLLUo3dHlpNmFQd2VLdWxEOXZqTWtVbFp6eVJHa1kxdktva2FJLU5pWUc0TlY4aFlzWVotcXJtOHM4NC02VUdnNlFlaDBkUUtEcWktN3JzVXpWTlM1eHY5NlJwQnFkYjBFaUhEeE40dzZTb21neGNR?oc=5"
         },
         {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU21tVHU3UEdrWEFocG5OaHJWSG1xWXlsc3VGVTlfck5hMzI2ejVmUmlYV3dldmVHZVFXUEprbVVXRHBoREhYSVFTbFNvOXh5V083Z1NwTERKSkdVUnhTMVZiV011bHk4YTAwcXZqRGVXRGpKWjZBOWdQaGFQQnZSckFiTW5ZdmFoUnVqY3ZoN25VNWFfcHV1TQ?oc=5"
@@ -233,11 +280,6 @@
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkpHdHhiYWpLdjJTajh4aVY4a0ZfaVdZUGJxQXRTQ0lVRmItWHQ0R05zY1N2WW14OFN2R2tkMXhabkZKSEhZNXVKT2FYZkRVckZRNHpQTE9iV3I2bmh3V1A4UnRQREl1Q2lEVjZKak41R0RQdTlrMm5nd1NaS0luZHdEVlNjZV9RUlVkcFRXS29XUlJMclhWYTJrUEtaZw?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -426,47 +468,6 @@
       "image": "images/anne-hathaway-wore-these-clogs-ahead-of-the-red-carpet-and-t.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party",
-      "headline": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vOWlONFhpTWI3MzVnTDR3YVJoM0NHNXJYcnF4NTVQYmJaNTctSlBnQlYtT3c0N2Uya1lIQnBOU0VLTk5OcmUzSzZaNlgxN200ZjQxdmdrUFBfenk1clU2dG1jU1Q1WW9LR1FGYmZKQXV6UTZnUG9PdGVJTGlOUlk?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 08:46 AM IST",
-      "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية. Covered by 4 outlets, including شبكة تواصل الإخبارية and Harper's BAZAAR.",
-      "image": "images/how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "here-s-every-red-carpet-look-zendaya-wore-during-the-dune-pa",
@@ -780,6 +781,42 @@
       "image": "images/bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
+      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - Black Hills Pioneer",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "CTPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktTYU9mX241cFZkWm1ibzZSOEZkYVMzS25wTVVhbTcweVdlXzlIbjdweHBVUkFEMWJRel9WQXk3RERxU2hzV1BGVVBCalhTbW9IWUE3aktWMk03ZkRfNEgwWndGLV91d24xUlRhRDFOVGdlY2xfdjlSZ3A1TENEYTlBR29xcTlhV3hTNmh1YmJTaTdRc0NQXzVyUTFrbWs?oc=5"
+        },
+        {
+          "outlet": "Black Hills Pioneer",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalNPWlEwbm5STmdwWXI0MVhVY3FyNWdhWWMyVTJORFhCaThQUlBFOUNpQ0JHOFpDOEVSYndUVi00TTlsaXZuaDg1Q29vekt6VGRzbHFKQmdEV2dDVXFWMzZIZFhyUGZPRWhwbWhZR2JhZjZOQ0liSk9VR1hUVHRxa2ZfajQxaDVRcmRTVjJwcGVYdGdobjF3QjlsRDQ4TjVyQkJpSnpzVlNlVEp0TmNCbVphckhoX1VqYzlOOWtOMi11RTlHd1dZVVNkYlg2SmJtSWJLUVNVQlpzZWFSMENXYjVxbw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
+      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by 3 outlets, including The Root and CTPost.",
+      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
