@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 23:54 UTC",
+  "generated_at": "2026-12-17 00:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "17 Dec 2026, 05:31 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "17 Dec 2026, 05:37 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 83,
+      "items": 80,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 05:22 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "17 Dec 2026, 05:49 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:43 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:47 AM IST",
+      "newest_ist": "17 Dec 2026, 04:17 AM IST",
       "newest_age_hours": 1.6,
       "error": null
     },
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:48 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -135,26 +135,26 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 11.7,
+      "newest_age_hours": 12.2,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 01:43 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 05:24 AM IST",
-  "story_count": 12,
-  "us_count": 10,
+  "generated_at_ist": "17 Dec 2026, 05:54 AM IST",
+  "story_count": 13,
+  "us_count": 11,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 3,
+    "red-carpet": 4,
     "celebrity-style": 5,
     "fashion-week": 2,
     "designer": 1,
@@ -162,6 +162,128 @@
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-",
+      "headline": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty) - Facebook",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Facebook",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa05zRE9jQlpsbGQ4NFdGRHBFWUhhS0R2dGlaSGlXTWNzX1I3bl9BZFRSLTlWbW1XY18wdFlBeUd1WTlXT3QxbzhaMnlOZTAyOC13MmN2MW9TV2xaR0hJTFhlTlE0RlpBSmtlYlpZXzJvaG43b1lxRV9yZ3NaOHlBWGZrRnpGOGRCRE9rdDNfX1VJVER6WVVwLXh4MWVGVk85VV9DUFRpV0JQNXRMTWQtZ2dzSWdiYWRCRDEyVHVjRk5NM2dZX29xc2dqY0c3V1g0SUF1UQ?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzZiM2dOb2syb0NRUzZpUkltek43TUtDMkRKbnZLSGNfZzZna0ZHRHJsNHQ3ZThKUFlUb2R3ODA4NmJDTFpISlhPMGVCRGpwWmN1M01IODBMeUFyVjdiT0Q3eWptLUI5X3JqNXlXVl9MRlJzeFVpVUpVRnZ0amxaYUE3TU14VkNYNjNaTzFFQlhpSWVQUW1HU2h4dmZWcHFjM1E?oc=5"
+        },
+        {
+          "outlet": "MuggleNet",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
+        },
+        {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
+        },
+        {
+          "outlet": "Forbes",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGxwWmk3dThuejlETUVqMWN4Ty0tR0gwWGhhTjhkR210NlpRWktxbmZHZG9BTzcwaDB0R1pPVE5TdTV4UjJ1MGZqTHhOSlliWVo2cjJlcGdqN0RRTlNQenowd3FHZkk4b04wSmM3Z09lTHRDUlgwR3AyWlhHOGNxYS1LbUlXVGVONWY2WE5iUXAxVmNWcDN2S1pXUm5DQmxyLTU1NUN5Tldod3ZwSmFlYzVPYjBxaTh5?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQVV4QUtjbThFNVJzVkZ3NDFQaktlRXhJZmpTbDNtc2lSV2hwLU5meGlYYUJyUTZNSWhnWkxvYlQ1YWJEbXpHTUw5Y2ZDWGFLLUo3dHlpNmFQd2VLdWxEOXZqTWtVbFp6eVJHa1kxdktva2FJLU5pWUc0TlY4aFlzWVotcXJtOHM4NC02VUdnNlFlaDBkUUtEcWktN3JzVXpWTlM1eHY5NlJwQnFkYjBFaUhEeE40dzZTb21neGNR?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQy1xQ04wTzljMDJVQmVIR0k2MUtnampTaXVTZGR1VXlnYjgtQlZ3Zy1wSVB0ZEc2Y2U3cTJjU3UxbEc1eHl2QmE4VnQwNmowMkM4T0tkWFM3aEpoT09NcnZkZDJpcjF4cmU5bXYxQmZfMjBnUTltcnJSc29HWkY3b0lJbHM1ZmlCcElxVGpTOVMwTTlaams4bUFR?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU21tVHU3UEdrWEFocG5OaHJWSG1xWXlsc3VGVTlfck5hMzI2ejVmUmlYV3dldmVHZVFXUEprbVVXRHBoREhYSVFTbFNvOXh5V083Z1NwTERKSkdVUnhTMVZiV011bHk4YTAwcXZqRGVXRGpKWjZBOWdQaGFQQnZSckFiTW5ZdmFoUnVqY3ZoN25VNWFfcHV1TQ?oc=5"
+        },
+        {
+          "outlet": "شبكة تواصل الإخبارية",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OUE85VHdiREVOVjh5S3ZZUXQ1UEhEVHBkek4zWEVYODNiSHJGWFhIbWFSbG02VDNhM0p4RDhaanlSbHk0bWdJa3pIYlZLZWZGdWxB?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFF6REVnZUJNbkdvUVpDNmpUU29mVWJlckktUEdybi14TUFRUTk1YlZpMVg5VmFCWDJmN3FmVTB1d2FKZEI1dTVFUTB2cWRmUFQwY0RCOF9MSmJuX3psWnNFLV93aU9CQ2o5VkQ2YXpKTWFvX3NjZXFPZHZjZlhRSWgzSVl3c21wYnJPQ2JRX1R5TTla?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkpHdHhiYWpLdjJTajh4aVY4a0ZfaVdZUGJxQXRTQ0lVRmItWHQ0R05zY1N2WW14OFN2R2tkMXhabkZKSEhZNXVKT2FYZkRVckZRNHpQTE9iV3I2bmh3V1A4UnRQREl1Q2lEVjZKak41R0RQdTlrMm5nd1NaS0luZHdEVlNjZV9RUlVkcFRXS29XUlJMclhWYTJrUEtaZw?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1N6UjhHV1FNbV8tRFM5NDFTOVlGdy1Lc21LVGVTWDBDcHpOM0FjQ25Fa0h3RFlWNl9kZUZHS0dLRlVmWFpuQTlwLTh6Y3lwaEYtMjZxVGl0eHVKRFR0ZjVabGNWbnVwdHR6bU1mcGtwcmxoNW9Ddld6Vm9mWFp5OQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHV6Slc2akE2QUl6QndRRmNCOFp0MzF3MmtIdFJoMmNEZjE1TndxdEFndFpaVWNoMnNYc0ZyRDhGanM4aDFpS2J5aUZ5bDZJUmFjaWRBSWtNU3FjcDMyaVBsQXJ5d1FGTFNWOElVSTFReEp0eGd3dkJQQVpNWHQ5NW1OaDgyYmRCd25V?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeDh2emcyYWd6Q00zcm41ZzhpSjRjQ0lZS0xnSEk3U04zWDQwT0tiMUxnck5FQm9KaG8wdGRZUkQ5OGZfY3NEbm1uZHotakx5YnpkVF8xbFFpdDNYckh4T1lQc2FLMGRTR29RaHNjRlhIS3NyTjBTNC1wNm9kdmJNSmY2aGw?oc=5"
+        },
+        {
+          "outlet": "NOW Toronto",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2tuUjI2YndFNk80d1VxcUVvdm9vZ1pST1A2TzBWNzVjZUFzVWVteVpkeU90NVJUMjlJQWVnTnlleTZONVVrZW04bE5hakxOeFJEdFo5aG9kdGpOUkVqR2hrem8ta0d3aU41Q1hWS2huSHpab3U1b3NtMlBRNzM2UU1jWlVVZXBuRmFMamxMYWNEX3J3dXlONFVldWw?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LbHVpMDh1UGFXRDQxNDJnTnhwbm5nQnprYVVBb0xfc1dzTTBrbkM0cy1SUHg2Q3NIXzl2S2pxbDRBelB6Nk9WSDFXYy0xM3kwREVFOUU0VDNOWV8tOXlnOF9pUHc5Z1ZfcHQ1aWtPSkttQXAzSmkyYk5WM00?oc=5"
+        }
+      ],
+      "source_count": 14,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 05:31 AM IST",
+      "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 15 outlets, including Facebook and Deadline.",
+      "image": "images/the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
     {
       "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
       "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
@@ -188,20 +310,25 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
+        },
+        {
+          "outlet": "Peradaban.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4ajJiWGlmeklIMTlPdUVkdlU5SXZWSThKYTJCX1BHLVN5RXhlcjFVQVJCdjhCWUUxanpMdHdod2xnV0VSYS1wRkdMNzdiQW1FcFRLcXdsOC1DOVhzU3NYa25HVkJ0ck45WFRIT2xn?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 05:04 AM IST",
-      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by 3 outlets, including Limapagi and HuffPost.",
+      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by 4 outlets, including Limapagi and HuffPost.",
       "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
     {
-      "id": "the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-",
-      "headline": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty) - Facebook",
+      "id": "world-leader-58-earns-best-dressed-title-at-global-summit-ne",
+      "headline": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts",
       "summary": "",
       "date": "2026-12-16",
       "region": "US",
@@ -212,114 +339,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeDh2emcyYWd6Q00zcm41ZzhpSjRjQ0lZS0xnSEk3U04zWDQwT0tiMUxnck5FQm9KaG8wdGRZUkQ5OGZfY3NEbm1uZHotakx5YnpkVF8xbFFpdDNYckh4T1lQc2FLMGRTR29RaHNjRlhIS3NyTjBTNC1wNm9kdmJNSmY2aGw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkRyVVVQYTFwaUV5cWUyYTBJT2ZhNVdfdTJjSDJyNDVTSUkwVHVZcHU1N3JZZ25qdFBkWmRBbkNGZU9xVllZSjZ2MFZTbGlSX1ZiQU5GSlFXb0RxM0dlcy1iOXpkTjFrblNid2RCMWpaZWtDRy1hbXM5ZlJ4VzdIa1ZaSHp6eEllcWhudy0yTVNWcjdibW1CX2R2d19CX0swQXFvYXV3VkgtSmtZZWJOUWZrZE9uM2wyS3c?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "The Daily Beast",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU21tVHU3UEdrWEFocG5OaHJWSG1xWXlsc3VGVTlfck5hMzI2ejVmUmlYV3dldmVHZVFXUEprbVVXRHBoREhYSVFTbFNvOXh5V083Z1NwTERKSkdVUnhTMVZiV011bHk4YTAwcXZqRGVXRGpKWjZBOWdQaGFQQnZSckFiTW5ZdmFoUnVqY3ZoN25VNWFfcHV1TQ?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQVV4QUtjbThFNVJzVkZ3NDFQaktlRXhJZmpTbDNtc2lSV2hwLU5meGlYYUJyUTZNSWhnWkxvYlQ1YWJEbXpHTUw5Y2ZDWGFLLUo3dHlpNmFQd2VLdWxEOXZqTWtVbFp6eVJHa1kxdktva2FJLU5pWUc0TlY4aFlzWVotcXJtOHM4NC02VUdnNlFlaDBkUUtEcWktN3JzVXpWTlM1eHY5NlJwQnFkYjBFaUhEeE40dzZTb21neGNR?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OUE85VHdiREVOVjh5S3ZZUXQ1UEhEVHBkek4zWEVYODNiSHJGWFhIbWFSbG02VDNhM0p4RDhaanlSbHk0bWdJa3pIYlZLZWZGdWxB?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkpHdHhiYWpLdjJTajh4aVY4a0ZfaVdZUGJxQXRTQ0lVRmItWHQ0R05zY1N2WW14OFN2R2tkMXhabkZKSEhZNXVKT2FYZkRVckZRNHpQTE9iV3I2bmh3V1A4UnRQREl1Q2lEVjZKak41R0RQdTlrMm5nd1NaS0luZHdEVlNjZV9RUlVkcFRXS29XUlJMclhWYTJrUEtaZw?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFF6REVnZUJNbkdvUVpDNmpUU29mVWJlckktUEdybi14TUFRUTk1YlZpMVg5VmFCWDJmN3FmVTB1d2FKZEI1dTVFUTB2cWRmUFQwY0RCOF9MSmJuX3psWnNFLV93aU9CQ2o5VkQ2YXpKTWFvX3NjZXFPZHZjZlhRSWgzSVl3c21wYnJPQ2JRX1R5TTla?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1N6UjhHV1FNbV8tRFM5NDFTOVlGdy1Lc21LVGVTWDBDcHpOM0FjQ25Fa0h3RFlWNl9kZUZHS0dLRlVmWFpuQTlwLTh6Y3lwaEYtMjZxVGl0eHVKRFR0ZjVabGNWbnVwdHR6bU1mcGtwcmxoNW9Ddld6Vm9mWFp5OQ?oc=5"
-        },
-        {
-          "outlet": "NOW Toronto",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2tuUjI2YndFNk80d1VxcUVvdm9vZ1pST1A2TzBWNzVjZUFzVWVteVpkeU90NVJUMjlJQWVnTnlleTZONVVrZW04bE5hakxOeFJEdFo5aG9kdGpOUkVqR2hrem8ta0d3aU41Q1hWS2huSHpab3U1b3NtMlBRNzM2UU1jWlVVZXBuRmFMamxMYWNEX3J3dXlONFVldWw?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQy1xQ04wTzljMDJVQmVIR0k2MUtnampTaXVTZGR1VXlnYjgtQlZ3Zy1wSVB0ZEc2Y2U3cTJjU3UxbEc1eHl2QmE4VnQwNmowMkM4T0tkWFM3aEpoT09NcnZkZDJpcjF4cmU5bXYxQmZfMjBnUTltcnJSc29HWkY3b0lJbHM1ZmlCcElxVGpTOVMwTTlaams4bUFR?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzZiM2dOb2syb0NRUzZpUkltek43TUtDMkRKbnZLSGNfZzZna0ZHRHJsNHQ3ZThKUFlUb2R3ODA4NmJDTFpISlhPMGVCRGpwWmN1M01IODBMeUFyVjdiT0Q3eWptLUI5X3JqNXlXVl9MRlJzeFVpVUpVRnZ0amxaYUE3TU14VkNYNjNaTzFFQlhpSWVQUW1HU2h4dmZWcHFjM1E?oc=5"
-        },
-        {
-          "outlet": "MuggleNet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHV6Slc2akE2QUl6QndRRmNCOFp0MzF3MmtIdFJoMmNEZjE1TndxdEFndFpaVWNoMnNYc0ZyRDhGanM4aDFpS2J5aUZ5bDZJUmFjaWRBSWtNU3FjcDMyaVBsQXJ5d1FGTFNWOElVSTFReEp0eGd3dkJQQVpNWHQ5NW1OaDgyYmRCd25V?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74708354/heidi-klum-daughter-lou-samuel-avengers-doomsday-red-carpet-photos/"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LbHVpMDh1UGFXRDQxNDJnTnhwbm5nQnprYVVBb0xfc1dzTTBrbkM0cy1SUHg2Q3NIXzl2S2pxbDRBelB6Nk9WSDFXYy0xM3kwREVFOUU0VDNOWV8tOXlnOF9pUHc5Z1ZfcHQ1aWtPSkttQXAzSmkyYk5WM00?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
-        },
-        {
-          "outlet": "Forbes",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGxwWmk3dThuejlETUVqMWN4Ty0tR0gwWGhhTjhkR210NlpRWktxbmZHZG9BTzcwaDB0R1pPVE5TdTV4UjJ1MGZqTHhOSlliWVo2cjJlcGdqN0RRTlNQenowd3FHZkk4b04wSmM3Z09lTHRDUlgwR3AyWlhHOGNxYS1LbUlXVGVONWY2WE5iUXAxVmNWcDN2S1pXUm5DQmxyLTU1NUN5Tldod3ZwSmFlYzVPYjBxaTh5?oc=5"
-        },
-        {
-          "outlet": "Facebook",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa05zRE9jQlpsbGQ4NFdGRHBFWUhhS0R2dGlaSGlXTWNzX1I3bl9BZFRSLTlWbW1XY18wdFlBeUd1WTlXT3QxbzhaMnlOZTAyOC13MmN2MW9TV2xaR0hJTFhlTlE0RlpBSmtlYlpZXzJvaG43b1lxRV9yZ3NaOHlBWGZrRnpGOGRCRE9rdDNfX1VJVER6WVVwLXh4MWVGVk85VV9DUFRpV0JQNXRMTWQtZ2dzSWdiYWRCRDEyVHVjRk5NM2dZX29xc2dqY0c3V1g0SUF1UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1NmR3QzTDliMG5kQ29XWnJHS2hfQlZOUkg0OTlIb0FCbC1WQkhsb2lTd2s1UXgzcjd1Z2Z3Q1BzbWR0NFJZNzFBaHZka252Smx1VkFDYlRWR3duN2hzQmpoYjV6VHdtM3VLSmpuSmh6MDROM1QxS3UtSk9jdlNTb25lal9NbFlXZm1qUzdUVEwyN0lsY3RTVGdWV1dRQlhOTEZ3cVlSZkZWTGZ4TXc?oc=5"
         }
       ],
-      "source_count": 14,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 04:23 AM IST",
-      "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 15 outlets, including Red Carpet Fashion Awards and شبكة تواصل الإخبارية.",
-      "image": "images/the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 04:50 AM IST",
+      "brief": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and The Daily Beast.",
+      "image": "images/world-leader-58-earns-best-dressed-title-at-global-summit-ne.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "this-year-the-shopper-s-first-choice-in-fashion-is-secondhan",
@@ -460,8 +496,8 @@
       "image_credit": ""
     },
     {
-      "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
-      "headline": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano - StreetInsider",
+      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
+      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-16",
       "region": "US",
@@ -520,15 +556,24 @@
           "outlet": "The Impression",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JamlwVFlIeGJwRDgyaTBxb3hNaThkc0FYS21leEg0Rl9GQm8zUVhYeU1Na1pmQjBNYUJPSUlvbDk2dUdwOHpIeTRlYXZ0dlhybjhTS0o0LS1aSHdHU3YtSmU0QkxWU3FEY09GVG5HcXNpSHctRVFNRQ?oc=5"
+        },
+        {
+          "outlet": "Fashion United",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 02:27 AM IST",
-      "brief": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano. Covered by 7 outlets, including FASHION Magazine and dscene magazine.",
-      "image_credit": "Vogue",
-      "image": "images/super-chic-milan-fashion-week-2026-showcases-international-f.jpg",
+      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 9 outlets, including FASHION Magazine and dscene magazine.",
+      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
       "image_kind": "photo"
     },
     {
