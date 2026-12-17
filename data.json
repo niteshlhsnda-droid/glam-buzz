@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 04:54 UTC",
+  "generated_at": "2026-12-17 05:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 09:38 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 09:38 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 81,
+      "items": 83,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 87,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:34 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:34 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 10:23 AM IST",
+      "newest_ist": "17 Dec 2026, 10:52 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 6.8,
+      "newest_age_hours": 7.3,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:43 AM IST",
-      "newest_age_hours": 6.7,
+      "newest_ist": "17 Dec 2026, 10:31 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 8.3,
+      "newest_age_hours": 8.8,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 06:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "17 Dec 2026, 09:30 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -135,27 +135,27 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 07:31 PM IST",
-      "newest_age_hours": 14.9,
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 23,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "17 Dec 2026, 09:37 AM IST",
+      "newest_age_hours": 1.3,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 10:24 AM IST",
-  "story_count": 15,
-  "us_count": 12,
+  "generated_at_ist": "17 Dec 2026, 10:54 AM IST",
+  "story_count": 14,
+  "us_count": 10,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "red-carpet": 6,
-    "celebrity-style": 4,
+    "celebrity-style": 3,
     "fashion-week": 2,
     "editorial": 1,
     "beauty": 2
@@ -232,8 +232,8 @@
       "image_credit": ""
     },
     {
-      "id": "simu-liu-iman-vellani-and-kathryn-newton-to-walk-the-red-car",
-      "headline": "Simu Liu, Iman Vellani and Kathryn Newton to walk the red carpet for Toronto’s ‘Avengers: Doomsday’ premiere - NOW Toronto",
+      "id": "jimmy-kimmel-makes-rare-red-carpet-appearance-with-sons-bill",
+      "headline": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Billy, 9, and Kevin, 33, at “Avengers: Doomsday ”Premiere - Yahoo",
       "summary": "",
       "date": "2026-12-17",
       "region": "US+UK",
@@ -282,11 +282,6 @@
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
-        },
-        {
-          "outlet": "NOW Toronto",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2tuUjI2YndFNk80d1VxcUVvdm9vZ1pST1A2TzBWNzVjZUFzVWVteVpkeU90NVJUMjlJQWVnTnlleTZONVVrZW04bE5hakxOeFJEdFo5aG9kdGpOUkVqR2hrem8ta0d3aU41Q1hWS2huSHpab3U1b3NtMlBRNzM2UU1jWlVVZXBuRmFMamxMYWNEX3J3dXlONFVldWw?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -339,13 +334,12 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFJDemtIdnpGSGVLV3k0WTFmUGc3RGR1RldtNlVOQnJVQ2RtRl9CbGJFb1JRcTE0RlRESThlR1FPd1IwXzV1YzJMMnUtU213c1h0dDlETUsxTDE2anZkb0hHd0ZBMWRDUGNISG00QzV6Q3NkWTJfdnBiU0p0eml3cWF0MUs3LWJkMlhpOHdlYVhpRVdQVEtwMWh5NFJ2MVQyOTVWQlZ0QmY?oc=5"
         }
       ],
-      "source_count": 13,
+      "source_count": 12,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 08:46 AM IST",
-      "brief": "Simu Liu, Iman Vellani and Kathryn Newton to walk the red carpet for Toronto’s ‘Avengers: Doomsday’ premiere. Covered by 14 outlets, including شبكة تواصل الإخبارية and Harper's BAZAAR.",
-      "image_credit": "Harper's Bazaar",
-      "image": "images/simu-liu-iman-vellani-and-kathryn-newton-to-walk-the-red-car.jpg",
+      "brief": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Billy, 9, and Kevin, 33, at “Avengers: Doomsday ”Premiere. Covered by 13 outlets, including شبكة تواصل الإخبارية and Harper's BAZAAR.",
+      "image": "images/jimmy-kimmel-makes-rare-red-carpet-appearance-with-sons-bill.jpg",
       "image_kind": "photo"
     },
     {
@@ -399,6 +393,48 @@
       "image": "images/here-s-every-red-carpet-look-zendaya-wore-during-the-dune-pa.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
+      "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "HuffPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTc0SmQwQXNPbzI0Y0Fxd3h5RTM1ekF0akRnZ3huM0NqYzhlY2I0U2VQRVpUbS01S2VHNnMyX0xyUmFzeHl3RktHaXZZenBUZlUxOUlXd21TZTZ6dWZFSDQzeThwOTE2OS02dVJvSHJfZVVDZEc3NXpEUGVWLXgwYTdKT29NVmlnbGRKTnFUNlNPaHJMbUN6VVc0SU1nWW5YRG9vVVVXcjN4V2F60gGyAUFVX3lxTFBjQURrSWJJbVM5NDF0X1QxcUhVX2o5VHk4SHp4RVNncTRhbFoxcmJYM1pJc2tZNkNRS0pOZlplS3BJRFVKN0RxTURjdE5XVlE4Nmd1WDhrY096dTIyaWxjTmFXa2liblJjalkySER1RHdIaTFpeGxjbjE4WjBhXzItTWY3STZZQ05Wci0zaUhqX05DNEFIODdpRWNVenJDd21meXRoV0l6NjBEei1hRG9KR2c?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
+        },
+        {
+          "outlet": "Limapagi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mQnlnbk1OblZSTU16eXFfaFVkay1QVFRja0s3WjZQVzhuQWIxWmViT0VTUTZITloydjd1ZmNpNldLaGNkY1NLbV9oZS1aZVd6VVFXUjgzd2dCcURHaEJDYmxkMlhFa1lzc0I1RWxkNnZUQQ?oc=5"
+        },
+        {
+          "outlet": "Peradaban.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4ajJiWGlmeklIMTlPdUVkdlU5SXZWSThKYTJCX1BHLVN5RXhlcjFVQVJCdjhCWUUxanpMdHdod2xnV0VSYS1wRkdMNzdiQW1FcFRLcXdsOC1DOVhzU3NYa25HVkJ0ck45WFRIT2xn?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 05:04 AM IST",
+      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by 4 outlets, including HuffPost and Yahoo.",
+      "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "world-leader-58-earns-best-dressed-title-at-global-summit-ne",
@@ -465,38 +501,6 @@
       "image_credit": "WWD"
     },
     {
-      "id": "these-chic-amazon-hostess-gifts-will-arrive-before-christmas",
-      "headline": "These Chic Amazon Hostess Gifts Will Arrive Before Christmas (and Look Anything but Last-Minute)",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74653196/best-last-minute-holiday-gifts-2026/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/shop/shop-home/best-last-minute-amazon-hostess-gifts-christmas-2026-1239502679/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 03:08 AM IST",
-      "brief": "These Chic Amazon Hostess Gifts Will Arrive Before Christmas (and Look Anything but Last-Minute). Covered by Elle and WWD.",
-      "image": "images/these-chic-amazon-hostess-gifts-will-arrive-before-christmas.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
-    },
-    {
       "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
       "headline": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party - Page Six",
       "summary": "",
@@ -529,40 +533,8 @@
       "image_credit": ""
     },
     {
-      "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
-      "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "HuffPost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTc0SmQwQXNPbzI0Y0Fxd3h5RTM1ekF0akRnZ3huM0NqYzhlY2I0U2VQRVpUbS01S2VHNnMyX0xyUmFzeHl3RktHaXZZenBUZlUxOUlXd21TZTZ6dWZFSDQzeThwOTE2OS02dVJvSHJfZVVDZEc3NXpEUGVWLXgwYTdKT29NVmlnbGRKTnFUNlNPaHJMbUN6VVc0SU1nWW5YRG9vVVVXcjN4V2F60gGyAUFVX3lxTFBjQURrSWJJbVM5NDF0X1QxcUhVX2o5VHk4SHp4RVNncTRhbFoxcmJYM1pJc2tZNkNRS0pOZlplS3BJRFVKN0RxTURjdE5XVlE4Nmd1WDhrY096dTIyaWxjTmFXa2liblJjalkySER1RHdIaTFpeGxjbjE4WjBhXzItTWY3STZZQ05Wci0zaUhqX05DNEFIODdpRWNVenJDd21meXRoV0l6NjBEei1hRG9KR2c?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 02:23 AM IST",
-      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by HuffPost and Yahoo.",
-      "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
-      "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
+      "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
+      "headline": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano - StreetInsider",
       "summary": "",
       "date": "2026-12-16",
       "region": "US",
@@ -598,11 +570,6 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhyZXFjMjJUOHIxUW1qcmJpcjh6b3VrNGlvQ2VsTi1jLS1JYkVOMDFJakdaeE1qejdyLThIUUFkYmkwLXRYMnpDTFdLTTBuRzJpcU5PRW0yZ25IRU5VeU5ZMW5ncnluVDc0eXZxdm9LelJhME1mdXo4V241emRtRW5fWUo?oc=5"
         },
         {
-          "outlet": "Fashion United",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3dQMHVDelVtRk8xalA5MkFGMDdkZko2VDBaQWNEekNmc19UNHNseWlKa1pGR1RZaE9PbUM0U1I1U3NJSGwxb19FdWozVDJnWHh0QlpRbk1xb25CUkhvT09XWENYZnJYQ3pNS1dsWFZuTHVTZ3AyZmxiRk9Ja1gwTEIxaUxqa0xLMjZJcU5JcS16RXFVc3JEd3ppZTY5clhEWlpWVXRFVjZFQVY4VThr?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here"
@@ -621,24 +588,14 @@
           "outlet": "Oui Speak Fashion",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 02:03 AM IST",
-      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 7 outlets, including StreetInsider and The Impression.",
-      "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
+      "brief": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano. Covered by 5 outlets, including StreetInsider and The Impression.",
+      "image": "images/super-chic-milan-fashion-week-2026-showcases-international-f.jpg",
       "image_kind": "photo"
     },
     {
@@ -702,7 +659,8 @@
       "published_at_ist": "16 Dec 2026, 07:31 PM IST",
       "brief": "Shorter Than Ever! Billie Eilish Graduates From Bob To Bixie. Covered by Vogue and British Vogue.",
       "image": "images/shorter-than-ever-billie-eilish-graduates-from-bob-to-bixie-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "10-times-kate-middleton-switched-up-her-hairstyle",
@@ -733,7 +691,8 @@
       "published_at_ist": "16 Dec 2026, 03:31 PM IST",
       "brief": "10 Times Kate Middleton Switched Up Her Hairstyle. Covered by Vogue and Harper's Bazaar.",
       "image": "images/10-times-kate-middleton-switched-up-her-hairstyle.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "bella-hadid-s-new-chocolate-suede-brunette-hair-is-literally",
