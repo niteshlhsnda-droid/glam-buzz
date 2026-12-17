@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17 10:24 UTC",
+  "generated_at": "2026-12-17 10:54 UTC",
   "feeds_ok": 14,
   "feeds_failed": [
-    "Google News — UK Celebrity Style",
-    "Elle UK"
+    "Google News — UK Red Carpet",
+    "Google News — US Fashion Week"
   ],
   "feed_health": [
     {
@@ -11,48 +11,12 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "17 Dec 2026, 04:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:42 PM IST",
-      "newest_age_hours": 0.2,
-      "error": null
-    },
-    {
-      "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 55,
-      "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 2.9,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 55,
-      "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 12:58 PM IST",
-      "newest_age_hours": 2.9,
-      "error": null
-    },
-    {
-      "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 61,
-      "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:10 PM IST",
-      "newest_age_hours": 0.7,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Celebrity Style",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -61,12 +25,48 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
+      "feed": "Google News — US Fashion Week",
+      "ok": false,
+      "items": 0,
+      "undated_dropped": 0,
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "feed": "Google News — UK Fashion Week",
+      "ok": true,
+      "items": 53,
+      "undated_dropped": 0,
+      "newest_ist": "17 Dec 2026, 12:58 PM IST",
+      "newest_age_hours": 3.4,
+      "error": null
+    },
+    {
+      "feed": "Google News — US Celebrity Style",
+      "ok": true,
+      "items": 61,
+      "undated_dropped": 0,
+      "newest_ist": "17 Dec 2026, 03:42 PM IST",
+      "newest_age_hours": 0.7,
+      "error": null
+    },
+    {
+      "feed": "Google News — UK Celebrity Style",
+      "ok": true,
+      "items": 59,
+      "undated_dropped": 0,
+      "newest_ist": "17 Dec 2026, 03:42 PM IST",
+      "newest_age_hours": 0.7,
+      "error": null
+    },
+    {
       "feed": "Vogue",
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "17 Dec 2026, 04:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -75,7 +75,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -84,7 +84,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 13.0,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 17.4,
+      "newest_age_hours": 17.9,
       "error": null
     },
     {
@@ -111,7 +111,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 13.8,
+      "newest_age_hours": 14.3,
       "error": null
     },
     {
@@ -120,7 +120,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:27 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -128,8 +128,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:59 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "17 Dec 2026, 03:22 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -137,33 +137,70 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "16 Dec 2026, 07:31 PM IST",
-      "newest_age_hours": 20.4,
+      "newest_ist": "17 Dec 2026, 04:14 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 23,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "17 Dec 2026, 02:57 PM IST",
+      "newest_age_hours": 1.5,
+      "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 03:54 PM IST",
+  "generated_at_ist": "17 Dec 2026, 04:24 PM IST",
   "story_count": 17,
-  "us_count": 15,
-  "uk_count": 0,
+  "us_count": 12,
+  "uk_count": 3,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 9,
-    "fashion-week": 2,
     "celebrity-style": 4,
+    "red-carpet": 8,
+    "fashion-week": 3,
     "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "this-year-the-shopper-s-first-choice-in-fashion-is-secondhan",
+      "headline": "This Year, The Shopper’s First Choice in Fashion is Secondhand",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nWEVqT2tVT2lxZGU1N21DeFRrUUpzeVVKTXNaajF4YllRNUJvMEtaRnlqMlJ2Zl9LbkhWaTVScXdvaktDRl9ONkdFRnJDOENYLUdWNU4tN0EyMkpUV0JFR0Z2b2ZnM2pjNm0zOVdUZlJ6RVRz?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 04:00 PM IST",
+      "brief": "This Year, The Shopper’s First Choice in Fashion is Secondhand. Covered by 3 outlets, including Reuters and Vogue.",
+      "image": "images/this-year-the-shopper-s-first-choice-in-fashion-is-secondhan.jpg",
+      "image_kind": "photo",
+      "image_credit": "WWD"
+    },
     {
       "id": "cha-joo-young-turns-heads-on-red-carpet-at-seoul-internation",
       "headline": "Cha Joo-young turns heads on red carpet at Seoul International Film Awards - Chosunbiz",
@@ -176,6 +213,21 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU52d0hJUzZSTEZjOXFkdGkwNEdTWmRXd0JMS0x2Qld5M1B3VGpLejRxME5vc1lyUUFtT2pheC1ONzVRQjBtYldYSVhoS1dIRzA1RWFta1dWaWYxWDN3WlhGYlBnaXNxTGFFbGJDNGh3ZDlyMFUyTDdseTZ5bGo1QjR4MWJpTXpN0gGcAUFVX3lxTE5oREV4VmU5TFo3OTRxdVhrSWJtLUNEZ21DMmt6eFRua2l3QThKUnU2VVprb0VGRFUzNWZLZHpOd0N1V1doa2pqUmZBQkc3cW1MZWc3UDdrcGpTUDBKZU96ZTFhOVB5X2dGSVBpcm15RUViYkFMMzhGdjNKVk5pUTlRdXlxb3E4U3h4RXFPNG9Sa2M4ZXNtN0RHQ1hIUA?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGhQUTA4V2dqVFl5TzlVdFZ5ZkFiYjNrOG4wODhydlZmcFhSYzlVVjVHMUJybjgxWHZsdm5LUl9rMk41bFhxWGtSMVJSc0ExV05BbFlLQUViemNPU2hLeE5VWVFDT0FxWUdEd2lRd2Y2c2w0cWpHUlJoN09zYzdlUUJDeHBwcTB4THFqcGFR?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVJDSkZlYzNrSnVnWUtYS2gyR0Uyb1pPTWRRMV9jRjhGN0VIRzlwRi1STnl3cDhlX1cxd0Z4eVlYVEp6VnlZZjJNdVhhZ0s2QUNtbFBQb2VNLWRQV1NBZXpSUkp3XzdrR21KdkNOakwzY0dzVWFqTVRvVVJhQnUwcEpyOU5GM3Qt0gGcAUFVX3lxTE9RWGJCSGl1cmpxLWRvU01jb09ud0lFazBEUzlDNEpORDU1bVBha3hNVE9NTmJvRXUxQVlEZlJqSXRPV2ZEVmwxbkM2SVY0Rzl1Ml9pX1pVNU1Va2RWZ3V4eTBLVWZ2cTJESkQ2cHJmSHB5MnQ3TGRBdEZCZW1wTm5wT05zYzhTd3BuYTdObXdUM01jWGZ5NFR6by1yaQ?oc=5"
+        },
         {
           "outlet": "조선일보",
           "type": "news",
@@ -200,15 +252,15 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 03:15 PM IST",
-      "brief": "Cha Joo-young turns heads on red carpet at Seoul International Film Awards. Covered by 조선일보 and Chosunbiz.",
+      "published_at_ist": "17 Dec 2026, 04:00 PM IST",
+      "brief": "Cha Joo-young turns heads on red carpet at Seoul International Film Awards. Covered by Chosunbiz and 조선일보.",
       "image": "images/cha-joo-young-turns-heads-on-red-carpet-at-seoul-internation.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
     {
-      "id": "how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party",
-      "headline": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية",
+      "id": "the-best-dressed-man-s-unchained-melody-the-rockaway-times",
+      "headline": "The Best Dressed Man’s Unchained Melody - The Rockaway Times",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -232,80 +284,23 @@
           "outlet": "Harper's BAZAAR",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "17 Dec 2026, 11:52 AM IST",
-      "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية. Covered by 4 outlets, including The Rockaway Times and Harper's Bazaar.",
-      "image": "images/how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-",
-      "headline": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty) - Facebook",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Facebook",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa05zRE9jQlpsbGQ4NFdGRHBFWUhhS0R2dGlaSGlXTWNzX1I3bl9BZFRSLTlWbW1XY18wdFlBeUd1WTlXT3QxbzhaMnlOZTAyOC13MmN2MW9TV2xaR0hJTFhlTlE0RlpBSmtlYlpZXzJvaG43b1lxRV9yZ3NaOHlBWGZrRnpGOGRCRE9rdDNfX1VJVER6WVVwLXh4MWVGVk85VV9DUFRpV0JQNXRMTWQtZ2dzSWdiYWRCRDEyVHVjRk5NM2dZX29xc2dqY0c3V1g0SUF1UQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdjhENFhqN09NRjB3dU9QRVJZTENURzJGV25IeGJJU2V0VU00Q0lQbDhZOVBkUTk4c3lCVFRueWgzSng0elVSX2stM052elg5YnQ0QXg3c1dTUnpZdGZHVw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVQ3b243b25JUDZkakYydHN2UUpnRTgtOERxM2RkZW1HUVhpNWZZUTg5b3VwWVdTZEE5SEo4TTlKSVRDeUhHaTNEOWFmNlliNC1UckZkeUR6YWV3eE01RW8tWHQwSTFFM20tb1NtZHE3eXlfWE9Ic2hBdkQ0T0FjTDk0eUJVSkxid1dn?oc=5"
-        },
-        {
-          "outlet": "azcentral.com and The Arizona Republic",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWJJbnhyOVJvVGtHMGNGcU45TXhBcjBNLWZuZ2pXaWN6cm5sME1jaFZ2cDVYbWFvQmd1ckpGTjRBbEpCT014NXBXNHR3VG1hRUpaMHQ3dkZzeHJabDJPcHVrQWFzRWxoZVlzdGVCR09tQ1VHMHFqZXl4T3pfREZoVEdBejVFZ3l5b0xfeC1lMmdNUjBZWTNQOXVrQkY4dl9ETUFfaWZQWmV0eGZxSnI0NHhhb284Zkx0M0JTMDUyN0FrV1hlZnd0bnNCOGhkU2RFQWttYXZFUnAyaEJkdGRwYWVDUVZLV1E?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
-        },
-        {
-          "outlet": "MuggleNet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 11:27 AM IST",
-      "brief": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty). Covered by 6 outlets, including Facebook and IMDb.",
-      "image": "images/the-cast-of-harrypotter-and-the-philosopher-s-stone-hit-the-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "The Best Dressed Man’s Unchained Melody. Covered by 3 outlets, including The Rockaway Times and Harper's Bazaar.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/the-best-dressed-man-s-unchained-melody-the-rockaway-times.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
       "headline": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano - StreetInsider",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -372,7 +367,7 @@
       "headline": "The 26 moments which defined fashion and style in 2026 - Wallpaper*",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -425,18 +420,13 @@
           "outlet": "Deadline",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqOHlTQWxtNHJZc1JiUUNUVzY1ZlNwQkVpUlpsMFg0X214SzhmbGVJd1R0OUx1UUI1NUZXLXNfU05WcEJ6bDFFTHJKNWh1b1Z1cWJIYXJ4QVBYNjZicHQwRHZTbldfZURkaDc4bk5ON0drVFd6?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWhEUTdZLXRfakZQLXZya1FmVmpONVVSVjYxbDBiSm5LTUZadVZMSjZ0UGEtM2haMGRnWkdVWGlmLUkzWnAxcHdBU0N4OUFmRTZIWGx4ZjE5aG9UNm01TFA2LTBrRE51V1FCQ3FXRXdkdG5fbDJmdENJWTJBcHRIOWpn?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 09:39 AM IST",
-      "brief": "'Jumanji: Open World' LA premiere red carpet: Dwayne Johnson, Jack Black, Kevin Hart and more. Covered by 4 outlets, including Page Six and IMDb.",
+      "published_at_ist": "17 Dec 2026, 09:38 AM IST",
+      "brief": "'Jumanji: Open World' LA premiere red carpet: Dwayne Johnson, Jack Black, Kevin Hart and more. Covered by 3 outlets, including Page Six and IMDb.",
       "image": "images/jumanji-open-world-la-premiere-red-carpet-dwayne-johnson-jac.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -548,16 +538,6 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmlrd0xwZ2ZRSFhMSnVsZU1HLVRLLXVMYUd2OHZQaVJrWHlEWjZfRmdrUDZWQWNBZEx4MVlOVmFkVzZFVTFrUEhLUzFoYkpuVXZIejQ2MEhlbXJwYk5KdlJyNGVvZmxUVmltUjlVWTBWS2lCWG1qTDYxWXBneWdCS1R5NmtSYU5BWnNnOVJUVnk5ZXlKTVE?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wUDhuMlQyZm9SeEZuQ2txZzRJaE1ocjlISjFMa1JaSkFobW5uZjFBR3doWnBxNE1PM0NoalBSTU5VeXZZc1ItbTV2Unpza0hRWGVNS2RydUtlZl9rdVhzUThDOXR4ZHRRN1JYN2c3RkFsWG9sLTNxWFpn?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2U0ZlVwT2RhQU9iNjhIa2FBZkMwUmlUb21yclFzQ09PSHNjeGNxNkV5dUVTMkRoQlRrc2dvQW81NVUtODFxMktmR0ZmWjZKckszNjNTeTFUZ1lEQ3dJSU5od0FfT0M1aERIVEV6S2piQ21hOURnUmZVamFFeXBPOFAzc0pqNnJ0emM0Wkgwcw?oc=5"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
@@ -570,43 +550,6 @@
       "brief": "Here’s Every Red Carpet Look Zendaya Wore During The ‘Dune: Part Three’ Press Tour - 29Secrets. Covered by 5 outlets, including Red Carpet Fashion Awards and 29Secrets.",
       "image": "images/here-s-every-red-carpet-look-zendaya-wore-during-the-dune-pa.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j",
-      "headline": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts - HuffPost",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "HuffPost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTc0SmQwQXNPbzI0Y0Fxd3h5RTM1ekF0akRnZ3huM0NqYzhlY2I0U2VQRVpUbS01S2VHNnMyX0xyUmFzeHl3RktHaXZZenBUZlUxOUlXd21TZTZ6dWZFSDQzeThwOTE2OS02dVJvSHJfZVVDZEc3NXpEUGVWLXgwYTdKT29NVmlnbGRKTnFUNlNPaHJMbUN6VVc0SU1nWW5YRG9vVVVXcjN4V2F60gGyAUFVX3lxTFBjQURrSWJJbVM5NDF0X1QxcUhVX2o5VHk4SHp4RVNncTRhbFoxcmJYM1pJc2tZNkNRS0pOZlplS3BJRFVKN0RxTURjdE5XVlE4Nmd1WDhrY096dTIyaWxjTmFXa2liblJjalkySER1RHdIaTFpeGxjbjE4WjBhXzItTWY3STZZQ05Wci0zaUhqX05DNEFIODdpRWNVenJDd21meXRoV0l6NjBEei1hRG9KR2c?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSmJtc2RnVDZHZTd3ZmFCakVLVlREV2tsS2VsdHhkcndJdGtSM1FFR3RfeHlVdkV1UzlhNjRyQUtLQTZlSHJQTWRQcEdORU5oa3dwUmdJMEt6SEhZaUhvYXpVTm1JWm41dzU2Nk9ndWVGVUZGbk5uV2hRakotQmNhUWVCRllIWExSQUE?oc=5"
-        },
-        {
-          "outlet": "Limapagi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mQnlnbk1OblZSTU16eXFfaFVkay1QVFRja0s3WjZQVzhuQWIxWmViT0VTUTZITloydjd1ZmNpNldLaGNkY1NLbV9oZS1aZVd6VVFXUjgzd2dCcURHaEJDYmxkMlhFa1lzc0I1RWxkNnZUQQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 05:04 AM IST",
-      "brief": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts. Covered by 3 outlets, including HuffPost and Yahoo.",
-      "image": "images/emmy-winner-recalls-wildly-humbling-red-carpet-moment-with-j.jpg",
-      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
@@ -642,36 +585,40 @@
       "image_credit": ""
     },
     {
-      "id": "this-year-the-shopper-s-first-choice-in-fashion-is-secondhan",
-      "headline": "This Year, The Shopper’s First Choice in Fashion is Secondhand",
+      "id": "harry-potter-stars-conjure-up-red-carpet-magic-at-london-pre",
+      "headline": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos - azcentral.com and The Arizona Republic",
       "summary": "",
       "date": "2026-12-16",
       "region": "US",
-      "category": "celebrity-style",
+      "category": "red-carpet",
       "topics": [
-        "celebrity-style"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Reuters",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nWEVqT2tVT2lxZGU1N21DeFRrUUpzeVVKTXNaajF4YllRNUJvMEtaRnlqMlJ2Zl9LbkhWaTVScXdvaktDRl9ONkdFRnJDOENYLUdWNU4tN0EyMkpUV0JFR0Z2b2ZnM2pjNm0zOVdUZlJ6RVRz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdjhENFhqN09NRjB3dU9QRVJZTENURzJGV25IeGJJU2V0VU00Q0lQbDhZOVBkUTk4c3lCVFRueWgzSng0elVSX2stM052elg5YnQ0QXg3c1dTUnpZdGZHVw?oc=5"
         },
         {
-          "outlet": "WWD",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdVQ3b243b25JUDZkakYydHN2UUpnRTgtOERxM2RkZW1HUVhpNWZZUTg5b3VwWVdTZEE5SEo4TTlKSVRDeUhHaTNEOWFmNlliNC1UckZkeUR6YWV3eE01RW8tWHQwSTFFM20tb1NtZHE3eXlfWE9Ic2hBdkQ0T0FjTDk0eUJVSkxid1dn?oc=5"
+        },
+        {
+          "outlet": "azcentral.com and The Arizona Republic",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWJJbnhyOVJvVGtHMGNGcU45TXhBcjBNLWZuZ2pXaWN6cm5sME1jaFZ2cDVYbWFvQmd1ckpGTjRBbEpCT014NXBXNHR3VG1hRUpaMHQ3dkZzeHJabDJPcHVrQWFzRWxoZVlzdGVCR09tQ1VHMHFqZXl4T3pfREZoVEdBejVFZ3l5b0xfeC1lMmdNUjBZWTNQOXVrQkY4dl9ETUFfaWZQWmV0eGZxSnI0NHhhb284Zkx0M0JTMDUyN0FrV1hlZnd0bnNCOGhkU2RFQWttYXZFUnAyaEJkdGRwYWVDUVZLV1E?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 03:43 AM IST",
-      "brief": "This Year, The Shopper’s First Choice in Fashion is Secondhand. Covered by Reuters and WWD.",
-      "image": "images/this-year-the-shopper-s-first-choice-in-fashion-is-secondhan.jpg",
-      "image_kind": "photo",
-      "image_credit": "WWD"
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 04:33 AM IST",
+      "brief": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos - azcentral.com and The Arizona Republic. Covered by 3 outlets, including IMDb and Yahoo.",
+      "image": "images/harry-potter-stars-conjure-up-red-carpet-magic-at-london-pre.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
@@ -802,11 +749,42 @@
       "image_credit": "Harper's Bazaar"
     },
     {
+      "id": "on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-",
+      "headline": "On the runway and backstage at Congo's Kivu Fashion Week, in photos - CTPost",
+      "summary": "",
+      "date": "2026-12-15",
+      "region": "UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "CTPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktTYU9mX241cFZkWm1ibzZSOEZkYVMzS25wTVVhbTcweVdlXzlIbjdweHBVUkFEMWJRel9WQXk3RERxU2hzV1BGVVBCalhTbW9IWUE3aktWMk03ZkRfNEgwWndGLV91d24xUlRhRDFOVGdlY2xfdjlSZ3A1TENEYTlBR29xcTlhV3hTNmh1YmJTaTdRc0NQXzVyUTFrbWs?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "15 Dec 2026, 09:43 PM IST",
+      "brief": "On the runway and backstage at Congo's Kivu Fashion Week, in photos. Covered by The Root and CTPost.",
+      "image": "images/on-the-runway-and-backstage-at-congo-s-kivu-fashion-week-in-.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "york-fashion-week-announces-landmark-catwalk-show-at-york-mi",
       "headline": "York Fashion Week announces landmark catwalk show at York Minster - The York Press",
       "summary": "",
       "date": "2026-12-15",
-      "region": "US",
+      "region": "UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
