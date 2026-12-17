@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-17 11:24 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Page Six Style",
-    "Elle UK"
-  ],
+  "generated_at": "2026-12-17 11:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:38 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "17 Dec 2026, 05:15 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -20,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:38 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "17 Dec 2026, 05:15 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 53,
+      "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:32 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 57,
+      "items": 49,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:32 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -47,17 +44,17 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "17 Dec 2026, 05:19 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "17 Dec 2026, 05:19 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -65,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:54 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "17 Dec 2026, 05:19 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -75,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 14.0,
+      "newest_age_hours": 14.5,
       "error": null
     },
     {
@@ -93,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 18.4,
+      "newest_age_hours": 18.9,
       "error": null
     },
     {
@@ -111,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 14.8,
+      "newest_age_hours": 15.3,
       "error": null
     },
     {
@@ -119,46 +116,46 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 03:30 PM IST",
+      "newest_ist": "17 Dec 2026, 04:00 PM IST",
       "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "17 Dec 2026, 03:22 PM IST",
+      "newest_age_hours": 2.0,
+      "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:14 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "17 Dec 2026, 05:14 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 25,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "17 Dec 2026, 05:19 PM IST",
+      "newest_age_hours": 0.1,
+      "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 04:54 PM IST",
-  "story_count": 15,
-  "us_count": 14,
+  "generated_at_ist": "17 Dec 2026, 05:24 PM IST",
+  "story_count": 16,
+  "us_count": 16,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 0,
   "category_counts": {
     "red-carpet": 8,
-    "celebrity-style": 3,
+    "celebrity-style": 4,
     "fashion-week": 2,
     "beauty": 2
   },
@@ -333,14 +330,14 @@
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
         },
         {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
-        },
-        {
           "outlet": "شبكة تواصل الإخبارية",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         }
       ],
       "source_count": 3,
@@ -349,7 +346,8 @@
       "published_at_ist": "17 Dec 2026, 11:52 AM IST",
       "brief": "How to Be the Best-Dressed Guest at the New Year’s Eve Party - شبكة تواصل الإخبارية. Covered by 4 outlets, including The Rockaway Times and Harper's Bazaar.",
       "image": "images/how-to-be-the-best-dressed-guest-at-the-new-year-s-eve-party.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
@@ -498,20 +496,25 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTkJjaENhNnJVV2hNNUMzdEFobC03Q0R4VlFXQVJZdDJaWVZaVGllMUtXaU52aWFXMnFJY2h1elJfM0oyb25KUi1zbGloSEVwRFo1UENXTFltNTByNEFKWUdZaTBGUQ?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 07:54 AM IST",
-      "brief": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Kevin, 33, & Billy, 9, at ‘Avengers: Doomsday’ Premiere - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and IMDb.",
+      "brief": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Kevin, 33, & Billy, 9, at ‘Avengers: Doomsday’ Premiere - NewsBreak: Local News & Alerts. Covered by 3 outlets, including NewsBreak: Local News & Alerts and IMDb.",
       "image": "images/jimmy-kimmel-makes-rare-red-carpet-appearance-with-sons-kevi.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "here-s-every-red-carpet-look-zendaya-wore-during-the-dune-pa",
-      "headline": "Here’s Every Red Carpet Look Zendaya Wore During The ‘Dune: Part Three’ Press Tour - 29Secrets",
+      "id": "anya-taylor-joy-s-reptilian-mugler-look-for-the-dune-press-t",
+      "headline": "Anya Taylor-Joy’s Reptilian Mugler Look for the ‘Dune’ Press Tour - Red Carpet Fashion Awards",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -532,11 +535,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0pWSUQ5MXBSWUFEcHh5bm9JMXZvbkVmZ1NIdDdmTm1jcXFLTUNXa3JnbEhXR1daLXhuT3Q4N2dMX09QY0pXcWU4LVctZi1iMWV6ZDRsMVNXVEZWb1UycnB2bW5yWERNUVl6YnFjdWhJQ0xaWkh0QmNOMHEwR2VWeDJqZmRMVm5lX3ZDcHdBNWhtOHRCOUt2X1F0SFhYdENIR1J4LS1QclZfTkE?oc=5"
         },
         {
-          "outlet": "29Secrets",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPel94QlkxNW1Dc3ZMXzZlUVo3M1V6U0I2TWFqWVZCbDE2ZTZ2aTBZZDFJYXp4anl3eVJ0VTlTTkJCYTJDc01WN3JheVJxZE1QU3pOWWwweW0tS3I1LU9TaDFXbVJhVGoyN2hpM1BnOUxTOGkzb01ocDdpSnF1SndYWVF0V2JKQzN1REw5NjV4SWZzc0lCWVZ2MG9USkpKV2xvRW15bmdNZ3dfUUU?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlFkVzg1MmRRNzh2eUhaSlk3NW5UVEVyU1Vha0N2WU41RE1oY0F3OVQ0cTdkdm1VYXc0cDllQ2RuN0RhM2xLelp5NklOV2FWQ2RHN083cTB2T1V0WmVfVVkyNDlnNVJza29QVHFMM1lkbFhxSU0xRHlUYlhjVkVlTmtMSnNNSmlfa0ZPaW95Nlc1MEFMMDE5TXJ3UFp3WGUtdnpiYUF3?oc=5"
@@ -552,14 +550,13 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 07:32 AM IST",
-      "brief": "Here’s Every Red Carpet Look Zendaya Wore During The ‘Dune: Part Three’ Press Tour - 29Secrets. Covered by 5 outlets, including Red Carpet Fashion Awards and 29Secrets.",
-      "image": "images/here-s-every-red-carpet-look-zendaya-wore-during-the-dune-pa.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Anya Taylor-Joy’s Reptilian Mugler Look for the ‘Dune’ Press Tour. Covered by 4 outlets, including Red Carpet Fashion Awards and WWD.",
+      "image": "images/anya-taylor-joy-s-reptilian-mugler-look-for-the-dune-press-t.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "world-leader-58-earns-best-dressed-title-at-global-summit-ne",
@@ -598,7 +595,7 @@
       "headline": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos - azcentral.com and The Arizona Republic",
       "summary": "",
       "date": "2026-12-16",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -624,21 +621,47 @@
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
-        },
-        {
-          "outlet": "MuggleNet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 04:33 AM IST",
-      "brief": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos - azcentral.com and The Arizona Republic. Covered by 5 outlets, including IMDb and Yahoo.",
+      "brief": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos - azcentral.com and The Arizona Republic. Covered by 4 outlets, including IMDb and Yahoo.",
       "image": "images/harry-potter-stars-conjure-up-red-carpet-magic-at-london-pre.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
+      "headline": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party - Page Six",
+      "summary": "",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnR1S2JuR3NMZXRsbHZXVktxUUdaaG5IVmZhT2F0YXZqd1g2alh5cnlBVks5RHA0VldqdV95dW5qMGNLeWtnbTdhMERGcjJNblJXWnRINl9FOVlEZUVfdVJtU2JRb2xzbG50T1JwcUpqZERkYkhoNmFGeWJsQUw1d0RvR1BXdFdPQzdQR1hwLVVNRjYyMEg1NG5hMFRQdTAxRmZwX0Y3cFZXYnM?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXc5bFk5Z3NpTTVqbXJNeXNLUVV5ckpIbmFNYTM1MGlEenQ2RVEwR19OdW1BN1U1ZmxaejdhV3RGX2E4RUhsS2RHWFVGMUpiUy1QT3k2enhJZFMwb2V5cHV6VlpycnFaQ0NwZXJ6TV9PUERsWk9UUWhNenVtT1dQOWJCRHNNVS0yaEREbDU4aXJLTkZGV3J0RWNyZWlBdnEwUnQ3bWpFZFZYZlMyS3dwNGJCbnNpNUQ0bFVmcU1taXZoVzNhbE9ySmRzemVNczFP?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 02:37 AM IST",
+      "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by Who What Wear and Page Six.",
+      "image": "images/karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "a-shearling-bag-is-the-easiest-way-to-elevate-your-winter-ou",
