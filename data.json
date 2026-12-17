@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17 20:54 UTC",
+  "generated_at": "2026-12-17 21:24 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "Google News — US Red Carpet"
+    "Google News — UK Celebrity Style"
   ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "18 Dec 2026, 02:00 AM IST",
+      "newest_age_hours": 0.9,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -20,25 +20,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 46,
+      "items": 48,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 78,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -47,17 +47,17 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:44 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 62,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 01:44 AM IST",
-      "newest_age_hours": 0.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
@@ -65,7 +65,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:03 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 02:11 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "18 Dec 2026, 02:47 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -128,16 +128,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:45 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 28,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:29 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -146,19 +146,21 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:38 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 02:24 AM IST",
-  "story_count": 9,
-  "us_count": 6,
-  "uk_count": 0,
-  "us_uk_count": 3,
+  "generated_at_ist": "18 Dec 2026, 02:54 AM IST",
+  "story_count": 11,
+  "us_count": 7,
+  "uk_count": 3,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 2,
     "celebrity-style": 5,
-    "fashion-week": 2
+    "fashion-week": 2,
+    "editorial": 1,
+    "designer": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -167,7 +169,7 @@
       "headline": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour | Filmfare.com - Filmfare",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -220,6 +222,11 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGhQUTA4V2dqVFl5TzlVdFZ5ZkFiYjNrOG4wODhydlZmcFhSYzlVVjVHMUJybjgxWHZsdm5LUl9rMk41bFhxWGtSMVJSc0ExV05BbFlLQUViemNPU2hLeE5VWVFDT0FxWUdEd2lRd2Y2c2w0cWpHUlJoN09zYzdlUUJDeHBwcTB4THFqcGFR?oc=5"
         },
         {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTlPUGZGVFpNelZybmI1TnRfbk84dU5QdGg0TUtyS3hvTUVTU0JacDNRTnZMM0xFQ3puVzdaYWhRbUNsMThHa0p5c0hwUk9nM2JpeUE1cnV3NkhSd0tSWVpfS0FyODRiMzJjLTVmaWZZSnZyLUpQZDdOUml1WUh2V3FLc1VGWjFTUTlSeFR3?oc=5"
+        },
+        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
@@ -235,14 +242,14 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVFobUhweDVKb2NvOXlpYlRmdjJHNlpMSmR4SHpNVVRzS2tUbzh3YWFsaFc4Q2FPS29MMEgxWWdtckcwQWtWVjFJbC1SdVd3TkhiWUx1YjNaU01sWU1hcl9HY04xMklla1dwMXViWDh0Nm9td3BrQ1ZOUXpuaUxkNE5oUmVVR2t5T2VuaUFMbTM0eTBPZkZfRy1B?oc=5"
         },
         {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
-        },
-        {
           "outlet": "My London",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWkM1REtxNkpiSVF4OUd2RTBRWnExb0FPbEF4UGotTW0zV3BZZnpTbGhIZ05XZEdjREpjd0pPX05DaXFaMmZ1Z2dQaWMzSGtSWE5yYktRQmExdGtNaW1acUxOdDUwdlV1YmUzOVZnWGNjSHhTamRYM1IzYndGWUxoTWlXRndmLWtGZWVyd3p6bzk4UGZYbUVFVEtxYTZuajBFYmlEV3FWS3YzX19tSTQ4SjVDTXVYWnRqX1c0YWRpUktOQ0RBTGVvZFhGN3lUZElsdVlxUUZjaGFRMXIxMVU0UDRwbkpzTTVvSmI3OEFzc2NReWVUalRLZ2RpbXBkNHdSSmxUamUtTlk4b3ZoZldyX05MTVg3RGVMam4tTFZQMUx1UmtabzkxMVdB0gGgAUFVX3lxTE05d3BZVzlQU3U5dVFIOUplZmVtcXJ0Q1hwTXJUU3JhOTJZZmswWTBCMnpQV3UtNEF2V0tlYzlSN0tQQWxlTTgtU1FHRUJhZVpOZDVqNWlwa25xbzRzQjc5QWZJSGxvTGJWdWFxWVhJN3hscU5TdG1UcXNsTnRVTDBfbUhqZHJtQWZqcDB1TGZNa2l5Mlg1U0s5Z2NYaWZTSEI?oc=5"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         }
       ],
       "source_count": 8,
@@ -259,7 +266,7 @@
       "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Parade Magazine",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -267,9 +274,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "AOL.com",
+          "outlet": "People.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qeWlFeWt6TEFqSFRjblpSTFFlbG85N2QxdWZVVWpuS25yeGQ1ZWNrM3dFNTQtQVEzUVhCY3hjUzlyUmtzVDJrOTJZc0FGWFJJRnJtRExBMjJ6MXNnVkFVN2tIX19pbDQxa29HYWZJRG1Id0RmY215cVFqaUZtZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5wczhsVVRfd0dSN3dLMHI3RXVUdHNaWENoT1Qta3JyYXV4c3ZBU2RLRkltbTRfM01JZGlNeHFnRTdyb3NJQ0xSbDN0STZ1d1NFSjR1TG8ybkY1ZmhoblNqV25YSGw3RjUyMDJGQXZ0MnBVMnVIcFdzVzk3cTNBdmh3RTVKX2ZEUUpmbzgxSTdrX2s2bFliQXFjTUpSVkdZRE1zUkNVRFp0VG8?oc=5"
         },
         {
           "outlet": "Parade Magazine",
@@ -285,6 +292,11 @@
           "outlet": "Entertainment Weekly",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2tGUVAyN29uclVlV0RrS1NhWld4dllvUTBZaE1aVzY5RHkwMDJGYlVxYnR0eGZTT0l6ejh4M0NYeVhNNGFDb1pBMVFXY0tWSkdfVkJIY25qVVEwQ2RvRHdMMlNWTEludGs4aVRudU1iVWF4THRSRVRqeUlKU0ctTnZiSUxyYVFaOGc?oc=5"
+        },
+        {
+          "outlet": "closerweekly.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGRRQnIxcHp5N2UxSUxVSVdjVmVNaE9fWVlTYzFDaXdHR1RiUTEzU2xsNi01Rjl0dW1vV0YzZFVuM0RBempsMThMODRNZ1pDSXpxWHpoR2t3YTZZYkJVMXpXdEdaNTVoeFZzeWlBR0N3VFRicEVON01uRWdTMHVLNzVUQVMtX0xUVGd6WUtqenROQXVvVldldi1XUm1TR3l0WnhTOS1XRGppekUyenVKQ1djb1NyeFM1U2Fra3BKNVpRd3RSTWhz?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -307,6 +319,11 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
         },
         {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcV9KWmNkMkhYbEcyVXVIVmFqakMtX0c1WXJ2OGNxX3BfSFZ4cWZhdWc3STFnTU1iZ0c5d1ZRYWhyMGU5OFgyTXEzUnhWd19PajVnajJzVERQVzlrb2doTWs2VUJpTTJEa0FSb3E1a0dnbTc2NXhVU0lPcGoxb3dOd1l4ZnBhNkRXakprMGJwX3RYLVRDN1ZWTUJhSFQ3cFl2LURGcWI5eDBlWkNITFphS1JNaWJmZmdCbzFSNThwNFhRXy11Q0pPV2lyWVczNGM?oc=5"
+        },
+        {
           "outlet": "Parade Magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2x3RnRkREVxcEtod0hpRk11T1E5VjdIUW0xNl9OWUQ2bFJNcHhJeEYxQnFGcERmb0t6aGYxSW14Z2VHQWhwaDQ5SmVlY0QxcFhtZlhNMTZjdWZjWFcySS1ZYjRrXzlzRkc5YXQzalZsOGYxN0V1N1hUN1NhemQ3Y3RraVNPVFNmNk9PaUduR2lIbEJiV0tyTzFwTWZfV1VWcUhNZ1pMdlM0V19rNmRwTG05VUxXa21JSWlKNnpzeDM2MGEtX3BFQlVDOGIzdUZra0phM3BR?oc=5"
@@ -315,18 +332,13 @@
           "outlet": "HELLO!",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFYSXkwa1EzM1ZFQm82Tl8tNnNpN1lLTGZMMTNDQTduTVdsX09OWlE0dWhCOWhwbDRGenRyNkkxN2NqM3ZjaGlEYUdneF9OUk1qM3dsSEF5cTROS0twSU92TXgzSEV6YzFnR2dXWFhOcG5YcmNNc0pUWkxvUjYza0k1OFlXemp1M2lmdmx0SGxJUGxLaXZxMWJsekI?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUxWnhmZjR4b0dtR1AyWjVYMTB5dFgwVnpKbDZkVXIzOGhqN2dHVVFoby1qeU9sNkxLUm10b254WnhDRFhPam9fODM4VEtSRVlDLXhQaEdPY3lfUG9XQzgzX01QN3ViYnZWcVl5SkVpR05SOHI4S0dSRVBCX2RKNmk4VFkwNlk3blhGeGFSdUNkTzd5T1dTeWhuWjZ2aTZCZ0E?oc=5"
         }
       ],
       "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 01:18 AM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 8 outlets, including AOL.com and Parade Magazine.",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 8 outlets, including People.com and Parade Magazine.",
       "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -336,7 +348,7 @@
       "headline": "How Zendaya Embraced Extraterrestrial Rebel Warrior Style on Her ‘Dune: Part Three’ Press Tour",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -356,7 +368,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWxQeWFxMUdyemsyRGV6Q1hLYS1fMTFSOFRDWHJ6ckZycGZ5WnVyZVRCYlI2ZU80SWItUW1XakZoTng1Rjh6WjlnQ2JUbEptT084djlrYjBhUEZYa2M0Z2toRFU1MzI3NURZNVhGbFFsdWNzREhCUi1Gd0hkQThnODJjMU81alNmTGZnVnRhSQ?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -416,11 +428,11 @@
       "image_credit": ""
     },
     {
-      "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
-      "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
+      "id": "lola-casademunt-by-maite-fashion-week-fashion-shows-womenswe",
+      "headline": "Lola Casademunt By Maite - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2024 - Barcelona - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -468,31 +480,196 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
         },
         {
+          "outlet": "tovima.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96My1IVFNvM281MGdQUl9Nd2RaTERyRjdvOTZsN09GS3M4SWdQWVI1YXFiYkN4dzZYV1A1SmFoWE9hSUZlRHFtQi1ETFNSak9TXzhOX0RUdFlOd3Z6TzcySk1jaVFlUmdKa1l1am4zeVBSX1d6UzJLT2p3OFM?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQjYtNkRDckFYYkdYcEdRYjR3ZExveHBHdEIxMHptUkNDVmVFNVBteEZ5WG5zeVNZRFN0azNvN2p6MV9uejUzYUhxeVBkQXg4OXR6Sm5peGxBWS15QzJILVZYUjBjWGlJTVlLX1lFSjJIejZ0T2ozRXRGV3NaZXRCaFpR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEdvZHl6c09mbjJtLVhBQS1jRUkwZmJXcC1vb08yaFZPSmo0VXlmYV90Y1FtT0RaY1F6X2daX294YXZmejh2T2V6R0lpUGZqZlV0cDVNcWhkQUhUNnJSRDRGd2c4SDM2Zkt3ZnR6Z3lRc3FsRzJhLWlid1FEdXVpZE0tcjVuSmM5SmpWRmRB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBERDhrQ0dPNU5iR3ZGNnhzeHhZaURjc1FGUFcwSWVIRTVxQUo2Zzlyc2d0bHpqLUxmUC04NnBoenVQYTllLVdhRTBJbWVnSnhEV1ZEaXhtOFVBbVZ5V0c2c0NxSDd2VnFxZkxLWFdBNzByNmw0?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEY5N29PSl9tMkVlTElhbklLN0k5MHdqY1RTdnB0NmUtZ3R3X3VraC00aF8xWDc5UVJiWDdPbkZYYlhMb0w2U2VJM1JiazlmQ1YyQ1pfbjRDdm1UbmhGMDNjbkpuOHh0d3BfNGxDWXM4blllN3hZUzZaNC1mUnpvUUZhUTRuZFE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlE1OEJTblYteXVWX01Nb2tQazRrQUdLNFdUMGg3dEVLR0FiZjBTS1FGbDd0RmdSZjJKRmUxU0hnN0JkVE45el9RQW1PQXY3ZFFpcUtlUEVIUmRVSkt1UUx3MG83WmNlY2ZvWVpoSHhoVm5rN0JQSmlRbkV4ejhaZzNFOVdTaUZJMU1SOENfQ1h3bmV2aVRzT1A4aWJzd2lWMy1Z?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLVFRWmhqbGtGb0VDbFdNRDJ4ZkYwT1BiWl95VlBNTE1aZkpZWmhsaEtlZ0J0Y1lRRngtcm90OVEySWc3UWFIdTV2a0ZZekNhV204VF9sVjZTOE05Z3dQeUZJRjRYOHFxR0l5Z2VncmJId1FfdElDVnVJdUpMSU9weDNSblY?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSmRZXzJKM2paZ1hKMENxNW0yMHo1TjdMVnBtRVNzZklIQ1owTHlfeGQzcWtCcVFnMHZ5NWpLYnAzVUhIM0RDbnNCN0lrRVdyazRSNG91YmZKU2Z5VGMwS0ppXzBkQ05tamJhOVZZMFlmYkxyZmFJRlVDN0lBeDFEWU1OYw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2VoX0NLbE5MNEE3bENza01yaXFtQXppVElSMHZ3Yk5UNXU3RnV0ZlJrT29TdmxuOFVKZzllcjhuREVmZ3UxTFlVNjdieUFHS3JWUl9sVDlPeE1LbXBxVThJNzRiQV9ySVNMckxpemFra3dqYmUzRmt1ZkRPdnhabQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oWWpVQlhoanFIU1BXbXU5SXdkUWRqMWtWMjcwOFU0aEM4VU5BQjN4am43WDdXRHBoWVNYRnJnQWhIUjRYN1RkNGNRNlpXQTJrNVgzOUc3V29xaFdUdVplZWNJSHNxd0dlSURKM3JnREhEZHc4T1ItYQ?oc=5"
+        },
+        {
           "outlet": "FashionNetwork - The World's Fashion Business News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
         },
         {
+          "outlet": "JournalArta",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1BjcDdfbmtJNmtUSUFHdzk5Tm9GNFNCX2JYcDgtYUM5STlSN2dZNkFOMHc4Q2RGeVluUVVjWVZRWlNGdTduX3lpTGRqdldPRlAyYi1WTTJiSHBSeUhTSUVKaDBKVDNJSkRBU1pFYVFwcE1jMUFHdVpkTTM3M3EtQUhpblNBQlM3OUpF?oc=5"
+        },
+        {
           "outlet": "FashionNetwork - The World's Fashion Business News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
+        },
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkZOMEExNEhkMUhabGJicmV3WVRqcnFHUXlaLWFWbmd1MzhFMnVxOVdVNUlIa3g1bTBPczlmcUlyRV8tYmNGNmdIaUhXTEZwVEYzRkN1ZjhKZHVhUlRaRXV6VWhWbkxYMVpNQVVMdHlXUWlmajA2TzkxZGhhdEdHTkNwRU5TTDdTOWp5OFB3?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2I4YnBtS3h0RXRmQWk0d3dhZEJPRzBYTUt3Q3h4Rk5abnZ3XzdIcE9rQnhYNk5LSGl2djFJWS1qNl9NX2lMM1lzVWo3R2pJRWlJT2pBVzRqTEtaQWVtZlRYM3lCN3lpTzRMbk9pQzFNQ3VRUG1lVlkxU2NRQzdjMXUtSjlpVEN1UDBhZQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mZGxSUzB5bmhmcHk2d21LaHlua1RSbm9vR292b3pTR0h3eTR5WVE1c0NIbGc1QUFib2lxZjNQbEg0Z1VTYlNjU2t2MzNKNmZjcmlBOGFJa094ZkYwOXJDdjhaZUxRUmVZNkk1ZG9tanVhWjV3ZVFQdE14OGdwUQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/gifts-for-men"
+        },
+        {
+          "outlet": "FASHION Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DbF9FMFByRVc4RmhFaDh4ZW95bHh1Q3U4Qm04Tlh5YVFDOTY4UXc4TzhmZ21Lbm5zR2MzVkRIMl9PUkpPMVZtejZRYzhZTDFKU2hRd2RLSTZsQ3Judjk2Q1Fwa1hEczZTdVZ4QWI2TUpkQVVGaTNVdFcwZHhIYWM?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
-      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 6 outlets, including The Daily Scrum News and StreetInsider.",
-      "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Lola Casademunt By Maite - Fashion Week - Fashion shows - Womenswear - Spring-Summer 2024 - Barcelona - FashionNetwork - The World's Fashion Business News. Covered by 11 outlets, including The Daily Scrum News and StreetInsider.",
+      "image": "images/lola-casademunt-by-maite-fashion-week-fashion-shows-womenswe.jpg",
+      "image_kind": "placeholder"
     },
     {
-      "id": "the-best-congolese-fashion-at-kivu-fashion-week-the-root",
-      "headline": "The Best Congolese Fashion At Kivu Fashion Week - The Root",
+      "id": "this-fashion-pr-turned-farmer-has-brought-her-ibiza-wellness",
+      "headline": "This Fashion PR Turned Farmer Has Brought Her Ibiza Wellness Brand To London - British Vogue",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODVaTU5jZnRjemROcE5TMHJZaEdyODlLZXZqMFpTSmZsRy1SOU9oSUxxZ040S21POGx0TzZMRzNOZy1rZVdrMXhjakdnZ0xKTFZweGJEdnBFNHZwRGFOMHAtMm0xZEhETDBNY21jbi1KQTlwYjdMd2k3VzFMVlZKOFRrWEc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX1JDT3FCM09iYWIzLXh3aU9ZbG5nMVlEQVhTck1pRzhLUGZibG5XQmFkc1hBZU9kdXRiNTFzRlkzUnFwU1hBRkEtV0hac0IzODZuRUdwUmJNNDdrV1hEVlRWcG5nV1dRZ0lLaXRLc2F0QQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3dnlvd3lmQU1rZEUyeGI3YXNVQko0bFhhX2VoclJIc0tsZ2diQW9hdm1TR25kNTlWZDJ2THAyVHVtU1ctXzdCclY0c2NuR0JVVU42Ty12RThFMW9yRjJaX1p2X3M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWEhPWFV5Uk1Xa0VwSDd0QmM5WFZ5dkRNa3hiQ0tPdHZDRm5vd0pPVm51a1dFaGFISlAxa3g2YjdpMXFBMmxsM3gzQTk2emxtNjMzTmptaVhLZ0tPeDVyWno2TVFYVlJiZ2c?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UYlkteVJGRmZWckJCQWZMbEtHa09fWjlsTFNlSDJzNHVGRlZJTnBlZWJLSmxnbWtqQTJNV2dLTkNRdmUwbTcwcUVlOU1xMFJzOGpBR2lXYzVjMGxKWEppN1piTHZvOUhZdElzem9SbFl4Zw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rUnpESlRRY091aHNwRzljTmZtcFhOYnpMeTRMS3RYNEhmZjNBSTE2OVg0UnpYM0hMa2ZOWU5EWVFCTVJBLU9Xekh4TFZnTGdiOWxJanlYSVFzS1dKY2w4VlFjbzA1dFU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JSE5LNE8zZC1aM2hDTEpobEYyWjI3cGREcEIxd180ZXVNTHNGNzRUMUhuVXpoRkZnQVNKMFlDMjZFVEdMY0x6UGFNSWZkUG5OeDJz?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 09:17 PM IST",
+      "brief": "This Fashion PR Turned Farmer Has Brought Her Ibiza Wellness Brand To London. Covered by Vogue and British Vogue.",
+      "image": "images/this-fashion-pr-turned-farmer-has-brought-her-ibiza-wellness.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "azerbaijani-designer-impresses-audience-at-morocco-s-rabat-f",
+      "headline": "Azerbaijani designer impresses audience at Morocco's Rabat Fashion Week [PHOTOS] - AzerNews",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -500,24 +677,54 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Root",
+          "outlet": "AzerNews",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQdHBJZ1BxZEhVdHoyM0M4ckxxWFQ0TFQ2OFhjMVVVcW93YldSRFp3QjdnSHdSbWNWNkRIdTA4T1hyLS1uN3hIaUNocVM2LS1Lc3BYVFp6NC0?oc=5"
         },
         {
-          "outlet": "Vogue",
+          "outlet": "azərtac",
           "type": "news",
-          "url": "https://www.vogue.com/article/gifts-for-men"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE43TlU4ejRHS0tHRERNYXpJR25DbVF0a0NzamJsd21oN3lBcTV2cU9vMk1RN1JlQkdIeXo1Q21OanFCX3JLYmt1bXFUbm8xdFZZZUtBNXMxNWlFcW5ZX1pSWVR5UGZ2enkzVVFINHRpdG4zcFh2RHNvLTRRWjRIZ284MU1UanJ5TmlTWXl1X3lEVTF1dW1selFBQ19fM1E?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 07:41 PM IST",
-      "brief": "The Best Congolese Fashion At Kivu Fashion Week. Covered by The Root and Vogue.",
-      "image": "images/the-best-congolese-fashion-at-kivu-fashion-week-the-root.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "published_at_ist": "17 Dec 2026, 08:17 PM IST",
+      "brief": "Azerbaijani designer impresses audience at Morocco's Rabat Fashion Week [PHOTOS]. Covered by AzerNews and azərtac.",
+      "image": "images/azerbaijani-designer-impresses-audience-at-morocco-s-rabat-f.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "harris-reed-designed-an-entire-couture-collection-on-a-folda",
+      "headline": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week - Fashion Times UK",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "UK",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "shattered.io",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFpoUHZEVl9FLVZPeXZXei11Y1dPc1haNlBfWWlVMF8wV21ZM01WaXA0YmZaM3JQY24xcnUtQ1ZydTBnU0N0WjVNSEIzb01BSnJlaGxGYWMxZmF5TDVxM05YYTZsTFF5MERjbHdNT2pyQXp5aUlwQWlBV2NsN0tha3BhN0c3YzlGOFI0VGFqTy1hdVdjZjhodzE1VmhxaWd5M1E?oc=5"
+        },
+        {
+          "outlet": "Fashion Times UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ3RaSTREc0dBb3lIQlg3SzNWZjdoRmJTbnVrUS0zVjJHWmNUcE1yU2lFV0FvV1dZZFJaVFZmTWJQc3FGd05vOGFYM2xZVjdhT0w2TG9qRHhmQmtJZDVrclFoQ3k4Ylg0NUJFTEw3TE45ZmdqR21iLUhxQnNUQmxqVS1KOGtENUp2S0ZBSG8wM2ZjSS1WemNGcDRvNG96c1lvLTYwdVhpVjJCNjE3X09QM242eGFOalVZSGJZdm9n?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 06:02 PM IST",
+      "brief": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week. Covered by shattered.io and Fashion Times UK.",
+      "image": "images/harris-reed-designed-an-entire-couture-collection-on-a-folda.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "for-sustainable-fashion-2026-was-a-year-of-contradictions",
