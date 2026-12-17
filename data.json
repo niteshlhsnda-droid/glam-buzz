@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:24 UTC",
+  "generated_at": "2026-12-17 00:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 80,
+      "items": 82,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 04:15 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:00 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:00 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 05:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "17 Dec 2026, 06:22 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:43 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 04:17 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "17 Dec 2026, 05:20 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 03:48 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "16 Dec 2026, 05:44 PM IST",
-      "newest_age_hours": 12.2,
+      "newest_age_hours": 12.7,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 01:43 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 05:54 AM IST",
-  "story_count": 13,
+  "generated_at_ist": "17 Dec 2026, 06:24 AM IST",
+  "story_count": 12,
   "us_count": 11,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 4,
-    "celebrity-style": 5,
+    "celebrity-style": 4,
     "fashion-week": 2,
     "designer": 1,
     "beauty": 1
@@ -185,14 +185,19 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzZiM2dOb2syb0NRUzZpUkltek43TUtDMkRKbnZLSGNfZzZna0ZHRHJsNHQ3ZThKUFlUb2R3ODA4NmJDTFpISlhPMGVCRGpwWmN1M01IODBMeUFyVjdiT0Q3eWptLUI5X3JqNXlXVl9MRlJzeFVpVUpVRnZ0amxaYUE3TU14VkNYNjNaTzFFQlhpSWVQUW1HU2h4dmZWcHFjM1E?oc=5"
         },
         {
-          "outlet": "MuggleNet",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
-        },
-        {
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRm1iM0tCZVhqc2NEQTcwbjYxSVJkeU5RYTRqM1dZVDc1Z2Y2V0hGRHN5Y0tFLWlrbW8zQVpmNTJyV1hMaHFHekZZN3lwbVpVLWVHeHBrQ0F3N1d5YXhNUzU3WW1SWHc3Wk1yalJNVnl1LUpMVVFaUV9WOGtZc29PS1Y3ZDYxWFB4TndKX2ZkQ0VrVFBKM3VGcFVJczJ3QnhjRU5ITGkyVGtxdENxOUVDcU9BTll4OS1TenpHaUJoOGV4M0Q1VzVLVjBtSHdHSjM4bVloVFBIeWM5Y1JCRG1UVm1rZHdsdw?oc=5"
+        },
+        {
+          "outlet": "azcentral.com and The Arizona Republic",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWJJbnhyOVJvVGtHMGNGcU45TXhBcjBNLWZuZ2pXaWN6cm5sME1jaFZ2cDVYbWFvQmd1ckpGTjRBbEpCT014NXBXNHR3VG1hRUpaMHQ3dkZzeHJabDJPcHVrQWFzRWxoZVlzdGVCR09tQ1VHMHFqZXl4T3pfREZoVEdBejVFZ3l5b0xfeC1lMmdNUjBZWTNQOXVrQkY4dl9ETUFfaWZQWmV0eGZxSnI0NHhhb284Zkx0M0JTMDUyN0FrV1hlZnd0bnNCOGhkU2RFQWttYXZFUnAyaEJkdGRwYWVDUVZLV1E?oc=5"
+        },
+        {
+          "outlet": "MuggleNet",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWU5iRXBfSkRsZkhYQjJEYWctT2VNQmxhcTF3bnZOb3d6YXkwZHZmUmVnQ2Z1NGRBb3lIRVRiNGl1TnVWVkhab2hnbFMtdlBjZnBibDAxRHJYYjBUVnZDOVFSbkcyTWVZWERNU2RTeUNETV9TYnNjUzJYMndXcjFpOEtrSGUtYWpJ?oc=5"
         },
         {
           "outlet": "Forbes",
@@ -213,21 +218,6 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU21tVHU3UEdrWEFocG5OaHJWSG1xWXlsc3VGVTlfck5hMzI2ejVmUmlYV3dldmVHZVFXUEprbVVXRHBoREhYSVFTbFNvOXh5V083Z1NwTERKSkdVUnhTMVZiV011bHk4YTAwcXZqRGVXRGpKWjZBOWdQaGFQQnZSckFiTW5ZdmFoUnVqY3ZoN25VNWFfcHV1TQ?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OUE85VHdiREVOVjh5S3ZZUXQ1UEhEVHBkek4zWEVYODNiSHJGWFhIbWFSbG02VDNhM0p4RDhaanlSbHk0bWdJa3pIYlZLZWZGdWxB?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFF6REVnZUJNbkdvUVpDNmpUU29mVWJlckktUEdybi14TUFRUTk1YlZpMVg5VmFCWDJmN3FmVTB1d2FKZEI1dTVFUTB2cWRmUFQwY0RCOF9MSmJuX3psWnNFLV93aU9CQ2o5VkQ2YXpKTWFvX3NjZXFPZHZjZlhRSWgzSVl3c21wYnJPQ2JRX1R5TTla?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkpHdHhiYWpLdjJTajh4aVY4a0ZfaVdZUGJxQXRTQ0lVRmItWHQ0R05zY1N2WW14OFN2R2tkMXhabkZKSEhZNXVKT2FYZkRVckZRNHpQTE9iV3I2bmh3V1A4UnRQREl1Q2lEVjZKak41R0RQdTlrMm5nd1NaS0luZHdEVlNjZV9RUlVkcFRXS29XUlJMclhWYTJrUEtaZw?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -258,6 +248,16 @@
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkpHdHhiYWpLdjJTajh4aVY4a0ZfaVdZUGJxQXRTQ0lVRmItWHQ0R05zY1N2WW14OFN2R2tkMXhabkZKSEhZNXVKT2FYZkRVckZRNHpQTE9iV3I2bmh3V1A4UnRQREl1Q2lEVjZKak41R0RQdTlrMm5nd1NaS0luZHdEVlNjZV9RUlVkcFRXS29XUlJMclhWYTJrUEtaZw?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFF6REVnZUJNbkdvUVpDNmpUU29mVWJlckktUEdybi14TUFRUTk1YlZpMVg5VmFCWDJmN3FmVTB1d2FKZEI1dTVFUTB2cWRmUFQwY0RCOF9MSmJuX3psWnNFLV93aU9CQ2o5VkQ2YXpKTWFvX3NjZXFPZHZjZlhRSWgzSVl3c21wYnJPQ2JRX1R5TTla?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -355,7 +355,8 @@
       "published_at_ist": "17 Dec 2026, 04:50 AM IST",
       "brief": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and The Daily Beast.",
       "image": "images/world-leader-58-earns-best-dressed-title-at-global-summit-ne.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "this-year-the-shopper-s-first-choice-in-fashion-is-secondhan",
@@ -496,8 +497,8 @@
       "image_credit": ""
     },
     {
-      "id": "milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared",
-      "headline": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News",
+      "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
+      "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-16",
       "region": "US",
@@ -566,14 +567,19 @@
           "outlet": "FashionNetwork - The World's Fashion Business News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         }
       ],
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 02:27 AM IST",
-      "brief": "Milan Men’s Fashion Week will see Woolrich debut as Dsquared2 returns - FashionNetwork - The World's Fashion Business News. Covered by 9 outlets, including FASHION Magazine and dscene magazine.",
-      "image": "images/milan-men-s-fashion-week-will-see-woolrich-debut-as-dsquared.jpg",
+      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 9 outlets, including FASHION Magazine and dscene magazine.",
+      "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
       "image_kind": "photo"
     },
     {
@@ -702,38 +708,6 @@
       "published_at_ist": "16 Dec 2026, 05:44 PM IST",
       "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
       "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "10-timeless-celebrity-engagement-rings-that-will-never-go-ou",
-      "headline": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية",
-      "summary": "",
-      "date": "2026-12-15",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cXlBRDZ2RHVlWXRsb1FjZ1JzQXBWaVZ3VThMM3R0Z1doYW5xM0pUbWQ1aGVvZ0hXN1FVeEpYTXd4ZXFEbGJKVmdDQ1ZpZC1YZHpEX0hsZnNPOWV6djJmVm9NSDJNQ0dKc3c?oc=5"
-        },
-        {
-          "outlet": "شبكة تواصل الإخبارية",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qQmNubC1GNjQ1bnhncGNMUk5yQjhod2Y4WUp6NTBlUUh3dXdNX1I4M19oZVE2aVVhR3BPOGwwOU5jSVNzakVCVlQ2cXhtd3c1UkpB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "15 Dec 2026, 11:34 PM IST",
-      "brief": "10 Timeless Celebrity Engagement Rings That Will Never Go Out of Style - شبكة تواصل الإخبارية. Covered by InStyle and شبكة تواصل الإخبارية.",
-      "image": "images/10-timeless-celebrity-engagement-rings-that-will-never-go-ou.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
