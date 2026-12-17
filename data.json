@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 13:54 UTC",
+  "generated_at": "2026-12-17 14:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:21 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:21 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:42 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 52,
+      "items": 51,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 05:42 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:40 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:40 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 07:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "17 Dec 2026, 07:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:03 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 02:52 AM IST",
-      "newest_age_hours": 16.5,
+      "newest_ist": "17 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 06:49 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "17 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 17.3,
+      "newest_ist": "17 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 06:56 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "17 Dec 2026, 05:32 PM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:34 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 25,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:29 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -144,23 +144,54 @@
       "items": 25,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:23 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 07:24 PM IST",
-  "story_count": 13,
-  "us_count": 10,
+  "generated_at_ist": "17 Dec 2026, 07:54 PM IST",
+  "story_count": 12,
+  "us_count": 11,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 5,
-    "celebrity-style": 4,
-    "fashion-week": 2,
+    "fashion-week": 3,
+    "red-carpet": 4,
+    "celebrity-style": 3,
     "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-best-congolese-fashion-at-kivu-fashion-week-the-root",
+      "headline": "The Best Congolese Fashion At Kivu Fashion Week - The Root",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/gifts-for-men"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 07:41 PM IST",
+      "brief": "The Best Congolese Fashion At Kivu Fashion Week. Covered by The Root and Vogue.",
+      "image": "images/the-best-congolese-fashion-at-kivu-fashion-week-the-root.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear",
       "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Parade Magazine",
@@ -179,14 +210,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHFNWkdzcmNXelpuZjZmOXAtY2lSSE05dnhTVlBXWmNZa09lWVZpOFB0b1BteEpTY0hXZUNMekdMbUk5T25GVFlneVgyVGFZbnNWZUQ2RV9UcGlzWmItUUFQNGI1NW9LNU9EWmFIUG4wQTQ4RUp4VU1zRktGSWhDVXpkRzBEenhhdWdNbC1vQ2ROcjY0aXZSWW54b1N6dU5pbk9CWFdya09DWkQ1MVI1SGRYaG9SVXJzSFFiejRxQTU5Vi1yaG1NdF9HQ1B6SjMtOS1RRXE4c1RvTU9DMURsd3VoWFk4Nl8zYTM1RFRyTmdwLXJWSUE?oc=5"
         },
         {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOThaQlptM1hvV0NVVDdvUUJhSnVlcldSc0RCbnQ2RzhCUmRKSTRYVGV6cm96cVNPSWx1NDlScEo4VldBRWFLYnN4bGVsLXhGS1NNQVdMVjRaWWY1NlZiSlE4YXRjV1ZKOGR0MWpqMG55Y212eFFjM1c1bXdBSThQTUt3RWNwbmJ3dFgwcTRYd25hQmUtdDJaMkY4MjRlLTJXVWxqNkwzS0pTNnZ3Q1E1MDZQZHNKc1ZBa1EyeDdpSVM5QmFsSW80OTljQ0F6cWhoOEVXSHhPSkNrWDltMFhDdnJQcXRhWGN2NlQ3WXJ6WWpQeGtjb0E?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTkJjaENhNnJVV2hNNUMzdEFobC03Q0R4VlFXQVJZdDJaWVZaVGllMUtXaU52aWFXMnFJY2h1elJfM0oyb25KUi1zbGloSEVwRFo1UENXTFltNTByNEFKWUdZaTBGUQ?oc=5"
-        },
-        {
-          "outlet": "Just Jared",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzlRam81RHlVV3hTeU5SZDFlS0JxVzQySHJhQmRoSmt4RWgtSWxXcFlUc1plSTJmbzhrdVMyR1RSODBKb0JzMmFWWEs4TWJhYlN1NXlPaVJQckl2MXFnYlZqQkRucVdyWG85bjR0QlJsRzZzcEIzRExVb3BwS3JMdk12SktFb2ozZV9xRUNxeWpTNzg1eWFLU3p4N1h3UnVCMjkxOEluSEZISksyTWp5a1JQS1JKbVI3THZ1a1N5SEp3bE5Hc2V1ZV82NTAzZVRLZmp1YlpuMA?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -198,9 +229,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 07:21 PM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 4 outlets, including Parade Magazine and IMDb.",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 4 outlets, including Parade Magazine and NewsBreak: Local News & Alerts.",
       "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "cha-joo-young-turns-heads-on-red-carpet-at-seoul-internation",
@@ -364,8 +396,8 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
-      "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
+      "id": "super-chic-milan-fashion-week-2026-showcases-international-f",
+      "headline": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano - StreetInsider",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -414,29 +446,14 @@
           "outlet": "Oui Speak Fashion",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenNkX21ZZ1FYZ0JIOUpqWWc4WTRCenBvdnJOdlZjMGZLV20tTlVTWmdTM1dzSUhwTkFHODRjRjY1U1dOcTFySWpscVg5UE1fUDBqb2pZX1pTTHdLMWdxcWJnOThoS0g5WXFfQXNtc3hhZnEyREJhaUhDeE93UmtRNU9aWTdhb01uQkVuczh4RWVGY0R2OC16QUgwSjBlTE1TVUxFUlZzSEl4R2pUSDF3aF96UGNibk5X?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:09 AM IST",
-      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 5 outlets, including The Daily Scrum News and StreetInsider.",
-      "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
+      "brief": "Super Chic Milan Fashion Week 2026 Showcases International Fashion and Runway Talent at Pergola15 Milano. Covered by 4 outlets, including The Daily Scrum News and StreetInsider.",
+      "image": "images/super-chic-milan-fashion-week-2026-showcases-international-f.jpg",
       "image_kind": "photo"
     },
     {
@@ -472,43 +489,11 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "anya-taylor-joy-s-reptilian-mugler-look-for-the-dune-press-t",
-      "headline": "Anya Taylor-Joy’s Reptilian Mugler Look for the ‘Dune’ Press Tour - Red Carpet Fashion Awards",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXp4c215UVFhZ0xweDVxamltOFFmN0VWckFrcUdkYk9zLXdvU2NreEpobk1uWjIzZXdhYVktLXp1MVlUTHFCTVIwOUhSakxMUkRMclVGRmRLQnNJcWJPcEtCQUl4SklaaGFSUjNOOVBSX1B0eEc4ZHBlNHlVNkNINF9HdXYwdkFSMkFWRUdGNGlrX19uVzJ1RkJ3eHFPak0xb3MzcE52NURjR3VNb285Q3lyaw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlFkVzg1MmRRNzh2eUhaSlk3NW5UVEVyU1Vha0N2WU41RE1oY0F3OVQ0cTdkdm1VYXc0cDllQ2RuN0RhM2xLelp5NklOV2FWQ2RHN083cTB2T1V0WmVfVVkyNDlnNVJza29QVHFMM1lkbFhxSU0xRHlUYlhjVkVlTmtMSnNNSmlfa0ZPaW95Nlc1MEFMMDE5TXJ3UFp3WGUtdnpiYUF3?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 07:32 AM IST",
-      "brief": "Anya Taylor-Joy’s Reptilian Mugler Look for the ‘Dune’ Press Tour. Covered by Red Carpet Fashion Awards and WWD.",
-      "image": "images/anya-taylor-joy-s-reptilian-mugler-look-for-the-dune-press-t.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "world-leader-58-earns-best-dressed-title-at-global-summit-ne",
       "headline": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts",
       "summary": "",
       "date": "2026-12-16",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -516,55 +501,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Daily Beast",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1NmR3QzTDliMG5kQ29XWnJHS2hfQlZOUkg0OTlIb0FCbC1WQkhsb2lTd2s1UXgzcjd1Z2Z3Q1BzbWR0NFJZNzFBaHZka252Smx1VkFDYlRWR3duN2hzQmpoYjV6VHdtM3VLSmpuSmh6MDROM1QxS3UtSk9jdlNTb25lal9NbFlXZm1qUzdUVEwyN0lsY3RTVGdWV1dRQlhOTEZ3cVlSZkZWTGZ4TXc?oc=5"
-        },
-        {
           "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkRyVVVQYTFwaUV5cWUyYTBJT2ZhNVdfdTJjSDJyNDVTSUkwVHVZcHU1N3JZZ25qdFBkWmRBbkNGZU9xVllZSjZ2MFZTbGlSX1ZiQU5GSlFXb0RxM0dlcy1iOXpkTjFrblNid2RCMWpaZWtDRy1hbXM5ZlJ4VzdIa1ZaSHp6eEllcWhudy0yTVNWcjdibW1CX2R2d19CX0swQXFvYXV3VkgtSmtZZWJOUWZrZE9uM2wyS3c?oc=5"
+        },
+        {
+          "outlet": "The Daily Beast",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1NmR3QzTDliMG5kQ29XWnJHS2hfQlZOUkg0OTlIb0FCbC1WQkhsb2lTd2s1UXgzcjd1Z2Z3Q1BzbWR0NFJZNzFBaHZka252Smx1VkFDYlRWR3duN2hzQmpoYjV6VHdtM3VLSmpuSmh6MDROM1QxS3UtSk9jdlNTb25lal9NbFlXZm1qUzdUVEwyN0lsY3RTVGdWV1dRQlhOTEZ3cVlSZkZWTGZ4TXc?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "17 Dec 2026, 05:22 AM IST",
-      "brief": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts. Covered by The Daily Beast and NewsBreak: Local News & Alerts.",
+      "brief": "World Leader, 58, Earns ‘Best Dressed’ Title at Global Summit - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and The Daily Beast.",
       "image": "images/world-leader-58-earns-best-dressed-title-at-global-summit-ne.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
-      "headline": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party - Page Six",
-      "summary": "",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnR1S2JuR3NMZXRsbHZXVktxUUdaaG5IVmZhT2F0YXZqd1g2alh5cnlBVks5RHA0VldqdV95dW5qMGNLeWtnbTdhMERGcjJNblJXWnRINl9FOVlEZUVfdVJtU2JRb2xzbG50T1JwcUpqZERkYkhoNmFGeWJsQUw1d0RvR1BXdFdPQzdQR1hwLVVNRjYyMEg1NG5hMFRQdTAxRmZwX0Y3cFZXYnM?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXc5bFk5Z3NpTTVqbXJNeXNLUVV5ckpIbmFNYTM1MGlEenQ2RVEwR19OdW1BN1U1ZmxaejdhV3RGX2E4RUhsS2RHWFVGMUpiUy1QT3k2enhJZFMwb2V5cHV6VlpycnFaQ0NwZXJ6TV9PUERsWk9UUWhNenVtT1dQOWJCRHNNVS0yaEREbDU4aXJLTkZGV3J0RWNyZWlBdnEwUnQ3bWpFZFZYZlMyS3dwNGJCbnNpNUQ0bFVmcU1taXZoVzNhbE9ySmRzemVNczFP?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 02:37 AM IST",
-      "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by Who What Wear and Page Six.",
-      "image": "images/karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
