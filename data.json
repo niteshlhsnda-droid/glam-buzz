@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 18:24 UTC",
+  "generated_at": "2026-12-17 18:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "18 Dec 2026, 12:07 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "18 Dec 2026, 12:06 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 51,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 05:42 PM IST",
-      "newest_age_hours": 6.2,
+      "newest_ist": "18 Dec 2026, 12:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 47,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 06:27 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_ist": "18 Dec 2026, 12:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 10:47 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 10:47 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:14 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "18 Dec 2026, 12:12 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:40 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:52 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "18 Dec 2026, 12:16 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 10:26 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "17 Dec 2026, 11:43 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 10:54 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "17 Dec 2026, 11:32 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:29 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -144,23 +144,178 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 09:44 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     }
   ],
-  "generated_at_ist": "17 Dec 2026, 11:54 PM IST",
-  "story_count": 10,
-  "us_count": 8,
+  "generated_at_ist": "18 Dec 2026, 12:24 AM IST",
+  "story_count": 11,
+  "us_count": 11,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 0,
   "category_counts": {
-    "fashion-week": 3,
     "red-carpet": 3,
-    "celebrity-style": 3,
+    "celebrity-style": 4,
+    "fashion-week": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear",
+      "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Yahoo",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "closerweekly.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGRRQnIxcHp5N2UxSUxVSVdjVmVNaE9fWVlTYzFDaXdHR1RiUTEzU2xsNi01Rjl0dW1vV0YzZFVuM0RBempsMThMODRNZ1pDSXpxWHpoR2t3YTZZYkJVMXpXdEdaNTVoeFZzeWlBR0N3VFRicEVON01uRWdTMHVLNzVUQVMtX0xUVGd6WUtqenROQXVvVldldi1XUm1TR3l0WnhTOS1XRGppekUyenVKQ1djb1NyeFM1U2Fra3BKNVpRd3RSTWhz?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1pKU2p5Y0l4ZmNEdTkzcXA4NFhZXy0yb19JSjlGQ0Nsc2FhN0ZwakVEb0NHUEJkczBhTlh4YlVpcVNjZWJwUGxmcmtFOEpxLTJRYS04eVNjbGREaFk4SjZyajJ6MjRRakwxYTZFc0k3bVdwQ0gzbWpiSnZaWkZkV0ExWl9RU05PMTJmNzlCa1dXT1pyVkxMTHBGZ1IxUDVJOFdYTkRqdWhqN2ZyeTk2VV9xSkp2Y2hsMHBJd1puM1FqZEpvTkJsSGpR?oc=5"
+        },
+        {
+          "outlet": "InStyle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1p3RkN1MWxwRU9EQjZlT1lZd2lIMzZMWFc2ZEZoS250Y2JlU19mRlpVUDdDU1d5d21xOU1SYmZudnJ6RU53dmhkamdwbFIyYjhYZE1KSUZ5U0JNQ2ZFMHNSMC14OHlVaW9PS25NUWMwckFFaWI0UzlHalJaZmkwTVFtUTJVMXhnQTBLdjJIWXhUY21xZTlSNm5OMzAxZw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFY4WE5Ib01JRUZFQUh3cTF2RldFNFlMdEctaEhJYWtOV0U3c2hXdHlCdTFpZlplT2ZPSVVWeW93U3U4RUFnYWwwcURmbE5OVk9LTUtYZ01EamZQdXN2eW54Y3RYdGczWUw3ZGJMXzB3VEdpTEpZbVBnWWdPVzMxOVdid0Jmd0RLVktYTDZQeWxJQ3BUMlNpNW1MVnZWZw?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcV9KWmNkMkhYbEcyVXVIVmFqakMtX0c1WXJ2OGNxX3BfSFZ4cWZhdWc3STFnTU1iZ0c5d1ZRYWhyMGU5OFgyTXEzUnhWd19PajVnajJzVERQVzlrb2doTWs2VUJpTTJEa0FSb3E1a0dnbTc2NXhVU0lPcGoxb3dOd1l4ZnBhNkRXakprMGJwX3RYLVRDN1ZWTUJhSFQ3cFl2LURGcWI5eDBlWkNITFphS1JNaWJmZmdCbzFSNThwNFhRXy11Q0pPV2lyWVczNGM?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbno2T0FwWVpWLTZHSzlaV2h5NTYwdF9KV0piQmluZEZxRmd5Q3A5amZmbk83NkNzSkdYd0JIUzkwVnlTbXRTQ1gxTGJKang2Z0ZzNkcwVXZTZ0JxV29UcTFsNFUzbURNcE5vMllxUm1ub3oyX2d5bzhyZWM5bEtVMWU1aUdIODJfS3FrWG90RjdwVU1kLVZTbU1TOVpNalU?oc=5"
+        },
+        {
+          "outlet": "HELLO!",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFYSXkwa1EzM1ZFQm82Tl8tNnNpN1lLTGZMMTNDQTduTVdsX09OWlE0dWhCOWhwbDRGenRyNkkxN2NqM3ZjaGlEYUdneF9OUk1qM3dsSEF5cTROS0twSU92TXgzSEV6YzFnR2dXWFhOcG5YcmNNc0pUWkxvUjYza0k1OFlXemp1M2lmdmx0SGxJUGxLaXZxMWJsekI?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 12:07 AM IST",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 6 outlets, including closerweekly.com and Page Six.",
+      "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "anya-taylor-joy-pairs-jude-sandals-with-pistachio-green-dres",
+      "headline": "Anya Taylor-Joy Pairs Jude Sandals With Pistachio Green Dress for ‘Dune: Part Three’ Press",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc25qOUFDNjBPYnRrZGU1NmRfOE15bzdYN0djMlNpR3AyQzYzVHNiVV9YRmNVeFRPbVAyZTRDT2ZJNzJGNWFVTjI3dkZpWGY1WnN5SklfMUR6VDZCTkRmZG5SbE1XMXlRZEtaOTRjTkQyOWJRck1YcmFtcFBybTFWR3h2Q2l6eFJxUnJJdzFLWXduT2FyWXdTRDVJN2RnM0lLWHI3RS1wak9ZWllUWGIxZFVHZkFMRVJvakJMd3hldXJEMGVESW9KZA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUE5SUZ1QmdPVG9tVkMyYUdvVFBSS0hWdmZMWHBUamxYUEt2RGtSVVFhdXR6Y1NFZExKQkZ6SnFaTGJ4UnBTdnk0dGtGT2U3NFNjd1VxclkxbXJQQTI0UFBMRm5qSm80ZTRfdWJaMk1ScXdCNUloNDZHQVJUUGNVTWFDdVNLaXhPZmxVSktzUjZkMGt0WVE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jude-sandals-dune-press-1239503328/"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "17 Dec 2026, 11:58 PM IST",
+      "brief": "Anya Taylor-Joy Pairs Jude Sandals With Pistachio Green Dress for ‘Dune: Part Three’ Press. Covered by 4 outlets, including Red Carpet Fashion Awards and IMDb.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/anya-taylor-joy-pairs-jude-sandals-with-pistachio-green-dres.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "aspect-filmfare-ott-awards-2026-sara-ali-khan-and-triptii-di",
+      "headline": "Aspect Filmfare OTT Awards 2026: Sara Ali Khan And Triptii Dimri Stun On The Red Carpet | Filmfare.com - Filmfare",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Moneycontrol.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVzR5Mk5FTmhLUVFLbEpCZHY1ZU5zR0t1VjhzMlJSUzhxa3dYdVZ5ay14MGpFX1A3aXZ4U0dCU2N1bVRUbEZCS1BrTXdQSURqNldvUzVZNVVodURwVlQ4c3UyYjVhY0FjcDNaT1NmOG12SUFtbllQTzg1VnlWeDBnYllKWC1LZWIxdnZsVmVIdFo4QUJmcnFuRlVfTmdrQ250Q1MyTk5KN1BEZlZ5Tm1NNDY1b3Iycmw4d3lBMTY4YjFMUUtJa2UtS0psUTRaVWZLYjZCNzRHc21BMU9f0gHiAUFVX3lxTE5GX1MxblljRjdDaUlGaW9KeU9YR0J3Mjh6ck1nOGczTmFDMXRsbmRpalRuY2FrbUlKSjB0aXBicFJBR01VMnhTeThtZzh0aGdaZGotSmljaUh1aENHaTBNQTJFRl9RenQ4RndQdEE2elU4UE56dWZBVmVibUZueWhTeUg0TW9PZUh2RHNaVC12b3pTY3FtSWtTLWZTWk5JTzVZSXVFR1U3dnlQTTBXMngtbG9sWmx4Unhsc18tSWdGLUVQSHg0akNGWVBWZmw0c1VDMWxoQmNTb2hzQmRuMXZHY2c?oc=5"
+        },
+        {
+          "outlet": "Filmfare",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeUo3RWZVT0JtZ0VtbmdCejhYQkpYcVpJYVlsamVoWUNMUnB5aHlUM2h2SzFRTndGOEpkSlc3bEZabEE2MDl2ZEVJU1p4d0hoV3dmdjlqMTNMNXpnTjFJQzRiaDhzWnlTTDdDclJqeDV3T0UwQWZNOVVsSDk1TlVZeWxma3Z5YkI5Q0tXbERCN21Vb2d0QXdzTUxuai14M1AzaHZvVDc2ZGl3NHhlem1zOEtmdU5GNTBLUlFzTW10MEt3T2VGd1HSAcQBQVVfeXFMTXl3S3JNVjhBczZSVkFkSWNkeldUTnlpX0hQX1hFc2NtVU1vbGFtbl9VMXA5Z3RDNG9aWDJZdzczcG1LTGpuQ1lYUi1UeXlBV0dDTF9PT1ZUa2JWR3RmYWg2ekVkVmdIVzVKNC02TkNMM0VqdHZCcGdLSkplelV1SE9ScUcyT1pWZm8zUThVcElWN1J0NmRIMXFDMzVmOUZHcE1ZaG84VDBjVkhxLTc3cGtYdVRCZ0VMdHg1MTlnSkpoX2VsXw?oc=5"
+        },
+        {
+          "outlet": "Filmfare",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUJNZXBaWmh5M2tGVlJqN0t4M1MybEpJOGpzXzNUb05SR1FxNkQzdkdxYzBQUnhrU2k2RmNnTzJOQnV6Q1Z6amhVSWxQUEpUcFZ2WWJibjhLcWVIeFJJNHVhUXRGbFFuUFhkandVVUtybjlPeUpULXlsSHAydVhfOG9lamphbmNGVHNkUHVWb0VXQXd2OVVmVHpER19hOHJWWUxycU0xNVVab2JBWVFUcXNZbzV5OG9qZ1BXaUZYcTNYOFpQUVl3VdIBxwFBVV95cUxNSF9SdkVHejl5azliRVk3UTdXLVVsNHdBRnlRRTB3V2tDaU40akctOF9JTS05dk9UdmNnUHdLY21fTVg1RTdlUkhOVExCempEQTI1TV9TdEk3MndOQVJKUTJueGtPaWZUcmp5R3FnUldrdUQ3eEhJUTNxcnAwQThmU3B6QUxsM193WXlTN29mWWE1TEpDSmFLNlJqdW1BamRZTHNnSXBDTnkzX0hZajVPTEFyMEhNUWdyQ1k3dEtyX2NBdlQwTV9F?oc=5"
+        },
+        {
+          "outlet": "Filmfare",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3hpd0xONGhwajBrcDhtcVNic0xaLWtoZzlzbGxPZV91UGZWY0RsSXhxWEtFcXpzT2RfcTl2dndlV2ZpRG9DRzFoblBSaEU0T2dWaVlXV0tTbWswaE9VQkl4ekpVTTlNWm1fNzdIbExEdXR2VGxyMEkybmlxd25GcDV3anBQQXB1T1BLWW1KS3Z4TDhYUDVoeTlKdFRaakEycURVMnpWRzhUU0x0M3N2V0xuanV5TXRYcGfSAbgBQVVfeXFMT01TeEpkTmduZ2JDWEs5WjB4WnZqMnJEeGZpcnlaQWNmY0JiekltOEhUdjR6UzdpY1VZZ3JUdm1EcW45T3hkN0FlQ3JDUXYyZTRMbmFtZS01aU1wMk4wcmVGQ2V3bjZEYmx3emlVeHllWHlteUNNT0RPbGxObWV5UGlzVy11T0JKZFRtRTdvM21FM0gtcVljeGFQYVp4dm5JTmtJYVJrZVA1dUd0V0tYMjZxcDIyNG5KNQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 11:28 PM IST",
+      "brief": "Aspect Filmfare OTT Awards 2026: Sara Ali Khan And Triptii Dimri Stun On The Red Carpet. Covered by Moneycontrol.com and Filmfare.",
+      "image": "images/aspect-filmfare-ott-awards-2026-sara-ali-khan-and-triptii-di.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
       "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
@@ -194,29 +349,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV082c240eTl2aXJXMU9UZGMxY1FhWXh3dkx6dFo0Z0hPTjhpYlA0ZUFYSFFYUE10NTgxR3lybUJXTjNUcFpKOFVFTlZVNFFrT21Pa1hxbFpvSHF4S0RiWmwyU2JiVU9nTTBSc3lfSHJ3enotaXVWNGdhQWNyb1I2VFZUdDhDNjAzU3ZyUkpnT0FtSG1neDJtS3o2T0xPeEhFRnJfVU5ZMm9Ma3FoSHhNX0tHSXFYSHNLNHN2ZTlCZjdYMmZZd1prYzVwY19JN3VYa1U5T09RTFJwNmsxaF9RcWFaOVNtRmNZRzdkOUx3MmdmZ3VrSUMw?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule"
         },
         {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnhtcmFDODR2LTVrcnJQWkdxYWZ1YmtCVjZaOXNOUkhXcS1KQjhSSEUzU0JQUXZwNU5qS1BfZWVhZUF6Y3VUbXJpQW16LTFYMUtsbWFJZUFENlBpbDNmZDV0WmQwMGtrcERnT1V3OUd6VXhuU3k1NWh6TnlfdGJLZ1QzYk1ZSUt0ekh5VWNnNXk?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         },
         {
           "outlet": "Oui Speak Fashion",
@@ -227,6 +367,16 @@
           "outlet": "Oui Speak Fashion",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         }
       ],
       "source_count": 6,
@@ -239,88 +389,11 @@
       "image_credit": ""
     },
     {
-      "id": "kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear",
-      "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Yahoo",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1pKU2p5Y0l4ZmNEdTkzcXA4NFhZXy0yb19JSjlGQ0Nsc2FhN0ZwakVEb0NHUEJkczBhTlh4YlVpcVNjZWJwUGxmcmtFOEpxLTJRYS04eVNjbGREaFk4SjZyajJ6MjRRakwxYTZFc0k3bVdwQ0gzbWpiSnZaWkZkV0ExWl9RU05PMTJmNzlCa1dXT1pyVkxMTHBGZ1IxUDVJOFdYTkRqdWhqN2ZyeTk2VV9xSkp2Y2hsMHBJd1puM1FqZEpvTkJsSGpR?oc=5"
-        },
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1p3RkN1MWxwRU9EQjZlT1lZd2lIMzZMWFc2ZEZoS250Y2JlU19mRlpVUDdDU1d5d21xOU1SYmZudnJ6RU53dmhkamdwbFIyYjhYZE1KSUZ5U0JNQ2ZFMHNSMC14OHlVaW9PS25NUWMwckFFaWI0UzlHalJaZmkwTVFtUTJVMXhnQTBLdjJIWXhUY21xZTlSNm5OMzAxZw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFY4WE5Ib01JRUZFQUh3cTF2RldFNFlMdEctaEhJYWtOV0U3c2hXdHlCdTFpZlplT2ZPSVVWeW93U3U4RUFnYWwwcURmbE5OVk9LTUtYZ01EamZQdXN2eW54Y3RYdGczWUw3ZGJMXzB3VEdpTEpZbVBnWWdPVzMxOVdid0Jmd0RLVktYTDZQeWxJQ3BUMlNpNW1MVnZWZw?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcV9KWmNkMkhYbEcyVXVIVmFqakMtX0c1WXJ2OGNxX3BfSFZ4cWZhdWc3STFnTU1iZ0c5d1ZRYWhyMGU5OFgyTXEzUnhWd19PajVnajJzVERQVzlrb2doTWs2VUJpTTJEa0FSb3E1a0dnbTc2NXhVU0lPcGoxb3dOd1l4ZnBhNkRXakprMGJwX3RYLVRDN1ZWTUJhSFQ3cFl2LURGcWI5eDBlWkNITFphS1JNaWJmZmdCbzFSNThwNFhRXy11Q0pPV2lyWVczNGM?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ySklyTEhFcEVEU0gycmQyb0M3U09UNEhId2Ewd2pKUzIyX2hueXp4VVVvYlJtTkdMcVVMQV9HbmF4X21uVlJRSzEzMlJtQ3hJeUQyaTJPTHJOVXZOb1dXTA?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGpSTnVKS2RRelF3X0kzV1ozcVZUMjRVSkxKaDRpSURyLWtyUnFwLXh0MG5lQ1BmZjUxRnBsWnYzMmQ5LVN2WU13ckRQV0pUWVNvTDFSU3JrdFNQYi1QdnRGUkpxYVdzcXo2cXpXMXJLZ0VQYmZCd0dNQmFyS1V5Tzc4Rk0yRXVvdTNlZ2RKZzg2SmI5eFJDM2VrOVowSTFXZ1lj?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMQU9BVTk3VzFxRF84dnJ3NWNXRE5sRENpS1Ztc1FxZGoxNTlLWVZodHJVdXhfeFNUU1dsWDhkMVdnR0Zoc3NlSDg3SWdYbjREVVc5VWctWjB6YVpGcEFGNy12ckg4SzdwbHJjZW9KQ0U4YkR4ZGx0WDNn?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbno2T0FwWVpWLTZHSzlaV2h5NTYwdF9KV0piQmluZEZxRmd5Q3A5amZmbk83NkNzSkdYd0JIUzkwVnlTbXRTQ1gxTGJKang2Z0ZzNkcwVXZTZ0JxV29UcTFsNFUzbURNcE5vMllxUm1ub3oyX2d5bzhyZWM5bEtVMWU1aUdIODJfS3FrWG90RjdwVU1kLVZTbU1TOVpNalU?oc=5"
-        },
-        {
-          "outlet": "HELLO!",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFYSXkwa1EzM1ZFQm82Tl8tNnNpN1lLTGZMMTNDQTduTVdsX09OWlE0dWhCOWhwbDRGenRyNkkxN2NqM3ZjaGlEYUdneF9OUk1qM3dsSEF5cTROS0twSU92TXgzSEV6YzFnR2dXWFhOcG5YcmNNc0pUWkxvUjYza0k1OFlXemp1M2lmdmx0SGxJUGxLaXZxMWJsekI?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOThaQlptM1hvV0NVVDdvUUJhSnVlcldSc0RCbnQ2RzhCUmRKSTRYVGV6cm96cVNPSWx1NDlScEo4VldBRWFLYnN4bGVsLXhGS1NNQVdMVjRaWWY1NlZiSlE4YXRjV1ZKOGR0MWpqMG55Y212eFFjM1c1bXdBSThQTUt3RWNwbmJ3dFgwcTRYd25hQmUtdDJaMkY4MjRlLTJXVWxqNkwzS0pTNnZ3Q1E1MDZQZHNKc1ZBa1EyeDdpSVM5QmFsSW80OTljQ0F6cWhoOEVXSHhPSkNrWDltMFhDdnJQcXRhWGN2NlQ3WXJ6WWpQeGtjb0E?oc=5"
-        }
-      ],
-      "source_count": 8,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "17 Dec 2026, 10:54 PM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 8 outlets, including Page Six and InStyle.",
-      "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "lee-hye-young-radiates-poise-on-red-carpet-at-14th-internati",
       "headline": "Lee Hye-young Radiates Poise on Red Carpet at 14th International Film Awards - 스포츠조선",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -373,19 +446,14 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXVNalFUVFJxRWxjM2JnM2RsRzNVblM5UlV6dkExZ1dWeU1BaDR5cTRnRVVSZEYtVVhRb05QR2N1Zk9xZEJRRUo2UlNiQnFJVHkwR0ZxUkFXNEFaSndGVjBlZjRjcmZrYzdhRnZmVlJkcjNjNVFyck41cXZDQnItMkxPSnBzUl950gGcAUFVX3lxTE1ycVRNMW1MVW1HLTJxU0pRUTRoODBEWWRBN2ZxOE9ITHEzRkFLQ3ptdUFOekg4Y1ZENmV1MTdrT2FVTWVYOTUwTEZGQ0xzX1NPRkFRVFFHeVlEbDFtVmtkMGg5blFDWEJYT2JBaDltME9ad3NiOURqcU10dE1MMVhvejRPQUNWTFd3cXV5RXVYZnNDODZwVUVnWE9MdQ?oc=5"
         },
         {
-          "outlet": "The Rockaway Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVEJMUjRzeUgya3pRZ0loY09QOUh6TXV6VlNQT2M1SE9STXpraHBJQWVTN3k5V1NHQk5wNW02SnRKUmo0Vy1VQ0daaXBNMk9SdzNpT183c1V2RGYwUjduMEJMSUk0ZnFDMHhHSTBKOWRlcGs?oc=5"
-        },
-        {
           "outlet": "조선일보",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWpaUEV5aFdRZzZDaDZMMjZUOFlrZzNZZXFZRDEtRmV1LTN5cUF6T3E5YU0za0hZRnBGSFBRMFRSMHpJZFhBcUdvWXMzMHhYRGxiM3VVZ1k2WE5TTmF4RWdXQllyczViZlcxTXFMUkhRUWlXdFpKbmJlLVRPNWRhT2stZm9nX2tLVzFWMDd3?oc=5"
         },
         {
-          "outlet": "شبكة تواصل الإخبارية",
+          "outlet": "The Rockaway Times",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUM01VdGNkVzY4bVp4QkNmRDg1aWlMWEcxUFRXNl9idGVwTUVYdkRSbURla0I3RDNOUWx0ekt1WXZaenRPNlFqWHE5clNfSzBBdnhR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sVEJMUjRzeUgya3pRZ0loY09QOUh6TXV6VlNQT2M1SE9STXpraHBJQWVTN3k5V1NHQk5wNW02SnRKUmo0Vy1VQ0daaXBNMk9SdzNpT183c1V2RGYwUjduMEJMSUk0ZnFDMHhHSTBKOWRlcGs?oc=5"
         },
         {
           "outlet": "Harper's BAZAAR",
@@ -397,10 +465,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 10:04 PM IST",
-      "brief": "Lee Hye-young Radiates Poise on Red Carpet at 14th International Film Awards - 스포츠조선. Covered by 9 outlets, including Wonderland Magazine and Harper's Bazaar.",
-      "image_credit": "Harper's Bazaar",
+      "brief": "Lee Hye-young Radiates Poise on Red Carpet at 14th International Film Awards - 스포츠조선. Covered by 8 outlets, including Wonderland Magazine and Harper's Bazaar.",
       "image": "images/lee-hye-young-radiates-poise-on-red-carpet-at-14th-internati.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "the-best-congolese-fashion-at-kivu-fashion-week-the-root",
@@ -432,43 +500,6 @@
       "brief": "The Best Congolese Fashion At Kivu Fashion Week. Covered by The Root and Vogue.",
       "image": "images/the-best-congolese-fashion-at-kivu-fashion-week-the-root.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "zendaya-surprises-with-a-trio-of-understated-looks-to-promot",
-      "headline": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUE5SUZ1QmdPVG9tVkMyYUdvVFBSS0hWdmZMWHBUamxYUEt2RGtSVVFhdXR6Y1NFZExKQkZ6SnFaTGJ4UnBTdnk0dGtGT2U3NFNjd1VxclkxbXJQQTI0UFBMRm5qSm80ZTRfdWJaMk1ScXdCNUloNDZHQVJUUGNVTWFDdVNLaXhPZmxVSktzUjZkMGt0WVE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 06:57 PM IST",
-      "brief": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three. Covered by IMDb and Harper's Bazaar.",
-      "image": "images/zendaya-surprises-with-a-trio-of-understated-looks-to-promot.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
