@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 01:54 UTC",
+  "generated_at": "2026-12-18 02:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 06:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "18 Dec 2026, 07:35 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 06:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "18 Dec 2026, 07:35 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 46,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:22 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 52,
+      "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:22 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "18 Dec 2026, 07:02 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:41 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 05:17 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "18 Dec 2026, 06:00 AM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 05:50 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "18 Dec 2026, 06:54 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:17 PM IST",
-      "newest_age_hours": 11.1,
+      "newest_age_hours": 11.6,
       "error": null
     },
     {
@@ -144,61 +144,29 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:38 AM IST",
-      "newest_age_hours": 6.8,
+      "newest_age_hours": 7.3,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 07:24 AM IST",
+  "generated_at_ist": "18 Dec 2026, 07:54 AM IST",
   "story_count": 14,
-  "us_count": 9,
+  "us_count": 11,
   "uk_count": 1,
-  "us_uk_count": 4,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 6,
-    "celebrity-style": 3,
-    "fashion-week": 2,
+    "fashion-week": 3,
     "editorial": 2,
-    "designer": 1
+    "designer": 1,
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-",
-      "headline": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dRQUxBZjhnSnc0cXFkemM1cXRMdFQ3TFdWc3lLXzdRSm90Z1BIRzNhSFZfTkFxR0d2YWZFRVRQTEpoV2VlTkY0R3ZDQXZzbWt2QmMzNDB4cGNZNHR2X0FmeHlMOGkwMUZIdDBrakgtb1NoMmYyOGxidTE3b29YTlpHanJSamhyUDg1aVF1OHZldElEYURv?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1FKY1BDVHBXQjVHclJ6NElTVTRjb1hrel9ZUG9WWlZfVlVGdHpra1RHOXBBZTRZbFR6cjdlS1ZIRHpaYWdudnA5VmFFRVhCRm5xcGxFbXJWQUdzOVZPcWxuYlpqTGQtUTdaUnEzTk5xam1yYWZUeUY3Rl9jWXZKag?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 04:21 AM IST",
-      "brief": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings. Covered by InStyle and AOL.co.uk.",
-      "image": "images/kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear",
       "headline": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere - Parade Magazine",
       "summary": "",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "region": "US",
       "category": "red-carpet",
       "topics": [
@@ -225,14 +193,51 @@
           "outlet": "Yahoo News UK",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRUZnOUpLYmh5UUxzLUc1VlR6TlpTQ2FtdTJXQ01rMWt0dzlPdDNPdjI4RjBzRDNZbnBTbS1Sc0syQlZCQ3ZYZ3UxdzlnY3E2UUptN2JMNXFUbFp3R3cxSVlZVnc3ZTZMM3ZuVHZPRzRNUzdvWndVa0lR?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1Jfd1J6bkN4dTI2bmJLV2lDYjY4dk11dTRMR0lqR1dYV2dxWTJNd3g3RGx2bDFlc0ZhSUNyXzBGMlBSLXlZMFNxczF0VUZZcnpsZzhrbWpqaWVvT1Fkc2Z4dzNaX1pUQTU5YndfT2thTzBBRTFhZjByM05hXzZGS3lmR2RLNlU1UnNNbFREb3BLMHA2b2UxUnZzY0Z4cGd3YXNJbUZSaDRCMGVkejVLR0Ntd0FWeHo2TFE?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 04:04 AM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 4 outlets, including AOL.com and People.com.",
+      "published_at_ist": "18 Dec 2026, 06:54 AM IST",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 5 outlets, including AOL.com and People.com.",
       "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-",
+      "headline": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings - AOL.co.uk",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "InStyle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dRQUxBZjhnSnc0cXFkemM1cXRMdFQ3TFdWc3lLXzdRSm90Z1BIRzNhSFZfTkFxR0d2YWZFRVRQTEpoV2VlTkY0R3ZDQXZzbWt2QmMzNDB4cGNZNHR2X0FmeHlMOGkwMUZIdDBrakgtb1NoMmYyOGxidTE3b29YTlpHanJSamhyUDg1aVF1OHZldElEYURv?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1FKY1BDVHBXQjVHclJ6NElTVTRjb1hrel9ZUG9WWlZfVlVGdHpra1RHOXBBZTRZbFR6cjdlS1ZIRHpaYWdudnA5VmFFRVhCRm5xcGxFbXJWQUdzOVZPcWxuYlpqTGQtUTdaUnEzTk5xam1yYWZUeUY3Rl9jWXZKag?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 04:21 AM IST",
+      "brief": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings. Covered by InStyle and AOL.co.uk.",
+      "image": "images/kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
@@ -311,11 +316,6 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
         },
         {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0l2cFJfeHlpekpiak10eVZ3VkdWUHdsclV5c2dKTkFmSFpaMGpaR3NwdWsxakdlNV9PN1oxUmVDVUxJUVZvcDhzdUZEaFhJSTdxWnpZczRpTW5DelV2bnVPTXVFOUJOYUs4X2l1NGhGNGlCY0hBRUtmajRIUlZndzFXMA?oc=5"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
@@ -341,11 +341,11 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 02:00 AM IST",
-      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 9 outlets, including Femina and Filmfare.",
+      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 8 outlets, including Femina and Filmfare.",
       "image": "images/aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -403,55 +403,23 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         },
         {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUxWnhmZjR4b0dtR1AyWjVYMTB5dFgwVnpKbDZkVXIzOGhqN2dHVVFoby1qeU9sNkxLUm10b254WnhDRFhPam9fODM4VEtSRVlDLXhQaEdPY3lfUG9XQzgzX01QN3ViYnZWcVl5SkVpR05SOHI4S0dSRVBCX2RKNmk4VFkwNlk3blhGeGFSdUNkTzd5T1dTeWhuWjZ2aTZCZ0E?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
-        },
-        {
-          "outlet": "HELLO!",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFYSXkwa1EzM1ZFQm82Tl8tNnNpN1lLTGZMMTNDQTduTVdsX09OWlE0dWhCOWhwbDRGenRyNkkxN2NqM3ZjaGlEYUdneF9OUk1qM3dsSEF5cTROS0twSU92TXgzSEV6YzFnR2dXWFhOcG5YcmNNc0pUWkxvUjYza0k1OFlXemp1M2lmdmx0SGxJUGxLaXZxMWJsekI?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 01:03 AM IST",
-      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 8 outlets, including Parade Magazine and Entertainment Weekly.",
+      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 7 outlets, including Parade Magazine and Entertainment Weekly.",
       "image": "images/danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
-      "headline": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party - Page Six",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "OK! Magazine USA",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbmhGQTkxZFJzLTFDcm9RTEFMaXVFa0ZQc3VlX3hUaDJsWFZWbm1SX3ZXSXdXTnF0QVp0Wmkyd0dFWDZGbGlGWmxUSEVoOU01TWRnNk42M2hMcDdWN1FJcHpsNy04bDBFOVExbkdPR3hQQ20ybFUxYnMweEd5RmluZnlSUTJRdWY2dU9F?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXc5bFk5Z3NpTTVqbXJNeXNLUVV5ckpIbmFNYTM1MGlEenQ2RVEwR19OdW1BN1U1ZmxaejdhV3RGX2E4RUhsS2RHWFVGMUpiUy1QT3k2enhJZFMwb2V5cHV6VlpycnFaQ0NwZXJ6TV9PUERsWk9UUWhNenVtT1dQOWJCRHNNVS0yaEREbDU4aXJLTkZGV3J0RWNyZWlBdnEwUnQ3bWpFZFZYZlMyS3dwNGJCbnNpNUQ0bFVmcU1taXZoVzNhbE9ySmRzemVNczFP?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 11:06 PM IST",
-      "brief": "Karlie Kloss gives a closer look at her maroon lace dress for Taylor Swift’s star-studded 37th birthday party. Covered by OK! Magazine USA and Page Six.",
-      "image": "images/karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -459,7 +427,7 @@
       "headline": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -467,39 +435,19 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Daily Scrum News",
+          "outlet": "FashionNetwork - The World's Fashion Business News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjA2N2thTEFLUUZNcERNUmNLOGVQLVNzaDBwUUVibF9QVDZmQTNLWFJSa28yMDdZM0lDQUpsd1hhbTMtNTJGbmwtUE0xS0lDYVZyQXRJSGp1NmlXV21CbmFhVF9RNDYyOWFTZk9hNWdGbmI4SHpObkNCX2RDbDBVV1pKaWNYQWUxb1dPam1PODFtWjlGRlpSblo0QnhKX1pOTGNqclNOZnBPbGNl?oc=5"
-        },
-        {
-          "outlet": "StreetInsider",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHZRSl8xMGpBUW94NGRQNkVfcGNiaEJiN2FMNUtCbVJaT1VXa01Fa09INzNfb3pMZVpPdy1uSzBma1NGVjA3TE5LMHNGaEFuZVVxVmhadVFRajJSMjRZSFNod25NR2NpUFdwRm01bi1IQmduZDJRRG52cFphbEVJcUFtMU00YTJjanFnb09ZeWMzWFo3NEh6Vkh1UGNUTGZFNU1kQ2VaUy1NUVNoUWhvZGZVNUZGUzRHbEt6alRaUHdXdmhucnRn?oc=5"
-        },
-        {
-          "outlet": "Big News Network.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelVZbjFFeHd4Nm1TM3drUnQ4ekIxc2s5c1p5UVczYllJM1JMeVVWUncwY3JUSjk1NnpnWS1GajQyNHhxcTItRDJQb19DYkFYU1JXeWU0amJQaEREV0tqUmNmX3E4QWVpRVV4bm0xTEIwZXNqYVptb0JMNWxhNGhCQlRiQmlRME5BU01Lb3FGME5iMUZraW0yRjV4ajBfMzJNNmw3RzlsMEhuWEdjSjdKQlowdE1rV29EMzRJb2E4VzhmUQ?oc=5"
-        },
-        {
-          "outlet": "Big News Network.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1dvVm94UTFHTDRYX0dUMloybFNVSloyZFRReFB2eE1ka3JuY1VkTXBkMEQzd1FoS2ZGa2ktajFWd05KMmVidUo0eVdnamdiX3dVRmxqM0daX0M3Mjk3Vl9Edk00cGo4S1hwVnlrWXJkYUdSQU5BeUIyWFhqbUVjOEVwUFZCVHlCNEdBNWhyM1lyVVlQaGVwc1FEdXhTTnBWRnVqSFNseU0?oc=5"
-        },
-        {
-          "outlet": "StreetInsider",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclE4WVhKSE16T05CaGMzVHpCUTlGWTluc2FvSmhJbk9SNC1ubFFYVm42M1FwYkVRTklaQVIyVXUwZEZQY1oyRS11RlJacW91R2lLbDluRlg4MncyYjJLRndhVjRTSVlNZWlZWUgzOXYwTWtmYmYwZzlGcDlkUEpVU2JjckhBVWdWR0xCdC12Skc1M3V5dUxMMUViTmRDWFZJcTR2T0FlQWxOSUxjSEhnSTNfNlIyODFjTHFWWlJXR0pkdGhqRFhqSExrYVNGeVBGVE5wODdVdnc?oc=5"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnhtcmFDODR2LTVrcnJQWkdxYWZ1YmtCVjZaOXNOUkhXcS1KQjhSSEUzU0JQUXZwNU5qS1BfZWVhZUF6Y3VUbXJpQW16LTFYMUtsbWFJZUFENlBpbDNmZDV0WmQwMGtrcERnT1V3OUd6VXhuU3k1NWh6TnlfdGJLZ1QzYk1ZSUt0ekh5VWNnNXk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         },
         {
           "outlet": "Oui Speak Fashion",
@@ -512,21 +460,16 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkcG02dVYtQzJvTXluOVRZRWdQMkNGR0xDbUp4RjZmNHFrWmpCYmlTTzFqMGp6eHI3RnNKRzlWZzZtUTdwbEV1V2V0c1Z4STkxaG1BUzNBWGdlZGdxY0F1WVVHSlFPWHByc3Z3RG9XcnYtNXFjOWRZcWY4ZzduZw?oc=5"
         },
         {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
+          "outlet": "Fashionista",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8za29MeExqc1ZrQWtBVjhLZmdwSkUyTnhtRFNnYkoxNFVoYjNzMk13RnRZZXVIaXdpaXNBanJxZ002M1B4eTBsaGtxWnF1ekF5ZWtXRGpXSkRtSlF6R1ZUeHlfUjBBaW1aeHp6NmpDUHlPeW5EWEE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork - The World's Fashion Business News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
+          "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule"
         }
       ],
-      "source_count": 7,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
-      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 7 outlets, including The Daily Scrum News and StreetInsider.",
+      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 4 outlets, including FashionNetwork - The World's Fashion Business News and Vogue.",
       "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -695,11 +638,6 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWUE5SUZ1QmdPVG9tVkMyYUdvVFBSS0hWdmZMWHBUamxYUEt2RGtSVVFhdXR6Y1NFZExKQkZ6SnFaTGJ4UnBTdnk0dGtGT2U3NFNjd1VxclkxbXJQQTI0UFBMRm5qSm80ZTRfdWJaMk1ScXdCNUloNDZHQVJUUGNVTWFDdVNLaXhPZmxVSktzUjZkMGt0WVE?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWNPUFgtOGYwY1J0OHRMOXdWcndPd21pMzEwRi1FSlpqblZzZ21sQVBJdlpwM0h0ZnJvVTVwY0xSM2kyUk04N2J3cWRYRlpjWjR2ZDhWbXhPaS1FS2dfUThkUDB1Vm5QTTdQT3JTaEJOdDVTb0NOQ3Jrdl9ybm1ZaDVqdVZzbHIw?oc=5"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/"
@@ -777,6 +715,42 @@
       "image": "images/for-sustainable-fashion-2026-was-a-year-of-contradictions.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "super-chic-boston-fashion-week-celebrates-fashion-creativity",
+      "headline": "Super Chic Boston Fashion Week Celebrates Fashion, Creativity and Runway Talent - Big News Network.com",
+      "summary": "",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Daily Scrum News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjA2N2thTEFLUUZNcERNUmNLOGVQLVNzaDBwUUVibF9QVDZmQTNLWFJSa28yMDdZM0lDQUpsd1hhbTMtNTJGbmwtUE0xS0lDYVZyQXRJSGp1NmlXV21CbmFhVF9RNDYyOWFTZk9hNWdGbmI4SHpObkNCX2RDbDBVV1pKaWNYQWUxb1dPam1PODFtWjlGRlpSblo0QnhKX1pOTGNqclNOZnBPbGNl?oc=5"
+        },
+        {
+          "outlet": "Big News Network.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1dvVm94UTFHTDRYX0dUMloybFNVSloyZFRReFB2eE1ka3JuY1VkTXBkMEQzd1FoS2ZGa2ktajFWd05KMmVidUo0eVdnamdiX3dVRmxqM0daX0M3Mjk3Vl9Edk00cGo4S1hwVnlrWXJkYUdSQU5BeUIyWFhqbUVjOEVwUFZCVHlCNEdBNWhyM1lyVVlQaGVwc1FEdXhTTnBWRnVqSFNseU0?oc=5"
+        },
+        {
+          "outlet": "Big News Network.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelVZbjFFeHd4Nm1TM3drUnQ4ekIxc2s5c1p5UVczYllJM1JMeVVWUncwY3JUSjk1NnpnWS1GajQyNHhxcTItRDJQb19DYkFYU1JXeWU0amJQaEREV0tqUmNmX3E4QWVpRVV4bm0xTEIwZXNqYVptb0JMNWxhNGhCQlRiQmlRME5BU01Lb3FGME5iMUZraW0yRjV4ajBfMzJNNmw3RzlsMEhuWEdjSjdKQlowdE1rV29EMzRJb2E4VzhmUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "17 Dec 2026, 11:09 AM IST",
+      "brief": "Super Chic Boston Fashion Week Celebrates Fashion, Creativity and Runway Talent. Covered by The Daily Scrum News and Big News Network.com.",
+      "image": "images/super-chic-boston-fashion-week-celebrates-fashion-creativity.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "a-shearling-bag-is-the-easiest-way-to-elevate-your-winter-ou",
