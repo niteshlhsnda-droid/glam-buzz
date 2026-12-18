@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 10:24 UTC",
+  "generated_at": "2026-12-18 10:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 42,
+      "items": 43,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 43,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:22 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "18 Dec 2026, 04:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 11.6,
+      "newest_age_hours": 12.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 7.2,
+      "newest_ist": "18 Dec 2026, 11:14 AM IST",
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 10:30 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_ist": "18 Dec 2026, 01:24 PM IST",
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -134,34 +134,181 @@
       "ok": true,
       "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 09:37 PM IST",
-      "newest_age_hours": 18.3,
+      "newest_ist": "18 Dec 2026, 03:46 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 24,
+      "items": 25,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 09:22 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_ist": "18 Dec 2026, 03:54 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 03:54 PM IST",
-  "story_count": 15,
-  "us_count": 11,
-  "uk_count": 1,
-  "us_uk_count": 3,
+  "generated_at_ist": "18 Dec 2026, 04:24 PM IST",
+  "story_count": 16,
+  "us_count": 12,
+  "uk_count": 0,
+  "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 7,
-    "fashion-week": 4,
+    "beauty": 1,
     "designer": 2,
+    "fashion-week": 4,
+    "red-carpet": 7,
     "editorial": 1,
     "celebrity-style": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "glutathione-oral-strips-are-the-latest-k-beauty-supplement-t",
+      "headline": "Glutathione Oral Strips Are The Latest K-Beauty Supplement Trend - British Vogue",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US+UK",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-vogue-business-beauty-tracker"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82UWhtd3BnaVJrelhqTUh4OXRwWHR0djJzdmJXWEsxbGpwR3Bwdk9jYzFEc2lLbEdjbGRDRlFhOGladExsMXlKRmVwQUUzNU83d1lpRGs4UWVpdVFRVWhhdHdldUw1Zw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 04:00 PM IST",
+      "brief": "Glutathione Oral Strips Are The Latest K-Beauty Supplement Trend. Covered by Vogue and British Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/glutathione-oral-strips-are-the-latest-k-beauty-supplement-t.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
+      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US+UK",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODVaTU5jZnRjemROcE5TMHJZaEdyODlLZXZqMFpTSmZsRy1SOU9oSUxxZ040S21POGx0TzZMRzNOZy1rZVdrMXhjakdnZ0xKTFZweGJEdnBFNHZwRGFOMHAtMm0xZEhETDBNY21jbi1KQTlwYjdMd2k3VzFMVlZKOFRrWEc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX1JDT3FCM09iYWIzLXh3aU9ZbG5nMVlEQVhTck1pRzhLUGZibG5XQmFkc1hBZU9kdXRiNTFzRlkzUnFwU1hBRkEtV0hac0IzODZuRUdwUmJNNDdrV1hEVlRWcG5nV1dRZ0lLaXRLc2F0QQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3dnlvd3lmQU1rZEUyeGI3YXNVQko0bFhhX2VoclJIc0tsZ2diQW9hdm1TR25kNTlWZDJ2THAyVHVtU1ctXzdCclY0c2NuR0JVVU42Ty12RThFMW9yRjJaX1p2X3M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/2027-travel-trends"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 03:46 PM IST",
+      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
+      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s",
+      "headline": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York - FashionNetwork Deutschland",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BM Outdoor",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oZ1JVcmVFOEE0bXRiRlVHVEpHTWUzMGwtMFVyZEdoZkpYR0dja0ZzZllnQlJiRTlGSWNDUVJWZlUtY084T0sxWXJDaTRLcHZkUUtEaEVMZ1RVenB6Tk1oTWNhbHpHRmtaQ3A5OUlZMVZmR2hTc0dxcXJhZ1FoQQ?oc=5"
+        },
+        {
+          "outlet": "Pragativadi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork Deutschland",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcXVXamxyRGI1V0ZaMWpya05nSUxpZmVWRkZqS01YZDZBNG1Na21vZ0FLYTFrRU1jckVSX3hxTXd1bDVmbmswMHdINmFHTFFzUFQwTEp2YzhpZzlHQVJsYURwdVJLbHFaM0k4VmU5THFhUWh6V3NPeThNSVU?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 01:29 PM IST",
+      "brief": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York. Covered by 3 outlets, including BM Outdoor and Pragativadi.",
+      "image": "images/people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "golden-globes-red-carpet-style-gets-an-early-start-with-meli",
       "headline": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More - WWD",
@@ -287,42 +434,6 @@
       "image_credit": ""
     },
     {
-      "id": "people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s",
-      "headline": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York - FashionNetwork Deutschland",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Pragativadi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5"
-        },
-        {
-          "outlet": "BM Outdoor",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oZ1JVcmVFOEE0bXRiRlVHVEpHTWUzMGwtMFVyZEdoZkpYR0dja0ZzZllnQlJiRTlGSWNDUVJWZlUtY084T0sxWXJDaTRLcHZkUUtEaEVMZ1RVenB6Tk1oTWNhbHpHRmtaQ3A5OUlZMVZmR2hTc0dxcXJhZ1FoQQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork Deutschland",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcXVXamxyRGI1V0ZaMWpya05nSUxpZmVWRkZqS01YZDZBNG1Na21vZ0FLYTFrRU1jckVSX3hxTXd1bDVmbmswMHdINmFHTFFzUFQwTEp2YzhpZzlHQVJsYURwdVJLbHFaM0k4VmU5THFhUWh6V3NPeThNSVU?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 09:27 AM IST",
-      "brief": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York. Covered by 3 outlets, including Pragativadi and BM Outdoor.",
-      "image": "images/people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p",
       "headline": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More - Yahoo News Singapore",
       "summary": "",
@@ -387,8 +498,8 @@
       "image_credit": ""
     },
     {
-      "id": "aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t",
-      "headline": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour | Filmfare.com - Filmfare",
+      "id": "the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-",
+      "headline": "The Aspect Filmfare OTT Awards 2026: Best Dressed Men On The Red Carpet - Femina",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -414,11 +525,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVC1mZHhyX0ZBcF83UHVrTlJkenZ2VldMWlBRNWgtSUcyNnhrNVk1VUNZaUZDS21OTjVXLUpNNS03RmEtWnJaU2ltN1dOdE1md25aVXR5T1lrdENLS0Q0dHZ6SnpCeEJZQUVpTDZ1Z0tOTXMzNkNibUo3Wk5GR1kyNzd2czRuM1g3QzVjYThHWWV0VjV2OEE1Z3dhenJnLVphQkpJNW43bXpZZ0k5bUhMejFBZnQzUXJX0gG3AUFVX3lxTE1vdno2Y1ZUR3pKQnJ4eWRaSGFLeTZ3LVZsQXRucGZuUXd0Mk5veUlVVWdJaWlsQ1RDdzJnMjdBWEh3U1FWZnlCR2RkZnVSMDlFck9VRTA4b2t6UUY0TDdLSENyaGhOY3k5N1RsYmpyTzlQTTVoTXA5dENkZHctSHJ1VFp0WkYwYXQyS2FLYVdxTTl1SUZCeERhb0RDcnRRX0M0eGZBLV9McHdUUjc3amt6dEJkWlV4dw?oc=5"
         },
         {
-          "outlet": "Filmfare",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeUo3RWZVT0JtZ0VtbmdCejhYQkpYcVpJYVlsamVoWUNMUnB5aHlUM2h2SzFRTndGOEpkSlc3bEZabEE2MDl2ZEVJU1p4d0hoV3dmdjlqMTNMNXpnTjFJQzRiaDhzWnlTTDdDclJqeDV3T0UwQWZNOVVsSDk1TlVZeWxma3Z5YkI5Q0tXbERCN21Vb2d0QXdzTUxuai14M1AzaHZvVDc2ZGl3NHhlem1zOEtmdU5GNTBLUlFzTW10MEt3T2VGd1HSAcQBQVVfeXFMTXl3S3JNVjhBczZSVkFkSWNkeldUTnlpX0hQX1hFc2NtVU1vbGFtbl9VMXA5Z3RDNG9aWDJZdzczcG1LTGpuQ1lYUi1UeXlBV0dDTF9PT1ZUa2JWR3RmYWg2ekVkVmdIVzVKNC02TkNMM0VqdHZCcGdLSkplelV1SE9ScUcyT1pWZm8zUThVcElWN1J0NmRIMXFDMzVmOUZHcE1ZaG84VDBjVkhxLTc3cGtYdVRCZ0VMdHg1MTlnSkpoX2VsXw?oc=5"
-        },
-        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
@@ -427,16 +533,25 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
+          "outlet": "Wonderland Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVFobUhweDVKb2NvOXlpYlRmdjJHNlpMSmR4SHpNVVRzS2tUbzh3YWFsaFc4Q2FPS29MMEgxWWdtckcwQWtWVjFJbC1SdVd3TkhiWUx1YjNaU01sWU1hcl9HY04xMklla1dwMXViWDh0Nm9td3BrQ1ZOUXpuaUxkNE5oUmVVR2t5T2VuaUFMbTM0eTBPZkZfRy1B?oc=5"
+        },
+        {
+          "outlet": "My London",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWkM1REtxNkpiSVF4OUd2RTBRWnExb0FPbEF4UGotTW0zV3BZZnpTbGhIZ05XZEdjREpjd0pPX05DaXFaMmZ1Z2dQaWMzSGtSWE5yYktRQmExdGtNaW1acUxOdDUwdlV1YmUzOVZnWGNjSHhTamRYM1IzYndGWUxoTWlXRndmLWtGZWVyd3p6bzk4UGZYbUVFVEtxYTZuajBFYmlEV3FWS3YzX19tSTQ4SjVDTXVYWnRqX1c0YWRpUktOQ0RBTGVvZFhGN3lUZElsdVlxUUZjaGFRMXIxMVU0UDRwbkpzTTVvSmI3OEFzc2NReWVUalRLZ2RpbXBkNHdSSmxUamUtTlk4b3ZoZldyX05MTVg3RGVMam4tTFZQMUx1UmtabzkxMVdB0gGgAUFVX3lxTE05d3BZVzlQU3U5dVFIOUplZmVtcXJ0Q1hwTXJUU3JhOTJZZmswWTBCMnpQV3UtNEF2V0tlYzlSN0tQQWxlTTgtU1FHRUJhZVpOZDVqNWlwa25xbzRzQjc5QWZJSGxvTGJWdWFxWVhJN3hscU5TdG1UcXNsTnRVTDBfbUhqZHJtQWZqcDB1TGZNa2l5Mlg1U0s5Z2NYaWZTSEI?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 02:00 AM IST",
-      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 4 outlets, including Femina and Filmfare.",
-      "image": "images/aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "The Aspect Filmfare OTT Awards 2026: Best Dressed Men On The Red Carpet. Covered by 5 outlets, including Femina and Red Carpet Fashion Awards.",
+      "image": "images/the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha",
@@ -514,7 +629,8 @@
       "published_at_ist": "17 Dec 2026, 11:58 PM IST",
       "brief": "Anya Taylor-Joy Switches Up Her ‘Dune’ Fashion Formula With Four New York Looks - NewsBreak: Local News & Alerts. Covered by Red Carpet Fashion Awards and NewsBreak: Local News & Alerts.",
       "image": "images/anya-taylor-joy-switches-up-her-dune-fashion-formula-with-fo.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "mtl-studio-matteo-lamandini-fashion-week-collection-menswear",
@@ -565,73 +681,6 @@
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
       "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 4 outlets, including FashionNetwork - The World's Fashion Business News and Vogue.",
       "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
-      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "UK",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODVaTU5jZnRjemROcE5TMHJZaEdyODlLZXZqMFpTSmZsRy1SOU9oSUxxZ040S21POGx0TzZMRzNOZy1rZVdrMXhjakdnZ0xKTFZweGJEdnBFNHZwRGFOMHAtMm0xZEhETDBNY21jbi1KQTlwYjdMd2k3VzFMVlZKOFRrWEc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX1JDT3FCM09iYWIzLXh3aU9ZbG5nMVlEQVhTck1pRzhLUGZibG5XQmFkc1hBZU9kdXRiNTFzRlkzUnFwU1hBRkEtV0hac0IzODZuRUdwUmJNNDdrV1hEVlRWcG5nV1dRZ0lLaXRLc2F0QQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3dnlvd3lmQU1rZEUyeGI3YXNVQko0bFhhX2VoclJIc0tsZ2diQW9hdm1TR25kNTlWZDJ2THAyVHVtU1ctXzdCclY0c2NuR0JVVU42Ty12RThFMW9yRjJaX1p2X3M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 09:37 PM IST",
-      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
-      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -704,7 +753,7 @@
       "headline": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week - Fashion Times UK",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "designer",
       "topics": [
         "designer"
