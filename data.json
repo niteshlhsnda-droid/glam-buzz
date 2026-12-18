@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 09:24 UTC",
+  "generated_at": "2026-12-18 09:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "18 Dec 2026, 02:40 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 42,
+      "items": 41,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 44,
+      "items": 43,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 02:47 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "18 Dec 2026, 03:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 10.6,
+      "newest_age_hours": 11.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 15.9,
+      "newest_age_hours": 16.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:35 AM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     },
     {
@@ -134,8 +134,8 @@
       "ok": true,
       "items": 26,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 09:37 PM IST",
-      "newest_age_hours": 17.3,
+      "newest_ist": "18 Dec 2026, 05:31 AM IST",
+      "newest_age_hours": 9.9,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:22 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 02:54 PM IST",
-  "story_count": 13,
-  "us_count": 8,
+  "generated_at_ist": "18 Dec 2026, 03:24 PM IST",
+  "story_count": 14,
+  "us_count": 9,
   "uk_count": 1,
   "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 6,
-    "fashion-week": 3,
+    "red-carpet": 7,
     "designer": 2,
+    "fashion-week": 3,
     "editorial": 1,
     "celebrity-style": 1
   },
@@ -220,11 +220,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb19GSGdnTlQ5R0hLazFqWU1RMnNJcXhyd08yMEw4VFZXcjY1SEZTblZqSjh4S3RnZXV5Z1N4a3VlUndONTNQYURuX18tLXd0YjJIY2o2LVNTVTdHdktPR2NKTFZRbG5iLXU0M3pkZkFqcm5nOFVSRFUzNWd2RkNCTkRvMVU1Mldq?oc=5"
         },
         {
-          "outlet": "InStyle",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1A1SmI2R1dHUlRiUHdkaDhhalY4Y2FBaUE2eTZkYTZBU0RtelJOTmxVZ0ZYTS1zSnFyMUlBQWhvZE9NV29ucjZrY2tOanFyTTYtYzJQMHVfRlF5aVBQWFMtc0NNeWVuQzNsRHFDOGVzMGFsZ2JLNWl5V0JEMEJoU2lsakNxSWZaMVAtaGxvX0E5Y3A0LTNN?oc=5"
-        },
-        {
           "outlet": "Yahoo News UK",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeVNCcXRGUG93QmlFUlhRdUdYN0kwc0h1WnRLaS1mREY5dzZZRW1ZVUc4UjZBQ0l2cXFENkF3aTlGbnoxWGVoTzctQk83b3VHQUVUbTJLSDIxdHJldk55WksxSExYcXhZX3JpSzFUUjk1Z1pfWUR0Rk5GeW4?oc=5"
@@ -250,14 +245,45 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSG9QREFmSHFVanZIbUtJRnJLNWZ4OWd4RDVOOTNqWUtka3JMT09WbHAwb1dHbXVvYVNBV2Y1cHdKVzdCbzhXTU93d3pxNUt4TkVBdV9nbGw3XzhzM0tta0t6RnZTM3VTWHI5RWdvLUdLaXVna0FZRmhDU0tNMFY1bWtUemplQlhkRnUxZ0lMWmtaR0x3X2p6UFdPb2ZyWWZxbXNSY05VZXlJRUZFQUY1U01iZzdndGVWZE5uN0dRSUg2V0dPa1hDc3lVXzVWbkw1Q0tyNA?oc=5"
         }
       ],
-      "source_count": 11,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 12:14 PM IST",
-      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 11 outlets, including Parade Magazine and People.com.",
+      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 10 outlets, including Parade Magazine and People.com.",
       "image": "images/golden-globes-red-carpet-style-gets-an-early-start-with-meli.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
+    },
+    {
+      "id": "iheartradio-jingle-ball-concert-red-carpet-brings-out-music-",
+      "headline": "iHeartRadio Jingle Ball concert red carpet brings out music's big names - The Tennessean",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Tennessean",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOY2dMSFNCUXJjUWJXR2M1V25ZWWQzYjdIQ19XdGFIY0lqMzBLUVVWYUtycXdpU2dUMXJKY0FEbWtqMTlnRG1VTE96MVVGN1Ruekx5TktIeUhSLUFwSXR3TUF0M3VCUzVYVmhEcVBQZU9LSFo0MFRsbGdxa3J2SlZRcUFtMGdiY19OZWtRbXhXdHJoQUhXdDZJWmRSOW43X3B3RWladHJBTXRXQXM0c3ZXVDdqQjVaRTMzRDM0UlY0NzUyY2wzcmZTMDNzbEx2ZVJXSl9sVF9qaWg1TjFidDVYcFFXS29sUkZHZ3NzNjNuT0M?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpFRWJ2RjNiOXpnaDBMLUthMUM2OWp6NmNyblY2bllNVF8zUWU3dDZZdmlPbEhsYXNoeW9OYVBibzV2aHdPY0N6WG5wcnRDSEMwdHJUcTNVUFFNRzVWRmdhT3E4b0tTRnlrYnMxSV9IQ0VRRmx0UnM3bU5FYmRKNUFCWk4tMk5WSzhXaUNZcWJhQQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 10:48 AM IST",
+      "brief": "IHeartRadio Jingle Ball concert red carpet brings out music's big names. Covered by The Tennessean and Yahoo.",
+      "image": "images/iheartradio-jingle-ball-concert-red-carpet-brings-out-music-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p",
@@ -321,6 +347,73 @@
       "brief": "WATCH: James Taylor walks the red carpet at 'Bug' opening night. Covered by Yahoo Lifestyle Canada and Yahoo.",
       "image": "images/watch-james-taylor-walks-the-red-carpet-at-bug-opening-night.jpg",
       "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
+      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "UK",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODVaTU5jZnRjemROcE5TMHJZaEdyODlLZXZqMFpTSmZsRy1SOU9oSUxxZ040S21POGx0TzZMRzNOZy1rZVdrMXhjakdnZ0xKTFZweGJEdnBFNHZwRGFOMHAtMm0xZEhETDBNY21jbi1KQTlwYjdMd2k3VzFMVlZKOFRrWEc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX1JDT3FCM09iYWIzLXh3aU9ZbG5nMVlEQVhTck1pRzhLUGZibG5XQmFkc1hBZU9kdXRiNTFzRlkzUnFwU1hBRkEtV0hac0IzODZuRUdwUmJNNDdrV1hEVlRWcG5nV1dRZ0lLaXRLc2F0QQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3dnlvd3lmQU1rZEUyeGI3YXNVQko0bFhhX2VoclJIc0tsZ2diQW9hdm1TR25kNTlWZDJ2THAyVHVtU1ctXzdCclY0c2NuR0JVVU42Ty12RThFMW9yRjJaX1p2X3M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 05:31 AM IST",
+      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
+      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -396,18 +489,13 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         }
       ],
       "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 02:00 AM IST",
-      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 5 outlets, including Femina and Filmfare.",
+      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 4 outlets, including Femina and Filmfare.",
       "image": "images/aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -443,13 +531,18 @@
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 01:03 AM IST",
-      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 3 outlets, including Parade Magazine and Entertainment Weekly.",
+      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 4 outlets, including Parade Magazine and Entertainment Weekly.",
       "image": "images/danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -503,78 +596,6 @@
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
       "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 4 outlets, including FashionNetwork - The World's Fashion Business News and Vogue.",
       "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
-      "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "UK",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODVaTU5jZnRjemROcE5TMHJZaEdyODlLZXZqMFpTSmZsRy1SOU9oSUxxZ040S21POGx0TzZMRzNOZy1rZVdrMXhjakdnZ0xKTFZweGJEdnBFNHZwRGFOMHAtMm0xZEhETDBNY21jbi1KQTlwYjdMd2k3VzFMVlZKOFRrWEc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iX1JDT3FCM09iYWIzLXh3aU9ZbG5nMVlEQVhTck1pRzhLUGZibG5XQmFkc1hBZU9kdXRiNTFzRlkzUnFwU1hBRkEtV0hac0IzODZuRUdwUmJNNDdrV1hEVlRWcG5nV1dRZ0lLaXRLc2F0QQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3dnlvd3lmQU1rZEUyeGI3YXNVQko0bFhhX2VoclJIc0tsZ2diQW9hdm1TR25kNTlWZDJ2THAyVHVtU1ctXzdCclY0c2NuR0JVVU42Ty12RThFMW9yRjJaX1p2X3M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0VMdDAzYlNNSUdmWEY5cktXMjdDWm4zdTZkMHNFdWY5RExEdkFfNEZiNGlqZ3I2SC1RWjFrcGM4RTY2NkZCSmwtTHRIeHN2aEFMZGtvUnpVVWFKaFl6cEpYc3FTa2RJ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWEhPWFV5Uk1Xa0VwSDd0QmM5WFZ5dkRNa3hiQ0tPdHZDRm5vd0pPVm51a1dFaGFISlAxa3g2YjdpMXFBMmxsM3gzQTk2emxtNjMzTmptaVhLZ0tPeDVyWno2TVFYVlJiZ2c?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 09:37 PM IST",
-      "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
-      "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
