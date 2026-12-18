@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 07:24 UTC",
+  "generated_at": "2026-12-18 07:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 43,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 46,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:41 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 11:00 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 8.6,
+      "newest_age_hours": 9.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 13.9,
+      "newest_age_hours": 14.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 09:35 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_ist": "18 Dec 2026, 08:35 AM IST",
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 08:17 PM IST",
-      "newest_age_hours": 16.6,
+      "newest_ist": "17 Dec 2026, 09:37 PM IST",
+      "newest_age_hours": 15.8,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 25,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:22 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 12:54 PM IST",
+  "generated_at_ist": "18 Dec 2026, 01:24 PM IST",
   "story_count": 14,
-  "us_count": 9,
+  "us_count": 8,
   "uk_count": 1,
-  "us_uk_count": 4,
+  "us_uk_count": 5,
   "category_counts": {
-    "red-carpet": 7,
-    "fashion-week": 3,
+    "red-carpet": 6,
+    "fashion-week": 4,
     "editorial": 2,
     "designer": 1,
     "celebrity-style": 1
@@ -163,11 +163,11 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "melissa-mccarthy-and-brian-falcone-s-daughters-make-rare-red",
-      "headline": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor - People.com",
+      "id": "golden-globes-red-carpet-style-gets-an-early-start-with-meli",
+      "headline": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More - WWD",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -200,6 +200,11 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRUZnOUpLYmh5UUxzLUc1VlR6TlpTQ2FtdTJXQ01rMWt0dzlPdDNPdjI4RjBzRDNZbnBTbS1Sc0syQlZCQ3ZYZ3UxdzlnY3E2UUptN2JMNXFUbFp3R3cxSVlZVnc3ZTZMM3ZuVHZPRzRNUzdvWndVa0lR?oc=5"
         },
         {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDRkSzF6WDBpMzVic0VJaXNEVUR6aC1TQTJLdzM4R3dxbTREOGR5anBMUGFRV2hNcFlUSlEtdENIdU5JLUFtb3hkX0VrTWNhc2xJT2d4SFg4aTMzOE5OU3lReWc2eU5QdFF3Sk1vaUtVQ2x6WThENmswbjBiYUNnNC0yREtDcFFPUlp2Tmoza0lsSjZCbWNxVEVMUExDQWVHVEE?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1Jfd1J6bkN4dTI2bmJLV2lDYjY4dk11dTRMR0lqR1dYV2dxWTJNd3g3RGx2bDFlc0ZhSUNyXzBGMlBSLXlZMFNxczF0VUZZcnpsZzhrbWpqaWVvT1Fkc2Z4dzNaX1pUQTU5YndfT2thTzBBRTFhZjByM05hXzZGS3lmR2RLNlU1UnNNbFREb3BLMHA2b2UxUnZzY0Z4cGd3YXNJbUZSaDRCMGVkejVLR0Ntd0FWeHo2TFE?oc=5"
@@ -210,32 +215,20 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpKNHJkdF82MGh4UU11NkpBaUZXTTJnbmdkQ2JLX05TQnpLMmhLbDlwYmE4UEY0V2NnLUxhVjE1Q3hsUTVHRW5GWS1NVWtrRTl0OThUMzAycXRKdlh0VlRoQldJOTdETUpwMDhpOGpmak5Cbk1YeDJkbkhFVzFMd0FTV1pjMlpnNmM5cDN6ZjlGU2hxQVdVeTBRMkgtOVFMYmhVbkhB?oc=5"
         },
         {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb19GSGdnTlQ5R0hLazFqWU1RMnNJcXhyd08yMEw4VFZXcjY1SEZTblZqSjh4S3RnZXV5Z1N4a3VlUndONTNQYURuX18tLXd0YjJIY2o2LVNTVTdHdktPR2NKTFZRbG5iLXU0M3pkZkFqcm5nOFVSRFUzNWd2RkNCTkRvMVU1Mldq?oc=5"
+        },
+        {
           "outlet": "InStyle",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1A1SmI2R1dHUlRiUHdkaDhhalY4Y2FBaUE2eTZkYTZBU0RtelJOTmxVZ0ZYTS1zSnFyMUlBQWhvZE9NV29ucjZrY2tOanFyTTYtYzJQMHVfRlF5aVBQWFMtc0NNeWVuQzNsRHFDOGVzMGFsZ2JLNWl5V0JEMEJoU2lsakNxSWZaMVAtaGxvX0E5Y3A0LTNN?oc=5"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 12:14 PM IST",
-      "brief": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor. Covered by 7 outlets, including Parade Magazine and People.com.",
-      "image": "images/melissa-mccarthy-and-brian-falcone-s-daughters-make-rare-red.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "golden-globes-red-carpet-style-gets-an-early-start-with-meli",
-      "headline": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More - WWD",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
+        },
+        {
+          "outlet": "Yahoo News UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeVNCcXRGUG93QmlFUlhRdUdYN0kwc0h1WnRLaS1mREY5dzZZRW1ZVUc4UjZBQ0l2cXFENkF3aTlGbnoxWGVoTzctQk83b3VHQUVUbTJLSDIxdHJldk55WksxSExYcXhZX3JpSzFUUjk1Z1pfWUR0Rk5GeW4?oc=5"
+        },
         {
           "outlet": "WWD",
           "type": "news",
@@ -255,23 +248,13 @@
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSG9QREFmSHFVanZIbUtJRnJLNWZ4OWd4RDVOOTNqWUtka3JMT09WbHAwb1dHbXVvYVNBV2Y1cHdKVzdCbzhXTU93d3pxNUt4TkVBdV9nbGw3XzhzM0tta0t6RnZTM3VTWHI5RWdvLUdLaXVna0FZRmhDU0tNMFY1bWtUemplQlhkRnUxZ0lMWmtaR0x3X2p6UFdPb2ZyWWZxbXNSY05VZXlJRUZFQUY1U01iZzdndGVWZE5uN0dRSUg2V0dPa1hDc3lVXzVWbkw1Q0tyNA?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb19GSGdnTlQ5R0hLazFqWU1RMnNJcXhyd08yMEw4VFZXcjY1SEZTblZqSjh4S3RnZXV5Z1N4a3VlUndONTNQYURuX18tLXd0YjJIY2o2LVNTVTdHdktPR2NKTFZRbG5iLXU0M3pkZkFqcm5nOFVSRFUzNWd2RkNCTkRvMVU1Mldq?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeVNCcXRGUG93QmlFUlhRdUdYN0kwc0h1WnRLaS1mREY5dzZZRW1ZVUc4UjZBQ0l2cXFENkF3aTlGbnoxWGVoTzctQk83b3VHQUVUbTJLSDIxdHJldk55WksxSExYcXhZX3JpSzFUUjk1Z1pfWUR0Rk5GeW4?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 11:41 AM IST",
-      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 6 outlets, including WWD and Deadline.",
+      "published_at_ist": "18 Dec 2026, 12:14 PM IST",
+      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 11 outlets, including Parade Magazine and People.com.",
       "image": "images/golden-globes-red-carpet-style-gets-an-early-start-with-meli.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -296,7 +279,7 @@
         {
           "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpFRWJ2RjNiOXpnaDBMLUthMUM2OWp6NmNyblY2bllNVF8zUWU3dDZZdmlPbEhsYXNoeW9OYVBibzV2aHdPY0N6WG5wcnRDSEMwdHJUcTNVUFFNRzVWRmdhT3E4b0tTRnlrYnMxSV9IQ0VRRmx0UnM3bU5FYmRKNUFCWk4tMk5WSzhXaUNZcWJhQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFdtRUEzRWVpbTc2OExaMThIVmVpcFRnVWZsTTNvWkpXTkhndTFTYndaNnhBVVNOLUVtZmNENHYzRzNTUjQ3M1F6eVBRTC16WXlPd2VISU9sWHV5QzFSYk1TVU1vTUNrUUxYTWhFckl5V0x3b3RqQURKSFdCNXdkdkE1cFpMUlJUTEp3Tk1VdEp4ZE04M0NTWXBUSzV3WjMtUEx2VWZpY2U2d0tsU1VETA?oc=5"
         }
       ],
       "source_count": 2,
@@ -307,6 +290,42 @@
       "image": "images/iheartradio-jingle-ball-concert-red-carpet-brings-out-music-.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
+    },
+    {
+      "id": "people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s",
+      "headline": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York - FashionNetwork Deutschland",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Pragativadi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5"
+        },
+        {
+          "outlet": "BM Outdoor",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oZ1JVcmVFOEE0bXRiRlVHVEpHTWUzMGwtMFVyZEdoZkpYR0dja0ZzZllnQlJiRTlGSWNDUVJWZlUtY084T0sxWXJDaTRLcHZkUUtEaEVMZ1RVenB6Tk1oTWNhbHpHRmtaQ3A5OUlZMVZmR2hTc0dxcXJhZ1FoQQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork Deutschland",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcXVXamxyRGI1V0ZaMWpya05nSUxpZmVWRkZqS01YZDZBNG1Na21vZ0FLYTFrRU1jckVSX3hxTXd1bDVmbmswMHdINmFHTFFzUFQwTEp2YzhpZzlHQVJsYURwdVJLbHFaM0k4VmU5THFhUWh6V3NPeThNSVU?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 09:27 AM IST",
+      "brief": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York. Covered by 3 outlets, including Pragativadi and BM Outdoor.",
+      "image": "images/people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p",
@@ -341,8 +360,8 @@
       "image_credit": "WWD"
     },
     {
-      "id": "yes-sis-kevin-hart-s-21-year-old-daughter-steals-the-spotlig",
-      "headline": "Yes, Sis! Kevin Hart's 21-Year-Old Daughter Steals The Spotlight During Red Carpet Appearance Alongside Him, Eniko Hart & Her Siblings - The Shade Room",
+      "id": "kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-",
+      "headline": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings - AOL.co.uk",
       "summary": "",
       "date": "2026-12-17",
       "region": "US+UK",
@@ -353,9 +372,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "The Shade Room",
+          "outlet": "InStyle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjQyQkZKX3lUNzlNY1lWbjlZNHhtNzFmX0RxYkdabm1nYTY1eFlTWnFkQzZWbmNLZlE2aG1iMV8wV0tvejNobWlRNkNlUEJfSkpXaVJEOFFiMjNwNEVUZ3dhbVE4NmtGRXpiMHV3YWpsaHJEVEpJcmt3NHpob0hXaVJBQzRiV0dkM2RsQ1lMOEFpcVJjd1Z6UW5n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dRQUxBZjhnSnc0cXFkemM1cXRMdFQ3TFdWc3lLXzdRSm90Z1BIRzNhSFZfTkFxR0d2YWZFRVRQTEpoV2VlTkY0R3ZDQXZzbWt2QmMzNDB4cGNZNHR2X0FmeHlMOGkwMUZIdDBrakgtb1NoMmYyOGxidTE3b29YTlpHanJSamhyUDg1aVF1OHZldElEYURv?oc=5"
         },
         {
           "outlet": "AOL.co.uk",
@@ -367,13 +386,13 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "18 Dec 2026, 04:21 AM IST",
-      "brief": "Yes, Sis! Kevin Hart's 21-Year-Old Daughter Steals The Spotlight During Red Carpet Appearance Alongside Him, Eniko Hart & Her Siblings. Covered by The Shade Room and AOL.co.uk.",
-      "image": "images/yes-sis-kevin-hart-s-21-year-old-daughter-steals-the-spotlig.jpg",
-      "image_kind": "placeholder"
+      "brief": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings. Covered by InStyle and AOL.co.uk.",
+      "image": "images/kevin-hart-s-daughter-heaven-21-towers-over-him-during-rare-.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-",
-      "headline": "The Aspect Filmfare OTT Awards 2026: Best Dressed Men On The Red Carpet - Femina",
+      "id": "aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t",
+      "headline": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour | Filmfare.com - Filmfare",
       "summary": "",
       "date": "2026-12-17",
       "region": "US",
@@ -399,6 +418,11 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVC1mZHhyX0ZBcF83UHVrTlJkenZ2VldMWlBRNWgtSUcyNnhrNVk1VUNZaUZDS21OTjVXLUpNNS03RmEtWnJaU2ltN1dOdE1md25aVXR5T1lrdENLS0Q0dHZ6SnpCeEJZQUVpTDZ1Z0tOTXMzNkNibUo3Wk5GR1kyNzd2czRuM1g3QzVjYThHWWV0VjV2OEE1Z3dhenJnLVphQkpJNW43bXpZZ0k5bUhMejFBZnQzUXJX0gG3AUFVX3lxTE1vdno2Y1ZUR3pKQnJ4eWRaSGFLeTZ3LVZsQXRucGZuUXd0Mk5veUlVVWdJaWlsQ1RDdzJnMjdBWEh3U1FWZnlCR2RkZnVSMDlFck9VRTA4b2t6UUY0TDdLSENyaGhOY3k5N1RsYmpyTzlQTTVoTXA5dENkZHctSHJ1VFp0WkYwYXQyS2FLYVdxTTl1SUZCeERhb0RDcnRRX0M0eGZBLV9McHdUUjc3amt6dEJkWlV4dw?oc=5"
         },
         {
+          "outlet": "Filmfare",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeUo3RWZVT0JtZ0VtbmdCejhYQkpYcVpJYVlsamVoWUNMUnB5aHlUM2h2SzFRTndGOEpkSlc3bEZabEE2MDl2ZEVJU1p4d0hoV3dmdjlqMTNMNXpnTjFJQzRiaDhzWnlTTDdDclJqeDV3T0UwQWZNOVVsSDk1TlVZeWxma3Z5YkI5Q0tXbERCN21Vb2d0QXdzTUxuai14M1AzaHZvVDc2ZGl3NHhlem1zOEtmdU5GNTBLUlFzTW10MEt3T2VGd1HSAcQBQVVfeXFMTXl3S3JNVjhBczZSVkFkSWNkeldUTnlpX0hQX1hFc2NtVU1vbGFtbl9VMXA5Z3RDNG9aWDJZdzczcG1LTGpuQ1lYUi1UeXlBV0dDTF9PT1ZUa2JWR3RmYWg2ekVkVmdIVzVKNC02TkNMM0VqdHZCcGdLSkplelV1SE9ScUcyT1pWZm8zUThVcElWN1J0NmRIMXFDMzVmOUZHcE1ZaG84VDBjVkhxLTc3cGtYdVRCZ0VMdHg1MTlnSkpoX2VsXw?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
@@ -414,13 +438,12 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVVGYnF4OWhiaE96Q1JCR3hQa3JISlhsVVhLRDB5VGJ5YWwyOWs2RUZ0ZUpLRjJsbHRYR09RZWNyWGZ1SUZ3THZ0X2NkbDhZNVdQWDNfWUY2YVFFRWFyTGdUc2VhNEN0WnlCek5vZWhhYjdLNl96ZFBBSDFUUGVodG9VTWk?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 02:00 AM IST",
-      "brief": "The Aspect Filmfare OTT Awards 2026: Best Dressed Men On The Red Carpet. Covered by 4 outlets, including Femina and Red Carpet Fashion Awards.",
-      "image_credit": "Harper's Bazaar",
-      "image": "images/the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-.jpg",
+      "brief": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour. Covered by 5 outlets, including Femina and Filmfare.",
+      "image": "images/aspect-filmfare-ott-awards-2026-aryan-and-gauri-khan-grace-t.jpg",
       "image_kind": "photo"
     },
     {
@@ -446,14 +469,14 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2tGUVAyN29uclVlV0RrS1NhWld4dllvUTBZaE1aVzY5RHkwMDJGYlVxYnR0eGZTT0l6ejh4M0NYeVhNNGFDb1pBMVFXY0tWSkdfVkJIY25qVVEwQ2RvRHdMMlNWTEludGs4aVRudU1iVWF4THRSRVRqeUlKU0ctTnZiSUxyYVFaOGc?oc=5"
         },
         {
-          "outlet": "closerweekly.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGRRQnIxcHp5N2UxSUxVSVdjVmVNaE9fWVlTYzFDaXdHR1RiUTEzU2xsNi01Rjl0dW1vV0YzZFVuM0RBempsMThMODRNZ1pDSXpxWHpoR2t3YTZZYkJVMXpXdEdaNTVoeFZzeWlBR0N3VFRicEVON01uRWdTMHVLNzVUQVMtX0xUVGd6WUtqenROQXVvVldldi1XUm1TR3l0WnhTOS1XRGppekUyenVKQ1djb1NyeFM1U2Fra3BKNVpRd3RSTWhz?oc=5"
-        },
-        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1pKU2p5Y0l4ZmNEdTkzcXA4NFhZXy0yb19JSjlGQ0Nsc2FhN0ZwakVEb0NHUEJkczBhTlh4YlVpcVNjZWJwUGxmcmtFOEpxLTJRYS04eVNjbGREaFk4SjZyajJ6MjRRakwxYTZFc0k3bVdwQ0gzbWpiSnZaWkZkV0ExWl9RU05PMTJmNzlCa1dXT1pyVkxMTHBGZ1IxUDVJOFdYTkRqdWhqN2ZyeTk2VV9xSkp2Y2hsMHBJd1puM1FqZEpvTkJsSGpR?oc=5"
+        },
+        {
+          "outlet": "InStyle",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1p3RkN1MWxwRU9EQjZlT1lZd2lIMzZMWFc2ZEZoS250Y2JlU19mRlpVUDdDU1d5d21xOU1SYmZudnJ6RU53dmhkamdwbFIyYjhYZE1KSUZ5U0JNQ2ZFMHNSMC14OHlVaW9PS25NUWMwckFFaWI0UzlHalJaZmkwTVFtUTJVMXhnQTBLdjJIWXhUY21xZTlSNm5OMzAxZw?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -577,6 +600,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
         },
         {
@@ -598,7 +626,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 09:17 PM IST",
+      "published_at_ist": "17 Dec 2026, 09:37 PM IST",
       "brief": "This Fashion PR Turned Farmer Has Brought Her Ibiza Wellness Brand To London. Covered by Vogue and British Vogue.",
       "image": "images/this-fashion-pr-turned-farmer-has-brought-her-ibiza-wellness.jpg",
       "image_kind": "photo",
