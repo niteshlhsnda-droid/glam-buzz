@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 23:54 UTC",
+  "generated_at": "2026-12-18 00:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:21 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:21 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 48,
+      "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:18 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 51,
+      "items": 52,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:18 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "18 Dec 2026, 03:47 AM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "18 Dec 2026, 03:47 AM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:41 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:58 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "18 Dec 2026, 04:58 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "18 Dec 2026, 05:15 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 06:29 PM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:38 AM IST",
-      "newest_age_hours": 4.8,
+      "newest_age_hours": 5.3,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 05:24 AM IST",
+  "generated_at_ist": "18 Dec 2026, 05:54 AM IST",
   "story_count": 11,
-  "us_count": 10,
+  "us_count": 9,
   "uk_count": 1,
-  "us_uk_count": 0,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 5,
     "celebrity-style": 3,
@@ -192,13 +192,18 @@
           "outlet": "Parade Magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHFNWkdzcmNXelpuZjZmOXAtY2lSSE05dnhTVlBXWmNZa09lWVZpOFB0b1BteEpTY0hXZUNMekdMbUk5T25GVFlneVgyVGFZbnNWZUQ2RV9UcGlzWmItUUFQNGI1NW9LNU9EWmFIUG4wQTQ4RUp4VU1zRktGSWhDVXpkRzBEenhhdWdNbC1vQ2ROcjY0aXZSWW54b1N6dU5pbk9CWFdya09DWkQ1MVI1SGRYaG9SVXJzSFFiejRxQTU5Vi1yaG1NdF9HQ1B6SjMtOS1RRXE4c1RvTU9DMURsd3VoWFk4Nl8zYTM1RFRyTmdwLXJWSUE?oc=5"
+        },
+        {
+          "outlet": "KarloBag.eu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUlKRl9zd1VNeTRaUEtDam4wNXZEaGxIVkttVHFLMFV4aWJfTHdSMG9ZUHJtTktxc0JEREZpbndsaUF5SzNiY2V5RG9OdUJzZEprR1E0UFdaWDJEVU9ZUS0xeWw4LVcyWURNTTJyY01NaVhTNEdDZnJZRkFKeDgwS2luOU9WanF6RVh5ZmV3Z2xMbW5mM2RJVW9VN0hkVUVJMkpOaFZsSzktNXhxOUFidUY5aGZjWGpoY3RLTW1zUmZIQQ?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 04:04 AM IST",
-      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 4 outlets, including AOL.com and People.com.",
+      "brief": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere. Covered by 5 outlets, including AOL.com and People.com.",
       "image": "images/kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -240,7 +245,7 @@
       "headline": "Aspect Filmfare OTT Awards 2026: Aryan And Gauri Khan Grace The Red Carpet In Glamour | Filmfare.com - Filmfare",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -291,11 +296,6 @@
           "outlet": "조선일보",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGhQUTA4V2dqVFl5TzlVdFZ5ZkFiYjNrOG4wODhydlZmcFhSYzlVVjVHMUJybjgxWHZsdm5LUl9rMk41bFhxWGtSMVJSc0ExV05BbFlLQUViemNPU2hLeE5VWVFDT0FxWUdEd2lRd2Y2c2w0cWpHUlJoN09zYzdlUUJDeHBwcTB4THFqcGFR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTlPUGZGVFpNelZybmI1TnRfbk84dU5QdGg0TUtyS3hvTUVTU0JacDNRTnZMM0xFQ3puVzdaYWhRbUNsMThHa0p5c0hwUk9nM2JpeUE1cnV3NkhSd0tSWVpfS0FyODRiMzJjLTVmaWZZSnZyLUpQZDdOUml1WUh2V3FLc1VGWjFTUTlSeFR3?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -380,11 +380,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         },
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGUxWnhmZjR4b0dtR1AyWjVYMTB5dFgwVnpKbDZkVXIzOGhqN2dHVVFoby1qeU9sNkxLUm10b254WnhDRFhPam9fODM4VEtSRVlDLXhQaEdPY3lfUG9XQzgzX01QN3ViYnZWcVl5SkVpR05SOHI4S0dSRVBCX2RKNmk4VFkwNlk3blhGeGFSdUNkTzd5T1dTeWhuWjZ2aTZCZ0E?oc=5"
-        },
-        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
@@ -401,7 +396,8 @@
       "published_at_ist": "18 Dec 2026, 01:03 AM IST",
       "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 7 outlets, including Parade Magazine and Entertainment Weekly.",
       "image": "images/danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "karlie-kloss-gives-a-closer-look-at-her-maroon-lace-dress-fo",
@@ -463,9 +459,9 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHZRSl8xMGpBUW94NGRQNkVfcGNiaEJiN2FMNUtCbVJaT1VXa01Fa09INzNfb3pMZVpPdy1uSzBma1NGVjA3TE5LMHNGaEFuZVVxVmhadVFRajJSMjRZSFNod25NR2NpUFdwRm01bi1IQmduZDJRRG52cFphbEVJcUFtMU00YTJjanFnb09ZeWMzWFo3NEh6Vkh1UGNUTGZFNU1kQ2VaUy1NUVNoUWhvZGZVNUZGUzRHbEt6alRaUHdXdmhucnRn?oc=5"
         },
         {
-          "outlet": "Big News Network.com",
+          "outlet": "StreetInsider",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelVZbjFFeHd4Nm1TM3drUnQ4ekIxc2s5c1p5UVczYllJM1JMeVVWUncwY3JUSjk1NnpnWS1GajQyNHhxcTItRDJQb19DYkFYU1JXeWU0amJQaEREV0tqUmNmX3E4QWVpRVV4bm0xTEIwZXNqYVptb0JMNWxhNGhCQlRiQmlRME5BU01Lb3FGME5iMUZraW0yRjV4ajBfMzJNNmw3RzlsMEhuWEdjSjdKQlowdE1rV29EMzRJb2E4VzhmUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQclE4WVhKSE16T05CaGMzVHpCUTlGWTluc2FvSmhJbk9SNC1ubFFYVm42M1FwYkVRTklaQVIyVXUwZEZQY1oyRS11RlJacW91R2lLbDluRlg4MncyYjJLRndhVjRTSVlNZWlZWUgzOXYwTWtmYmYwZzlGcDlkUEpVU2JjckhBVWdWR0xCdC12Skc1M3V5dUxMMUViTmRDWFZJcTR2T0FlQWxOSUxjSEhnSTNfNlIyODFjTHFWWlJXR0pkdGhqRFhqSExrYVNGeVBGVE5wODdVdnc?oc=5"
         },
         {
           "outlet": "StreetInsider",
@@ -503,11 +499,11 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcy03WXZDa015N0E3eXpTd3Q4cXBUNEFxU0tFLVo0WlBpUFo1MVJQTnNPMC1iNllta2VManhuRnViTXdrbm4wZmpsS1pDazVwZUlZT19mOE4zUXpaXzViaVFuMU1IYTV5R2x6NjZ2U21VQkt1eGo4dVNWY21QSnVpNE1RTzlPUnprSjB2ek00LVItQQ?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
-      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 7 outlets, including The Daily Scrum News and StreetInsider.",
+      "brief": "Mtl Studio Matteo Lamandini - Fashion Week - Collection - Menswear - Spring-Summer 2021 - Milan - FashionNetwork - The World's Fashion Business News. Covered by 6 outlets, including The Daily Scrum News and StreetInsider.",
       "image": "images/mtl-studio-matteo-lamandini-fashion-week-collection-menswear.jpg",
       "image_kind": "photo",
       "image_credit": ""
