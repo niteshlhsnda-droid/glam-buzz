@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 12:24 UTC",
+  "generated_at": "2026-12-18 12:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 42,
+      "items": 39,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 45,
+      "items": 46,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:26 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:26 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:23 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 13.6,
+      "newest_age_hours": 14.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_ist": "18 Dec 2026, 06:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 16.5,
+      "newest_age_hours": 17.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:24 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -135,26 +135,26 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 05:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 25,
+      "items": 24,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:29 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 05:54 PM IST",
-  "story_count": 11,
-  "us_count": 6,
+  "generated_at_ist": "18 Dec 2026, 06:24 PM IST",
+  "story_count": 12,
+  "us_count": 8,
   "uk_count": 1,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 6,
     "editorial": 2,
     "fashion-week": 2,
     "designer": 1,
@@ -200,28 +200,136 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVC1mZHhyX0ZBcF83UHVrTlJkenZ2VldMWlBRNWgtSUcyNnhrNVk1VUNZaUZDS21OTjVXLUpNNS03RmEtWnJaU2ltN1dOdE1md25aVXR5T1lrdENLS0Q0dHZ6SnpCeEJZQUVpTDZ1Z0tOTXMzNkNibUo3Wk5GR1kyNzd2czRuM1g3QzVjYThHWWV0VjV2OEE1Z3dhenJnLVphQkpJNW43bXpZZ0k5bUhMejFBZnQzUXJX0gG3AUFVX3lxTE1vdno2Y1ZUR3pKQnJ4eWRaSGFLeTZ3LVZsQXRucGZuUXd0Mk5veUlVVWdJaWlsQ1RDdzJnMjdBWEh3U1FWZnlCR2RkZnVSMDlFck9VRTA4b2t6UUY0TDdLSENyaGhOY3k5N1RsYmpyTzlQTTVoTXA5dENkZHctSHJ1VFp0WkYwYXQyS2FLYVdxTTl1SUZCeERhb0RDcnRRX0M0eGZBLV9McHdUUjc3amt6dEJkWlV4dw?oc=5"
         },
         {
-          "outlet": "Wonderland Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVFobUhweDVKb2NvOXlpYlRmdjJHNlpMSmR4SHpNVVRzS2tUbzh3YWFsaFc4Q2FPS29MMEgxWWdtckcwQWtWVjFJbC1SdVd3TkhiWUx1YjNaU01sWU1hcl9HY04xMklla1dwMXViWDh0Nm9td3BrQ1ZOUXpuaUxkNE5oUmVVR2t5T2VuaUFMbTM0eTBPZkZfRy1B?oc=5"
-        },
-        {
-          "outlet": "My London",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWkM1REtxNkpiSVF4OUd2RTBRWnExb0FPbEF4UGotTW0zV3BZZnpTbGhIZ05XZEdjREpjd0pPX05DaXFaMmZ1Z2dQaWMzSGtSWE5yYktRQmExdGtNaW1acUxOdDUwdlV1YmUzOVZnWGNjSHhTamRYM1IzYndGWUxoTWlXRndmLWtGZWVyd3p6bzk4UGZYbUVFVEtxYTZuajBFYmlEV3FWS3YzX19tSTQ4SjVDTXVYWnRqX1c0YWRpUktOQ0RBTGVvZFhGN3lUZElsdVlxUUZjaGFRMXIxMVU0UDRwbkpzTTVvSmI3OEFzc2NReWVUalRLZ2RpbXBkNHdSSmxUamUtTlk4b3ZoZldyX05MTVg3RGVMam4tTFZQMUx1UmtabzkxMVdB0gGgAUFVX3lxTE05d3BZVzlQU3U5dVFIOUplZmVtcXJ0Q1hwTXJUU3JhOTJZZmswWTBCMnpQV3UtNEF2V0tlYzlSN0tQQWxlTTgtU1FHRUJhZVpOZDVqNWlwa25xbzRzQjc5QWZJSGxvTGJWdWFxWVhJN3hscU5TdG1UcXNsTnRVTDBfbUhqZHJtQWZqcDB1TGZNa2l5Mlg1U0s5Z2NYaWZTSEI?oc=5"
-        },
-        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2"
+        },
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
         }
       ],
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 05:33 PM IST",
+      "published_at_ist": "18 Dec 2026, 06:00 PM IST",
       "brief": "Best Dressed or Worst Dressed? The Stars Who Turned Heads for All the Wrong Reasons. Covered by 6 outlets, including Yahoo and Harper's Bazaar.",
       "image": "images/best-dressed-or-worst-dressed-the-stars-who-turned-heads-for.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "golden-globes-red-carpet-style-gets-an-early-start-with-meli",
+      "headline": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More - WWD",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDRvSTllR3haeU55UV9GNGdSVno2TjdBRVpDVzlXVldFVXJiUkdCZGY1UkJtNEtKV1ZONjZ1d005NVBQbEdyTUhNaUtZRzc2VmJKNlJsSmRwZndQMzFGNVRYcThZN3hZTE05c0NOTE9FOThsY0ZuUUpwWE1fdmJMRnZuZVVVNmdPZWc?oc=5"
+        },
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVVkamIyVXFiMy1fdmR0MDR0dXM0WEpKRGhJbndXSGJ2MmdlMC1yWHFFTHhZNF9LSkJGaXA3eHAwdUNtX2ltb0h2OG94Q2hOYmVDeWplM29DcnpkTVBUckUtZkNSMUFyTnB0SXVLaEpmZmlsMmZEVGRoOTZvdXMxX3Qzajk5cmxOYWQyR1NSbUZlYjRHcUJReU1OWEZKX3ZETzkzS04wa0E?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY05aLW5NUjB2NDg0QXRkWnhTUlpRcEhOSTFJMHMyNFF0LXozaDJuSmhTZzVMUndFOXVvTE5UMG9qcFpYdkJwQkRrMW1mTldIWjFCT2s5ek9rdWFoRDFOMDNxNGRwUEFHdVRNTjUwSHREemotRDR0WHd4cm1xX29CcktrRGFVMG1fMEZ4cW9COVBnWEhHdkw1YV9pOU9TWmtabTQ4TW1LTWdYalc0MlZOejdqajcwTFE?oc=5"
+        },
+        {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSG9QREFmSHFVanZIbUtJRnJLNWZ4OWd4RDVOOTNqWUtka3JMT09WbHAwb1dHbXVvYVNBV2Y1cHdKVzdCbzhXTU93d3pxNUt4TkVBdV9nbGw3XzhzM0tta0t6RnZTM3VTWHI5RWdvLUdLaXVna0FZRmhDU0tNMFY1bWtUemplQlhkRnUxZ0lMWmtaR0x3X2p6UFdPb2ZyWWZxbXNSY05VZXlJRUZFQUY1U01iZzdndGVWZE5uN0dRSUg2V0dPa1hDc3lVXzVWbkw1Q0tyNA?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb19GSGdnTlQ5R0hLazFqWU1RMnNJcXhyd08yMEw4VFZXcjY1SEZTblZqSjh4S3RnZXV5Z1N4a3VlUndONTNQYURuX18tLXd0YjJIY2o2LVNTVTdHdktPR2NKTFZRbG5iLXU0M3pkZkFqcm5nOFVSRFUzNWd2RkNCTkRvMVU1Mldq?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDRkSzF6WDBpMzVic0VJaXNEVUR6aC1TQTJLdzM4R3dxbTREOGR5anBMUGFRV2hNcFlUSlEtdENIdU5JLUFtb3hkX0VrTWNhc2xJT2d4SFg4aTMzOE5OU3lReWc2eU5QdFF3Sk1vaUtVQ2x6WThENmswbjBiYUNnNC0yREtDcFFPUlp2Tmoza0lsSjZCbWNxVEVMUExDQWVHVEE?oc=5"
+        },
+        {
+          "outlet": "Yahoo News UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeVNCcXRGUG93QmlFUlhRdUdYN0kwc0h1WnRLaS1mREY5dzZZRW1ZVUc4UjZBQ0l2cXFENkF3aTlGbnoxWGVoTzctQk83b3VHQUVUbTJLSDIxdHJldk55WksxSExYcXhZX3JpSzFUUjk1Z1pfWUR0Rk5GeW4?oc=5"
+        },
+        {
+          "outlet": "Parade Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG1wYnp4RkozbDhrU3p1RkFMQVdpYTI3YTljQjhzOF9Gd3FnOGZJYjYzSElKNnh5T1RkX085eUZxZEhULW9KQmVWRi1GaW92ZGROMUkyakg3ZVpfbGh5YnZWd0FQYnEwX0RUQVZHVUFLUWpWWDBNVHNPSWdDVlVuYWRZZF83WE9fVFN0cGFBQURrek01WEhVdkZlRVE4UHZhNGpqTTdGSEUtdFI4MTBvTmR6cjlQVllMVE1WeUln?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDRKd2JlTlhMaTRleWRDMC03UUxSMFRxREZwc2JhYVhBbU1sLVpERmpmNldLTHJ0VFFYb0NveDV0ZEdSMDdZTHZ5V0ZIY1NUZkFIYS1JUHE5N3hfSm1qUTBKTkNpc29FTTFORFdndVR1SVRISlgwUVAyOTBTd2Y5Sjk3cTVuQThuNjNyTjUybk9sNTVWWjRsb1J6UTM1R2NNTkNtcFlFU3cwYk5LZENsSHdBeE85amZB?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmI3a09VMXd2UG9ja0wxMTZJN2FxQlF2a3lIQlJXNmdTelhzZHNpYnp6dW5mVEd3dGJLckxKd0phd2V3alVnQzlLckZEeUg5dkVtSmJJc3dJU2pnRjFEZ3ZtWTBQYzZHSXdLVWNIeFVjVExfNzNpLVhkck5EQnhjYnI4SW1VN29OOU5EdjRvaGJ3QXBrUmtVZkRSSWE1cUlmTGc?oc=5"
+        },
+        {
+          "outlet": "HELLO!",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU3ljNmJfaHpDd2dZNmtwSjhKS1hYVUhEbWV2XzJYVUMzZmJQZjZxVjA0RmxnQVFiMFVLWmJtM0QxeXl3Q0YyZXhFd3hvcmRIRXZ0M2hOcG52azNOS3lKd3NKOEZhNk1HZ2RfSVhYSGVRV0plZVoyckhTVlRrc3NJb2dNWDluUHhiS1ZyM0d1OGoxZ1dod25IdklyUVFoY0FOZ3o1Ty11V1Q2NmpkN1VHWlROLWJhYVNjc3NrOTRab2Z6dFlWVDJhM1h5WVh4OWFiUzRqZQ?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5wczhsVVRfd0dSN3dLMHI3RXVUdHNaWENoT1Qta3JyYXV4c3ZBU2RLRkltbTRfM01JZGlNeHFnRTdyb3NJQ0xSbDN0STZ1d1NFSjR1TG8ybkY1ZmhoblNqV25YSGw3RjUyMDJGQXZ0MnBVMnVIcFdzVzk3cTNBdmh3RTVKX2ZEUUpmbzgxSTdrX2s2bFliQXFjTUpSVkdZRE1zUkNVRFp0VG8?oc=5"
+        },
+        {
+          "outlet": "Yahoo News UK",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRUZnOUpLYmh5UUxzLUc1VlR6TlpTQ2FtdTJXQ01rMWt0dzlPdDNPdjI4RjBzRDNZbnBTbS1Sc0syQlZCQ3ZYZ3UxdzlnY3E2UUptN2JMNXFUbFp3R3cxSVlZVnc3ZTZMM3ZuVHZPRzRNUzdvWndVa0lR?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkRmMkhCenpJV1dqNGRNazNMeThLM2t1TVlLNzgyZkd4V0dJUnBWNXlmNjN1RGItd3hJVmdVam9HR3NKMHI4cHlyNHNNYUR4TGtzNlczcnlkRXFSUDBacGN0ZUk3SUZMMUV0QlJ4SzBsWU5lTGI2NlpxZ2R4M0dqQQ?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1Jfd1J6bkN4dTI2bmJLV2lDYjY4dk11dTRMR0lqR1dYV2dxWTJNd3g3RGx2bDFlc0ZhSUNyXzBGMlBSLXlZMFNxczF0VUZZcnpsZzhrbWpqaWVvT1Fkc2Z4dzNaX1pUQTU5YndfT2thTzBBRTFhZjByM05hXzZGS3lmR2RLNlU1UnNNbFREb3BLMHA2b2UxUnZzY0Z4cGd3YXNJbUZSaDRCMGVkejVLR0Ntd0FWeHo2TFE?oc=5"
+        },
+        {
+          "outlet": "HOLA",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpKNHJkdF82MGh4UU11NkpBaUZXTTJnbmdkQ2JLX05TQnpLMmhLbDlwYmE4UEY0V2NnLUxhVjE1Q3hsUTVHRW5GWS1NVWtrRTl0OThUMzAycXRKdlh0VlRoQldJOTdETUpwMDhpOGpmak5Cbk1YeDJkbkhFVzFMd0FTV1pjMlpnNmM5cDN6ZjlGU2hxQVdVeTBRMkgtOVFMYmhVbkhB?oc=5"
+        }
+      ],
+      "source_count": 12,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 05:30 PM IST",
+      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 12 outlets, including AOL.com and Deadline.",
+      "image": "images/golden-globes-red-carpet-style-gets-an-early-start-with-meli.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "the-best-last-minute-gifts-for-teenage-girls-according-to-th",
@@ -311,11 +419,11 @@
       "image_credit": ""
     },
     {
-      "id": "golden-globes-red-carpet-style-gets-an-early-start-with-meli",
-      "headline": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More - WWD",
+      "id": "iheartradio-jingle-ball-concert-red-carpet-brings-out-music-",
+      "headline": "iHeartRadio Jingle Ball concert red carpet brings out music's big names - The Tennessean",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -323,89 +431,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Parade Magazine",
+          "outlet": "The Tennessean",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG1wYnp4RkozbDhrU3p1RkFMQVdpYTI3YTljQjhzOF9Gd3FnOGZJYjYzSElKNnh5T1RkX085eUZxZEhULW9KQmVWRi1GaW92ZGROMUkyakg3ZVpfbGh5YnZWd0FQYnEwX0RUQVZHVUFLUWpWWDBNVHNPSWdDVlVuYWRZZF83WE9fVFN0cGFBQURrek01WEhVdkZlRVE4UHZhNGpqTTdGSEUtdFI4MTBvTmR6cjlQVllMVE1WeUln?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdmI3a09VMXd2UG9ja0wxMTZJN2FxQlF2a3lIQlJXNmdTelhzZHNpYnp6dW5mVEd3dGJLckxKd0phd2V3alVnQzlLckZEeUg5dkVtSmJJc3dJU2pnRjFEZ3ZtWTBQYzZHSXdLVWNIeFVjVExfNzNpLVhkck5EQnhjYnI4SW1VN29OOU5EdjRvaGJ3QXBrUmtVZkRSSWE1cUlmTGc?oc=5"
-        },
-        {
-          "outlet": "HELLO!",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU3ljNmJfaHpDd2dZNmtwSjhKS1hYVUhEbWV2XzJYVUMzZmJQZjZxVjA0RmxnQVFiMFVLWmJtM0QxeXl3Q0YyZXhFd3hvcmRIRXZ0M2hOcG52azNOS3lKd3NKOEZhNk1HZ2RfSVhYSGVRV0plZVoyckhTVlRrc3NJb2dNWDluUHhiS1ZyM0d1OGoxZ1dod25IdklyUVFoY0FOZ3o1Ty11V1Q2NmpkN1VHWlROLWJhYVNjc3NrOTRab2Z6dFlWVDJhM1h5WVh4OWFiUzRqZQ?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG5wczhsVVRfd0dSN3dLMHI3RXVUdHNaWENoT1Qta3JyYXV4c3ZBU2RLRkltbTRfM01JZGlNeHFnRTdyb3NJQ0xSbDN0STZ1d1NFSjR1TG8ybkY1ZmhoblNqV25YSGw3RjUyMDJGQXZ0MnBVMnVIcFdzVzk3cTNBdmh3RTVKX2ZEUUpmbzgxSTdrX2s2bFliQXFjTUpSVkdZRE1zUkNVRFp0VG8?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxRUZnOUpLYmh5UUxzLUc1VlR6TlpTQ2FtdTJXQ01rMWt0dzlPdDNPdjI4RjBzRDNZbnBTbS1Sc0syQlZCQ3ZYZ3UxdzlnY3E2UUptN2JMNXFUbFp3R3cxSVlZVnc3ZTZMM3ZuVHZPRzRNUzdvWndVa0lR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOY2dMSFNCUXJjUWJXR2M1V25ZWWQzYjdIQ19XdGFIY0lqMzBLUVVWYUtycXdpU2dUMXJKY0FEbWtqMTlnRG1VTE96MVVGN1Ruekx5TktIeUhSLUFwSXR3TUF0M3VCUzVYVmhEcVBQZU9LSFo0MFRsbGdxa3J2SlZRcUFtMGdiY19OZWtRbXhXdHJoQUhXdDZJWmRSOW43X3B3RWladHJBTXRXQXM0c3ZXVDdqQjVaRTMzRDM0UlY0NzUyY2wzcmZTMDNzbEx2ZVJXSl9sVF9qaWg1TjFidDVYcFFXS29sUkZHZ3NzNjNuT0M?oc=5"
         },
         {
           "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDRkSzF6WDBpMzVic0VJaXNEVUR6aC1TQTJLdzM4R3dxbTREOGR5anBMUGFRV2hNcFlUSlEtdENIdU5JLUFtb3hkX0VrTWNhc2xJT2d4SFg4aTMzOE5OU3lReWc2eU5QdFF3Sk1vaUtVQ2x6WThENmswbjBiYUNnNC0yREtDcFFPUlp2Tmoza0lsSjZCbWNxVEVMUExDQWVHVEE?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkRmMkhCenpJV1dqNGRNazNMeThLM2t1TVlLNzgyZkd4V0dJUnBWNXlmNjN1RGItd3hJVmdVam9HR3NKMHI4cHlyNHNNYUR4TGtzNlczcnlkRXFSUDBacGN0ZUk3SUZMMUV0QlJ4SzBsWU5lTGI2NlpxZ2R4M0dqQQ?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1Jfd1J6bkN4dTI2bmJLV2lDYjY4dk11dTRMR0lqR1dYV2dxWTJNd3g3RGx2bDFlc0ZhSUNyXzBGMlBSLXlZMFNxczF0VUZZcnpsZzhrbWpqaWVvT1Fkc2Z4dzNaX1pUQTU5YndfT2thTzBBRTFhZjByM05hXzZGS3lmR2RLNlU1UnNNbFREb3BLMHA2b2UxUnZzY0Z4cGd3YXNJbUZSaDRCMGVkejVLR0Ntd0FWeHo2TFE?oc=5"
-        },
-        {
-          "outlet": "HOLA",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpKNHJkdF82MGh4UU11NkpBaUZXTTJnbmdkQ2JLX05TQnpLMmhLbDlwYmE4UEY0V2NnLUxhVjE1Q3hsUTVHRW5GWS1NVWtrRTl0OThUMzAycXRKdlh0VlRoQldJOTdETUpwMDhpOGpmak5Cbk1YeDJkbkhFVzFMd0FTV1pjMlpnNmM5cDN6ZjlGU2hxQVdVeTBRMkgtOVFMYmhVbkhB?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb19GSGdnTlQ5R0hLazFqWU1RMnNJcXhyd08yMEw4VFZXcjY1SEZTblZqSjh4S3RnZXV5Z1N4a3VlUndONTNQYURuX18tLXd0YjJIY2o2LVNTVTdHdktPR2NKTFZRbG5iLXU0M3pkZkFqcm5nOFVSRFUzNWd2RkNCTkRvMVU1Mldq?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeVNCcXRGUG93QmlFUlhRdUdYN0kwc0h1WnRLaS1mREY5dzZZRW1ZVUc4UjZBQ0l2cXFENkF3aTlGbnoxWGVoTzctQk83b3VHQUVUbTJLSDIxdHJldk55WksxSExYcXhZX3JpSzFUUjk1Z1pfWUR0Rk5GeW4?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDRKd2JlTlhMaTRleWRDMC03UUxSMFRxREZwc2JhYVhBbU1sLVpERmpmNldLTHJ0VFFYb0NveDV0ZEdSMDdZTHZ5V0ZIY1NUZkFIYS1JUHE5N3hfSm1qUTBKTkNpc29FTTFORFdndVR1SVRISlgwUVAyOTBTd2Y5Sjk3cTVuQThuNjNyTjUybk9sNTVWWjRsb1J6UTM1R2NNTkNtcFlFU3cwYk5LZENsSHdBeE85amZB?oc=5"
-        },
-        {
-          "outlet": "Deadline",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVVkamIyVXFiMy1fdmR0MDR0dXM0WEpKRGhJbndXSGJ2MmdlMC1yWHFFTHhZNF9LSkJGaXA3eHAwdUNtX2ltb0h2OG94Q2hOYmVDeWplM29DcnpkTVBUckUtZkNSMUFyTnB0SXVLaEpmZmlsMmZEVGRoOTZvdXMxX3Qzajk5cmxOYWQyR1NSbUZlYjRHcUJReU1OWEZKX3ZETzkzS04wa0E?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY05aLW5NUjB2NDg0QXRkWnhTUlpRcEhOSTFJMHMyNFF0LXozaDJuSmhTZzVMUndFOXVvTE5UMG9qcFpYdkJwQkRrMW1mTldIWjFCT2s5ek9rdWFoRDFOMDNxNGRwUEFHdVRNTjUwSHREemotRDR0WHd4cm1xX29CcktrRGFVMG1fMEZ4cW9COVBnWEhHdkw1YV9pOU9TWmtabTQ4TW1LTWdYalc0MlZOejdqajcwTFE?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSG9QREFmSHFVanZIbUtJRnJLNWZ4OWd4RDVOOTNqWUtka3JMT09WbHAwb1dHbXVvYVNBV2Y1cHdKVzdCbzhXTU93d3pxNUt4TkVBdV9nbGw3XzhzM0tta0t6RnZTM3VTWHI5RWdvLUdLaXVna0FZRmhDU0tNMFY1bWtUemplQlhkRnUxZ0lMWmtaR0x3X2p6UFdPb2ZyWWZxbXNSY05VZXlJRUZFQUY1U01iZzdndGVWZE5uN0dRSUg2V0dPa1hDc3lVXzVWbkw1Q0tyNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEpFRWJ2RjNiOXpnaDBMLUthMUM2OWp6NmNyblY2bllNVF8zUWU3dDZZdmlPbEhsYXNoeW9OYVBibzV2aHdPY0N6WG5wcnRDSEMwdHJUcTNVUFFNRzVWRmdhT3E4b0tTRnlrYnMxSV9IQ0VRRmx0UnM3bU5FYmRKNUFCWk4tMk5WSzhXaUNZcWJhQQ?oc=5"
         }
       ],
-      "source_count": 11,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 12:14 PM IST",
-      "brief": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More. Covered by 11 outlets, including Parade Magazine and People.com.",
-      "image": "images/golden-globes-red-carpet-style-gets-an-early-start-with-meli.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 10:48 AM IST",
+      "brief": "IHeartRadio Jingle Ball concert red carpet brings out music's big names. Covered by The Tennessean and Yahoo.",
+      "image": "images/iheartradio-jingle-ball-concert-red-carpet-brings-out-music-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p",
@@ -476,7 +518,7 @@
       "headline": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment - Parade Magazine",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -504,11 +546,6 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMTnljYmxSdWttOHgxcEI4Q1hkNUJWUkxIbW9ZRDRzUlpTNlpKQ3I0MnBYVTZUZzNQRFI4V2c1WnhqWGJOTHVOUThUYWdYcGQ1N19HOWtVUmktYXV3ekVYa0JOcW9PZXlMdWQ4QkI5Q3pDSE95X1ItNTk5V1ludw?oc=5"
         },
         {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekZDaVF1RHBheEpFWUFsSE1ZcDZDc1gtNDhLU3VvMjlsRHp0X1NNeF92Zi1OZUtreFRmNmpJcHpfQ0liS3RXdXlXZlJPNmpjRVIzWmF4aW5FT2JGbER4T1FFWGhBS3JDTGhWYkpNZDRrcUlUYWxTbjhabTM3WUk2QmlVU1J0M0dheTBOTnEyQkNURlpfMml5YjVkTGpqRWNKUjFKSkY1N20?oc=5"
-        },
-        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
@@ -519,11 +556,11 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 01:03 AM IST",
-      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 6 outlets, including Parade Magazine and Entertainment Weekly.",
+      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 5 outlets, including Parade Magazine and Entertainment Weekly.",
       "image": "images/danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
