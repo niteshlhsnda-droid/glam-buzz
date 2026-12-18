@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 10:54 UTC",
+  "generated_at": "2026-12-18 11:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 43,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 44,
+      "items": 45,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -54,15 +54,15 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
-      "items": 30,
+      "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 04:00 PM IST",
+      "newest_ist": "18 Dec 2026, 04:30 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 12.1,
+      "newest_age_hours": 12.6,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "18 Dec 2026, 04:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 17.4,
+      "newest_age_hours": 17.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 15.0,
+      "newest_age_hours": 15.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 11:14 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
@@ -126,81 +126,48 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:24 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 25,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 03:46 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 25,
+      "items": 26,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 03:54 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "18 Dec 2026, 04:29 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 04:24 PM IST",
-  "story_count": 16,
-  "us_count": 12,
-  "uk_count": 0,
+  "generated_at_ist": "18 Dec 2026, 04:54 PM IST",
+  "story_count": 15,
+  "us_count": 10,
+  "uk_count": 1,
   "us_uk_count": 4,
   "category_counts": {
-    "beauty": 1,
     "designer": 2,
-    "fashion-week": 4,
-    "red-carpet": 7,
+    "red-carpet": 8,
+    "fashion-week": 3,
     "editorial": 1,
     "celebrity-style": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "glutathione-oral-strips-are-the-latest-k-beauty-supplement-t",
-      "headline": "Glutathione Oral Strips Are The Latest K-Beauty Supplement Trend - British Vogue",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US+UK",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-vogue-business-beauty-tracker"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82UWhtd3BnaVJrelhqTUh4OXRwWHR0djJzdmJXWEsxbGpwR3Bwdk9jYzFEc2lLbEdjbGRDRlFhOGladExsMXlKRmVwQUUzNU83d1lpRGs4UWVpdVFRVWhhdHdldUw1Zw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 04:00 PM IST",
-      "brief": "Glutathione Oral Strips Are The Latest K-Beauty Supplement Trend. Covered by Vogue and British Vogue.",
-      "image_credit": "Vogue",
-      "image": "images/glutathione-oral-strips-are-the-latest-k-beauty-supplement-t.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "hot-fashion-how-designers-are-rising-to-the-challenge-of-glo",
       "headline": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming - British Vogue",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US+UK",
+      "region": "UK",
       "category": "designer",
       "topics": [
         "designer"
@@ -215,27 +182,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -258,9 +205,24 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
         },
         {
-          "outlet": "Vogue",
+          "outlet": "British Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/article/2027-travel-trends"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWejRoUDNlQmRSRTRHNVMzak13V3NfQkhvRDNXWlplenFWREJQMWtkNVVnXzNUNWYzZ0RvOUZxQmRuTGpSYkI4RDVzalpkMGU0TzhaTjhzUy1pUVZPcFl5UkM5YzJRX0w5WUVZ?oc=5"
         }
       ],
       "source_count": 2,
@@ -269,43 +231,6 @@
       "published_at_ist": "18 Dec 2026, 03:46 PM IST",
       "brief": "Hot Fashion: How Designers Are Rising To The Challenge Of Global Warming. Covered by Vogue and British Vogue.",
       "image": "images/hot-fashion-how-designers-are-rising-to-the-challenge-of-glo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s",
-      "headline": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York - FashionNetwork Deutschland",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "BM Outdoor",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oZ1JVcmVFOEE0bXRiRlVHVEpHTWUzMGwtMFVyZEdoZkpYR0dja0ZzZllnQlJiRTlGSWNDUVJWZlUtY084T0sxWXJDaTRLcHZkUUtEaEVMZ1RVenB6Tk1oTWNhbHpHRmtaQ3A5OUlZMVZmR2hTc0dxcXJhZ1FoQQ?oc=5"
-        },
-        {
-          "outlet": "Pragativadi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork Deutschland",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcXVXamxyRGI1V0ZaMWpya05nSUxpZmVWRkZqS01YZDZBNG1Na21vZ0FLYTFrRU1jckVSX3hxTXd1bDVmbmswMHdINmFHTFFzUFQwTEp2YzhpZzlHQVJsYURwdVJLbHFaM0k4VmU5THFhUWh6V3NPeThNSVU?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "18 Dec 2026, 01:29 PM IST",
-      "brief": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York. Covered by 3 outlets, including BM Outdoor and Pragativadi.",
-      "image": "images/people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -434,6 +359,43 @@
       "image_credit": ""
     },
     {
+      "id": "people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s",
+      "headline": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York - FashionNetwork Deutschland",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "BM Outdoor",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oZ1JVcmVFOEE0bXRiRlVHVEpHTWUzMGwtMFVyZEdoZkpYR0dja0ZzZllnQlJiRTlGSWNDUVJWZlUtY084T0sxWXJDaTRLcHZkUUtEaEVMZ1RVenB6Tk1oTWNhbHpHRmtaQ3A5OUlZMVZmR2hTc0dxcXJhZ1FoQQ?oc=5"
+        },
+        {
+          "outlet": "Pragativadi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork Deutschland",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VcXVXamxyRGI1V0ZaMWpya05nSUxpZmVWRkZqS01YZDZBNG1Na21vZ0FLYTFrRU1jckVSX3hxTXd1bDVmbmswMHdINmFHTFFzUFQwTEp2YzhpZzlHQVJsYURwdVJLbHFaM0k4VmU5THFhUWh6V3NPeThNSVU?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 09:27 AM IST",
+      "brief": "People S Runway - Fashion Week - Backstage - Womenswear - Frühjahr/Sommer 2026 - New York. Covered by 3 outlets, including BM Outdoor and Pragativadi.",
+      "image": "images/people-s-runway-fashion-week-backstage-womenswear-fr-hjahr-s.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p",
       "headline": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More - Yahoo News Singapore",
       "summary": "",
@@ -451,16 +413,21 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lOFZCaEsyb2cyWWd6d19EWjNCcTZnaEFDZEN2cXc0eEdveGhVdlVPd3RzVkJQRkRYaFN3UnZEM2tFRGVWZUJsMy1JOXlyQ19kQms5OWpGQnBrWmRtY2UtdVVVUkFUTGpfeXFOTGVaNGFPVGlDUjRBRA?oc=5"
         },
         {
+          "outlet": "BeritaJejaring.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jd2Q2MkwxdWtraGxQSnEwMkswVnFDN3ZGcldrVko2SDJsOHk1M0xyTkdscUJUakVaR09WcTBNd3o2R2xiNFBmNUdPaG14UjRGa0U0X1EyRUlBVjhDVUU1ZDZmVzk3YUVUV0E0MXhMZw?oc=5"
+        },
+        {
           "outlet": "Demokratis.co.id",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIcG83TnhYQllidm9XdEg2eldud2ZyRHZMcEF4MjVlZmxua21UeGdfUWp6YkhNZkdPZDdtQTB4R3NFSHFlaDBXMU5XLVBpeUhZZll5VUk2YmdmMWJtQ0tBYWhKdGtkdm9Yc0E?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 08:41 AM IST",
-      "brief": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More. Covered by Yahoo News Singapore and Demokratis.co.id.",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 08:43 AM IST",
+      "brief": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More. Covered by 3 outlets, including Yahoo News Singapore and BeritaJejaring.co.id.",
       "image": "images/wwd-style-awards-to-shine-a-light-on-ralph-lauren-michelle-p.jpg",
       "image_kind": "photo",
       "image_credit": "WWD"
@@ -496,6 +463,37 @@
       "image": "images/watch-james-taylor-walks-the-red-carpet-at-bug-opening-night.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
+    },
+    {
+      "id": "she-bought-a-famous-gown-at-a-charity-auction-in-1998-and-ke",
+      "headline": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana's \"Revenge Dress\" Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - 24/7 Wall St.",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "24/7 Wall St.",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPWVNMZkQ2cEtHRVFkbWRZR2JtNUZmNFNPOXNnT3E0QnNXSjl0dFhLSDlrQUVNTTgtbU9tZG5rMXp5SFl6MlRlYjhibTdmeThsck9wQlR0N21SVEphYTcwREp0bTZOcEx5d0s5d21wdkVvT0V6Wml0ekJyOXZvakVZY2pKZUlveVpIRENLSEtxMkE5NExkZ0wya0VkN1ZHUDNjTllUWXotQWV2Ums1VTNvbFp3bmNFYzdJVXlQcURsQXNEZ1F4b2RCMlVmZ0JfVmJNblVZa0pOcVpGOHhiM1dGQU05eVNnZFFoelRveXd4cUFHX1p4aHc0WGZKNmIydmx1OHd2aEk1am1ZMUpDM2N4RzRER1h1OWQxWGJiRzNxbFFRZWp0UFZfWVBMUktqQ2psREJ2c0NtSW5EVWxHLVd1YV9tQjZLdw?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vVFlhaFBaV1FyYTNaNGExUk11RzlESW94SFJiQ2x4S042X1JpLW4xaWNiSFRqaDhHVlJvN3RlemNraGFNbGlKVjYyNm5LbkIwY3RweGI4cGdNUWJWc1RHdGdPRHoxZEoxSFN2YW5TQ1B5WTNXOUx3N2xPRjA5OEU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "18 Dec 2026, 05:34 AM IST",
+      "brief": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana's \"Revenge Dress\" Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - 24/7 Wall St. Covered by 24/7 Wall St. and AOL.com.",
+      "image": "images/she-bought-a-famous-gown-at-a-charity-auction-in-1998-and-ke.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-",
@@ -551,7 +549,8 @@
       "published_at_ist": "18 Dec 2026, 02:00 AM IST",
       "brief": "The Aspect Filmfare OTT Awards 2026: Best Dressed Men On The Red Carpet. Covered by 5 outlets, including Femina and Red Carpet Fashion Awards.",
       "image": "images/the-aspect-filmfare-ott-awards-2026-best-dressed-men-on-the-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha",
@@ -581,6 +580,11 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1pKU2p5Y0l4ZmNEdTkzcXA4NFhZXy0yb19JSjlGQ0Nsc2FhN0ZwakVEb0NHUEJkczBhTlh4YlVpcVNjZWJwUGxmcmtFOEpxLTJRYS04eVNjbGREaFk4SjZyajJ6MjRRakwxYTZFc0k3bVdwQ0gzbWpiSnZaWkZkV0ExWl9RU05PMTJmNzlCa1dXT1pyVkxMTHBGZ1IxUDVJOFdYTkRqdWhqN2ZyeTk2VV9xSkp2Y2hsMHBJd1puM1FqZEpvTkJsSGpR?oc=5"
         },
         {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMTnljYmxSdWttOHgxcEI4Q1hkNUJWUkxIbW9ZRDRzUlpTNlpKQ3I0MnBYVTZUZzNQRFI4V2c1WnhqWGJOTHVOUThUYWdYcGQ1N19HOWtVUmktYXV3ekVYa0JOcW9PZXlMdWQ4QkI5Q3pDSE95X1ItNTk5V1ludw?oc=5"
+        },
+        {
           "outlet": "Page Six",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMTZPd3RPemc0WGJCOGFXYUEzNlAzYzdnSzdrYlR2OEQwUDdsd25KUHpXSm5mdlBweVByR2FxQkVvTXpEMG4zaGFhSXRDaVpKbGNOZjJ6Tk9fdEk1NnhZakNIWFRqZERQa3o2Y3dFT2VfazFoQXdPdmN1V3FWcFVod1hBQkRzTGExem0tdU10N0lvd01hWmxaaXpXV1hsWVdvVko1UnpvZFFhQl9MVEdlM1hNaGdCR0xacXE3ZGgzZw?oc=5"
@@ -591,11 +595,11 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "18 Dec 2026, 01:03 AM IST",
-      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 4 outlets, including Parade Magazine and Entertainment Weekly.",
+      "brief": "Danny DeVito, 82, Makes Rare Red Carpet Appearance with His Handsome Son and Stunning Daughter in Sweet Family Moment. Covered by 5 outlets, including Parade Magazine and Entertainment Weekly.",
       "image": "images/danny-devito-82-makes-rare-red-carpet-appearance-with-his-ha.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -717,43 +721,11 @@
       "image_credit": ""
     },
     {
-      "id": "the-best-congolese-fashion-at-kivu-fashion-week-the-root",
-      "headline": "The Best Congolese Fashion At Kivu Fashion Week - The Root",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Root",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVFSYThZTlo4TmpMTlMtV19tV2V3aExqenlkZGYxOFVMV2RMVUplM2J3UHZYX0pZaXhnYTJ6RGNELVp0cXZhbnhKLTdPaGc5eVRzQlRfRmNOYWs0dm1PYm4yZGY0ZUVFZHpCaE11cm9DVDFGaDhzd0JYaDdaZE1xZGpubmRGX1JabEE?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/gifts-for-men"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 07:41 PM IST",
-      "brief": "The Best Congolese Fashion At Kivu Fashion Week. Covered by The Root and Vogue.",
-      "image": "images/the-best-congolese-fashion-at-kivu-fashion-week-the-root.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "harris-reed-designed-an-entire-couture-collection-on-a-folda",
       "headline": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week - Fashion Times UK",
       "summary": "",
       "date": "2026-12-17",
-      "region": "US",
+      "region": "US+UK",
       "category": "designer",
       "topics": [
         "designer"
