@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 03:54 UTC",
+  "generated_at": "2026-12-18 04:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "18 Dec 2026, 09:38 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "18 Dec 2026, 09:38 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 46,
+      "items": 48,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 05:22 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_ist": "18 Dec 2026, 09:43 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 49,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 08:01 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "18 Dec 2026, 09:43 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:05 AM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 04:20 AM IST",
-      "newest_age_hours": 5.1,
+      "newest_age_hours": 5.6,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 08:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "18 Dec 2026, 09:26 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 10.4,
+      "newest_age_hours": 10.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 01:23 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:16 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "17 Dec 2026, 08:17 PM IST",
-      "newest_age_hours": 13.1,
+      "newest_age_hours": 13.6,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 25,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:22 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     }
   ],
-  "generated_at_ist": "18 Dec 2026, 09:24 AM IST",
-  "story_count": 15,
-  "us_count": 10,
+  "generated_at_ist": "18 Dec 2026, 09:54 AM IST",
+  "story_count": 16,
+  "us_count": 11,
   "uk_count": 1,
   "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 7,
+    "red-carpet": 8,
     "fashion-week": 3,
     "editorial": 2,
     "designer": 1,
@@ -163,8 +163,8 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "golden-eve-red-carpet-heidi-klum-melissa-mccarthy-sylvester-",
-      "headline": "Golden Eve red carpet: Heidi Klum, Melissa McCarthy, Sylvester Stallone and more - Page Six",
+      "id": "golden-eve-red-carpet-sylvester-stallone-melissa-mccarthy-an",
+      "headline": "‘Golden Eve’ Red Carpet: Sylvester Stallone, Melissa McCarthy, Anthony Ippolito & More - Deadline",
       "summary": "",
       "date": "2026-12-18",
       "region": "US",
@@ -174,6 +174,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Deadline",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVVkamIyVXFiMy1fdmR0MDR0dXM0WEpKRGhJbndXSGJ2MmdlMC1yWHFFTHhZNF9LSkJGaXA3eHAwdUNtX2ltb0h2OG94Q2hOYmVDeWplM29DcnpkTVBUckUtZkNSMUFyTnB0SXVLaEpmZmlsMmZEVGRoOTZvdXMxX3Qzajk5cmxOYWQyR1NSbUZlYjRHcUJReU1OWEZKX3ZETzkzS04wa0E?oc=5"
+        },
         {
           "outlet": "Page Six",
           "type": "news",
@@ -185,13 +190,45 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSG9QREFmSHFVanZIbUtJRnJLNWZ4OWd4RDVOOTNqWUtka3JMT09WbHAwb1dHbXVvYVNBV2Y1cHdKVzdCbzhXTU93d3pxNUt4TkVBdV9nbGw3XzhzM0tta0t6RnZTM3VTWHI5RWdvLUdLaXVna0FZRmhDU0tNMFY1bWtUemplQlhkRnUxZ0lMWmtaR0x3X2p6UFdPb2ZyWWZxbXNSY05VZXlJRUZFQUY1U01iZzdndGVWZE5uN0dRSUg2V0dPa1hDc3lVXzVWbkw1Q0tyNA?oc=5"
         }
       ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 09:38 AM IST",
+      "brief": "‘Golden Eve’ Red Carpet: Sylvester Stallone, Melissa McCarthy, Anthony Ippolito & More. Covered by 3 outlets, including Deadline and Page Six.",
+      "image": "images/golden-eve-red-carpet-sylvester-stallone-melissa-mccarthy-an.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "lisa-ann-walter-glitters-on-red-carpet-for-the-second-annual",
+      "headline": "Lisa Ann Walter Glitters on Red Carpet for the Second Annual Golden Eve in Los Angeles - Yahoo",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMU55WHhqWmZJRDRtejBzR2dQUURObVpGbl9pMUk3RVhtWnlBcEQzeVRNUmw4SFp3bG1WREFpY0ZaQjFabTJjeVhHb2VDcWJsbEQ0WnRQNTM0cnB3N2MyTjNJcm10R3B5OUhWM012NFpmUmZLREg5bXh5MVlKc0s0eVdjRk0zX1I4RFg0SEdxVnVTUzItbm5qZkRRQ3l6cXkyczNoSjU0dWpGZw?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/lisa-ann-walter-karen-millet-golden-eve-los-angeles-1239504942/"
+        }
+      ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 09:00 AM IST",
-      "brief": "Golden Eve red carpet: Heidi Klum, Melissa McCarthy, Sylvester Stallone and more. Covered by Page Six and USA Today.",
-      "image": "images/golden-eve-red-carpet-heidi-klum-melissa-mccarthy-sylvester-.jpg",
-      "image_kind": "placeholder"
+      "published_at_ist": "18 Dec 2026, 09:26 AM IST",
+      "brief": "Lisa Ann Walter Glitters on Red Carpet for the Second Annual Golden Eve in Los Angeles. Covered by Yahoo and WWD.",
+      "image_credit": "WWD",
+      "image": "images/lisa-ann-walter-glitters-on-red-carpet-for-the-second-annual.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kelsey-grammer-71-and-wife-kayte-make-rare-red-carpet-appear",
@@ -337,14 +374,14 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeUo3RWZVT0JtZ0VtbmdCejhYQkpYcVpJYVlsamVoWUNMUnB5aHlUM2h2SzFRTndGOEpkSlc3bEZabEE2MDl2ZEVJU1p4d0hoV3dmdjlqMTNMNXpnTjFJQzRiaDhzWnlTTDdDclJqeDV3T0UwQWZNOVVsSDk1TlVZeWxma3Z5YkI5Q0tXbERCN21Vb2d0QXdzTUxuai14M1AzaHZvVDc2ZGl3NHhlem1zOEtmdU5GNTBLUlFzTW10MEt3T2VGd1HSAcQBQVVfeXFMTXl3S3JNVjhBczZSVkFkSWNkeldUTnlpX0hQX1hFc2NtVU1vbGFtbl9VMXA5Z3RDNG9aWDJZdzczcG1LTGpuQ1lYUi1UeXlBV0dDTF9PT1ZUa2JWR3RmYWg2ekVkVmdIVzVKNC02TkNMM0VqdHZCcGdLSkplelV1SE9ScUcyT1pWZm8zUThVcElWN1J0NmRIMXFDMzVmOUZHcE1ZaG84VDBjVkhxLTc3cGtYdVRCZ0VMdHg1MTlnSkpoX2VsXw?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
-        },
-        {
           "outlet": "Filmfare",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3hpd0xONGhwajBrcDhtcVNic0xaLWtoZzlzbGxPZV91UGZWY0RsSXhxWEtFcXpzT2RfcTl2dndlV2ZpRG9DRzFoblBSaEU0T2dWaVlXV0tTbWswaE9VQkl4ekpVTTlNWm1fNzdIbExEdXR2VGxyMEkybmlxd25GcDV3anBQQXB1T1BLWW1KS3Z4TDhYUDVoeTlKdFRaakEycURVMnpWRzhUU0x0M3N2V0xuanV5TXRYcGfSAbgBQVVfeXFMT01TeEpkTmduZ2JDWEs5WjB4WnZqMnJEeGZpcnlaQWNmY0JiekltOEhUdjR6UzdpY1VZZ3JUdm1EcW45T3hkN0FlQ3JDUXYyZTRMbmFtZS01aU1wMk4wcmVGQ2V3bjZEYmx3emlVeHllWHlteUNNT0RPbGxObWV5UGlzVy11T0JKZFRtRTdvM21FM0gtcVljeGFQYVp4dm5JTmtJYVJrZVA1dUd0V0tYMjZxcDIyNG5KNQ?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGJORzhDYmpheUpuVXp0NnpjZ3lhLTZuRFhDZ2Y4RE5zNnR1TDFRSVlldWtuTlhTQkVfaHhpRTJWN3RoLTdJRmVFem11N2x3YVN6eFRWbF9Lc3hMTUNaMDRTZHRNaHB0dmZPRWFOTV91N1ZnV1VaaE5ZZ3hJcVhNMnQtT2F2cWlUUTY0SHJ0b2tocHNlQzRrQWM4MA?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -427,11 +464,6 @@
           "outlet": "AOL.co.uk",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQeUV3Y2hHbm9OVHFHNjdVSzd4N3ZoZnV5anprVWlNdWQ3X3hMaVJrbjFHbGFWcjZPU3lOUU16dmFQaE42TGxIM21vWWJWOW9YcVFSYkF3WlgtbVQ1RWRqeDdfZmR1RlF4M19xNk5nZHRtdEJXZUhDRTlaT18xQQ?oc=5"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2NUeTlfVVdCT054Y1Z6Mlh6MFZyYllBMnVQSVlsMWRJOGE4STlfaXh2VFV5YUJJNHpNbllxZWowVFhrN1YzLXNEZm1OZktVNXNjazU5eWk2ajg5NWlESlNzNkhpSzF1aHJPaGJydkRkQ0MzYWg3czA5Y2gzZmtoVkNFcVlkVFR2Tko3V0RRSVZyWUhVcENVdmZicUhzME5oQTFr?oc=5"
         },
         {
           "outlet": "Page Six",
