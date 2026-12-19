@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:54 UTC",
+  "generated_at": "2026-12-19 12:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:36 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:36 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 51,
+      "items": 55,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:55 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "19 Dec 2026, 05:38 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 54,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:55 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "19 Dec 2026, 05:38 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "19 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "19 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:21 PM IST",
+      "newest_ist": "19 Dec 2026, 05:54 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 12.0,
+      "newest_age_hours": 12.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 11.3,
+      "newest_age_hours": 11.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_age_hours": 19.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 19.4,
+      "newest_age_hours": 19.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -126,37 +126,38 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 8.5,
+      "newest_age_hours": 9.0,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 26,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 05:24 PM IST",
-  "story_count": 7,
-  "us_count": 5,
+  "generated_at_ist": "19 Dec 2026, 05:54 PM IST",
+  "story_count": 9,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 3,
   "category_counts": {
     "editorial": 1,
     "celebrity-style": 3,
-    "red-carpet": 3
+    "red-carpet": 4,
+    "designer": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -175,22 +176,27 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGVJaWhaVzBreVU0WW1NakdzdnBSaFNxdmVNM0xvOFBKTjBlSUNiMWZhSWVUTDh5Z29JZDRQeDh0SFo1T2ZVT0NzbmNRemJPNDBDX2lHS3d3aDRRR0VJM0dZcE1NTEVEeWV4d3F6OTEtMUM3WURPTXlFQTB6LUZuSVdtQ2x1ZHVicVpvZFRDcEd1dVJRY1JsRjNsNGt2VTdKM2h1V2RqNHN1NUJfUGVaMw?oc=5"
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-celebrity-outfits"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d3A4eXFsV0xHU195Q3Zqc2JydXAycTUtaEJ4cTdNemM5YzA0TEhqNi1xOUFsR01vcEtwTmpxUk5Hcm85bmZiRlBGaXViMHdGSUZ2UmJIdnVROW1M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oZ1JTMEJJdVJ0MGcteE9wXzd4SlVrc2d6OWFkWkNyRFdlQnhqRUkwQ0Q4eGFPNDdHc2oyUGswTFJkMEhzZVFvWGlBS2FpbGhtT2tnY2NwdXpubEtLcTEzQzlmeElnOExX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJTkUzSGVRc21VdXowOTh6UURjR3ZjTnp4WnBYVlJuNnp5enl5dWhmdjFWbXpJN0E1cDN1T3FKb2dySWM2Ym5ibEhDa05tYWVtOWpPWWFsWHJveDZQODJaWTVRWHVPVFJT?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YZVlIZVZ5SEhhS3FxVWRGaEk3YVFsaDYzV3NmdnAtSXlfczZNNXMxLTRKOXFBdUU2Ukg2NURHblpheTlubGlQaEtIaW5TVjZobTllak13SXNicTNQRkI5TF9KUjJVdzBkUmYyYXRnaW5pMzZrbEptd0tRVFU?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -215,7 +221,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14eWVnRkR6YjRHWktyQnRnMG1RYTNFdEp4X3JnRXFqWkI1bTM3aXNxMEV5RzFCUHN6cjF2N2QwdXdjTTY3SW5RQWYyYUg3MU1rV2VMMjJUR2twZXc2c29MVi00UWxhN2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSjJiMnlLZGdhZjRRSWpXZ1ZYdGlsdURfNEpQclZWY1VwWTJPU05JREx5RzNoNU5MQV9vWTlwcjJWOXFkRFdQbjhrS1VJM01zb0lFYlJ5LUdoVmR5UnZVbUQxSzZDa05KeU9RMmh5a3hvdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oZ1JTMEJJdVJ0MGcteE9wXzd4SlVrc2d6OWFkWkNyRFdlQnhqRUkwQ0Q4eGFPNDdHc2oyUGswTFJkMEhzZVFvWGlBS2FpbGhtT2tnY2NwdXpubEtLcTEzQzlmeElnOExX?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -236,16 +252,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TcDg2dUZDY1dKeEF1bG83UTRRWHppN1pEV0xRMF9IRHBEcXUxZldlZzZhNnNBTW92NGtyOWRuVVJxTUVrUkNEZkowNFlmcHRjM3kwVTNMeDRzQWxUX1NXc2JwdHVUaWYtcG1fUExTUUVKcDl4cFNR?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSjJiMnlLZGdhZjRRSWpXZ1ZYdGlsdURfNEpQclZWY1VwWTJPU05JREx5RzNoNU5MQV9vWTlwcjJWOXFkRFdQbjhrS1VJM01zb0lFYlJ5LUdoVmR5UnZVbUQxSzZDa05KeU9RMmh5a3hvdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJTkUzSGVRc21VdXowOTh6UURjR3ZjTnp4WnBYVlJuNnp5enl5dWhmdjFWbXpJN0E1cDN1T3FKb2dySWM2Ym5ibEhDa05tYWVtOWpPWWFsWHJveDZQODJaWTVRWHVPVFJT?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -271,26 +277,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YZVlIZVZ5SEhhS3FxVWRGaEk3YVFsaDYzV3NmdnAtSXlfczZNNXMxLTRKOXFBdUU2Ukg2NURHblpheTlubGlQaEtIaW5TVjZobTllak13SXNicTNQRkI5TF9KUjJVdzBkUmYyYXRnaW5pMzZrbEptd0tRVFU?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-celebrity-outfits"
         }
       ],
       "source_count": 2,
@@ -417,6 +403,37 @@
       "image_credit": "Harper's Bazaar"
     },
     {
+      "id": "how-to-watch-the-avengers-doomsday-world-premiere-red-carpet",
+      "headline": "How to watch the 'Avengers: Doomsday' world premiere red carpet | Mashable - Howl.link",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Howl.link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 07:17 AM IST",
+      "brief": "How to watch the 'Avengers: Doomsday' world premiere red carpet. Covered by Howl.link and IMDb.",
+      "image": "images/how-to-watch-the-avengers-doomsday-world-premiere-red-carpet.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac",
       "headline": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories",
       "summary": "",
@@ -462,6 +479,42 @@
       "image": "images/the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
+    },
+    {
+      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
+      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
+      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
+      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "melissa-mccarthy-and-husband-ben-falcone-make-rare-red-carpe",
@@ -547,7 +600,7 @@
       "headline": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards - BeritaJejaring.co.id",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -576,7 +629,8 @@
       "published_at_ist": "18 Dec 2026, 09:38 PM IST",
       "brief": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards. Covered by 3 outlets, including WWD and BeritaJejaring.co.id.",
       "image": "images/wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
