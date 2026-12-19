@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 15:24 UTC",
+  "generated_at": "2026-12-19 15:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 07:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "19 Dec 2026, 08:43 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 07:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "19 Dec 2026, 08:43 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 57,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 07:20 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 07:20 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:08 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:08 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 08:50 PM IST",
+      "newest_ist": "19 Dec 2026, 09:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 15.5,
+      "newest_ist": "19 Dec 2026, 09:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 14.8,
+      "newest_age_hours": 15.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 22.9,
+      "newest_ist": "19 Dec 2026, 09:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 07:08 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 12.0,
+      "newest_ist": "19 Dec 2026, 06:36 PM IST",
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -135,30 +135,29 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 21,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 8.2,
+      "newest_age_hours": 8.7,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 08:54 PM IST",
-  "story_count": 9,
-  "us_count": 7,
+  "generated_at_ist": "19 Dec 2026, 09:24 PM IST",
+  "story_count": 8,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "fashion-week": 1,
     "red-carpet": 3,
-    "beauty": 1,
     "celebrity-style": 3,
-    "designer": 1
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -238,6 +237,105 @@
       "published_at_ist": "19 Dec 2026, 07:00 PM IST",
       "brief": "Melissa McCarthy’s Teenage Daughters Make Rare Red Carpet Appearance to Celebrate Their Mom Career Milestone. Covered by 4 outlets, including AOL.com and Entertainment Weekly.",
       "image": "images/melissa-mccarthy-s-teenage-daughters-make-rare-red-carpet-ap.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "simu-liu-iman-vellani-and-kathryn-newton-to-walk-the-red-car",
+      "headline": "Simu Liu, Iman Vellani and Kathryn Newton to walk the red carpet for Toronto’s ‘Avengers: Doomsday’ premiere - NOW Toronto",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "NOW Toronto",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2tuUjI2YndFNk80d1VxcUVvdm9vZ1pST1A2TzBWNzVjZUFzVWVteVpkeU90NVJUMjlJQWVnTnlleTZONVVrZW04bE5hakxOeFJEdFo5aG9kdGpOUkVqR2hrem8ta0d3aU41Q1hWS2huSHpab3U1b3NtMlBRNzM2UU1jWlVVZXBuRmFMamxMYWNEX3J3dXlONFVldWw?oc=5"
+        },
+        {
+          "outlet": "Howl.link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaW9BTkpzZThWNEM0RjRyd0I3bmY0VUM2VFRDTHViaXFzbWpiMWJSTW4tQzBhR2s2dTZSMFR1YVFGLU1KSkxXWF9zNDNTNHZhWWhKaXVueUd5Z2hWUjI0TU9GYnZHc29WcVZoSl95NkN0dGQ3LUJNdjk2bS1EUWU3N1pPUQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVE9LQVllQTdXWUZEWUpESXZVemJoYXhfNmVWakVJUUc1X25NejlDUXRuUW9xZnliakM2N2ROZ0t5UzBIWjNZNmNkbmpGRGY0RmlZMlJzdHZPYnZscVRJZ2xBQmJ4RFlNQVlFVkRBUncweGoxcEd2aE1MLXUyZGlCMzhLV1NnVGlNMnBjbw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 03:58 PM IST",
+      "brief": "Simu Liu, Iman Vellani and Kathryn Newton to walk the red carpet for Toronto’s ‘Avengers: Doomsday’ premiere. Covered by 3 outlets, including NOW Toronto and Howl.link.",
+      "image": "images/simu-liu-iman-vellani-and-kathryn-newton-to-walk-the-red-car.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "i-m-copying-all-of-zo-kravitz-s-winter-outfits-starting-with",
+      "headline": "I'm Copying All of Zoë Kravitz's Winter Outfits, Starting With These 4 Pieces - Who What Wear",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVWJ6NGlFZW9QTUxlY1BjYWhOeXFUbWZyYzJXVUFWMUdPS2NZZ19Fem9DTElHNlVmM1FMWDNxaTdabDgwRWRDU3gxTWF3RmF1MXFjRjZSdWxkbGkyaXdxUS1VTFZxcjdIa2pKRTBMbkViRjMxSzJRNDUwQWlmN090VHBjZGFsTmZ0QWQ0?oc=5"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74577801/how-to-style-resortwear-outfits-winter-2027/"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74723297/best-burdgundy-accessories-trend/"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74710071/how-to-style-snakeskin-shoes-outfits/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74677395/how-to-style-corduroy-outfit/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/shearling-bag-trend"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 03:15 PM IST",
+      "brief": "I'm Copying All of Zoë Kravitz's Winter Outfits, Starting With These 4 Pieces. Covered by 4 outlets, including Who What Wear and Elle.",
+      "image_credit": "Elle",
+      "image": "images/i-m-copying-all-of-zo-kravitz-s-winter-outfits-starting-with.jpg",
       "image_kind": "photo"
     },
     {
@@ -472,121 +570,6 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "how-to-watch-the-avengers-doomsday-world-premiere-red-carpet",
-      "headline": "How to watch the 'Avengers: Doomsday' world premiere red carpet | Mashable - Howl.link",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 07:17 AM IST",
-      "brief": "How to watch the 'Avengers: Doomsday' world premiere red carpet. Covered by Howl.link and IMDb.",
-      "image": "images/how-to-watch-the-avengers-doomsday-world-premiere-red-carpet.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac",
-      "headline": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74723297/best-burdgundy-accessories-trend/"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74577801/how-to-style-resortwear-outfits-winter-2027/"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74710071/how-to-style-snakeskin-shoes-outfits/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74677395/how-to-style-corduroy-outfit/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/shearling-bag-trend"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 05:35 AM IST",
-      "brief": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories. Covered by 3 outlets, including Elle and Harper's Bazaar.",
-      "image": "images/the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
-    },
-    {
-      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
-      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
-      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
-      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "cnn-and-variety-announce-special-programming-live-from-the-g",
       "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
@@ -615,7 +598,8 @@
       "published_at_ist": "19 Dec 2026, 01:47 AM IST",
       "brief": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet. Covered by CNN and Variety.",
       "image": "images/cnn-and-variety-announce-special-programming-live-from-the-g.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
