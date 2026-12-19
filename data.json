@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 22:54 UTC",
+  "generated_at": "2026-12-19 23:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 62,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 62,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 04:23 AM IST",
+      "newest_ist": "20 Dec 2026, 04:52 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 9.9,
+      "newest_age_hours": 10.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 02:46 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "20 Dec 2026, 03:59 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 02:44 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "20 Dec 2026, 04:06 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -134,8 +134,8 @@
       "ok": true,
       "items": 21,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 09:28 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_ist": "19 Dec 2026, 05:43 PM IST",
+      "newest_age_hours": 11.2,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 15.7,
+      "newest_age_hours": 16.2,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 04:24 AM IST",
-  "story_count": 9,
+  "generated_at_ist": "20 Dec 2026, 04:54 AM IST",
+  "story_count": 8,
   "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
     "celebrity-style": 4,
-    "red-carpet": 2,
     "fashion-week": 2,
-    "beauty": 1
+    "beauty": 1,
+    "red-carpet": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -351,7 +351,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sZWFrSUFOZ2JQR28tZjgzZEE5QmhSYUx5M216OGxNbWNQbENSUjA2bi1SaURIOTc1YVliLTZqcElBXy1fTjRTLXNEZTlrSE44SEltdEtObXYwelVSZENTbnNCblRMNmo4U0RHd2hSTWlibTVxdG0zSC1sMXNpdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzhZZXlIWWViM1o0NXVfbjFGRzJET3hCWTNXazFDZm1EYW84bHhUWTl0Zjl3eGQ5M3c5T1lPek5YRG1UNVJSUlEyMmhqQmhuajFMVkFjS3BzVmgtTUhZRF80bVl1YkFKYU1tSjI0bGpHOE1IamQ0VWVHeTZsZE9vRkVKSFFYZlRlazBCREFWQmdDOGJMUXc?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -410,38 +410,8 @@
       "published_at_ist": "20 Dec 2026, 03:37 AM IST",
       "brief": "FASHION FRIDAY: Be The Best Dressed Man In The Room. Covered by 16 outlets, including Red Carpet Fashion Awards and Yahoo.",
       "image": "images/fashion-friday-be-the-best-dressed-man-in-the-room-fox-4-kan.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d",
-      "headline": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event - Page Six",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUNHTFJLNHotU0Q3Rnp6MEYzanA4ZVUzcjhKa1Rva0FTclNTMnNUT1h5Sl90SUY5bVlST2M0OWxzM0hYN3ZZS3ZQQlJtcjY1SzlPUFZ2STdXeTBxYlBFNzRCYm1nTm5ieXB1dmVxSjhJVHhvUXdoVWlsbHVJaDAxdWktb2RqZUVIMlpiaGpZX0tuejZVQXhvVTZTclVSRlhyMDZxZE9YbEpHWHp2T0xV?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmh0MG9ZRGo1LUFNaHhkbHBycGhQUjBpbVBEeWhKb0kzbmdSRTNaNlhBSExfa3lnOUowZ3N1ZFJTd0d1T3l4N0ZEY0E3a0phMmRWelNPVEpJdGZzNUVWM29KRXZVdFpLa1U4NXgwUV9oNEttY3JQU2o3S1pydFBWVWxPUkhFT1dNbjdwMEJZNmNqVnJDNzJsalVOQWdyYnMyYVIwMDFLWldmZnFBaWhQVElETGJxSzJRMUxXdHBB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 03:00 AM IST",
-      "brief": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event. Covered by Yahoo and Page Six.",
-      "image": "images/sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a",
@@ -459,11 +429,6 @@
           "outlet": "Marie Claire",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzVtWDBvdGZPU0h2WUpOSWptQTFmQ2ktc0FyX2JMa3BUZ3BFMXN5UzlVZGNvemNiYU5rWldyYXJFWXRaM3R6bFFwQTAzTzc3enpzMTFGNGd4MUpvRjc4UUp0OTM5NTVHVGF1anBBT0tBSDNpekx4aHNEdm43aEtCMGdDdHIxTU82aDV1YkdsRjJtQUN3OVpjdzdRaVl0QWhVTDNvWHdvY21QdHdYMkxreWh5X1ZyZXNxeEJ6ejdhck1JalBQUXh3?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUhQQmNJUVM0N1VMNlUtQnlnS2lYb0NpTTVqY2kxWGMtX00zV01iaUd6SEdKbEdzTkp4cUZ2dlJaWGpsaTJEc3oyY2l6QWlzeUh5VlZiYzR6YmNXQnphMzR1MTJkTlJUdWJmSkFVbzFjand1RGh0bkJKV2hiX0d3WlkwR2ZMUko3aUxtQ29PQmxDdWpPSy1heXk0TVdTOEdtZlhweUNWX0EzTXVaOVEw?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -487,7 +452,8 @@
       "published_at_ist": "20 Dec 2026, 12:43 AM IST",
       "brief": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR. Covered by 4 outlets, including Marie Claire and Vogue.",
       "image": "images/kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "zee-media-fashion-week-2026-ashima-leena-rina-dhaka-sanjana-",
@@ -518,7 +484,8 @@
       "published_at_ist": "20 Dec 2026, 12:19 AM IST",
       "brief": "Zee Media Fashion Week 2026: Ashima Leena, Rina Dhaka, Sanjana Jon take centre stage on Day 1. Covered by Zee Business and India.com.",
       "image": "images/zee-media-fashion-week-2026-ashima-leena-rina-dhaka-sanjana-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
@@ -586,7 +553,8 @@
       "published_at_ist": "19 Dec 2026, 07:20 PM IST",
       "brief": "‘African Fashion Week Nigeria Is Mother Of All Showcases’. Covered by The Guardian Nigeria News and The Sun Nigeria.",
       "image": "images/african-fashion-week-nigeria-is-mother-of-all-showcases-the-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "melissa-mccarthy-s-teenage-daughters-make-rare-red-carpet-ap",
@@ -617,7 +585,8 @@
       "published_at_ist": "19 Dec 2026, 07:00 PM IST",
       "brief": "Melissa McCarthy’s Teenage Daughters Make Rare Red Carpet Appearance to Celebrate Their Mom Career Milestone. Covered by AOL.com and The Sun.",
       "image": "images/melissa-mccarthy-s-teenage-daughters-make-rare-red-carpet-ap.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "i-m-copying-all-of-zo-kravitz-s-winter-outfits-starting-with",
@@ -658,7 +627,8 @@
       "published_at_ist": "19 Dec 2026, 03:15 PM IST",
       "brief": "I'm Copying All of Zoë Kravitz's Winter Outfits, Starting With These 4 Pieces. Covered by Who What Wear and Elle.",
       "image": "images/i-m-copying-all-of-zo-kravitz-s-winter-outfits-starting-with.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-",
@@ -689,7 +659,8 @@
       "published_at_ist": "19 Dec 2026, 02:00 PM IST",
       "brief": "Put Down the Puffer Jacket—This Is the Chicest Way to Style Jeans and a Tee. Covered by Who What Wear and Harper's Bazaar.",
       "image": "images/put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
