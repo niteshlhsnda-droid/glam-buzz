@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 07:54 UTC",
+  "generated_at": "2026-12-19 08:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 10:07 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 11:41 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "19 Dec 2026, 11:30 AM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 53,
+      "items": 51,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 49,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "19 Dec 2026, 12:46 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "19 Dec 2026, 12:46 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 01:22 PM IST",
+      "newest_ist": "19 Dec 2026, 01:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 14.9,
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 15.4,
+      "newest_age_hours": 15.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:18 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -144,21 +144,20 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 01:24 PM IST",
-  "story_count": 14,
-  "us_count": 8,
+  "generated_at_ist": "19 Dec 2026, 01:54 PM IST",
+  "story_count": 9,
+  "us_count": 7,
   "uk_count": 1,
-  "us_uk_count": 5,
+  "us_uk_count": 1,
   "category_counts": {
     "editorial": 1,
-    "fashion-week": 3,
-    "celebrity-style": 3,
-    "red-carpet": 4,
-    "designer": 3
+    "celebrity-style": 4,
+    "red-carpet": 3,
+    "designer": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -167,7 +166,7 @@
       "headline": "The Best Last-Minute Gifts For Teenage Girls, According To The Daughters Of Team Vogue - British Vogue",
       "summary": "",
       "date": "2026-12-19",
-      "region": "US+UK",
+      "region": "UK",
       "category": "editorial",
       "topics": [
         "editorial"
@@ -178,11 +177,6 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGVJaWhaVzBreVU0WW1NakdzdnBSaFNxdmVNM0xvOFBKTjBlSUNiMWZhSWVUTDh5Z29JZDRQeDh0SFo1T2ZVT0NzbmNRemJPNDBDX2lHS3d3aDRRR0VJM0dZcE1NTEVEeWV4d3F6OTEtMUM3WURPTXlFQTB6LUZuSVdtQ2x1ZHVicVpvZFRDcEd1dVJRY1JsRjNsNGt2VTdKM2h1V2RqNHN1NUJfUGVaMw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2tESmw5MnoxZnBXVUVqME11OVZBWlhjcFNwNmpSVGRscml3bUxJVWZPbnU3b3VKUDEwM0FNWFVqdklwWjdRRmtfWW91LWJYZlNmUF8xZm52NGlOTGFMT002MVpuaVB5OHBNMUF4SlBBelBfYlJiNkp3WEVQQ1hCekU3cVlOOTA?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -247,17 +241,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INjZwZnFXS0otZlVGczdRTFFtMkpHMzA0c211ZmJyQzRQRE1GU2NHOS1Wb0lqLVE0QUJ3c2U4OTlKQk01M3pQODVaNnU0VEJmYlpDcFpaVURHampzZXB3LUVsR1FfdE10aHc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TcDg2dUZDY1dKeEF1bG83UTRRWHppN1pEV0xRMF9IRHBEcXUxZldlZzZhNnNBTW92NGtyOWRuVVJxTUVrUkNEZkowNFlmcHRjM3kwVTNMeDRzQWxUX1NXc2JwdHVUaWYtcG1fUExTUUVKcDl4cFNR?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSjJiMnlLZGdhZjRRSWpXZ1ZYdGlsdURfNEpQclZWY1VwWTJPU05JREx5RzNoNU5MQV9vWTlwcjJWOXFkRFdQbjhrS1VJM01zb0lFYlJ5LUdoVmR5UnZVbUQxSzZDa05KeU9RMmh5a3hvdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INjZwZnFXS0otZlVGczdRTFFtMkpHMzA0c211ZmJyQzRQRE1GU2NHOS1Wb0lqLVE0QUJ3c2U4OTlKQk01M3pQODVaNnU0VEJmYlpDcFpaVURHampzZXB3LUVsR1FfdE10aHc?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -308,37 +302,6 @@
       "image": "images/the-best-last-minute-gifts-for-teenage-girls-according-to-th.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "paris-men-s-fashion-week-january-2027-debuts-comebacks-and-n",
-      "headline": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons - Whoopsee",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Whoopsee",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV9FbFhLOTlPTFNSS2NFdzM0ejhtQ2ZvZXFRQ2FEbk5VYTlDZFZ6dm03MmltQXc0aG5GLTgyUTRZcTNBTzFfRTh2OHBBUk56VHpBR1FDLUZwOXdBTmlRZXVVeU8tV1ItWUlrWm1BMFdXY1Q2enRLSXRQX0lTR2hnSjNsNG1uUmpEeG5ZeVJJOXd1bmYxOUpaMV9PQzVvd3N3RTJtdnJRMEtMM1U?oc=5"
-        },
-        {
-          "outlet": "t2ONLINE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMHRwNmtOWEdzY2ZxVDg4SkNoWDBzMWtxMzYyY1dEMm9yRlQ5ZWNNaWVsb25LaUlWZzhQQ2VwbE5KSWdUOTVla3ItNmo1c2hCSzVhalNyR0REQlROSk5aZVc4VllqRzAzX01Pc2h2UUVFRHlfWkpjZzJFUzN6bnlpMWg3aVZ2cHlhOV9qMEEzR1d1X0h4cVJpYnBtaGhTdURlaktyUkJwYkV0Qm9VSDVITGxCOVEtUU5PQ2pnanJYMWlSTVpoaVdYX1FQejJwOGY0S3QzVUtNR1hERlFHZFVrUW1peGgzaUVTR2pkZTRGLVVDM29uempBR3djRFNOWFMwTFBWd1kzekdkSjlVS2F0eDZWSXAzQQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 11:56 AM IST",
-      "brief": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons. Covered by Whoopsee and t2ONLINE.",
-      "image": "images/paris-men-s-fashion-week-january-2027-debuts-comebacks-and-n.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "fashion-friday-be-the-best-dressed-man-in-the-room-fox-4-kan",
@@ -418,37 +381,6 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "how-to-watch-the-avengers-doomsday-world-premiere-red-carpet",
-      "headline": "How to watch the 'Avengers: Doomsday' world premiere red carpet | Mashable - Howl.link",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 07:17 AM IST",
-      "brief": "How to watch the 'Avengers: Doomsday' world premiere red carpet. Covered by Howl.link and IMDb.",
-      "image": "images/how-to-watch-the-avengers-doomsday-world-premiere-red-carpet.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac",
       "headline": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories",
       "summary": "",
@@ -494,73 +426,6 @@
       "image": "images/the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
-      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
-      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
-      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "sylvester-stallone-makes-rare-family-red-carpet-appearance-a",
-      "headline": "Sylvester Stallone makes rare family red carpet appearance as Hollywood honours Rocky star’s career - Yardbarker",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yardbarker",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWlzNHFQSjBTdk95U2pPS09tS2FuME9sT2hoSFBpRHM0YnFzMTVleW9aZFR3bi0wYmJ0Zks3dm5fZnhjUTE1Z3kxVGpxeWZUaVNFd0lCWGZhc1NoS2xuREZhR0tDUzdlNGtEMGpJVU5NS1RzbHA5OFlaeHNkUk82dTZKeFMzVVd4RWZkMHY5MkVuZFlPNGd3M2RGaDExbWpZTTRWV1FSZEdnS2NLWWtSYmhyVVFrTENKeVVvMTdtbmNBT2syd2R0UFhQVVNIWS1pTy1hZDM4d3RSTi1VaEdyOVBSOU51ZWwtT25JSzRwZGI2WkxydF93RE5R?oc=5"
-        },
-        {
-          "outlet": "inkl",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGRyNGl1d0llRlRYX2VWSU55QlhNNFI3Q21PTFhfNE9tR2RJR2VCR0xTMHdKY3pOQ1AteTk5cE10RjJVWGp6XzNaYUlDS0E1bFRhSDFvX3ZRV1gtRngzRDcydUZPa1dJcWt2ajNXOGJOUlpyTDNBd1d6MVBiNnQ3dDBWZXYtRmN0Szl6MXQwWFhEeEo4MW9LN2otcDhETnJtUHFaMktmTnhwcjhzS2RXQms1bTF1WnM3Q2Vna1VYanNRdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 04:42 AM IST",
-      "brief": "Sylvester Stallone makes rare family red carpet appearance as Hollywood honours Rocky star’s career. Covered by Yardbarker and inkl.",
-      "image": "images/sylvester-stallone-makes-rare-family-red-carpet-appearance-a.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "yes-tall-uggs-are-back-here-s-the-2027-way-to-style-them-wit",
@@ -641,7 +506,7 @@
       "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -706,96 +571,65 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "you-ve-heard-of-fashion-week-this-is-dog-week-tovima-com",
-      "headline": "You’ve Heard of Fashion Week. This Is Dog Week. - tovima.com",
+      "id": "wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award",
+      "headline": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards - BeritaJejaring.co.id",
       "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "fashion-week",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "red-carpet",
       "topics": [
-        "fashion-week"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "tovima.com",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96My1IVFNvM281MGdQUl9Nd2RaTERyRjdvOTZsN09GS3M4SWdQWVI1YXFiYkN4dzZYV1A1SmFoWE9hSUZlRHFtQi1ETFNSak9TXzhOX0RUdFlOd3Z6TzcySk1jaVFlUmdKa1l1am4zeVBSX1d6UzJLT2p3OFM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU5ERjVUNU9HNE1NNmNHaUNHdG5EU0x3eWNORFRnY1hKbnpHajBLQ3d2VjYxaVFKeHdkUXNiWGlOd0tNX2VfUFBhS3hWNFlsN3VldTMtZmdPaXo1ck4zWi1NcGI2WnpSWGFuS3NxZTJ6cEFBRmwySWozaGdfaXhPMmNrZEZuS3FQSTNOWWtSX0VsczFQY3Vsdkw5YWxiZVBMLW54MW84SUpZZ1VKNElhV3EtSmlKYXg5cmtqTFlBNGJvM1JHbDRB?oc=5"
         },
         {
-          "outlet": "Fashionista",
+          "outlet": "BeritaJejaring.co.id",
           "type": "news",
-          "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jd2Q2MkwxdWtraGxQSnEwMkswVnFDN3ZGcldrVko2SDJsOHk1M0xyTkdscUJUakVaR09WcTBNd3o2R2xiNFBmNUdPaG14UjRGa0U0X1EyRUlBVjhDVUU1ZDZmVzk3YUVUV0E0MXhMZw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 11:00 PM IST",
-      "brief": "You’ve Heard of Fashion Week. This Is Dog Week. - tovima.com. Covered by tovima.com and Fashionista.",
-      "image": "images/you-ve-heard-of-fashion-week-this-is-dog-week-tovima-com.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "azerbaijani-designer-impresses-audience-at-morocco-s-rabat-f",
-      "headline": "Azerbaijani designer impresses audience at Morocco's Rabat Fashion Week - Today.Az",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Today.Az",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3QnlVd202anA0VmtSTFhEeWVRdTVMakVyaW9JNnNSS09EWURDRUxCdWhwOUNvWFhEZ0xDMkFfa3JrS3hHaGJnaHc1d1E3S0xVbklwNktJaDFsLUJXWTk1Ug?oc=5"
-        },
-        {
-          "outlet": "Azərtac",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNE43TlU4ejRHS0tHRERNYXpJR25DbVF0a0NzamJsd21oN3lBcTV2cU9vMk1RN1JlQkdIeXo1Q21OanFCX3JLYmt1bXFUbm8xdFZZZUtBNXMxNWlFcW5ZX1pSWVR5UGZ2enkzVVFINHRpdG4zcFh2RHNvLTRRWjRIZ284MU1UanJ5TmlTWXl1X3lEVTF1dW1selFBQ19fM1E?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 08:17 PM IST",
-      "brief": "Azerbaijani designer impresses audience at Morocco's Rabat Fashion Week. Covered by Today.Az and Azərtac.",
-      "image": "images/azerbaijani-designer-impresses-audience-at-morocco-s-rabat-f.jpg",
+      "published_at_ist": "18 Dec 2026, 09:38 PM IST",
+      "brief": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards. Covered by WWD and BeritaJejaring.co.id.",
+      "image": "images/wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award.jpg",
       "image_kind": "photo"
     },
     {
-      "id": "harris-reed-designed-an-entire-couture-collection-on-a-folda",
-      "headline": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week - Fashion Times UK",
+      "id": "super-chic-milan-fashion-week-2026-showcase-announced-at-per",
+      "headline": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano - The Daily Scrum News",
       "summary": "",
       "date": "2026-12-17",
       "region": "US+UK",
-      "category": "designer",
+      "category": "celebrity-style",
       "topics": [
-        "designer"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "shattered.io",
+          "outlet": "The Daily Scrum News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFpoUHZEVl9FLVZPeXZXei11Y1dPc1haNlBfWWlVMF8wV21ZM01WaXA0YmZaM3JQY24xcnUtQ1ZydTBnU0N0WjVNSEIzb01BSnJlaGxGYWMxZmF5TDVxM05YYTZsTFF5MERjbHdNT2pyQXp5aUlwQWlBV2NsN0tha3BhN0c3YzlGOFI0VGFqTy1hdVdjZjhodzE1VmhxaWd5M1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjA2N2thTEFLUUZNcERNUmNLOGVQLVNzaDBwUUVibF9QVDZmQTNLWFJSa28yMDdZM0lDQUpsd1hhbTMtNTJGbmwtUE0xS0lDYVZyQXRJSGp1NmlXV21CbmFhVF9RNDYyOWFTZk9hNWdGbmI4SHpObkNCX2RDbDBVV1pKaWNYQWUxb1dPam1PODFtWjlGRlpSblo0QnhKX1pOTGNqclNOZnBPbGNl?oc=5"
         },
         {
-          "outlet": "Fashion Times UK",
+          "outlet": "Big News Network.com",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ3RaSTREc0dBb3lIQlg3SzNWZjdoRmJTbnVrUS0zVjJHWmNUcE1yU2lFV0FvV1dZZFJaVFZmTWJQc3FGd05vOGFYM2xZVjdhT0w2TG9qRHhmQmtJZDVrclFoQ3k4Ylg0NUJFTEw3TE45ZmdqR21iLUhxQnNUQmxqVS1KOGtENUp2S0ZBSG8wM2ZjSS1WemNGcDRvNG96c1lvLTYwdVhpVjJCNjE3X09QM242eGFOalVZSGJZdm9n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1dvVm94UTFHTDRYX0dUMloybFNVSloyZFRReFB2eE1ka3JuY1VkTXBkMEQzd1FoS2ZGa2ktajFWd05KMmVidUo0eVdnamdiX3dVRmxqM0daX0M3Mjk3Vl9Edk00cGo4S1hwVnlrWXJkYUdSQU5BeUIyWFhqbUVjOEVwUFZCVHlCNEdBNWhyM1lyVVlQaGVwc1FEdXhTTnBWRnVqSFNseU0?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 06:02 PM IST",
-      "brief": "Harris Reed Designed an Entire Couture Collection on a Foldable iPhone for London Fashion Week. Covered by shattered.io and Fashion Times UK.",
-      "image": "images/harris-reed-designed-an-entire-couture-collection-on-a-folda.jpg",
+      "published_at_ist": "17 Dec 2026, 11:09 AM IST",
+      "brief": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano. Covered by The Daily Scrum News and Big News Network.com.",
+      "image": "images/super-chic-milan-fashion-week-2026-showcase-announced-at-per.jpg",
       "image_kind": "photo"
     }
   ]
