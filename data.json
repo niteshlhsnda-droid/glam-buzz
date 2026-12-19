@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:24 UTC",
+  "generated_at": "2026-12-19 11:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:36 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 02:55 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_ist": "19 Dec 2026, 04:36 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 51,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 02:21 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "19 Dec 2026, 04:55 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 52,
+      "items": 54,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 02:21 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "19 Dec 2026, 04:55 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "19 Dec 2026, 05:21 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 10.8,
+      "newest_age_hours": 11.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 18.4,
+      "newest_age_hours": 18.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_age_hours": 19.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 09:18 AM IST",
-      "newest_age_hours": 7.6,
+      "newest_ist": "19 Dec 2026, 04:45 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 04:54 PM IST",
+  "generated_at_ist": "19 Dec 2026, 05:24 PM IST",
   "story_count": 7,
-  "us_count": 6,
+  "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
     "editorial": 1,
     "celebrity-style": 3,
@@ -271,11 +271,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWllEMXZpNzhvZmgyU3diMkpIb0g5ZE14alQwQVNIQTVZODFyMEIwbnpLY3ZjQ1B0ZS1EVktGVV93UzJmT1dKTFRQdDBDTEJiTmxSSVBOT3ZRVF9MQkFR?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -422,48 +417,6 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "how-to-watch-the-avengers-doomsday-world-premiere-red-carpet",
-      "headline": "How to watch the 'Avengers: Doomsday' world premiere red carpet | Mashable - Howl.link",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaW9BTkpzZThWNEM0RjRyd0I3bmY0VUM2VFRDTHViaXFzbWpiMWJSTW4tQzBhR2s2dTZSMFR1YVFGLU1KSkxXWF9zNDNTNHZhWWhKaXVueUd5Z2hWUjI0TU9GYnZHc29WcVZoSl95NkN0dGQ3LUJNdjk2bS1EUWU3N1pPUQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVE9LQVllQTdXWUZEWUpESXZVemJoYXhfNmVWakVJUUc1X25NejlDUXRuUW9xZnliakM2N2ROZ0t5UzBIWjNZNmNkbmpGRGY0RmlZMlJzdHZPYnZscVRJZ2xBQmJ4RFlNQVlFVkRBUncweGoxcEd2aE1MLXUyZGlCMzhLV1NnVGlNMnBjbw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 07:17 AM IST",
-      "brief": "How to watch the 'Avengers: Doomsday' world premiere red carpet. Covered by Howl.link and IMDb.",
-      "image": "images/how-to-watch-the-avengers-doomsday-world-premiere-red-carpet.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac",
       "headline": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories",
       "summary": "",
@@ -557,7 +510,7 @@
       "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -573,14 +526,56 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZajR1cVVkYzM3aXJCSktkMU90ZzlXUThYVjR1czVwQmE4ZkdZZUpzbGlnQmRZVFBNZXVMUW9hRmo0b205VzJxR1ZTak1SNmFNVWcwZ1hkbVhTRW1PM0x5QWtIQTlFQQ?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGY4V1NDcTFFRENGZUJtWUZ0a0xadVhLbzFsLThCelY4RHZ3dE9sRXh1MXJRci10QWRadUdIWTNBcGd2MjBTb1JqcW5jR1pqaUdNY0dKcUlNaVZTeGcwOHYyRVZVSXI0em5lR1Rtb2ZUSU1Mb0Jxc2VIaHJFVDk5TU5Eb0xLbVJmdzliVWFEcC1xcDFxbXJNSjkteHBrQQ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "19 Dec 2026, 01:47 AM IST",
-      "brief": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet. Covered by CNN and IMDb.",
+      "brief": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet. Covered by 3 outlets, including CNN and IMDb.",
       "image": "images/cnn-and-variety-announce-special-programming-live-from-the-g.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award",
+      "headline": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards - BeritaJejaring.co.id",
+      "summary": "",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU5ERjVUNU9HNE1NNmNHaUNHdG5EU0x3eWNORFRnY1hKbnpHajBLQ3d2VjYxaVFKeHdkUXNiWGlOd0tNX2VfUFBhS3hWNFlsN3VldTMtZmdPaXo1ck4zWi1NcGI2WnpSWGFuS3NxZTJ6cEFBRmwySWozaGdfaXhPMmNrZEZuS3FQSTNOWWtSX0VsczFQY3Vsdkw5YWxiZVBMLW54MW84SUpZZ1VKNElhV3EtSmlKYXg5cmtqTFlBNGJvM1JHbDRB?oc=5"
+        },
+        {
+          "outlet": "BeritaJejaring.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jd2Q2MkwxdWtraGxQSnEwMkswVnFDN3ZGcldrVko2SDJsOHk1M0xyTkdscUJUakVaR09WcTBNd3o2R2xiNFBmNUdPaG14UjRGa0U0X1EyRUlBVjhDVUU1ZDZmVzk3YUVUV0E0MXhMZw?oc=5"
+        },
+        {
+          "outlet": "Demokratis.co.id",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIcG83TnhYQllidm9XdEg2eldud2ZyRHZMcEF4MjVlZmxua21UeGdfUWp6YkhNZkdPZDdtQTB4R3NFSHFlaDBXMU5XLVBpeUhZZll5VUk2YmdmMWJtQ0tBYWhKdGtkdm9Yc0E?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "18 Dec 2026, 09:38 PM IST",
+      "brief": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards. Covered by 3 outlets, including WWD and BeritaJejaring.co.id.",
+      "image": "images/wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award.jpg",
       "image_kind": "photo"
     }
   ]
