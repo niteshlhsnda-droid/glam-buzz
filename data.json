@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 21:24 UTC",
+  "generated_at": "2026-12-19 21:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:08 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "20 Dec 2026, 03:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:08 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "20 Dec 2026, 03:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 02:51 AM IST",
+      "newest_ist": "20 Dec 2026, 03:23 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 11:32 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:08 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -126,42 +126,115 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:56 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 21,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 9.2,
+      "newest_age_hours": 9.7,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:39 PM IST",
-      "newest_age_hours": 9.2,
+      "newest_age_hours": 9.7,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 02:54 AM IST",
-  "story_count": 9,
-  "us_count": 7,
+  "generated_at_ist": "20 Dec 2026, 03:24 AM IST",
+  "story_count": 10,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
+    "red-carpet": 2,
+    "designer": 1,
     "celebrity-style": 4,
     "fashion-week": 2,
-    "beauty": 1,
-    "red-carpet": 1,
-    "designer": 1
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d",
+      "headline": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event - Page Six",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUNHTFJLNHotU0Q3Rnp6MEYzanA4ZVUzcjhKa1Rva0FTclNTMnNUT1h5Sl90SUY5bVlST2M0OWxzM0hYN3ZZS3ZQQlJtcjY1SzlPUFZ2STdXeTBxYlBFNzRCYm1nTm5ieXB1dmVxSjhJVHhvUXdoVWlsbHVJaDAxdWktb2RqZUVIMlpiaGpZX0tuejZVQXhvVTZTclVSRlhyMDZxZE9YbEpHWHp2T0xV?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmh0MG9ZRGo1LUFNaHhkbHBycGhQUjBpbVBEeWhKb0kzbmdSRTNaNlhBSExfa3lnOUowZ3N1ZFJTd0d1T3l4N0ZEY0E3a0phMmRWelNPVEpJdGZzNUVWM29KRXZVdFpLa1U4NXgwUV9oNEttY3JQU2o3S1pydFBWVWxPUkhFT1dNbjdwMEJZNmNqVnJDNzJsalVOQWdyYnMyYVIwMDFLWldmZnFBaWhQVElETGJxSzJRMUxXdHBB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 03:00 AM IST",
+      "brief": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event. Covered by Yahoo and Page Six.",
+      "image": "images/sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
+      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG5TdkJKQUc4aVZfTmd2SWJqMFVCYk1CRkd1Q281aXRfcjU4RGhWeWhHbXJoNWFqbEFOSUJSUnUxdWJFVXo0VDQ5NThBeG9NS0c0cHdUSXYxanNTOGhKVzIxcklrY0NrUmJKQVNQc0pRcVJJUGxwQ3U3TUVwX2hxYy1IbDVXRWdLa3hGeHFPQTBqcFpWWmtnTXRCUlFHVW8?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR2pOUlprdzYxQ1FROVcxUlRfTFB6U3FBVURmeUJHU1FZQlM0eWRZLVY0MnFielgxTUUtNEUtU2pkWUpUX1RuRjVjZmlIZ2h6VDRWSXhiQmJ0cThqVFl2clU1QWEzZ1V6bk9LdEJueVU1aFh6OGZtdVRqLW1TWjdfaUpMRzdyN1RIMlBCSUFWY285bjNhRmpzUXBuWi13LTExREE4RnBpZDBib2s?oc=5"
+        },
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 01:58 AM IST",
+      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by Red Carpet Fashion Awards and NewsBreak: Local News & Alerts.",
+      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a",
       "headline": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR",
@@ -637,37 +710,6 @@
       "image": "images/put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
-      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
-      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
-      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
-      "image_kind": "photo"
     }
   ]
 }
