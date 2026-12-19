@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 10:54 UTC",
+  "generated_at": "2026-12-19 11:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "19 Dec 2026, 04:36 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 02:55 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 51,
+      "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 03:46 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "19 Dec 2026, 02:21 PM IST",
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 47,
+      "items": 52,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "19 Dec 2026, 02:21 PM IST",
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "19 Dec 2026, 04:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "19 Dec 2026, 04:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:20 PM IST",
+      "newest_ist": "19 Dec 2026, 04:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 11.0,
+      "newest_age_hours": 11.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 10.3,
+      "newest_age_hours": 10.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 18.4,
+      "newest_age_hours": 18.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:18 AM IST",
-      "newest_age_hours": 7.1,
+      "newest_age_hours": 7.6,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 26,
+      "items": 27,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -144,20 +144,19 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 04:24 PM IST",
-  "story_count": 9,
-  "us_count": 7,
+  "generated_at_ist": "19 Dec 2026, 04:54 PM IST",
+  "story_count": 7,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
     "editorial": 1,
-    "celebrity-style": 4,
-    "red-carpet": 2,
-    "designer": 2
+    "celebrity-style": 3,
+    "red-carpet": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -272,6 +271,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWllEMXZpNzhvZmgyU3diMkpIb0g5ZE14alQwQVNIQTVZODFyMEIwbnpLY3ZjQ1B0ZS1EVktGVV93UzJmT1dKTFRQdDBDTEJiTmxSSVBOT3ZRVF9MQkFR?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -507,43 +511,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
-      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
-      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
-      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "melissa-mccarthy-and-husband-ben-falcone-make-rare-red-carpe",
       "headline": "Melissa McCarthy and husband Ben Falcone make rare red carpet appearance with daughters - Entertainment Weekly",
       "summary": "",
@@ -586,68 +553,35 @@
       "image_credit": ""
     },
     {
-      "id": "here-s-the-paris-haute-couture-week-spring-2027-provisional-",
-      "headline": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+      "id": "cnn-and-variety-announce-special-programming-live-from-the-g",
+      "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
       "date": "2026-12-18",
       "region": "US",
-      "category": "designer",
+      "category": "red-carpet",
       "topics": [
-        "designer"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Vogue",
+          "outlet": "CNN",
           "type": "news",
-          "url": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here"
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDZDSUhta0wybVBhUTQ5V0xBejBDRHg5RHRMWGFRRkgtR0lPS1BRMDQ5REdibTc0VFRpZ05xeWVSZGdwV2traTdQVDExb0VnRVRqZHRLSTd4em45MjJzbVVyRTI3Yk9XUHh4dDZXMGRZWkxmc1RLMnR2d1U0d0pldWQxZVl0X1d1Rjdxd1NmdERhYll0UmN3WjBsZjNOZXVaamNpZnEtM29KczdITWpJd2xEbGRVRTVvMmt4MlMtRnRZdw?oc=5"
         },
         {
-          "outlet": "Fashionista",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZajR1cVVkYzM3aXJCSktkMU90ZzlXUThYVjR1czVwQmE4ZkdZZUpzbGlnQmRZVFBNZXVMUW9hRmo0b205VzJxR1ZTak1SNmFNVWcwZ1hkbVhTRW1PM0x5QWtIQTlFQQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 09:45 PM IST",
-      "brief": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar. Covered by Vogue and Fashionista.",
-      "image": "images/here-s-the-paris-haute-couture-week-spring-2027-provisional-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "super-chic-milan-fashion-week-2026-showcase-announced-at-per",
-      "headline": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano - The Daily Scrum News",
-      "summary": "",
-      "date": "2026-12-17",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Daily Scrum News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjA2N2thTEFLUUZNcERNUmNLOGVQLVNzaDBwUUVibF9QVDZmQTNLWFJSa28yMDdZM0lDQUpsd1hhbTMtNTJGbmwtUE0xS0lDYVZyQXRJSGp1NmlXV21CbmFhVF9RNDYyOWFTZk9hNWdGbmI4SHpObkNCX2RDbDBVV1pKaWNYQWUxb1dPam1PODFtWjlGRlpSblo0QnhKX1pOTGNqclNOZnBPbGNl?oc=5"
-        },
-        {
-          "outlet": "Big News Network.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1dvVm94UTFHTDRYX0dUMloybFNVSloyZFRReFB2eE1ka3JuY1VkTXBkMEQzd1FoS2ZGa2ktajFWd05KMmVidUo0eVdnamdiX3dVRmxqM0daX0M3Mjk3Vl9Edk00cGo4S1hwVnlrWXJkYUdSQU5BeUIyWFhqbUVjOEVwUFZCVHlCNEdBNWhyM1lyVVlQaGVwc1FEdXhTTnBWRnVqSFNseU0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "17 Dec 2026, 11:09 AM IST",
-      "brief": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano. Covered by The Daily Scrum News and Big News Network.com.",
-      "image": "images/super-chic-milan-fashion-week-2026-showcase-announced-at-per.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "19 Dec 2026, 01:47 AM IST",
+      "brief": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet. Covered by CNN and IMDb.",
+      "image": "images/cnn-and-variety-announce-special-programming-live-from-the-g.jpg",
+      "image_kind": "photo"
     }
   ]
 }
