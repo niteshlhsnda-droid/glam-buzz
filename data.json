@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 13:24 UTC",
+  "generated_at": "2026-12-19 13:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "19 Dec 2026, 07:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "19 Dec 2026, 07:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 52,
+      "items": 54,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:38 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "19 Dec 2026, 07:21 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:38 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "19 Dec 2026, 07:21 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 06:54 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "19 Dec 2026, 07:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 20.9,
+      "newest_age_hours": 21.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_ist": "19 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
@@ -135,32 +135,114 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 21,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:39 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "19 Dec 2026, 12:40 PM IST",
+      "newest_age_hours": 6.7,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 06:54 PM IST",
-  "story_count": 8,
-  "us_count": 5,
+  "generated_at_ist": "19 Dec 2026, 07:24 PM IST",
+  "story_count": 9,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
+    "fashion-week": 1,
+    "red-carpet": 4,
     "beauty": 1,
-    "celebrity-style": 3,
-    "red-carpet": 3,
-    "designer": 1
+    "celebrity-style": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "african-fashion-week-nigeria-is-mother-of-all-showcases-the-",
+      "headline": "‘African Fashion Week Nigeria Is Mother Of All Showcases’ - The Guardian Nigeria News",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Guardian Nigeria News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YclR1b2RtU1JqdUV1bVRYYlFoYXl6NnBrbmFGNlN0Z0xtQklfZ3BhdGtjbUtwdnpOOENTX2hRSnlFZ25DZGtiU2xmWGtvTmNNQjdhd0pmWGp2SW9iRUZMQ2pvV3NZMlBjaF9yNTVra3kxbDJhbmpfaHFnMmo?oc=5"
+        },
+        {
+          "outlet": "The Guardian Nigeria News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlR5U0Y0ak83YzVWbDVvSkxIR0h4QlVWdGx2VnpaUTBfVU1XZ2NiOGd5eUM5UGZfYmdLSzZFZjlPRnFIV0hoWk5tN0xvM1QyeTBZblBBXzA1dHd1OE1JcVd5TFh4RFNkMlJBb0dwN2E4Z1BlT1VSOXA1VGd0YmJ4MDM4ZjhFeUdjQ0ZSb1QzV1VTNjRTbi1PWDd4LVdGdl9KZEpIOA?oc=5"
+        },
+        {
+          "outlet": "The Sun Nigeria",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUYklleVFmNHBFczgzQnFPWVNYTnlRVmFJUzZ6Wk9QSGV1Rjk2ZHd3bnJRc29QV21VejRlOE5rSUtHLWRGZTg3Mi1KSHRYYWlXd2tnc19fM08weGJ3R0V1U1ptVQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 07:21 PM IST",
+      "brief": "‘African Fashion Week Nigeria Is Mother Of All Showcases’. Covered by The Guardian Nigeria News and The Sun Nigeria.",
+      "image": "images/african-fashion-week-nigeria-is-mother-of-all-showcases-the-.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "melissa-mccarthy-s-teenage-daughters-make-rare-red-carpet-ap",
+      "headline": "Melissa McCarthy’s Teenage Daughters Make Rare Red Carpet Appearance to Celebrate Their Mom Career Milestone - Yahoo",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2ZRb05nc2Z5NUsxTlF4dXJVb1g5QTVmT21BdXpvZ1ByNVlDeF9ZZ0J6dk1hTHJ3SWhUdnJ5bWtPb1Fpbm53ei05YTY1a2ZONnREZEVxWmlnN0Z3ZWRVbmdKRTZ3R2ViSGFDczgzemU3aTM2U0JHT1FiZXotYnZfajJLbzF0UnZOcEp1WGlqX3QxTGZhWVJmRFFqOUFmVEx5TWJmck52Ui05X0d2ZWxEbmJkd0t1ZVJw?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenVKNDNSZnNtaDNkemM5US04VnBXaUpQWjcwMkxBb2NrV0Rvb3A1MjVsYVJKdW9FU1pSZFZ5V2J6ZWJJWWhOYWlqcHZXeUJBb2Y2SGRTWk9uY3V1SDk0V01fRkRIV3J3SkxacTFSbk51OW1WMDdLYmtEUHdyWE5rQ25lcUxubWFBMlAtb2NYVVVISmQxOHNOSVFNN2NWdw?oc=5"
+        },
+        {
+          "outlet": "Entertainment Weekly",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHdtdkNnZUZXczdOd3VNZEwyRk5BSnNxeExNcTI5aWdVS2dvRlVQSkl3RG84NUtTb3JxTWNQOWEzMWN3ejlYYzZ0WTlubVQ2dkdzc0NuQmtQcXhvOENJV2J0OEllR1ZpcUlpRlBXNzI1X05NT2FOZHRLV29aYnAydUNKdDU?oc=5"
+        },
+        {
+          "outlet": "The Sun",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHUySFFsR28yNHFjUXM4dFRILU45YWlDQV9pNjFIUFV4dk54alNsTzBfbnBaTVFRQmVLNWJ2N3l4LUFsOEhYTzZKbHgwUmwtem1ZczRUTEM3QVhNQWVZSmltS3JiQ091a3lfT3phRWZJNDIxcWVxcmVfc2g3dTYxTzg5MFp1NlVtMF9iQzZTYXN1SjVXT2lxSTFVUW1qTjZnUWZybUZWcVN4eEtmTjNpRVdR?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV291Y3ZZajBuTEk2c2xIMHVMWDdiOUJDdG1LVy13VExHbTlUOXRRWHZfNHZLWTZDbnB3Y1hsSEFKMXNEVXk3Wk1qRVlVcmJGcjQ2elJzNG1LcmstLXNXc2xySjNQSF9NeXVINi1iT01RQWZtdkNmU3EzUV9PTnhTVlN6UFlWeXpYaDhJOENWNTRrdVdiVy04MnphcHkwVEFNTGEwNzZnMmluZw?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "19 Dec 2026, 07:00 PM IST",
+      "brief": "Melissa McCarthy’s Teenage Daughters Make Rare Red Carpet Appearance to Celebrate Their Mom Career Milestone. Covered by 5 outlets, including Yahoo and E! News.",
+      "image": "images/melissa-mccarthy-s-teenage-daughters-make-rare-red-carpet-ap.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "i-m-a-beauty-editor-here-s-all-the-best-skincare-advice-i-wa",
       "headline": "I’m A Beauty Editor, Here’s All The Best Skincare Advice I Was Given This Year - British Vogue",
@@ -487,47 +569,11 @@
       "image_credit": "Elle"
     },
     {
-      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
-      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
+      "id": "cnn-and-variety-announce-special-programming-live-from-the-g",
+      "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
       "date": "2026-12-18",
       "region": "US+UK",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
-      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by Red Carpet Fashion Awards and NewsBreak: Local News & Alerts.",
-      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "melissa-mccarthy-and-husband-ben-falcone-make-rare-red-carpe",
-      "headline": "Melissa McCarthy and husband Ben Falcone make rare red carpet appearance with daughters - Entertainment Weekly",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -535,34 +581,23 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "WWD",
+          "outlet": "CNN",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV291Y3ZZajBuTEk2c2xIMHVMWDdiOUJDdG1LVy13VExHbTlUOXRRWHZfNHZLWTZDbnB3Y1hsSEFKMXNEVXk3Wk1qRVlVcmJGcjQ2elJzNG1LcmstLXNXc2xySjNQSF9NeXVINi1iT01RQWZtdkNmU3EzUV9PTnhTVlN6UFlWeXpYaDhJOENWNTRrdVdiVy04MnphcHkwVEFNTGEwNzZnMmluZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDZDSUhta0wybVBhUTQ5V0xBejBDRHg5RHRMWGFRRkgtR0lPS1BRMDQ5REdibTc0VFRpZ05xeWVSZGdwV2traTdQVDExb0VnRVRqZHRLSTd4em45MjJzbVVyRTI3Yk9XUHh4dDZXMGRZWkxmc1RLMnR2d1U0d0pldWQxZVl0X1d1Rjdxd1NmdERhYll0UmN3WjBsZjNOZXVaamNpZnEtM29KczdITWpJd2xEbGRVRTVvMmt4MlMtRnRZdw?oc=5"
         },
         {
-          "outlet": "E! News",
+          "outlet": "Variety",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenVKNDNSZnNtaDNkemM5US04VnBXaUpQWjcwMkxBb2NrV0Rvb3A1MjVsYVJKdW9FU1pSZFZ5V2J6ZWJJWWhOYWlqcHZXeUJBb2Y2SGRTWk9uY3V1SDk0V01fRkRIV3J3SkxacTFSbk51OW1WMDdLYmtEUHdyWE5rQ25lcUxubWFBMlAtb2NYVVVISmQxOHNOSVFNN2NWdw?oc=5"
-        },
-        {
-          "outlet": "Entertainment Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHdtdkNnZUZXczdOd3VNZEwyRk5BSnNxeExNcTI5aWdVS2dvRlVQSkl3RG84NUtTb3JxTWNQOWEzMWN3ejlYYzZ0WTlubVQ2dkdzc0NuQmtQcXhvOENJV2J0OEllR1ZpcUlpRlBXNzI1X05NT2FOZHRLV29aYnAydUNKdDU?oc=5"
-        },
-        {
-          "outlet": "The Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHUySFFsR28yNHFjUXM4dFRILU45YWlDQV9pNjFIUFV4dk54alNsTzBfbnBaTVFRQmVLNWJ2N3l4LUFsOEhYTzZKbHgwUmwtem1ZczRUTEM3QVhNQWVZSmltS3JiQ091a3lfT3phRWZJNDIxcWVxcmVfc2g3dTYxTzg5MFp1NlVtMF9iQzZTYXN1SjVXT2lxSTFVUW1qTjZnUWZybUZWcVN4eEtmTjNpRVdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGY4V1NDcTFFRENGZUJtWUZ0a0xadVhLbzFsLThCelY4RHZ3dE9sRXh1MXJRci10QWRadUdIWTNBcGd2MjBTb1JqcW5jR1pqaUdNY0dKcUlNaVZTeGcwOHYyRVZVSXI0em5lR1Rtb2ZUSU1Mb0Jxc2VIaHJFVDk5TU5Eb0xLbVJmdzliVWFEcC1xcDFxbXJNSjkteHBrQQ?oc=5"
         }
       ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "19 Dec 2026, 02:51 AM IST",
-      "brief": "Melissa McCarthy and husband Ben Falcone make rare red carpet appearance with daughters. Covered by 4 outlets, including WWD and E! News.",
-      "image": "images/melissa-mccarthy-and-husband-ben-falcone-make-rare-red-carpe.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 01:47 AM IST",
+      "brief": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet. Covered by CNN and Variety.",
+      "image": "images/cnn-and-variety-announce-special-programming-live-from-the-g.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award",
