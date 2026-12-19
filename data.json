@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 08:24 UTC",
+  "generated_at": "2026-12-19 08:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 10:07 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_ist": "19 Dec 2026, 11:41 AM IST",
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "19 Dec 2026, 11:41 AM IST",
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 51,
+      "items": 48,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 47,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "19 Dec 2026, 02:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "19 Dec 2026, 02:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 01:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "19 Dec 2026, 02:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 8.5,
+      "newest_age_hours": 9.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 15.4,
+      "newest_age_hours": 15.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 15.9,
+      "newest_age_hours": 16.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 09:18 AM IST",
-      "newest_age_hours": 4.6,
+      "newest_ist": "19 Dec 2026, 11:30 AM IST",
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -144,23 +144,60 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 01:54 PM IST",
-  "story_count": 9,
+  "generated_at_ist": "19 Dec 2026, 02:24 PM IST",
+  "story_count": 10,
   "us_count": 7,
   "uk_count": 1,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
-    "editorial": 1,
     "celebrity-style": 4,
+    "editorial": 1,
     "red-carpet": 3,
-    "designer": 1
+    "designer": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-",
+      "headline": "Put Down the Puffer Jacket—This Is the Chicest Way to Style Jeans and a Tee - Who What Wear",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDVJdW5naFVHT1BXckFBbGF5cjlCNlhjalM5ODBSeExXSmpxT2w2YzBmZ0pBTU5kdlQwZzY3dDdTY1l3RE9zclZmanhYcTIySGZkV0NsU19Ob3RtT3MzZ2QwcXM2ZXBxaGxHam40Y29HdUViNHFnMHVSQmNuNWhMQ0IxSDBtM3ozaU85MzBzemZTcEw2d3ZsaU5pQ3F5Z2pKQk9ESHA2RUJ3bmNrNC13?oc=5"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcEd0WkFvdUtYcHl2OTMtbGtYQ3hxbEQ5VnpzdThMVTBPdTFTb1p3WFZxTXpGVmpvS1o5dWtSVDZBOVFyTDlpRllHb095Y0RDRXRtblpGZmxaWmJDclhzRUo3RkxiZk9hcnQteFcyZUNPUElZaHFLWktIRzNXQXczYXhnTQ?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74625622/how-to-style-low-rise-jeans/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 02:00 PM IST",
+      "brief": "Put Down the Puffer Jacket—This Is the Chicest Way to Style Jeans and a Tee. Covered by Who What Wear and Harper's Bazaar.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "the-best-last-minute-gifts-for-teenage-girls-according-to-th",
       "headline": "The Best Last-Minute Gifts For Teenage Girls, According To The Daughters Of Team Vogue - British Vogue",
@@ -276,6 +313,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PdXBaQjQwVkhmWnphU3pnME96bkxwckRhT2Y2ZGZGY2w3a3ZnZTR2ZTl2OG8tZjFVT28xNTV5MjZGMzNUdWlyajJoUXlVb0NqRUpfOUtIUzFxUVAwLWQ2V3RSbnp6cV9sX3NyN3k2eWxGQQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
         },
         {
@@ -381,6 +423,37 @@
       "image_credit": "Harper's Bazaar"
     },
     {
+      "id": "how-to-watch-the-avengers-doomsday-world-premiere-red-carpet",
+      "headline": "How to watch the 'Avengers: Doomsday' world premiere red carpet | Mashable - Howl.link",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Howl.link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wMXFvUzVkbmc2RXBNV053Tm5qRmZmdndnQ1hBY0FlRy1nakNna3FkUEMwLTIxdFE2c1Zz?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE84YzVPUWNKSllsZkU4cHJLMVYyVHBBeXk5cFl3amo3bVpZNWlmcElYMjRhaUF1UTZrV1BIMGQ4R1QxT1J3N1lZTG5xNVdrT0J6dFluTU5mRTZzenNMVDBrMklHaHR6Sm9ua09Rc0VDQkdMbDBHd0RCUmw5MnVTdXdWajBhOHM1dFBYeXcxVQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 07:17 AM IST",
+      "brief": "How to watch the 'Avengers: Doomsday' world premiere red carpet. Covered by Howl.link and IMDb.",
+      "image": "images/how-to-watch-the-avengers-doomsday-world-premiere-red-carpet.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "the-chicest-way-to-wear-burgundy-this-winter-black-cherry-ac",
       "headline": "The Chicest Way to Wear Burgundy This Winter? Black Cherry Accessories",
       "summary": "",
@@ -428,36 +501,40 @@
       "image_credit": "Elle"
     },
     {
-      "id": "yes-tall-uggs-are-back-here-s-the-2027-way-to-style-them-wit",
-      "headline": "Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans - Who What Wear",
+      "id": "anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture",
+      "headline": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts",
       "summary": "",
       "date": "2026-12-18",
       "region": "US",
-      "category": "celebrity-style",
+      "category": "designer",
       "topics": [
-        "celebrity-style"
+        "designer"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Who What Wear",
+          "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcEd0WkFvdUtYcHl2OTMtbGtYQ3hxbEQ5VnpzdThMVTBPdTFTb1p3WFZxTXpGVmpvS1o5dWtSVDZBOVFyTDlpRllHb095Y0RDRXRtblpGZmxaWmJDclhzRUo3RkxiZk9hcnQteFcyZUNPUElZaHFLWktIRzNXQXczYXhnTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
         },
         {
-          "outlet": "Harper's Bazaar",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74625622/how-to-style-low-rise-jeans/"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzFMeVdLTVlHclVsUFpwWG9XbUs4cU1GTWxHcUxhRjZmTG5tMHExMzdfMkJBTjVaVGI0bHNHS0FDcFhDQy1yUHZKczduRGt6UkpISngxcF9mUVpCdldPdlhHbUMwOHNwbzlLQ2xCSDdyTU42VGFTTWdhbWxjajZtanhZaEF5TjNjbTlncW9WVnYxUWJMaGFacmZ6T1BBc0tGS2ZPLVh5UGp5RnNP?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 03:49 AM IST",
-      "brief": "Yes, Tall Uggs Are Back—Here's the 2027 Way to Style Them With Jeans. Covered by Who What Wear and Harper's Bazaar.",
-      "image": "images/yes-tall-uggs-are-back-here-s-the-2027-way-to-style-them-wit.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
+      "published_at_ist": "19 Dec 2026, 05:06 AM IST",
+      "brief": "Anya Taylor-Joy Closes Out Her ‘Dune’ Week in Romantic Couture - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
+      "image": "images/anya-taylor-joy-closes-out-her-dune-week-in-romantic-couture.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "melissa-mccarthy-and-husband-ben-falcone-make-rare-red-carpe",
@@ -506,7 +583,7 @@
       "headline": "CNN and Variety Announce Special Programming Live from the Golden Globes® Red Carpet - CNN",
       "summary": "",
       "date": "2026-12-18",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -571,37 +648,6 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award",
-      "headline": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards - BeritaJejaring.co.id",
-      "summary": "",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMU5ERjVUNU9HNE1NNmNHaUNHdG5EU0x3eWNORFRnY1hKbnpHajBLQ3d2VjYxaVFKeHdkUXNiWGlOd0tNX2VfUFBhS3hWNFlsN3VldTMtZmdPaXo1ck4zWi1NcGI2WnpSWGFuS3NxZTJ6cEFBRmwySWozaGdfaXhPMmNrZEZuS3FQSTNOWWtSX0VsczFQY3Vsdkw5YWxiZVBMLW54MW84SUpZZ1VKNElhV3EtSmlKYXg5cmtqTFlBNGJvM1JHbDRB?oc=5"
-        },
-        {
-          "outlet": "BeritaJejaring.co.id",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jd2Q2MkwxdWtraGxQSnEwMkswVnFDN3ZGcldrVko2SDJsOHk1M0xyTkdscUJUakVaR09WcTBNd3o2R2xiNFBmNUdPaG14UjRGa0U0X1EyRUlBVjhDVUU1ZDZmVzk3YUVUV0E0MXhMZw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "18 Dec 2026, 09:38 PM IST",
-      "brief": "WWD Honors Ralph Lauren and Selena Gomez at 2027 Style Awards. Covered by WWD and BeritaJejaring.co.id.",
-      "image": "images/wwd-honors-ralph-lauren-and-selena-gomez-at-2027-style-award.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "super-chic-milan-fashion-week-2026-showcase-announced-at-per",
       "headline": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano - The Daily Scrum News",
       "summary": "",
@@ -630,7 +676,8 @@
       "published_at_ist": "17 Dec 2026, 11:09 AM IST",
       "brief": "Super Chic Milan Fashion Week 2026 Showcase Announced At Pergola15 Milano. Covered by The Daily Scrum News and Big News Network.com.",
       "image": "images/super-chic-milan-fashion-week-2026-showcase-announced-at-per.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
