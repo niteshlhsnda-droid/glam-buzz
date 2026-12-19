@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 03:54 UTC",
+  "generated_at": "2026-12-19 04:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 44,
+      "items": 45,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 45,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:10 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:10 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 09:23 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "19 Dec 2026, 09:50 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:35 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:04 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 09:59 PM IST",
-      "newest_age_hours": 11.4,
+      "newest_age_hours": 11.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 08:29 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "19 Dec 2026, 08:57 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 25,
       "undated_dropped": 0,
       "newest_ist": "18 Dec 2026, 08:23 PM IST",
-      "newest_age_hours": 13.0,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 08:53 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     }
   ],
-  "generated_at_ist": "19 Dec 2026, 09:24 AM IST",
+  "generated_at_ist": "19 Dec 2026, 09:54 AM IST",
   "story_count": 10,
   "us_count": 9,
   "uk_count": 0,
@@ -597,7 +597,8 @@
       "published_at_ist": "17 Dec 2026, 11:00 PM IST",
       "brief": "Rochas - Fashion Week - Collection - Womenswear - Fall-Winter 2025/2026 - Paris - FashionNetwork - The World's Fashion Business News. Covered by 3 outlets, including FashionNetwork - The World's Fashion Business News and Vogue.",
       "image": "images/rochas-fashion-week-collection-womenswear-fall-winter-2025-2.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "super-chic-boston-fashion-week-celebrates-fashion-creativity",
