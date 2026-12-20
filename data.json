@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 09:24 UTC",
+  "generated_at": "2026-12-20 09:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:05 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:05 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 74,
+      "items": 71,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:56 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 70,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:56 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 66,
+      "items": 67,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 66,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 02:50 PM IST",
+      "newest_ist": "20 Dec 2026, 03:19 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 20.4,
+      "newest_age_hours": 20.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 17.4,
+      "newest_age_hours": 17.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:45 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:14 AM IST",
-      "newest_age_hours": 6.7,
+      "newest_ist": "20 Dec 2026, 02:13 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -135,40 +135,40 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 5.8,
+      "newest_age_hours": 6.3,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 02:54 PM IST",
+  "generated_at_ist": "20 Dec 2026, 03:24 PM IST",
   "story_count": 7,
   "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "fashion-week": 3,
-    "celebrity-style": 3,
-    "beauty": 1
+    "beauty": 2,
+    "fashion-week": 2,
+    "celebrity-style": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "avril8790-fashion-week-collection-menswear-fall-winter-2022-",
-      "headline": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan - FashionNetwork France",
+      "id": "i-m-a-beauty-editor-here-s-all-the-best-skincare-advice-i-wa",
+      "headline": "I’m A Beauty Editor, Here’s All The Best Skincare Advice I Was Given This Year - British Vogue",
       "summary": "",
       "date": "2026-12-20",
       "region": "US+UK",
-      "category": "fashion-week",
+      "category": "beauty",
       "topics": [
-        "fashion-week"
+        "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -320,7 +320,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzhZZXlIWWViM1o0NXVfbjFGRzJET3hCWTNXazFDZm1EYW84bHhUWTl0Zjl3eGQ5M3c5T1lPek5YRG1UNVJSUlEyMmhqQmhuajFMVkFjS3BzVmgtTUhZRF80bVl1YkFKYU1tSjI0bGpHOE1IamQ0VWVHeTZsZE9vRkVKSFFYZlRlazBCREFWQmdDOGJMUXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdV84bkNlT2NsRHMyOWd5VXo0RmN0d1QwbTJQaFAtblc2LUl1OUVTQkpVOGdKQ2Zwc3AxekotbXExTXBkYUI2QzRVQmR1Z1dzZzZfTEVTZjJ0VEhSMVVTdEd4dkNMR3RrQnBrMldNdkxveXBFOXNrdVZHZmY3OG5mZjZn?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -378,11 +378,6 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
         },
         {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
-        },
-        {
           "outlet": "L'Officiel Philippines",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
@@ -418,13 +413,12 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBndTFYSWliTTRuNjdfMGl4R3JBZGxuZjVJU1ItQWlwcjZKNV9TbXpvRGd2NWlPN0lQYUVyWHZtYWJDZ2hiSGV0ektPV2s5QjNsWXRWaDJhTTd5SUY0emo1VDZhM1FzaEk?oc=5"
         }
       ],
-      "source_count": 15,
+      "source_count": 14,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 01:05 PM IST",
-      "brief": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan. Covered by 16 outlets, including Livemint and Yahoo News UK.",
-      "image_credit": "Vogue",
-      "image": "images/avril8790-fashion-week-collection-menswear-fall-winter-2022-.jpg",
+      "brief": "I’m A Beauty Editor, Here’s All The Best Skincare Advice I Was Given This Year. Covered by 15 outlets, including Livemint and Yahoo News UK.",
+      "image": "images/i-m-a-beauty-editor-here-s-all-the-best-skincare-advice-i-wa.jpg",
       "image_kind": "photo"
     },
     {
