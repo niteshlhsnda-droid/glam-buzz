@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 08:54 UTC",
+  "generated_at": "2026-12-20 09:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:05 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:05 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 74,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:01 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "20 Dec 2026, 12:56 PM IST",
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 76,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:01 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "20 Dec 2026, 12:56 PM IST",
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 66,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "20 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "20 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 02:20 PM IST",
+      "newest_ist": "20 Dec 2026, 02:50 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 10.4,
+      "newest_age_hours": 10.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 19.9,
+      "newest_age_hours": 20.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:45 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:14 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 28,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -144,32 +144,31 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 02:24 PM IST",
+  "generated_at_ist": "20 Dec 2026, 02:54 PM IST",
   "story_count": 7,
   "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "editorial": 1,
-    "fashion-week": 2,
+    "fashion-week": 3,
     "celebrity-style": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "these-are-the-best-lip-glosses-i-ve-ever-tried-a-vogue-edito",
-      "headline": "These Are the Best Lip Glosses I’ve Ever Tried: A Vogue Editor's Ultimate Lip Gloss List - British Vogue",
+      "id": "avril8790-fashion-week-collection-menswear-fall-winter-2022-",
+      "headline": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan - FashionNetwork France",
       "summary": "",
       "date": "2026-12-20",
       "region": "US+UK",
-      "category": "editorial",
+      "category": "fashion-week",
       "topics": [
-        "editorial"
+        "fashion-week"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -286,11 +285,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04UUlrQnllMjVJRHpkRDNJdjFMOGl4NEVXVmw1Qnh3N0tvRVhTY1hKXzcxRi1qM2MzNFlYdEltSklWZUNsMm9xV3hybGlsSm80NGp1UU9VcmhyVkV2?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
         },
         {
@@ -326,7 +320,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sZWFrSUFOZ2JQR28tZjgzZEE5QmhSYUx5M216OGxNbWNQbENSUjA2bi1SaURIOTc1YVliLTZqcElBXy1fTjRTLXNEZTlrSE44SEltdEtObXYwelVSZENTbnNCblRMNmo4U0RHd2hSTWlibTVxdG0zSC1sMXNpdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzhZZXlIWWViM1o0NXVfbjFGRzJET3hCWTNXazFDZm1EYW84bHhUWTl0Zjl3eGQ5M3c5T1lPek5YRG1UNVJSUlEyMmhqQmhuajFMVkFjS3BzVmgtTUhZRF80bVl1YkFKYU1tSjI0bGpHOE1IamQ0VWVHeTZsZE9vRkVKSFFYZlRlazBCREFWQmdDOGJMUXc?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -384,6 +378,11 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
         },
         {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
+        },
+        {
           "outlet": "L'Officiel Philippines",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
@@ -419,13 +418,13 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBndTFYSWliTTRuNjdfMGl4R3JBZGxuZjVJU1ItQWlwcjZKNV9TbXpvRGd2NWlPN0lQYUVyWHZtYWJDZ2hiSGV0ektPV2s5QjNsWXRWaDJhTTd5SUY0emo1VDZhM1FzaEk?oc=5"
         }
       ],
-      "source_count": 14,
+      "source_count": 15,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 01:05 PM IST",
-      "brief": "These Are the Best Lip Glosses I’ve Ever Tried: A Vogue Editor's Ultimate Lip Gloss List. Covered by 15 outlets, including Livemint and Yahoo News UK.",
+      "brief": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan. Covered by 16 outlets, including Livemint and Yahoo News UK.",
       "image_credit": "Vogue",
-      "image": "images/these-are-the-best-lip-glosses-i-ve-ever-tried-a-vogue-edito.jpg",
+      "image": "images/avril8790-fashion-week-collection-menswear-fall-winter-2022-.jpg",
       "image_kind": "photo"
     },
     {
@@ -440,6 +439,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "WION",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU0xyTVZYRllxRzhBX2dNUlRJaUEyM0lnWHZ4YjVWV3BqM2VZTjVLZjFGMGJqdmEyTEJibmw2d1VZNjVHWWd3SU96VmNobWh6bFRaV20wb096WkFpX0ZTRUlwUWVCMS1KLUJxVk1yWk1Qc1dfMG12LWdGRW12TEJPaXQtLTJzZDRpcTdITVdncDRibDJFSTF5ZUkzOWN1cmdPZkRLdDlSYm5HNnIwSlkyWlhNSjdkMmxZOUFyd1BNcnBKRGZpS21meGQ5N0w1VFM3V2xUYlVsU1ZHWXBCa09NYzlMcW9FOHBidHhxT1FfTmp2dnF3MmVF0gH8AUFVX3lxTE9UUE9uYzdfLTNZUGhydWEzZ1BBOHFmN3pzdXE4STVFWHZlZE9SRllBQkp5ZjN2eWZ3dm1kZEpOcXBlUllVaVJfUnVlYXc1MHdqOVBjRmlXWjBnZmNrSVhhblFVWmxYNmoydnhvWWVnemVwYlpNWXA1cUlmNDlJN2NlZkFnUlVkWXJvejMyaHp3bC1EeVRGSVVTc2YyYkF1cmE3bURHTWItLVFIUFQxdm1VcTgtUWoxWjVRc1JLbDRuZ2VDdmp2am1vbUNheWI1TkExQmNIT0NDMWwyTHJIX3pVWkd3WEdNLXRBM3lERmdsTDdLWFVDbWJmOS1aSQ?oc=5"
+        },
         {
           "outlet": "India.com",
           "type": "news",
@@ -461,11 +465,11 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOTF5eTZ6ckZSMkhmRU41anJTQnBDVzVlWnpSMDBkNWdZRXljZ2pJUXFnYTZhVmY2OUF5enpnWEY1UTJaZVItTWt4S0JqVXBFYkpyeGVQVWpDSDFJVzV4T3VUX3RKTEx5YjVIdFRCWHRRYW5XbWhycW5MSTNkajdldDMxdElZNFlHVFRmWDJuVjhRVmN1ejBXUWdLQ0dQTHBaSnZXTFctU3lkQ04zdzZwZUtTa0ZoUnV4UXB6Y1hRcWNkbG9zaW1ycUdoQ2p4eEVuZngwRnZPVlZ4Mjg5RzFiQ2ZB0gHnAUFVX3lxTFA4bnAwUWlidHIzcnFjbUtiS3RVVE14a2k1ZmdWWmFkUzZjTjZOa1VmaTdLZWRoSG50cFB0YXI3TlJ0Mi15Vm0yMVV0WmtTN2Z6d0gweDhTaG9hRk8wQUtKeHYyQTY2QkM3d3hra29xSElCSGF5cEl4WWxSZ2M5REJMdjNPQV8zRXc0NUE4ekF3dGtuRFdjT1ZycXlUWi01N0VkOW1OY3B3T2FxaGM5RXZmQ1BIS1pnSF9NZkZLYU5sazJKcmpvTnZJdzY0VXZYZ0lQYXNTQ2dCUlRDWE5SSjlSZWJoZVl4SQ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 08:04 AM IST",
-      "brief": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase. Covered by India.com and Zee Business.",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "20 Dec 2026, 12:56 PM IST",
+      "brief": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase. Covered by 3 outlets, including WION and India.com.",
       "image": "images/zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri.jpg",
       "image_kind": "photo",
       "image_credit": ""
