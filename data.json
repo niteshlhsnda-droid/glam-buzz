@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 03:54 UTC",
+  "generated_at": "2026-12-20 04:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:51 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:51 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "20 Dec 2026, 09:53 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 76,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:56 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 79,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:56 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 5.1,
+      "newest_age_hours": 5.6,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 5.1,
+      "newest_age_hours": 5.6,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:23 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "20 Dec 2026, 09:50 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 9.0,
+      "newest_age_hours": 9.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 14.9,
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:50 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:14 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -135,20 +135,20 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 15.7,
+      "newest_age_hours": 16.2,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 20,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 09:24 AM IST",
+  "generated_at_ist": "20 Dec 2026, 09:54 AM IST",
   "story_count": 9,
   "us_count": 7,
   "uk_count": 1,
@@ -190,7 +190,8 @@
       "published_at_ist": "20 Dec 2026, 08:08 AM IST",
       "brief": "The new Harry Potter cast makes its London red carpet debut with Arabella Stanton’s nod to Emma Watson. Covered by IMDb and Red Carpet Fashion Awards.",
       "image": "images/the-new-harry-potter-cast-makes-its-london-red-carpet-debut-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri",
@@ -457,6 +458,11 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
         },
         {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
+        },
+        {
           "outlet": "L'Officiel Philippines",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
@@ -464,7 +470,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllaYUE0aU5BQmY5dzZDYW9tYldFd2FpeDhPaW9qYkRUSm5FOHdsc1RXNUtVYzRveU4xcHpvUW9COWhHRk9zV3NSLVBTUzgxcnZablE1c3YtblhPb3l3b1NUYmlRNUs0RDM2UmI2VVgyQnBhMFNsN2w0MV9qRjd1VA?oc=5"
         },
         {
           "outlet": "Fashionista",
@@ -480,11 +486,6 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/story/how-to-style-brown-boots-with-jeans-winter"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdllaYUE0aU5BQmY5dzZDYW9tYldFd2FpeDhPaW9qYkRUSm5FOHdsc1RXNUtVYzRveU4xcHpvUW9COWhHRk9zV3NSLVBTUzgxcnZablE1c3YtblhPb3l3b1NUYmlRNUs0RDM2UmI2VVgyQnBhMFNsN2w0MV9qRjd1VA?oc=5"
         }
       ],
       "source_count": 15,
