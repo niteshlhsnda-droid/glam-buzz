@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 06:54 UTC",
+  "generated_at": "2026-12-20 07:24 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,7 +73,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:20 PM IST",
+      "newest_ist": "20 Dec 2026, 12:50 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -82,8 +82,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 12.0,
+      "newest_ist": "20 Dec 2026, 12:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:00 PM IST",
+      "newest_ist": "20 Dec 2026, 12:30 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 14.9,
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 12:24 PM IST",
+  "generated_at_ist": "20 Dec 2026, 12:54 PM IST",
   "story_count": 3,
   "us_count": 3,
   "uk_count": 0,
