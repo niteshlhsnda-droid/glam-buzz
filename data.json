@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 02:54 UTC",
+  "generated_at": "2026-12-20 03:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:03 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "20 Dec 2026, 08:51 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:03 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "20 Dec 2026, 08:51 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 73,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 99,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:24 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "20 Dec 2026, 08:49 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 13.9,
+      "newest_age_hours": 14.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 06:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "20 Dec 2026, 08:00 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 07:37 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "20 Dec 2026, 08:14 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 14.7,
+      "newest_age_hours": 15.2,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 19.7,
+      "newest_age_hours": 20.2,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 08:24 AM IST",
-  "story_count": 9,
-  "us_count": 6,
+  "generated_at_ist": "20 Dec 2026, 08:54 AM IST",
+  "story_count": 10,
+  "us_count": 5,
   "uk_count": 1,
-  "us_uk_count": 2,
+  "us_uk_count": 4,
   "category_counts": {
-    "fashion-week": 3,
+    "fashion-week": 4,
     "celebrity-style": 3,
     "beauty": 1,
     "red-carpet": 2
@@ -166,7 +166,7 @@
       "headline": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase - India.com",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -192,15 +192,26 @@
           "outlet": "India.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOTF5eTZ6ckZSMkhmRU41anJTQnBDVzVlWnpSMDBkNWdZRXljZ2pJUXFnYTZhVmY2OUF5enpnWEY1UTJaZVItTWt4S0JqVXBFYkpyeGVQVWpDSDFJVzV4T3VUX3RKTEx5YjVIdFRCWHRRYW5XbWhycW5MSTNkajdldDMxdElZNFlHVFRmWDJuVjhRVmN1ejBXUWdLQ0dQTHBaSnZXTFctU3lkQ04zdzZwZUtTa0ZoUnV4UXB6Y1hRcWNkbG9zaW1ycUdoQ2p4eEVuZngwRnZPVlZ4Mjg5RzFiQ2ZB0gHnAUFVX3lxTFA4bnAwUWlidHIzcnFjbUtiS3RVVE14a2k1ZmdWWmFkUzZjTjZOa1VmaTdLZWRoSG50cFB0YXI3TlJ0Mi15Vm0yMVV0WmtTN2Z6d0gweDhTaG9hRk8wQUtKeHYyQTY2QkM3d3hra29xSElCSGF5cEl4WWxSZ2M5REJMdjNPQV8zRXc0NUE4ekF3dGtuRFdjT1ZycXlUWi01N0VkOW1OY3B3T2FxaGM5RXZmQ1BIS1pnSF9NZkZLYU5sazJKcmpvTnZJdzY0VXZYZ0lQYXNTQ2dCUlRDWE5SSjlSZWJoZVl4SQ?oc=5"
+        },
+        {
+          "outlet": "Zee Business",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDNqRi14SUxwWFlfWG1hRHp4Z0UxblE3dWhTRklkWDFzMlBuYW1mMXNUZVhETXozTVA0LXhwS0dIaVN5NVZGejlJT3lDWm4zbWJZZzljdDZnTjUzZTV2aEx3ejQyTE5kcU5BX0ZXVkZZRTB4RHJvVGE0VlNvNjM4cUk1ZUplcF8xQmQ4MDdHOGdtSlRjN2JFcHJVZU5USVJMVmdvQzRvYlRUMXlUZ1piV3hvUGRtY29uM3Y3SlBxS24xMHBnTEE?oc=5"
+        },
+        {
+          "outlet": "WION",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGppLVhDblZpYUlBcHJaTjdnaHJGRVJkaXktNXZmZlhPSmF3Yjh4V1RXalZQTHhwZjVDQUJOOUF0azRZcVl2WW1kTmdvanh2Uk9kVW9TUzZwNE1nR29HS2wyQ2xoTG5iWEhqQlQzcXRqdnV1WkU5MzhhTi1rUC1JYkJLczA0QzQwVW9xSkt0dUgzVkJxbGI3VDA3eDlidnIwV2RUUkhuM0MtWU1KQk9aVmZ0Q0pzZnBKeDlTOExnSlRwWVFZS3psZTlrTDN2bC1XaWNBWDhDOXIyMkRaQnlnbtIB5gFBVV95cUxQZ0JSWnEtZHZ3czJnd0JCbC1wcEowZlZJSmZKNVhIT0JwU2JXc2dfQTcyV2FyU3JRUGZ4djJLMnNRQ1JJMHozcGVPVkc1ak8xUDBjdVo2MWF1dEhQS21vZi1QX3NEVmQ0djBCZWl1S1RBY2xYYVdUTVdfelNPdC13ZHVqUGxVOERaNVlsN3ByQzZWT3BQUFNKZ3B3MUFxRElyRDVHelZ3X3l4U3J6Z3dpQnpwc2lNbGxLczNta2dNUDZLRnJFakJWLTl2S3g4dmpMT3RQM3hOY2JoWE1Udm9Pc2gzMktadw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 08:04 AM IST",
-      "brief": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase. Covered by India.com and Zee Business.",
+      "brief": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase. Covered by 3 outlets, including India.com and Zee Business.",
       "image": "images/zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "leah-da-gloria-fashion-week-collection-wedding-printemps-t-2",
@@ -215,9 +226,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Yahoo",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelRTRG9OaGo3Z0lsVmxlX0ZPLXpMdW53SmVBQTg2WnJBNlJud29uZURtZ0pzNWwyaTdPT3c2bWZQZV9ka19pYzd2UzJ3LW5xYnZTemttT3FrWDVXUEI3R3hrVkRzZlp0RnVOaHdQWWRxZ2lVTkNTMG1zaGhqSFI2WFFDTjJpanJtVFVXSkNOc3JPelNYNGd3ZHo1YnllUlkxZDNQXzlEWUY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
         },
         {
           "outlet": "Yahoo",
@@ -248,11 +259,6 @@
           "outlet": "azcentral.com and The Arizona Republic",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT0JwM2VOU2hmcEtsQjFmOXJYUkl2S1hZdDBsSkdUcUNndVZ1VVpTUE1JXzV6dlFlT2V1cERtMjYxQ3pjMFd1UEZoTllYOVhINGtTOUF3R2NqRW84bURGaU1FYnIwSDBscENBSE5sYm81ZC1NR1A5NDhCQ2RJd0hKZGZya0hNSFBfWDdEcGROUmIwc2syTW1aTUkwNFlPZGxacDRjODZGTEVCUzJiai1ra2NFZmc3N2JiRHlYRGR1SUNBb0hSV09USHZOR05vYTFRM2JJcWVVcnZ4TVAya3VOSXNCRC1ERnI4YmJZ?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -308,11 +314,6 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR2pOUlprdzYxQ1FROVcxUlRfTFB6U3FBVURmeUJHU1FZQlM0eWRZLVY0MnFielgxTUUtNEUtU2pkWUpUX1RuRjVjZmlIZ2h6VDRWSXhiQmJ0cThqVFl2clU1QWEzZ1V6bk9LdEJueVU1aFh6OGZtdVRqLW1TWjdfaUpMRzdyN1RIMlBCSUFWY285bjNhRmpzUXBuWi13LTExREE4RnBpZDBib2s?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkJ1WkdUdE91VERnRm9lSnJpU2ZXdEJHMmFObllQM0pGOWdwUnFmajNBMHVQY3otMW1TNmxXTVMwRWEtWEhFU3czNU1ZRnNBTTJucmp3Y0s1b2tIU2JhbERfTWZLZndkSTgyVTZ0NzFEX3dSMkZadlZFN3lMSzdHcWo3SXcydGo5SGdKWnRESXNGclZxOTFwYzBMUTAtOHRreUJMRDVwVDl2cVdIVXo0?oc=5"
         },
         {
           "outlet": "Fashionista",
@@ -464,7 +465,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 07:01 AM IST",
-      "brief": "Leah Da Gloria - Fashion Week - Collection - Wedding - Printemps/été 2027 - New York. Covered by 16 outlets, including Yahoo and Esquire India.",
+      "brief": "Leah Da Gloria - Fashion Week - Collection - Wedding - Printemps/été 2027 - New York. Covered by 16 outlets, including Yahoo News UK and Yahoo.",
       "image": "images/leah-da-gloria-fashion-week-collection-wedding-printemps-t-2.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -545,7 +546,7 @@
     },
     {
       "id": "sports-leaders-are-rolling-the-red-carpet-out-for-putin-s-ru",
-      "headline": "Sports leaders are rolling the red carpet out for Putin’s Russia - Waikato Times",
+      "headline": "Sports leaders are rolling the red carpet out for Putin’s Russia - The Post NZ",
       "summary": "",
       "date": "2026-12-19",
       "region": "UK",
@@ -556,9 +557,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Waikato Times",
+          "outlet": "The Post NZ",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT3h0YXhFamlEdks2Y041M3V5U09NMEN4MEdpYjVwbXR0c2IyM3VxQjlVM0JFbmQ3OHNiZjhKZGlBR29saEhoYXZLcUdyRDRVdDVEZU1KYWNKN3pCRWZFaTlsR0pVOFdlbm1ncWsxLWtTQ3BNVEN5TlVYOXRfeGkwbWhnNXRaWnpMejRGaGVaQXZsdjNpLXF5RXZwLXg3Z3h6TnVpbw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWFuVjcta05CcloxRXJvQ3E3OXhNMHEtQVRBcTNNak1sRWREUmpHeDVUYVhOMHNOc1YyMjR6b1gzcUhXdlZ6ek5yMEY5WTRFb2hzQTh0Rkt5VDFRSXl1Zmt1TVBjYWEwVXdwVk4zYU5Fb3BEV2FibGdDWDlfQXNYeE5tcVlWN0NuUFBydUc0c0E3Z2RaSFNkajl3OXp1UQ?oc=5"
         },
         {
           "outlet": "The Press",
@@ -570,9 +571,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "19 Dec 2026, 08:30 PM IST",
-      "brief": "Sports leaders are rolling the red carpet out for Putin’s Russia. Covered by Waikato Times and The Press.",
+      "brief": "Sports leaders are rolling the red carpet out for Putin’s Russia. Covered by The Post NZ and The Press.",
       "image": "images/sports-leaders-are-rolling-the-red-carpet-out-for-putin-s-ru.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "african-fashion-week-nigeria-is-mother-of-all-showcases-the-",
@@ -716,6 +718,37 @@
       "image": "images/put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "paris-men-s-fashion-week-january-2027-debuts-comebacks-and-n",
+      "headline": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons - Whoopsee",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Whoopsee",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV9FbFhLOTlPTFNSS2NFdzM0ejhtQ2ZvZXFRQ2FEbk5VYTlDZFZ6dm03MmltQXc0aG5GLTgyUTRZcTNBTzFfRTh2OHBBUk56VHpBR1FDLUZwOXdBTmlRZXVVeU8tV1ItWUlrWm1BMFdXY1Q2enRLSXRQX0lTR2hnSjNsNG1uUmpEeG5ZeVJJOXd1bmYxOUpaMV9PQzVvd3N3RTJtdnJRMEtMM1U?oc=5"
+        },
+        {
+          "outlet": "t2ONLINE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMHRwNmtOWEdzY2ZxVDg4SkNoWDBzMWtxMzYyY1dEMm9yRlQ5ZWNNaWVsb25LaUlWZzhQQ2VwbE5KSWdUOTVla3ItNmo1c2hCSzVhalNyR0REQlROSk5aZVc4VllqRzAzX01Pc2h2UUVFRHlfWkpjZzJFUzN6bnlpMWg3aVZ2cHlhOV9qMEEzR1d1X0h4cVJpYnBtaGhTdURlaktyUkJwYkV0Qm9VSDVITGxCOVEtUU5PQ2pnanJYMWlSTVpoaVdYX1FQejJwOGY0S3QzVUtNR1hERlFHZFVrUW1peGgzaUVTR2pkZTRGLVVDM29uempBR3djRFNOWFMwTFBWd1kzekdkSjlVS2F0eDZWSXAzQQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 11:56 AM IST",
+      "brief": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons. Covered by Whoopsee and t2ONLINE.",
+      "image": "images/paris-men-s-fashion-week-january-2027-debuts-comebacks-and-n.jpg",
+      "image_kind": "photo"
     }
   ]
 }
