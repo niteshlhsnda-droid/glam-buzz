@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 15:24 UTC",
+  "generated_at": "2026-12-20 15:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 06:13 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_ist": "20 Dec 2026, 09:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 06:13 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_ist": "20 Dec 2026, 09:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "items": 74,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 78,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "20 Dec 2026, 09:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "20 Dec 2026, 09:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 09:24 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 26.4,
+      "newest_age_hours": 26.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 07:23 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 07:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "20 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,31 +135,105 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 16,
+      "items": 17,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 11.8,
+      "newest_age_hours": 12.3,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 08:54 PM IST",
-  "story_count": 6,
-  "us_count": 6,
+  "generated_at_ist": "20 Dec 2026, 09:24 PM IST",
+  "story_count": 8,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 0,
   "category_counts": {
+    "red-carpet": 2,
     "fashion-week": 2,
     "celebrity-style": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie",
+      "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUHVPeW9IUlJoTU1LcHVIenJILWZzTV9wdHVvSFRvT2dxS1dQMkhvZms1XzBSNnZOVEVBWmdyQk9zTmFucFlwSA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xY2J1WVc1WXVoM2dPU0t5SERXM2ZwSUZEdFRsSTZfWmI1b285ek9oQkRscEJQbTFuYnlMMmNORnFyVEZ1SndDTHVWYng0ZTZjMFJXSmJJUkFlU3lmV2xWamY0Y3JQTGxCLXhrTzFGOC1Ic1E?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaW9BTkpzZThWNEM0RjRyd0I3bmY0VUM2VFRDTHViaXFzbWpiMWJSTW4tQzBhR2s2dTZSMFR1YVFGLU1KSkxXWF9zNDNTNHZhWWhKaXVueUd5Z2hWUjI0TU9GYnZHc29WcVZoSl95NkN0dGQ3LUJNdjk2bS1EUWU3N1pPUQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 09:20 PM IST",
+      "brief": "Video | On the red carpet of the RTÉ Sport Awards. Covered by RTE.ie and IMDb.",
+      "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
+      "headline": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 09:07 PM IST",
+      "brief": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks. Covered by Vogue and Harper's Bazaar.",
+      "image_credit": "Vogue",
+      "image": "images/kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "avril8790-fashion-week-collection-menswear-fall-winter-2022-",
       "headline": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan - FashionNetwork France",
@@ -196,11 +270,6 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-celebrity-outfits"
         },
         {
           "outlet": "Harper's Bazaar",
