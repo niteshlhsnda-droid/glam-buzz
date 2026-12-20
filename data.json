@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 10:24 UTC",
+  "generated_at": "2026-12-20 10:54 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,8 +73,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 03:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 04:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 21.4,
+      "newest_age_hours": 21.9,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 18.4,
+      "newest_age_hours": 18.9,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 03:54 PM IST",
+  "generated_at_ist": "20 Dec 2026, 04:24 PM IST",
   "story_count": 3,
   "us_count": 3,
   "uk_count": 0,
@@ -229,7 +229,8 @@
       "published_at_ist": "20 Dec 2026, 12:25 AM IST",
       "brief": "The Best Celebrity Style Moments of the Week—and How to Re-Create Them. Covered by 4 outlets, including Elle and Fashionista.",
       "image": "images/the-best-celebrity-style-moments-of-the-week-and-how-to-re-c.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kendall-jenner-and-jacob-elordi-take-their-couple-style-to-t",
@@ -260,7 +261,8 @@
       "published_at_ist": "19 Dec 2026, 10:30 PM IST",
       "brief": "Kendall Jenner and Jacob Elordi Take Their Couple Style to the Slopes. Covered by Vogue and Harper's Bazaar.",
       "image": "images/kendall-jenner-and-jacob-elordi-take-their-couple-style-to-t.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
