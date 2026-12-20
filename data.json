@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 23:24 UTC",
+  "generated_at": "2026-12-20 23:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 59,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 11.0,
+      "newest_ist": "20 Dec 2026, 06:06 PM IST",
+      "newest_age_hours": 11.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 70,
+      "items": 66,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 11.0,
+      "newest_ist": "20 Dec 2026, 07:23 PM IST",
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 01:47 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 01:47 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 04:49 AM IST",
+      "newest_ist": "21 Dec 2026, 05:20 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:07 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:22 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 34.4,
+      "newest_age_hours": 34.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 8.9,
+      "newest_age_hours": 9.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "21 Dec 2026, 04:00 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 04:01 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "21 Dec 2026, 04:25 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 19.8,
+      "newest_age_hours": 20.3,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 04:54 AM IST",
+  "generated_at_ist": "21 Dec 2026, 05:24 AM IST",
   "story_count": 7,
   "us_count": 6,
   "uk_count": 0,
@@ -258,39 +258,19 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Vogue",
+          "outlet": "Femina",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1pjZGRTRDhxWWNrU3BGWUlNUm9IRTEyMENKemlVRWpyUTJJaTlGZjYyUWpENDhUajlKVk85WFBPVGtvMzFtYTV4ako3S1dQRmlFamVKa1ozMnhhXzEtVXRhNEYyM1piOU1IeGdDbGlteTh4dWN6VGpUTU1oSDhSTG85ZTFrMk5manlyb0hsclFOQ3kxRl9mQ1ZmcF8zcnFaLVYzRzU0SVFJNmU2cl9lOGlEVGp2cTRTNlNIdGVqMjLSAb8BQVVfeXFMT3BET3p2RVZyTDNDRlZzNWEyZ3YwM0xWN05nQjkyR21HaGV3YVM3R1ZvN3RLX3ZNZ2R6dEVmb0V0TmFiVUhzRVI5TUNLQzd2VWFPTzU5RmczRWRFcHVkMVQ1OUZ6WTMxQ2lNMjI0YVl3MU5vMFNCZnZkSHlTTHlneDY5RXJPTWhRWktuYWctTVVCLTRMTjZsclg3THQ4SzE2ZnROZnpjSFBqUXdSVTNiZjFYLWFfQnRMSUppa2ZSc1k?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkpRRmQ2WTFVeXpyVEhOSGw3TTdpMkFRUXFMelhtX2lKRkRsLV9MY2otMF9RUXF5VHVlV19SM3dORW1EejgxNmZ2emJTeEdiMkVpaGVkRS1VNm14TkM0NUI1SFR5NlJJeldJc2VSRkhLVTI3dHhnRlBXWEVqdERlWnl3djlvUlBMMEZEeTFCTlF5WDM1RWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
         },
         {
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjZMM19kTWlBSXVBQ1hKWWNoNlVxcDFidVExRkF0dVNLdGlLZDNIQjdpWHVHY05oLWtOVHVsMzV4R3d4bXVOdUttWkk3N2NiMzRtcmJnWUFNZzRTLXVJTE9SUFVORkd2bHQzUUYyODRaUjNfYi1OekcwWU1xdmFzalQwZ1ptcGtwXzBvbUNiSkREaTEwNEFGcVJKMA?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE9CSEluWjY1SVpRSzBSRG1rU2VaSFdwSEZaNGtKREplRDhfZ05lNUJ2dXhDS1NXQkNyY3VONVpGQU5ZdWlKd2hQNU16Z29hZ3VMd0hmc09uZi1xcm5GUjhsMWhXMUhtSXMxR0NnRWp1U0pRdnJzR0tLSXVQXzlPWHJsdEZtSklURVJWTEc2YnRmenlk?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG5TdkJKQUc4aVZfTmd2SWJqMFVCYk1CRkd1Q281aXRfcjU4RGhWeWhHbXJoNWFqbEFOSUJSUnUxdWJFVXo0VDQ5NThBeG9NS0c0cHdUSXYxanNTOGhKVzIxcklrY0NrUmJKQVNQc0pRcVJJUGxwQ3U3TUVwX2hxYy1IbDVXRWdLa3hGeHFPQTBqcFpWWmtnTXRCUlFHVW8?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVFtUXFVeUVTNGRuOHFPbS1NWUF3d1d2UE1oNmtwSzk0RjQ1ekViWnJPaEdGLXU2WU9zdV93Slg3SnN0ZHVRWVZSZ2lQQThfZ2FlT2wzNVBtcXNJSW4yT2dzOHZ2ZzZ0Y3BRckNJSTBNUEMzY1R3Mng1QU9Obkg2bU5JSkthTVlYSGZvdEFITVItdFhK?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUlzT0g1Zlk2dlgxRllXRjd0UDV1Yy0wblgxUElNOEFmU2x1S01oUl81RGtKLTE1cG15SzFlQzhad0k2TFo2Q2EyNEF0SjhDN0pfSFNtN2d1aGlFU3hzaTVPc19PMGg4aDRtRjBCQXFDT3ZrdlZ0WTFGSTFFbDYySw?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -308,54 +288,19 @@
           "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
         },
         {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2"
-        },
-        {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
         },
         {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
-        },
-        {
-          "outlet": "Femina",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1pjZGRTRDhxWWNrU3BGWUlNUm9IRTEyMENKemlVRWpyUTJJaTlGZjYyUWpENDhUajlKVk85WFBPVGtvMzFtYTV4ako3S1dQRmlFamVKa1ozMnhhXzEtVXRhNEYyM1piOU1IeGdDbGlteTh4dWN6VGpUTU1oSDhSTG85ZTFrMk5manlyb0hsclFOQ3kxRl9mQ1ZmcF8zcnFaLVYzRzU0SVFJNmU2cl9lOGlEVGp2cTRTNlNIdGVqMjLSAb8BQVVfeXFMT3BET3p2RVZyTDNDRlZzNWEyZ3YwM0xWN05nQjkyR21HaGV3YVM3R1ZvN3RLX3ZNZ2R6dEVmb0V0TmFiVUhzRVI5TUNLQzd2VWFPTzU5RmczRWRFcHVkMVQ1OUZ6WTMxQ2lNMjI0YVl3MU5vMFNCZnZkSHlTTHlneDY5RXJPTWhRWktuYWctTVVCLTRMTjZsclg3THQ4SzE2ZnROZnpjSFBqUXdSVTNiZjFYLWFfQnRMSUppa2ZSc1k?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/g71231506/best-fall-winter-2026-campaigns/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/how-to-style-a-flannel"
         },
         {
           "outlet": "Yahoo",
@@ -371,6 +316,51 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MEtUWXlVMnFhenB1VnBqUzdNU2xwLWJqcnRkc1RBaUlqQUtGc2V6bUkxZnZzMXJyUS1tVkpkZzkyWERDRGVJcDhUazFjdFpnQUM2NG85a1U3WUpHeHNLdVU2WTNyTTlHdXBtVUdXUXdsUzN6SXZR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkpRRmQ2WTFVeXpyVEhOSGw3TTdpMkFRUXFMelhtX2lKRkRsLV9MY2otMF9RUXF5VHVlV19SM3dORW1EejgxNmZ2emJTeEdiMkVpaGVkRS1VNm14TkM0NUI1SFR5NlJJeldJc2VSRkhLVTI3dHhnRlBXWEVqdERlWnl3djlvUlBMMEZEeTFCTlF5WDM1RWc?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE9CSEluWjY1SVpRSzBSRG1rU2VaSFdwSEZaNGtKREplRDhfZ05lNUJ2dXhDS1NXQkNyY3VONVpGQU5ZdWlKd2hQNU16Z29hZ3VMd0hmc09uZi1xcm5GUjhsMWhXMUhtSXMxR0NnRWp1U0pRdnJzR0tLSXVQXzlPWHJsdEZtSklURVJWTEc2YnRmenlk?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG5TdkJKQUc4aVZfTmd2SWJqMFVCYk1CRkd1Q281aXRfcjU4RGhWeWhHbXJoNWFqbEFOSUJSUnUxdWJFVXo0VDQ5NThBeG9NS0c0cHdUSXYxanNTOGhKVzIxcklrY0NrUmJKQVNQc0pRcVJJUGxwQ3U3TUVwX2hxYy1IbDVXRWdLa3hGeHFPQTBqcFpWWmtnTXRCUlFHVW8?oc=5"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/g71231506/best-fall-winter-2026-campaigns/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/how-to-style-a-flannel"
         },
         {
           "outlet": "FashionNetwork France",
@@ -405,7 +395,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41WDN2bko2R2JvRGNKLXo0dzRBVnFDMG1zcktSLVhIQ0JERUgtWTEzTnZ3Ql9LZmJ1T1VmVEhXS01MUVFORTg3WTY4OV9CeWpINWczcWpCT2Q4MGxWNXZYcll5dUx0XzBlbW5oRmdGNEM2T3RWLUFYNg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNtSlBoeGlSWkFfRUdvNEI3WXNEelpzcTNnSEFvVU1BcVByTFFfejZhcmFqek8zSFAwTmxMeGEwakRNdFc4bkQzd0xpZGxKSTNHZFFyQy0yT3oxUjNtNE84eVlaakducjY0cU05ZmxEb1JseXNxa0NJLTdhNTRsaw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -415,12 +405,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Yy0zQ3NBaUNxV0ticHdaS3k4MVdZRmlqYUg2UXZTMUFDVVFIZ2pfZElaZVFQb2YwWWJfTy15OEhYd0pKWnh4WENvaUdyaG55Y3Z0YTR2Nl8wX2l1aUV6bUFUWjdBOV9PLXJhcFFqWVVTWUZaV3c?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWZuMFBoc0hiYzdmQWdfN0Z4Z2hOd0l5Y2lPdE9adTAtN25veUhYSF9Hd2N1ZzBQTU9OZEZaa29ZQTBYTGxtMlRySmRPWXRvVE1fWVZaUTdBUWtfVWg4NFh5N2dSZjQ5OWk4REdzMllVbGJmZlRBRE9sd1BDR0xmRA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaG53WUNESWx1U2RIOHJhTzNWdmUzaHJ1ZWdJT1RzM2ttbkYwcEdPVmJydUZaX1dIRnR2M2RTVjEyM19pd2FpTHlwaHJWWklodGg0V2RPdkEtUWprc3lHQ2k5Rm1zZXByZVZtS1Q0RGtYUDczeXpBeGNOTS1meHZxY3k2aWs?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -445,17 +440,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTXBBS0RocU1mR290V1I2WkhUc1ZjTjczVHVLOWN0VU5lNTVwQTl6elU5RU9JOGlsSGZOTW9uM0R5M1NuV2ZpRWxjWEFaX0Nnc0dXcE5PUTByeTM2ZVpPWHFXVHRDTkt1aTdrX2F0cHVXOGJiSk9Uaw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45eHJsbi13Q3FHb1RxekktTjhEVVhKQWVQeUMtQ0Q2dFNFY0dmMmZQSEpJak1PQUl1MzBHUkp5MUphd2RhQUhuR0RqWDBqVFN1MF9TOXRFczZBMk9lYmsyMnBRMV8xV3hmRk5qN1VQR0w4aDNmT0E?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9INERrSFBnQW1uT2RqdTV1Nl9hSzk1YTBIVTJWTFYwVVhuc3VZVy1td081VDBvUTYzNXZjMi11Y3NoY2JvcmpEZ01paGNHSjg1ZGNYQ2ZVYmFlRDV6eWhXX0JRMUJJUGRGZVUyVlg4TDIzcmh6bzdfVXN0aWdnQQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41WDN2bko2R2JvRGNKLXo0dzRBVnFDMG1zcktSLVhIQ0JERUgtWTEzTnZ3Ql9LZmJ1T1VmVEhXS01MUVFORTg3WTY4OV9CeWpINWczcWpCT2Q4MGxWNXZYcll5dUx0XzBlbW5oRmdGNEM2T3RWLUFYNg?oc=5"
         },
         {
           "outlet": "Elle",
@@ -485,7 +480,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VWnJRTEt5d1Raek1VclVmMTFMNC1rTkp4ZjZ4V3B0LTYxdG9mWWkzSjl3dUtHenJNUldQd0dteFczUjBUR3MzOHJtUFZ3X1Q2bFR1cmRBY2lHRmRnZm9jQ21TcnBHQnFzU2VjcGVaTkNtdE52RWJXLUpB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHN6cjhzUlhZNUMtX0ZOb2dESkx6eEVic3JxaTJvVUxCY3JGMk5YNEExYkxXQ0wzRHdaTzBOakpsSl94SDlXOG84NzhKMlBKeTU0R09jb0ZVWUdvZ3ZxUmt5VG9qTC1qc0pZVk5jSEt5UWU0czNkdkNYczZqejM1dmZqTGU?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -517,7 +517,7 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 12:10 AM IST",
-      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 14 outlets, including Vogue and Red Carpet Fashion Awards.",
+      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 14 outlets, including Femina and Yahoo News UK.",
       "image": "images/ines-by-ines-di-santo-fashion-week-collection-wedding-spring.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -548,11 +548,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
         }
       ],
       "source_count": 2,
