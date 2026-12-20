@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 00:24 UTC",
+  "generated_at": "2026-12-20 00:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 59,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_ist": "20 Dec 2026, 05:19 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 63,
+      "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:52 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_ist": "20 Dec 2026, 05:19 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_ist": "20 Dec 2026, 04:18 AM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:00 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 05:50 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 06:22 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 11.4,
+      "newest_age_hours": 11.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:59 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 04:06 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "20 Dec 2026, 05:20 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 21,
       "undated_dropped": 0,
-      "newest_ist": "19 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 12.2,
+      "newest_ist": "19 Dec 2026, 12:37 PM IST",
+      "newest_age_hours": 17.8,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 12:40 PM IST",
-      "newest_age_hours": 17.2,
+      "newest_age_hours": 17.7,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 05:54 AM IST",
-  "story_count": 8,
+  "generated_at_ist": "20 Dec 2026, 06:24 AM IST",
+  "story_count": 9,
   "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 3,
   "category_counts": {
     "celebrity-style": 4,
+    "red-carpet": 2,
     "fashion-week": 2,
-    "beauty": 1,
-    "red-carpet": 1
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -351,7 +351,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzhZZXlIWWViM1o0NXVfbjFGRzJET3hCWTNXazFDZm1EYW84bHhUWTl0Zjl3eGQ5M3c5T1lPek5YRG1UNVJSUlEyMmhqQmhuajFMVkFjS3BzVmgtTUhZRF80bVl1YkFKYU1tSjI0bGpHOE1IamQ0VWVHeTZsZE9vRkVKSFFYZlRlazBCREFWQmdDOGJMUXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oZ1JTMEJJdVJ0MGcteE9wXzd4SlVrc2d6OWFkWkNyRFdlQnhqRUkwQ0Q4eGFPNDdHc2oyUGswTFJkMEhzZVFvWGlBS2FpbGhtT2tnY2NwdXpubEtLcTEzQzlmeElnOExX?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTZRMDRzTmRYNlNSYWk4Y1FzSG5vRGxBaWZnVmNBdFdveVJvZTZqNVVKUndwdHc1S1J3Ymh1dkVKdmhMeWk2ZTdvM0huQklDU3dsQ2FXMkdObzMtai04WEt2aVZIYUJ5MGk2VWtERU5iakJESmN3R0RxR3h4VkVUbTdyODNsQXpvMm9ieVVn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -396,17 +406,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oZ1JTMEJJdVJ0MGcteE9wXzd4SlVrc2d6OWFkWkNyRFdlQnhqRUkwQ0Q4eGFPNDdHc2oyUGswTFJkMEhzZVFvWGlBS2FpbGhtT2tnY2NwdXpubEtLcTEzQzlmeElnOExX?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16R3kzUV9uRDFzWVZ5RmJwRUF3dmdvZXNEUEhVMHRpSVBzMEg4dzJRYWtyeldXVF9FWHlSNXBodTg3ME8zUFAxZGRlNzR3OVBuYjdMU0JBbnk2UWNYWlFWQg?oc=5"
         }
       ],
       "source_count": 15,
@@ -417,6 +417,37 @@
       "image": "images/fashion-friday-be-the-best-dressed-man-in-the-room-fox-4-kan.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d",
+      "headline": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event - Page Six",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUNHTFJLNHotU0Q3Rnp6MEYzanA4ZVUzcjhKa1Rva0FTclNTMnNUT1h5Sl90SUY5bVlST2M0OWxzM0hYN3ZZS3ZQQlJtcjY1SzlPUFZ2STdXeTBxYlBFNzRCYm1nTm5ieXB1dmVxSjhJVHhvUXdoVWlsbHVJaDAxdWktb2RqZUVIMlpiaGpZX0tuejZVQXhvVTZTclVSRlhyMDZxZE9YbEpHWHp2T0xV?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmh0MG9ZRGo1LUFNaHhkbHBycGhQUjBpbVBEeWhKb0kzbmdSRTNaNlhBSExfa3lnOUowZ3N1ZFJTd0d1T3l4N0ZEY0E3a0phMmRWelNPVEpJdGZzNUVWM29KRXZVdFpLa1U4NXgwUV9oNEttY3JQU2o3S1pydFBWVWxPUkhFT1dNbjdwMEJZNmNqVnJDNzJsalVOQWdyYnMyYVIwMDFLWldmZnFBaWhQVElETGJxSzJRMUxXdHBB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "20 Dec 2026, 03:00 AM IST",
+      "brief": "Sylvester Stallone hits red carpet with wife and glamorous daughters at Golden Globes event. Covered by Yahoo and Page Six.",
+      "image": "images/sylvester-stallone-hits-red-carpet-with-wife-and-glamorous-d.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a",
