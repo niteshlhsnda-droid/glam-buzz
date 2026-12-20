@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 16:24 UTC",
+  "generated_at": "2026-12-20 16:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "20 Dec 2026, 09:55 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "20 Dec 2026, 09:55 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 71,
+      "items": 67,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 73,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:50 PM IST",
+      "newest_ist": "20 Dec 2026, 10:20 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:26 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "20 Dec 2026, 10:11 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 27.4,
+      "newest_age_hours": 27.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:09 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "20 Dec 2026, 08:57 PM IST",
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -135,27 +135,28 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 9.4,
+      "newest_age_hours": 9.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 09:54 PM IST",
+  "generated_at_ist": "20 Dec 2026, 10:24 PM IST",
   "story_count": 8,
   "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 0,
   "category_counts": {
     "fashion-week": 2,
-    "red-carpet": 2,
+    "red-carpet": 1,
+    "editorial": 1,
     "celebrity-style": 3,
     "beauty": 1
   },
@@ -381,17 +382,22 @@
       "image_credit": ""
     },
     {
-      "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
-      "headline": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks",
+      "id": "kylie-jenner-and-timoth-e-chalamet-double-down-on-date-night",
+      "headline": "Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing for SNL - Vogue",
       "summary": "",
       "date": "2026-12-20",
       "region": "US",
-      "category": "red-carpet",
+      "category": "editorial",
       "topics": [
-        "red-carpet"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODhBOFAwdnVSR2dTeENJcXNyb1U0aE8yS055WTBaZUpNVTBkT0d4TXBWaHFWNmtPUkpWSGExRGJ1Mm1YZlpETmd4MmxDbndmQVppRjkteXJLSmRucE1tRXdTLVJGc0IxSDcxNHUzZDFsQ0lnaXlCT0xsLUJkc084ZnMxVTkzem9EYTNfOWhQWmJmRktWUVFLVXJMWm0tTTVUTlVMRw?oc=5"
+        },
         {
           "outlet": "Vogue",
           "type": "news",
@@ -407,10 +413,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 09:07 PM IST",
-      "brief": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks. Covered by Vogue and Harper's Bazaar.",
-      "image": "images/kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing for SNL. Covered by Vogue and Harper's Bazaar.",
+      "image_credit": "Vogue",
+      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-down-on-date-night.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri",
