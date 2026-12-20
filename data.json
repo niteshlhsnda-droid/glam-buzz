@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 12:54 UTC",
+  "generated_at": "2026-12-20 13:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 71,
+      "items": 74,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 75,
+      "items": 78,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 67,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 67,
+      "items": 66,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 06:23 PM IST",
+      "newest_ist": "20 Dec 2026, 06:54 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "20 Dec 2026, 06:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 14.4,
+      "newest_age_hours": 14.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 23.9,
+      "newest_age_hours": 24.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 20.9,
+      "newest_age_hours": 21.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 04:45 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "20 Dec 2026, 05:45 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -126,29 +126,29 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 06:24 PM IST",
+  "generated_at_ist": "20 Dec 2026, 06:54 PM IST",
   "story_count": 6,
   "us_count": 5,
   "uk_count": 0,
@@ -220,7 +220,8 @@
       "published_at_ist": "20 Dec 2026, 05:57 PM IST",
       "brief": "Zee Media Fashion Week 2026: Leena J Singh brings Indian heritage to the runway with a grand ethnic showcase. Covered by 3 outlets, including India.com and WION.",
       "image": "images/zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "these-are-the-best-lip-glosses-i-ve-ever-tried-a-vogue-edito",
@@ -277,17 +278,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YZVlIZVZ5SEhhS3FxVWRGaEk3YVFsaDYzV3NmdnAtSXlfczZNNXMxLTRKOXFBdUU2Ukg2NURHblpheTlubGlQaEtIaW5TVjZobTllak13SXNicTNQRkI5TF9KUjJVdzBkUmYyYXRnaW5pMzZrbEptd0tRVFU?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MEtUWXlVMnFhenB1VnBqUzdNU2xwLWJqcnRkc1RBaUlqQUtGc2V6bUkxZnZzMXJyUS1tVkpkZzkyWERDRGVJcDhUazFjdFpnQUM2NG85a1U3WUpHeHNLdVU2WTNyTTlHdXBtVUdXUXdsUzN6SXZR?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -310,9 +301,9 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVFtUXFVeUVTNGRuOHFPbS1NWUF3d1d2UE1oNmtwSzk0RjQ1ekViWnJPaEdGLXU2WU9zdV93Slg3SnN0ZHVRWVZSZ2lQQThfZ2FlT2wzNVBtcXNJSW4yT2dzOHZ2ZzZ0Y3BRckNJSTBNUEMzY1R3Mng1QU9Obkg2bU5JSkthTVlYSGZvdEFITVItdFhK?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iY2YxUDlKbjc4MG9FZFQxRWFGRFZwYTY2RFF4YnVIVWdybm9RRjV6RGhNR0lVdWZ4aXdNRHZmLVNJMHhRb0JyS3RMbVE3d2k0OTlweXBsa21sWmxmNGpaaXpFSmxjUnNXMnF2ejgzM01oRlB2Y3Z1dGlBY2FIZw?oc=5"
         },
         {
           "outlet": "Fashionista",
@@ -333,11 +324,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04UUlrQnllMjVJRHpkRDNJdjFMOGl4NEVXVmw1Qnh3N0tvRVhTY1hKXzcxRi1qM2MzNFlYdEltSklWZUNsMm9xV3hybGlsSm80NGp1UU9VcmhyVkV2?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
         },
         {
           "outlet": "Harper's BAZAAR",
@@ -370,11 +356,6 @@
           "url": "https://www.glamour.com/story/how-to-style-a-balaclava-the-winter-it-girl-accessory"
         },
         {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
-        },
-        {
           "outlet": "L'Officiel Philippines",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
@@ -395,13 +376,14 @@
           "url": "https://www.glamour.com/story/how-to-style-brown-boots-with-jeans-winter"
         }
       ],
-      "source_count": 14,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 01:05 PM IST",
-      "brief": "These Are the Best Lip Glosses I’ve Ever Tried: A Vogue Editor's Ultimate Lip Gloss List. Covered by 15 outlets, including Livemint and Yahoo News UK.",
+      "brief": "These Are the Best Lip Glosses I’ve Ever Tried: A Vogue Editor's Ultimate Lip Gloss List. Covered by 12 outlets, including Livemint and Yahoo News UK.",
       "image": "images/these-are-the-best-lip-glosses-i-ve-ever-tried-a-vogue-edito.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a",
@@ -421,11 +403,6 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzVtWDBvdGZPU0h2WUpOSWptQTFmQ2ktc0FyX2JMa3BUZ3BFMXN5UzlVZGNvemNiYU5rWldyYXJFWXRaM3R6bFFwQTAzTzc3enpzMTFGNGd4MUpvRjc4UUp0OTM5NTVHVGF1anBBT0tBSDNpekx4aHNEdm43aEtCMGdDdHIxTU82aDV1YkdsRjJtQUN3OVpjdzdRaVl0QWhVTDNvWHdvY21QdHdYMkxreWh5X1ZyZXNxeEJ6ejdhck1JalBQUXh3?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/kendall-jenner-and-jacob-elordi-take-their-couple-style-to-the-slopes-2026-12-18"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
@@ -436,13 +413,14 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmFBaXBhLWpnc0h1Rjd2cDBId24wczg4RUx1NkpwY2kyN09uMWRhQWc0cUJXSU41Y0RURk52UVRGZThtN0VfV2hRQ2hzVTN6VmxlbWJ2Qzl3VXVFS21OSVhOT2NtUEZOR0NDbmViZENDbXk0UE5vLTZ5cGF5YnMwWmR1NzQwTDhCdmZhWEh3SlJSWnlCQ0xXbGJ0Uml2aTQwWUt1dElvZFZmVm5adEdWTGY3UVh3bk50dDBZUHJ3?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 12:43 AM IST",
-      "brief": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR. Covered by 4 outlets, including Marie Claire and Vogue.",
+      "brief": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR. Covered by 3 outlets, including Marie Claire and Harper's Bazaar.",
       "image": "images/kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
@@ -515,7 +493,8 @@
       "published_at_ist": "19 Dec 2026, 03:15 PM IST",
       "brief": "I'm Copying All of Zoë Kravitz's Winter Outfits, Starting With These 4 Pieces. Covered by Who What Wear and Elle.",
       "image": "images/i-m-copying-all-of-zo-kravitz-s-winter-outfits-starting-with.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-",
@@ -546,7 +525,8 @@
       "published_at_ist": "19 Dec 2026, 02:00 PM IST",
       "brief": "Put Down the Puffer Jacket—This Is the Chicest Way to Style Jeans and a Tee. Covered by Who What Wear and Harper's Bazaar.",
       "image": "images/put-down-the-puffer-jacket-this-is-the-chicest-way-to-style-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
