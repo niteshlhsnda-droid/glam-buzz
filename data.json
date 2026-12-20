@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 19:24 UTC",
+  "generated_at": "2026-12-20 19:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 67,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 05:57 PM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:11 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:11 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 12:53 AM IST",
+      "newest_ist": "21 Dec 2026, 01:23 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 10:48 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:52 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 12:06 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "21 Dec 2026, 01:04 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 30.4,
+      "newest_age_hours": 30.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 09:41 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_ist": "21 Dec 2026, 12:11 AM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 11:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "21 Dec 2026, 12:56 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 26,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 12.4,
+      "newest_age_hours": 12.9,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 15.8,
+      "newest_age_hours": 16.3,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 12:54 AM IST",
+  "generated_at_ist": "21 Dec 2026, 01:24 AM IST",
   "story_count": 6,
-  "us_count": 5,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
     "celebrity-style": 2,
     "fashion-week": 2,
@@ -244,11 +244,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2d1dDNJZzNyOHZoWnFib0lvY213N0M0aGV2TWdHYWNGenloSEN4YXl1eWVOWHduNkpqbEZNckJmUnU1VFBZTXlNdWlSdDQ5c1R0M3FpN2FyQ2FMcy1CeFhUQlM5U0tVMzFKUnhxNVFEdk1iMGduRi1fWXFCaDdld3UxaFYzZlFSa3VGNmh5ME4?oc=5"
-        },
-        {
-          "outlet": "Esquire India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemJrLTBnWlNPT1hzbnFIQnJ2RlZZMzcwRkdZX3hGeTBJd2pZcmlsLU52dm5jYlFPakFEUmtQSmVPaEtIX3BSOVpqNGt6eU1GU24xYWhucWhjZXFocmpIV21MUzRsRWdEYThST0hFQTNzbC0xVEh5MEpSRmNWUTl5RWdBdEFtZkdRdFJmMHdzMU53V2t3QnZYTExR0gGnAUFVX3lxTE92RFR1dkRpbnZJVVphMm5Fa2ZPcVRINDJBd1E2OHpHVC1PZkRhN3AtM3ZrYXRMYm8weE5paFRPbU9tWWdaZzVSN3BlaUl5b1cwT296SVR5b0owbWRKZ0I1SGlmUUlVRVdUc2VwTkViLTlwcE9DNmdqdjdRdHRheWdJcnRmcXNmNW5XS0FnN0twWTJUb3gyWlRFaWR2RHFsNGlYeHNOajJj?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -471,11 +466,11 @@
           "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller"
         }
       ],
-      "source_count": 15,
+      "source_count": 14,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 12:10 AM IST",
-      "brief": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan. Covered by 15 outlets, including Femina and Yahoo News UK.",
+      "brief": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan. Covered by 14 outlets, including Femina and Yahoo News UK.",
       "image": "images/avril8790-fashion-week-collection-menswear-fall-winter-2022-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -496,11 +491,6 @@
           "outlet": "RTE.ie",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUHVPeW9IUlJoTU1LcHVIenJILWZzTV9wdHVvSFRvT2dxS1dQMkhvZms1XzBSNnZOVEVBWmdyQk9zTmFucFlwSA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -618,16 +608,21 @@
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
-      "headline": "Kylie Jenner Debuted a New Haircut During a Night Out With Jordyn Woods",
+      "headline": "Kylie Jenner Debuted a New Haircut During a Night Out With Jordyn Woods - ELLE",
       "summary": "",
       "date": "2026-12-19",
-      "region": "US",
+      "region": "US+UK",
       "category": "beauty",
       "topics": [
         "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1ZySlFScUgzMGNHLXNPaWpaMXI4VHZJUTRrYVJTZ1lXMURxVl9aRGVuT0ZfOXBXVXhEaWEyQmhGd1hJUVhWSUx3T2RLWGVKV1kxaGRlemwwV2N4bmtkUjVCeUVsWGhuWHVxQXRJLXFxWS1TdFQtUmFuQlo2NENGSjlITnlWNnY1MDlObFQ1M0dFQjBPd18xY19nTGxnSzJNa2kyZHlhME96ekhmWkE?oc=5"
+        },
         {
           "outlet": "Vogue",
           "type": "news",
@@ -643,7 +638,7 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "19 Dec 2026, 10:14 PM IST",
-      "brief": "Kylie Jenner Debuted a New Haircut During a Night Out With Jordyn Woods. Covered by Vogue and Elle.",
+      "brief": "Kylie Jenner Debuted a New Haircut During a Night Out With Jordyn Woods. Covered by 3 outlets, including ELLE and Vogue.",
       "image": "images/kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
