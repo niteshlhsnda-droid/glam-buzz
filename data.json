@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 04:54 UTC",
+  "generated_at": "2026-12-20 05:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 10:18 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 10:44 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 10:18 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 10:44 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:56 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 83,
+      "items": 80,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 08:04 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_ist": "20 Dec 2026, 08:56 AM IST",
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "20 Dec 2026, 10:20 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "20 Dec 2026, 10:53 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 12:25 AM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 8.5,
+      "newest_age_hours": 9.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 15.9,
+      "newest_age_hours": 16.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 12.9,
+      "newest_age_hours": 13.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:50 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 08:14 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 05:43 PM IST",
-      "newest_age_hours": 16.7,
+      "newest_age_hours": 17.2,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     }
   ],
-  "generated_at_ist": "20 Dec 2026, 10:24 AM IST",
-  "story_count": 9,
+  "generated_at_ist": "20 Dec 2026, 10:54 AM IST",
+  "story_count": 8,
   "us_count": 7,
-  "uk_count": 1,
+  "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 2,
+    "red-carpet": 1,
     "fashion-week": 3,
     "celebrity-style": 3,
     "beauty": 1
@@ -268,14 +268,14 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZjc0bS13Y2daMEFrcXV4bWhpTktHQmlad3g0X0hVWTVvaGhNYWhITTU2LUlWckpibXVGLUJSSnFOdnhhcUpka0JPM05oOWFzanV0VW01dktMTS11dzB5Vno1cFBoZWVZbHpiZlh6WjV3bTdBTkdwb0J0aDBmU3AwRFNmZTlDLW5KVG8xTDdyb2htTE8xeDlmM0pFbTd4N1JSOHNHOE02ejJ5TUM0Vms2Wm01ZFUxOFQzdDA3N3F1c01YNGlqeTg1VUNPZGtEVEM0Ql9hV3VMVVl1OEdDWlg3WTZKak1CWUR3QWc?oc=5"
         },
         {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTN5TUt6QTR5T0djYzlhRmM5T1VTRzBRRlRVVV82amEyeWtQYWNTZFBUWVNSNlFvMldqMXlqMDFVYTJjWkg4SklJd05pLWdUejlBcUhrRS1XYzhicUxJZG1sVVVmTW9SVjE3WjZPYmtSR0ZCeGNXUzkyeVVvNDNVNndyRHVhOGRpc25zYw?oc=5"
-        },
-        {
           "outlet": "Yahoo News UK",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVF3V3pXaEhUNG03WHlZU290TllManpUbXF2RExiYUJKaTVfRzJxaGNSMjY4NGVBSjBVRXBMUjA4NFVKdWo1YjZWUDVXYjhDLVgzOHJoZy13NUdkRmNsODd5T3ZsOXVHTnJrUVpaR1JuSUp3ZG1wYWpucjhtMGM0Tmo4UUJkNlgwYnlMdVM5OExEM2hYRmtzQzhXUlczYXJ4WmlYRw?oc=5"
         },
         {
           "outlet": "Esquire India",
@@ -328,6 +328,11 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVFtUXFVeUVTNGRuOHFPbS1NWUF3d1d2UE1oNmtwSzk0RjQ1ekViWnJPaEdGLXU2WU9zdV93Slg3SnN0ZHVRWVZSZ2lQQThfZ2FlT2wzNVBtcXNJSW4yT2dzOHZ2ZzZ0Y3BRckNJSTBNUEMzY1R3Mng1QU9Obkg2bU5JSkthTVlYSGZvdEFITVItdFhK?oc=5"
         },
         {
+          "outlet": "Sports Illustrated",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGhwNzZQUVBzUGctTkJBZEhPZEVwR3RJNFI0bzlDRkFCZVpOa3JQUmlhRnhieEp5VHczNUhSaDlEVzZsTGxJWVZ2RER0M1JMQlA0ZlBQTXRlMDlRZXpZNnVJMnJEc3lOeTlRV3plX0VTemFLUjNTdUFXazl1Vzhtd2hEVVotVVN0dUNHVjVERVgxdm1TUDUxYUhmNnF5d3lPSm0zLXg0bVhoZEVUNGZERWZB?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJFS2h6cF91SkFiTnZLNV9ocENTemJLYUtBbUQ0R0tKWklTakxQUUJnY243ZkYtTHpmTW4wYzRUdFNpazlyaFZXUGxKU3ZIM1hJdWduMDNhSjZxRV94cFFtQWhCTzQzSlpteWtySFhfSU0ydHZYWmFNMi13MTJvNklNaUZsM2ptVGw4QVk3enFHa3p0Y3ZWTGVoeHJ6Vm1id2tHbXpRb0pUalRJN2lrWE9n?oc=5"
@@ -356,11 +361,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4aFpCT0tFNkRnUWxXR3YwYVB1NVlLb1lrakdYT1cwWEZGWk9VM1N5dEZpV1J5M0hvM1dQUkpZcThIY0kxVW1FTUViclN0U0xZZzVfWk9MRVFLeGEtcmV4RUkxUFk2dUFTd0luY09Ebw?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUllRSEFGSXBsT01kSndJQWVUZkZhbmlpVnBxbXBUcllncGZBblNRTks2NEtMZnFhMVQySVdHTmxkdnNKY25mMU9WbUZHaUkyUmZJOFR2dnR6NGc2clkzQ2ZvdUd1YmxhaFBwc1pUcFVDeFBsS1RROUVSaHhZWFhndVBPMkZ0TkRxWnNuSGx3d1lETVZmS1RJSWZVU2dqbzRNbDVOMFpsRVVvMXNuQUJsdVFXaWJkaG9HZmNoM0pPN2dvTEtxYVdQYkJOV1NYbVV5YXc?oc=5"
         },
         {
           "outlet": "Harper's BAZAAR",
@@ -483,11 +483,11 @@
           "url": "https://www.glamour.com/story/how-to-style-brown-boots-with-jeans-winter"
         }
       ],
-      "source_count": 14,
+      "source_count": 15,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 07:01 AM IST",
-      "brief": "Leah Da Gloria - Fashion Week - Collection - Wedding - Printemps/été 2027 - New York. Covered by 15 outlets, including Yahoo and USA Today.",
+      "brief": "Leah Da Gloria - Fashion Week - Collection - Wedding - Printemps/été 2027 - New York. Covered by 16 outlets, including Yahoo and USA Today.",
       "image": "images/leah-da-gloria-fashion-week-collection-wedding-printemps-t-2.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -565,38 +565,6 @@
       "image": "images/kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "sports-leaders-are-rolling-the-red-carpet-out-for-putin-s-ru",
-      "headline": "Sports leaders are rolling the red carpet out for Putin’s Russia - The Post NZ",
-      "summary": "",
-      "date": "2026-12-19",
-      "region": "UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Post NZ",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWFuVjcta05CcloxRXJvQ3E3OXhNMHEtQVRBcTNNak1sRWREUmpHeDVUYVhOMHNOc1YyMjR6b1gzcUhXdlZ6ek5yMEY5WTRFb2hzQTh0Rkt5VDFRSXl1Zmt1TVBjYWEwVXdwVk4zYU5Fb3BEV2FibGdDWDlfQXNYeE5tcVlWN0NuUFBydUc0c0E3Z2RaSFNkajl3OXp1UQ?oc=5"
-        },
-        {
-          "outlet": "The Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0ZtZXNiVlN0Rm9nc2VFdWdGaFZpTGZxQVplREx1Vm9wZlR0VzVnNUZ6eUpXalFsajQ4R29XVHZHVVZNRUtJQXRreGpVRlV4YWRSekNCS0dUSXcwNjRKWVBkYlZwZlhSWDFfZHI3d1Y0VDczQ0tXWGNTV3R3eHV3ZjRIUTNSRGdUa2JpWnlwVnc2UTNCZWFwZDJGTlN0Q1k?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "19 Dec 2026, 08:30 PM IST",
-      "brief": "Sports leaders are rolling the red carpet out for Putin’s Russia. Covered by The Post NZ and The Press.",
-      "image": "images/sports-leaders-are-rolling-the-red-carpet-out-for-putin-s-ru.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "african-fashion-week-nigeria-is-mother-of-all-showcases-the-",
