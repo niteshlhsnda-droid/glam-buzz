@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 19:27 UTC",
+  "generated_at": "2026-12-21 19:57 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,7 +73,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:56 AM IST",
+      "newest_ist": "22 Dec 2026, 01:27 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 11:58 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:47 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "22 Dec 2026, 01:20 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -100,8 +100,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:56 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "22 Dec 2026, 01:00 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -118,8 +118,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 12:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 01:15 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 12:57 AM IST",
+  "generated_at_ist": "22 Dec 2026, 01:27 AM IST",
   "story_count": 3,
   "us_count": 3,
   "uk_count": 0,
@@ -170,6 +170,53 @@
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "12-best-sweaters-for-women-you-can-easily-layer-according-to",
+      "headline": "12 Best Sweaters for Women You Can Easily Layer, According to Style Editors 2026",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/g74696072/best-carry-on-totes-for-travel/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/best-suede-tote-bags"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-sweaters-for-women"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-leggings-for-women-tested"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-backless-bras-for-women"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 01:15 AM IST",
+      "brief": "12 Best Sweaters for Women You Can Easily Layer, According to Style Editors 2026. Covered by Harper's Bazaar and Glamour.",
+      "image": "images/12-best-sweaters-for-women-you-can-easily-layer-according-to.jpg",
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
+    },
     {
       "id": "a-fashion-brand-s-guide-to-weathering-demand-spikes-best-of-",
       "headline": "A Fashion Brand's Guide to Weathering Demand Spikes (Best of 2026)",
@@ -231,43 +278,6 @@
       "image": "images/a-fashion-brand-s-guide-to-weathering-demand-spikes-best-of-.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "12-best-sweaters-for-women-you-can-easily-layer-according-to",
-      "headline": "12 Best Sweaters for Women You Can Easily Layer, According to Style Editors 2026",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/g74696072/best-carry-on-totes-for-travel/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/best-suede-tote-bags"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-sweaters-for-women"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:30 PM IST",
-      "brief": "12 Best Sweaters for Women You Can Easily Layer, According to Style Editors 2026. Covered by Harper's Bazaar and Glamour.",
-      "image": "images/12-best-sweaters-for-women-you-can-easily-layer-according-to.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
