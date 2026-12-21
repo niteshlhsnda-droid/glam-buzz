@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 09:54 UTC",
+  "generated_at": "2026-12-21 10:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:52 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "21 Dec 2026, 03:03 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:52 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "21 Dec 2026, 03:03 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:06 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 70,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:06 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:15 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:15 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:22 PM IST",
+      "newest_ist": "21 Dec 2026, 03:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 13.2,
+      "newest_age_hours": 13.7,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 44.9,
+      "newest_age_hours": 45.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 9.4,
+      "newest_age_hours": 9.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:53 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "21 Dec 2026, 03:36 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -134,29 +134,29 @@
       "ok": true,
       "items": 32,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "21 Dec 2026, 03:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 10,
+      "items": 9,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 6.6,
+      "newest_age_hours": 7.1,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 03:24 PM IST",
-  "story_count": 14,
-  "us_count": 10,
+  "generated_at_ist": "21 Dec 2026, 03:54 PM IST",
+  "story_count": 13,
+  "us_count": 8,
   "uk_count": 1,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "fashion-week": 2,
     "editorial": 1,
-    "red-carpet": 8,
+    "red-carpet": 7,
     "celebrity-style": 2,
     "beauty": 1
   },
@@ -212,12 +212,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWY1dYMjhPNHVnblR0WWZUeHp6NlVObGQwd0V4M0FNbk5oMks2QW5zSHRXU0YtSGE2YkxBUlUzTk9rczlCbUNKSmpCS2puWHNWNGNJTHZ1eURqT0ZBMzBUNFRBM0VCX0ZIUUJhWG9CZDNURTN5N01pX2Nn?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -297,12 +292,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xd2RUZnNlbmRyczBhX2NObFZka0w0YjVmZXRTLVZwcGE5QlF0SFEtZnNKSnFJWmZ2UUZvY2IxNHNwMFctVlIwWGJJbm01RGU1aEVXVUlpaWV4ZEFHR1g1YWROMEZ1UUF1RUI0V1dpRU9MYnB3TkJWUTZvYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BdFVwcVRSNW1Tak91Z3JOY3M2QWU4LXc5aXQxSk4teGxlREgydDlTejIxSXBSU0tRSVl3NW8wMmFvWnZBTWdITllDbmpydk1sM2VmZEdvMzB5VmpibEZTdl9SSFVfYnQydF82ZklLalBPR2lwaEF6ZQ?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -333,6 +328,11 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pVm1HSWk3endoeG1mVjZJN2hIZWNPTTFKY2RiNjc2UE1sUktQdXhYUnNPTnpZQXo5VmxUNnpDVTlIUXBYMm9JcFh1QkN5VG1IQ2p2ckVGQ0JyeWlhakpuREpOOGt0M0d2MmRnaHMxRG53OFhYcUp1THJ3LVFtUQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43WllhU1pQR0Etc0xLal9YZUc2dmtqTlIwamljanFCbnFBbGZCdktNQjhLMmloZXVfNUMtaG5Dcm5QRTk0bUo2Q0NLdUU5ZXM3ZDhZaXYwLThFRnFiLU1VcDB5WjlGalJyTEZCa2dVU0c3T2g3?oc=5"
         },
         {
           "outlet": "Who What Wear",
@@ -454,11 +454,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZTAtU3BIRVNIWGVtak1TVTJJRGxfazVnTEF4OUI2QjFma3ZiU0FHcU16NXBUd1lNTU5heEp3dnk3ZDI3ZnlBOXhmRjJ4cWgycDhwMk1QR3h1NDBKQXA0?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
         },
         {
@@ -524,38 +519,6 @@
       "image_credit": ""
     },
     {
-      "id": "dune-part-three-premiere-red-carpet-photos-zendaya-timoth-e-",
-      "headline": "‘Dune: Part Three’ Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More - IMDb",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Tatler Asia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY2Z1eDZZWmR0WGs4M3dCbHFYdDloZk1uX3hPcnpjdTZla2o4LWozcmlpeVJyQklCTUVmTUZYaExqWmpjeWZDTVhxanFKUXBOc3p6RlJobHI0SG5TQm9kSVNoNXEwWkdYdUh5OUk1ZjRHUFJlZjd2V01FNTdtMWt4dnlxM0dVaHVu?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KM3NiakNQbFRIbS1Zb1dVTmY4c3lvbUxiZFNZWFp0NU5GUG93SW03c1NLN28yRFRsT2xIUTdLazYyajB0VjNka29Bay1DYXBmZWc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 10:01 AM IST",
-      "brief": "‘Dune: Part Three’ Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More. Covered by Tatler Asia and IMDb.",
-      "image": "images/dune-part-three-premiere-red-carpet-photos-zendaya-timoth-e-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "amir-premiere-night-dennis-trillo-argus-aspiras-glaiza-de-ca",
       "headline": "'Amir' premiere night: Dennis Trillo, Argus Aspiras, Glaiza De Castro walk red carpet - GMA Network",
       "summary": "",
@@ -602,6 +565,11 @@
         {
           "outlet": "IMDb",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85YjB0Y19SOW1NZ054bDMwUE4ySjFpUDFNSUJOVDJWZXNJcUszcVJSR2xhazlzX1lhWTJYcGpwa1NyUmdtT2s3YXFsY0dXVkhiYmZoN2ZmMlI2YVFzb096UTRISUhsRFdqVjQyNU0xS2tVOWNrd2tGTHl3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5M21sb2JqaUh0c2pESFJGclo2UlF2RFV3UFF2emVqRnk3ZmpvYy1JNVVJZTV4ajJ3OWV1MXNSZzUtRk4wcW1NVHlpQVF2QnZMUkE?oc=5"
         },
         {
@@ -633,7 +601,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:39 AM IST",
+      "published_at_ist": "21 Dec 2026, 07:06 AM IST",
       "brief": "Video | On the red carpet of the RTÉ Sport Awards. Covered by IMDb and RTE.ie.",
       "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
       "image_kind": "photo",
@@ -704,6 +672,68 @@
       "image_credit": ""
     },
     {
+      "id": "the-best-dressed-stars-of-the-week-went-fabulously-festive-v",
+      "headline": "The Best Dressed Stars of the Week Went Fabulously Festive - Vogue",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Vy1qSzRwdFRoWDVRM2hySHdERzFIdWRPUzhHN0RjckJoYlpCbUNlYy01SEVtWWFUMHdBUzVacEJlWmpvOF80cVhLY2NEZGYwSUp2RXlsQTA0QmpMdTc3Y0FfYV9pTmU1Q2xsdzRvSDNjWDFVenVfZjdxV2k4YlE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IYVhzaTZQTXcwdDhUMi1rOUphWGxnQlU3dVFYdWJKX1lFNnZkc19xeGpySzVwSVpYTV95Y1FHX1ZwQmt4UVFiWVVCeVBXcG5QVFM5anBuY0tZbGxVb2VucGdUUDRrRWF2dXNYeHBKMzBxNEhu?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 02:40 AM IST",
+      "brief": "The Best Dressed Stars of the Week Went Fabulously Festive. Covered by 3 outlets, including IMDb and Harper's Bazaar.",
+      "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
       "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
       "summary": "",
@@ -760,7 +790,7 @@
       "headline": "We asked 20 celebrities for their travel style hacks. These were their answers - SMH.com.au",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -776,66 +806,19 @@
           "outlet": "The Age",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGJJYWdqaHI0YnhJbmVTc19OT0RwSlpwR2Rzd0dfZjc0VVBZYVlPTUo3aFFUR25oQU5ZeUw3RWFlS2UzZHc0NGY0YlFjQzFocEQyTENtZ1Jfbm1MY0VjV0dHUURNa1JJcmFjZVpFbFA4eUxEUXBlam5tMDNDZjNNNE15Nng1VEN0c1F1dF9lRnVWbG9CM2NSUW5GSlhLSFQxeWFZb3FpMUs5YmxuTGg0VFNHUWFmZ2RoNDFJT0FTa3Z6OUhqOXVjRTRDS09UbWtQUTA2Wl9sT3FnUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 11:30 PM IST",
-      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by SMH.com.au and The Age.",
-      "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-best-dressed-stars-of-the-week-went-fabulously-festive-v",
-      "headline": "The Best Dressed Stars of the Week Went Fabulously Festive - Vogue",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
         },
         {
-          "outlet": "Vogue",
+          "outlet": "WAtoday",
           "type": "news",
-          "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWxjMlVvbUhEczRPYjE4bE9MQnJUdFIyZlVMMUhLNGhfUFJoLU9zbGpqaXRYYUI1UHE1SlZXTlNENks3bVF6VnlXME5vcXA1U1ZQei1wOXpqZ0d3aTFEOGFWUEUxbWZZb3pwVVN0WnMzbHU3YS1RVVR0bzR2b0hCS2ZGeVpxZS1rVC1naVVhZHlKTldJRzJHSlJmNjZCYjI2NVRqeEdlUVJpcHJaSTgxTkdTTVhnd29rVjRodDB5Njh1R1hjaUM2a3BoM3hNS1VqU1UwUU5xZmFVOTQ?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 09:29 PM IST",
-      "brief": "The Best Dressed Stars of the Week Went Fabulously Festive. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
-      "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
+      "published_at_ist": "20 Dec 2026, 11:30 PM IST",
+      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by 3 outlets, including SMH.com.au and The Age.",
+      "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
