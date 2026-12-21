@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 00:54 UTC",
+  "generated_at": "2026-12-21 01:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:48 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "21 Dec 2026, 06:44 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:50 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "21 Dec 2026, 06:44 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 59,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 64,
+      "items": 71,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:23 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "21 Dec 2026, 06:50 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:22 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 35.9,
+      "newest_age_hours": 36.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 04:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "21 Dec 2026, 06:16 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -144,26 +144,104 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 21.3,
+      "newest_age_hours": 21.8,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 06:24 AM IST",
+  "generated_at_ist": "21 Dec 2026, 06:54 AM IST",
   "story_count": 8,
   "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "fashion-week": 2,
     "red-carpet": 2,
+    "fashion-week": 2,
     "celebrity-style": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "avril8790-fashion-week-collection-menswear-fall-winter-2022-",
-      "headline": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan - FashionNetwork France",
+      "id": "video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie",
+      "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5M21sb2JqaUh0c2pESFJGclo2UlF2RFV3UFF2emVqRnk3ZmpvYy1JNVVJZTV4ajJ3OWV1MXNSZzUtRk4wcW1NVHlpQVF2QnZMUkE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNei1Jd2dzZ2FhVWw1dHUtOTdhUEE1YWIxMU54SkZyUVREbzhuRjBsVUxsdm1Bb2Zta2gwQXN3cTlkcHJVUlMxV1d0R2QxRURQYl9hZUYtR2FZdVpKYXVzS1dRMnlRWkl6NnJ1ODB1WHFYOEJ5TXYwNW1aVE9rVmRvYTlZNlFTR191Q1EtMmwtOA?oc=5"
+        },
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUHVPeW9IUlJoTU1LcHVIenJILWZzTV9wdHVvSFRvT2dxS1dQMkhvZms1XzBSNnZOVEVBWmdyQk9zTmFucFlwSA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 06:39 AM IST",
+      "brief": "Video | On the red carpet of the RTÉ Sport Awards. Covered by IMDb and RTE.ie.",
+      "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "danny-devito-makes-rare-red-carpet-appearance-with-his-ex-rh",
+      "headline": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids - E! News",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0dLdzZGR24tRlExN2tVVGViaXUxWWdwUmFIblBIRnNRN1E2bHltcUc4cWc4cEFFdDM4S1hvMUJFVWNXbkxGVWZYVkdGbDVzU1IyQl9CUEUyVmh3OVp4c0hHWHpqN1p1SjQ1V3pWdU5UcUJkMkJ0ZVU2U0VuS0NVSFZXRGc0Si1NUVhsZW13?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTRRaWxvNDJpU3A5N0FBMEZQZzZ4enZiMmV2OXVEc2FCQkNKOHhHOTlMemlYODVBYV9yb1E1bTktYVVuRGtZQVhxSkV5OGNHVWhqd3dIUFhpTmlIYW81RTBHNGI5WHotZ3NhYlNiWmpPWXFXblExb0lMVnZNRzduOHJUZ2Q2ZEVxQWYwaUM0UmYyd3FKeEw2VG81WTlWZElsME4wWEhR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 05:41 AM IST",
+      "brief": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids - E! News. Covered by Yahoo and E! News.",
+      "image": "images/danny-devito-makes-rare-red-carpet-appearance-with-his-ex-rh.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "ines-by-ines-di-santo-fashion-week-collection-wedding-spring",
+      "headline": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York - FashionNetwork France",
       "summary": "",
       "date": "2026-12-21",
       "region": "US+UK",
@@ -187,11 +265,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjZMM19kTWlBSXVBQ1hKWWNoNlVxcDFidVExRkF0dVNLdGlLZDNIQjdpWHVHY05oLWtOVHVsMzV4R3d4bXVOdUttWkk3N2NiMzRtcmJnWUFNZzRTLXVJTE9SUFVORkd2bHQzUUYyODRaUjNfYi1OekcwWU1xdmFzalQwZ1ptcGtwXzBvbUNiSkREaTEwNEFGcVJKMA?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTE9CSEluWjY1SVpRSzBSRG1rU2VaSFdwSEZaNGtKREplRDhfZ05lNUJ2dXhDS1NXQkNyY3VONVpGQU5ZdWlKd2hQNU16Z29hZ3VMd0hmc09uZi1xcm5GUjhsMWhXMUhtSXMxR0NnRWp1U0pRdnJzR0tLSXVQXzlPWHJsdEZtSklURVJWTEc2YnRmenlk?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -226,7 +299,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -289,6 +362,86 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
         },
         {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bmVsWUdzVml1TTItN0ZGLXRIelBTVnV2YUYyYXZiVUdVbTBrNTVNWE9meG9ZSHVvQnlNX1pRRmd0YkJyd1pqTmdEWk9BVEZOM2YtcTA2eVhjNG1yWkNMQ2gzWXF3OUltc3cwbEpnWXdZVndVZmNFRg?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVNwWThDdHhTNUREQzdPZG1nRkJjaEpWN3Yzclk2aEpvNjlPM1pzblVhTlhPUllsZ2ppR2EyQ3JVNjRJTElCeWJfdUhKSTBYMnJRaDM1eUM5WmNWRUJUQ2tDdFM1MzVsWWFyS3FfVUprZmFsWUFnM3o3NzNYODhqMFBRTXdndnBoYmdkYw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HNDFNZTRmdnk2MERELVJOejlsSXFrS1YybFdpMkdlNUNiNUtJN0VfYS1sU2dERzhldTAwcm05dUxCeXA5cnNHNU56YmRPbThpelhLd2VaQkFZLVEtWU52VmJvYWtabDhkRURmUFYwTjZ4dzRuODdGOUJmbHo?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wQjVzZkRDbjJ0YzM1Q3d6WnAzWXNlVlRMZkRDSHF4NlNEbS1YeDZteGZ1dDdSSmdWZEFJZkdIT241NDBldENlS3IzUUcyN194cG9INHMwc0dfejJocUczRFFUZktVVXU2RU02dWNtYVlWZmRucTBFM3luQVotQQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RVXpIalJLbWRZZkh6alFDdmFQODd2MFBnTEE5RHN4QkJ1TDk5NU5UemlHWWp6VmNXcnhjRFZqempBM091ZUR6WUhDbWtfeWhLcHBYMXVXU1hnOUVnbG9ZNWFaaWp3NW9rbFBMQTQyaDRGTHpXdzZHR1g3cnZQNlk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNtSlBoeGlSWkFfRUdvNEI3WXNEelpzcTNnSEFvVU1BcVByTFFfejZhcmFqek8zSFAwTmxMeGEwakRNdFc4bkQzd0xpZGxKSTNHZFFyQy0yT3oxUjNtNE84eVlaakducjY0cU05ZmxEb1JseXNxa0NJLTdhNTRsaw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWZuMFBoc0hiYzdmQWdfN0Z4Z2hOd0l5Y2lPdE9adTAtN25veUhYSF9Hd2N1ZzBQTU9OZEZaa29ZQTBYTGxtMlRySmRPWXRvVE1fWVZaUTdBUWtfVWg4NFh5N2dSZjQ5OWk4REdzMllVbGJmZlRBRE9sd1BDR0xmRA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TME9odzhLQTZKLUNzQU54a2Y3WnAwZ1hERzctVXd4dHBnMW1MWjRLR3lfaVZrdG5VX0pjdEUtSG51bkxDTjUzQk5SX1lWeFdTcEFDQ0Jsek9YTTBfaWV3d0twSWtyTndqSG5uNnctOU9ybF95RG5EM3FseHVrWUE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaG53WUNESWx1U2RIOHJhTzNWdmUzaHJ1ZWdJT1RzM2ttbkYwcEdPVmJydUZaX1dIRnR2M2RTVjEyM19pd2FpTHlwaHJWWklodGg0V2RPdkEtUWprc3lHQ2k5Rm1zZXByZVZtS1Q0RGtYUDczeXpBeGNOTS1meHZxY3k2aWs?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91V2lLTXhFdEhsTzJNMlhXV2pkVlA3dTNOUk9ROFU2Sm9aUUhUWGZFUlNKUkJaQTNER1BWeE1qSHJUUzRsVXRDWjNJNkE0VXdNU0dUbFVLdHFfTTJrMmRhY3J4VlpzRWdaX2VTc3dkeFJJTHhO?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uQlNzbHNSdVBsblNmdHQ4Tlhvd3JRMGNLZzc4LXBGMWktMXBXRTZNS3JJTXNmejRSRHpUQXRwczRSdlRWS2NQbUpYMWNyOVhyVUx0R2dYZ3lqdnoyS3gybk9tVVBPbWc0OFMyekNIeUxYdkdXV2pUZUZB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zdmVMZU5aYzZ0WlVGTEp0cm5FSWVLX0w0TGFVemtZQlN5Q09oa2xCSGk2OENvMkNwRWx2VjVtWFliazhxdTVlUVB6WXhCWTZzQ2R2cW56UkJEMFh4OENsQWVSeUhndGRnYURET0FSN3BKQ0U?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjVpLWMwa2oxVTFaZzhuUlJ0ZXlGZU1PWUtHWjZRZWdBYU4ySmh0LTQxNmFCdDY0Y054V2FSSzJiQXdwNjdqemhqSGZ1T3FkeG9vUE9hUjhSRFhqcUZaZ3pkYzdZVllWbjVOSTd3T0tCTGhxSndkVlptcmNoX1ZNSjNn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWGo1WGw3Vi1FTTYtQ2drS0xHbFpZYlQya2RrZGVwbnFzOUJfQzhreGVZVFNGX1lSRC1jbGd6c3RWdkJqTEtkaFdBWmlNbWlfamVFYTdJRno3dk5PVFRiQVQwaFNsOGZwa1U4TWdSaUlLWjJ3alNLczQ2b24wcDBYZTZMVDFmdw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTXBBS0RocU1mR290V1I2WkhUc1ZjTjczVHVLOWN0VU5lNTVwQTl6elU5RU9JOGlsSGZOTW9uM0R5M1NuV2ZpRWxjWEFaX0Nnc0dXcE5PUTByeTM2ZVpPWHFXVHRDTkt1aTdrX2F0cHVXOGJiSk9Uaw?oc=5"
+        },
+        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/shopping/a74313547/best-french-girl-inspired-winter-coats-trends/"
@@ -314,6 +467,36 @@
           "url": "https://www.glamour.com/story/how-to-style-brown-boots-with-jeans-winter"
         },
         {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHN6cjhzUlhZNUMtX0ZOb2dESkx6eEVic3JxaTJvVUxCY3JGMk5YNEExYkxXQ0wzRHdaTzBOakpsSl94SDlXOG84NzhKMlBKeTU0R09jb0ZVWUdvZ3ZxUmt5VG9qTC1qc0pZVk5jSEt5UWU0czNkdkNYczZqejM1dmZqTGU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ndFZOZGdLMkpWRVhMSXBLdzRPRXpSNi00T0pQUGZDZEpod3RZd20xa3RpS2g3WlZHN0VqSXl5SElsbjZ6VGF0MDJ5dWxsVnBsazNiVWdUZWdjU1p2d3dILXdrOHpDTVdsOW43YkxLbnFzYVBMU0QwN0dKQQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KYnZ1aFNGcGQtdzBUdVk4cW95cFVlWkdfUUpfY1BVOU9nY0FDaHRZSkk1SmxnaUZaRmJNeWl6amstNTNPMXRnV05DQlEtSEhLdmFjc3FLaUFyaG8wRjJwZ0RCcE9uX2VSMEpDMW9keklTTU1NbVpwdXZLMm8?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQW1XZ0lzWkRGMnNTM0FUZ3doVlhnV0hoT1dHQURhTHhhaTRzWU1jREhYREY0M2dLWk1ITExYRmY3dmd3d0V3cEx0OGxmUzhEbnh6T2I2WjV3U09mY1gxUkVMZ3A5QVZQZHpTZ2pKcDlTdy1S?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3NsVE9vMzQ1bWw0c1NiMFRzQUxEUFZ2YXJhbVZscWZnamt4S0ZXa1lfaDhJOGV3dkloOG14NTdyOFotT2tCcVpCcUZvbG1SZC1tdmVkUk1wX3hxcmFrSVU4MWQ4c29yakhNdnFhbS1Zdi1uaDdOUWhTUW5jTnRSc01hNmpaZw?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller"
@@ -323,41 +506,9 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 05:30 AM IST",
-      "brief": "Avril8790 - Fashion Week - Collection - Menswear - Fall-Winter 2022/2023 - Milan. Covered by 15 outlets, including Vogue and Red Carpet Fashion Awards.",
-      "image": "images/avril8790-fashion-week-collection-menswear-fall-winter-2022-.jpg",
+      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 15 outlets, including Vogue and Red Carpet Fashion Awards.",
+      "image": "images/ines-by-ines-di-santo-fashion-week-collection-wedding-spring.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "sylvester-stallone-80-makes-rare-red-carpet-appearance-with-",
-      "headline": "Sylvester Stallone, 80, Makes Rare Red Carpet Appearance With His Wife and Three Daughters - AOL.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTRRaWxvNDJpU3A5N0FBMEZQZzZ4enZiMmV2OXVEc2FCQkNKOHhHOTlMemlYODVBYV9yb1E1bTktYVVuRGtZQVhxSkV5OGNHVWhqd3dIUFhpTmlIYW81RTBHNGI5WHotZ3NhYlNiWmpPWXFXblExb0lMVnZNRzduOHJUZ2Q2ZEVxQWYwaUM0UmYyd3FKeEw2VG81WTlWZElsME4wWEhR?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXd2Um5vSDhPdXZxR1c0T0lOTjlaUnpGM2pxVEVnNFBNVVNXUF9wdVk3LTZ1eGo4bjU0elR1TlVlcVpvcXhOZ296OG1mYTRqaVlpaHd2R0x0d25YcjhQbHBDVFc0a1pVV0JBSlZlVHpBTlB2TGhkTnpJVHFPdkJ0QnJn?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 01:01 AM IST",
-      "brief": "Sylvester Stallone, 80, Makes Rare Red Carpet Appearance With His Wife and Three Daughters. Covered by E! News and AOL.com.",
-      "image": "images/sylvester-stallone-80-makes-rare-red-carpet-appearance-with-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
@@ -441,48 +592,6 @@
       "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by SMH.com.au and The Age.",
       "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie",
-      "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "RTE.ie",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUHVPeW9IUlJoTU1LcHVIenJILWZzTV9wdHVvSFRvT2dxS1dQMkhvZms1XzBSNnZOVEVBWmdyQk9zTmFucFlwSA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 09:20 PM IST",
-      "brief": "Video | On the red carpet of the RTÉ Sport Awards. Covered by RTE.ie and IMDb.",
-      "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -575,9 +684,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 12:43 AM IST",
       "brief": "Kendall Jenner and Jacob Elordi Twin in 2026's Biggest Jacket Trends. Covered by Marie Claire and Harper's Bazaar.",
-      "image_credit": "Harper's Bazaar",
       "image": "images/kendall-jenner-and-jacob-elordi-twin-in-2026-s-biggest-jacke.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
