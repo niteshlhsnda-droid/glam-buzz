@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 09:24 UTC",
+  "generated_at": "2026-12-21 09:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 02:52 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 02:52 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 61,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 9.4,
+      "newest_ist": "21 Dec 2026, 03:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 70,
+      "items": 72,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 9.4,
+      "newest_ist": "21 Dec 2026, 03:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 03:15 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 03:15 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:51 PM IST",
+      "newest_ist": "21 Dec 2026, 03:22 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 12.7,
+      "newest_age_hours": 13.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 44.4,
+      "newest_age_hours": 44.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 8.9,
+      "newest_age_hours": 9.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:53 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 32,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 02:54 PM IST",
+  "generated_at_ist": "21 Dec 2026, 03:24 PM IST",
   "story_count": 14,
   "us_count": 10,
   "uk_count": 1,
@@ -174,6 +174,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5"
+        },
         {
           "outlet": "la Repubblica",
           "type": "news",
@@ -207,12 +212,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWVNRY3p6WmVwU3lWQTJ0dGExZUtyU2dINU1HYUR2TWoxSGtoTXQ2Vm9CcDZHNEdsaTEzM1E1em1YdmRnMnlFMWJzZzhPQWVlaUhLNTZoaHVSVi14NlRuZml1ZFB0bWdfNHdxVUNfWFZ1aVk5NTVhUjJlUnVZVV94VnFUQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWY1dYMjhPNHVnblR0WWZUeHp6NlVObGQwd0V4M0FNbk5oMks2QW5zSHRXU0YtSGE2YkxBUlUzTk9rczlCbUNKSmpCS2puWHNWNGNJTHZ1eURqT0ZBMzBUNFRBM0VCX0ZIUUJhWG9CZDNURTN5N01pX2Nn?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVnVqVS05d3ZrVTFkaTN3MUZuYlE4aW51SW00clBHV2tWNTlud25kSzREQno5YUlBYWZ1UWJ6MlY4b082Qjg5cEtEeS0zTjlka3FzT3RvemRrd2dPSmpwMlVQOFlUR3NIVExaMUVWdExZVGVTQXBneGtFU0p0NE1WNjBSV3ppQ080V3dpUVNocGgwTlA0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -260,21 +265,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjVpLWMwa2oxVTFaZzhuUlJ0ZXlGZU1PWUtHWjZRZWdBYU4ySmh0LTQxNmFCdDY0Y054V2FSSzJiQXdwNjdqemhqSGZ1T3FkeG9vUE9hUjhSRFhqcUZaZ3pkYzdZVllWbjVOSTd3T0tCTGhxSndkVlptcmNoX1ZNSjNn?oc=5"
         },
         {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXktdzJMRmwyZXJsQnJlNTJvOUNVNUloeG9oQVVBd3Jsd3RUSERSblZHblItSUM4YWFZMmw5X2RuektKNEVVRnNVU0tfZHMzdnAyQUd4cXZmekEzTDlMcUhsTEg0b2FlcWVKR0diQjZDZ0RBT01OVmpfQ3BDdWphb2Uxaw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWGo1WGw3Vi1FTTYtQ2drS0xHbFpZYlQya2RrZGVwbnFzOUJfQzhreGVZVFNGX1lSRC1jbGd6c3RWdkJqTEtkaFdBWmlNbWlfamVFYTdJRno3dk5PVFRiQVQwaFNsOGZwa1U4TWdSaUlLWjJ3alNLczQ2b24wcDBYZTZMVDFmdw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDZIc193Zldldm1uLU4taEFqd3dTb1VyUlFUZFlhNjBfSTV3OVVBVkZKcWx3UDVRY3RfdDhCdm1CaDMzVDhMVm9lZnZ4VlJGbmlpbjZDTDJqOE9HUU1NSXlraEdWX1BlSzI1RHk4QlB2dWhrZlRSR3lHUms2SEpCenA5TQ?oc=5"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/g71231506/best-fall-winter-2026-campaigns/"
@@ -307,7 +297,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmd3UUhERFRrU1E0OVRkUGFFQk1pNmo4Vmp3ZVJmajlLR1FuWDJVLUozVkxNM3NTSHNQcFppX0FxbG9zSlNlY2JZMEVuX0E0NV84UWZuU0NSc0k5dFJGOUNWZ05CcUFybGNVV250enVLZUticTEyUWpWOV8tUGNvMHpINFZXZGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xd2RUZnNlbmRyczBhX2NObFZka0w0YjVmZXRTLVZwcGE5QlF0SFEtZnNKSnFJWmZ2UUZvY2IxNHNwMFctVlIwWGJJbm01RGU1aEVXVUlpaWV4ZEFHR1g1YWROMEZ1UUF1RUI0V1dpRU9MYnB3TkJWUTZvYw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -370,11 +365,11 @@
           "url": "https://www.elle.com/fashion/shopping/a74602420/best-celebrity-outfits-december-2026/"
         }
       ],
-      "source_count": 9,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 02:30 PM IST",
-      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 9 outlets, including la Repubblica and FashionNetwork France.",
+      "published_at_ist": "21 Dec 2026, 03:06 PM IST",
+      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 10 outlets, including dscene magazine and la Repubblica.",
       "image": "images/ines-by-ines-di-santo-fashion-week-collection-wedding-spring.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -597,7 +592,7 @@
       "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
       "summary": "",
       "date": "2026-12-21",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -612,7 +607,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3c4aVJmNUo3enlMT3JSaElLZWROaVJtNE9kR2NuZ2Jnd3BMTGh5UTJVOHBxMFY3eGkxUS1VOEd2TmR6bkNzcTNQTlRJSm4yWFJLQkFVUVd2QWMtNlNROHlyREN4cHNDU0pibFlpUTJyY1lQTTdIczZUbXE0a2xFVGkydw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJZU9yQmw5YVE1djlweHphUmZzMF9sV3lYa3UwVENRVlRyemdzWHJnMXNPZ3ZTZHZkOHlGMnR0c2l6VzFjcE1KWnZJNy1naGxO?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -623,16 +623,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJZU9yQmw5YVE1djlweHphUmZzMF9sV3lYa3UwVENRVlRyemdzWHJnMXNPZ3ZTZHZkOHlGMnR0c2l6VzFjcE1KWnZJNy1naGxO?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
         },
         {
           "outlet": "RTE.ie",
@@ -664,7 +654,7 @@
         {
           "outlet": "Disney+",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGZsbG5iTHhxYmdWYXdJSkhYNW1QcV95WXUwMjF2ekV1ZFEzbDBnU3ZOM3VmWWFRcnY3SUdpY2F2TlBGcWQ3Xy1PTUlqVThOWGxmQlNlRVRZbHpPR1ZSel9lTkM0X3ZnRm9HWVY1RHZ5R25GbmNOVDNnNnBfWjJ3S19VQWllSkU1QUxR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjZrbDZBMDVtU290SnRCMEplblNsamFaNElDdVpCbkNsNTlRbGUtbDJ5QTh6bnJ3Q0RqN2Q0ZnVMYnVyU2dBcDYxOTJUNXNnWTVKU2lOYUxCV0d1aWJEeVBZc21DOEUyanBkWjlWWlVzZkQ3Znctcl96R2p1eUZReEVMV1FTOUpsSExN?oc=5"
         },
         {
           "outlet": "Hollywood PQ",
@@ -675,7 +665,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:11 AM IST",
+      "published_at_ist": "21 Dec 2026, 06:18 AM IST",
       "brief": "Avengers: Doomsday: Marvel’s Superheroes Gather on the Red Carpet. Covered by Disney+ and Hollywood PQ.",
       "image": "images/avengers-doomsday-marvel-s-superheroes-gather-on-the-red-car.jpg",
       "image_kind": "photo",
@@ -827,77 +817,25 @@
         {
           "outlet": "IMDb",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
         },
         {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IYVhzaTZQTXcwdDhUMi1rOUphWGxnQlU3dVFYdWJKX1lFNnZkc19xeGpySzVwSVpYTV95Y1FHX1ZwQmt4UVFiWVVCeVBXcG5QVFM5anBuY0tZbGxVb2VucGdUUDRrRWF2dXNYeHBKMzBxNEhu?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 10:23 PM IST",
+      "published_at_ist": "20 Dec 2026, 09:29 PM IST",
       "brief": "The Best Dressed Stars of the Week Went Fabulously Festive. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
       "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o",
-      "headline": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026 - British Vogue",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3RYekZZYWVxMUl0eWc3X01GTGZoMGJrQnZwZ2hLdVh3WnJTdklLV2Y1a0JVbE9CbDFZNk1TWHdVLTRscWpHc0FSdHJJT19YTWNDV05HSTdTLUVRUUNuOVVSWWxuRmFqa2RZblVDTXkwaG1zdXlLVHFWa29PbjgtRUZva1BqaXZsZElncUNBeTdIN2JI?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
-        },
-        {
-          "outlet": "Livemint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGQzaUdlUDlLdUdsUTJha0FsMWpQenVaMDhfRG15Nm9wU0JONXprcVpscDhiaVRaM25WQXdRa1pCTXRSbkd6ZDFYOC1MZkdyM19iTVFaSlpKYXJRbGtkRjZSWDU5bkRtQm1YZVJuQkVtNDhfTmVNbnRmZjVNZ0hzVjdVNzRqY1c5c0c2YTc3bEdOZmdzaXpWTUNKcXg1T28wbUxiZnR0TdIBrAFBVV95cUxOamlIVnFWLU14NTFZS3Y1eEhFZGJzOGtMbjV0S0cwZnJEOUtQUmVmYkpqU2REcWZvLUdzMi1VY3BmMTh4YXVtSW5VNEFmS0tlZTA5UV9senpMdTdyRWxRbmJ4MjVWU3RKd0VZU2hpeTdBbDFHdUlYYWVJb1JlNXc3ZHR0M05aZmRINVlrOTk3OEpyUE5LcE9Oamk3TVhRaldrRWpBbHI1OERVMFQx?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MEtUWXlVMnFhenB1VnBqUzdNU2xwLWJqcnRkc1RBaUlqQUtGc2V6bUkxZnZzMXJyUS1tVkpkZzkyWERDRGVJcDhUazFjdFpnQUM2NG85a1U3WUpHeHNLdVU2WTNyTTlHdXBtVUdXUXdsUzN6SXZR?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 06:13 PM IST",
-      "brief": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026. Covered by 5 outlets, including Yahoo and Yahoo News UK.",
-      "image": "images/smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -994,6 +932,38 @@
       "image": "images/kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o",
+      "headline": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026 - British Vogue",
+      "summary": "",
+      "date": "2026-12-19",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "19 Dec 2026, 02:30 PM IST",
+      "brief": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026. Covered by Vogue and British Vogue.",
+      "image": "images/smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
