@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 21:27 UTC",
+  "generated_at": "2026-12-21 21:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:04 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "22 Dec 2026, 02:29 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:04 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "22 Dec 2026, 02:29 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:54 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 79,
+      "items": 82,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:54 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:38 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "22 Dec 2026, 01:39 AM IST",
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:38 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "22 Dec 2026, 01:39 AM IST",
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:54 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 03:27 AM IST",
+      "newest_age_hours": -0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:20 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "22 Dec 2026, 03:16 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:30 AM IST",
+      "newest_ist": "22 Dec 2026, 03:00 AM IST",
       "newest_age_hours": 0.5,
       "error": null
     },
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:28 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "22 Dec 2026, 01:54 AM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:51 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 03:13 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -135,31 +135,128 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:42 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 7,
+      "items": 8,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 08:47 PM IST",
-      "newest_age_hours": 6.2,
+      "newest_ist": "22 Dec 2026, 12:53 AM IST",
+      "newest_age_hours": 2.6,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 02:57 AM IST",
+  "generated_at_ist": "22 Dec 2026, 03:27 AM IST",
   "story_count": 7,
-  "us_count": 5,
-  "uk_count": 0,
+  "us_count": 4,
+  "uk_count": 1,
   "us_uk_count": 2,
   "category_counts": {
-    "fashion-week": 5,
+    "editorial": 1,
+    "fashion-week": 4,
     "celebrity-style": 1,
     "red-carpet": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "5-new-films-tv-shows-that-are-essential-viewing-over-the-chr",
+      "headline": "5 New Films & TV Shows That Are Essential Viewing Over The Christmas Period - British Vogue",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/engagement-ring-trends-2027"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdV84bkNlT2NsRHMyOWd5VXo0RmN0d1QwbTJQaFAtblc2LUl1OUVTQkpVOGdKQ2Zwc3AxekotbXExTXBkYUI2QzRVQmR1Z1dzZzZfTEVTZjJ0VEhSMVVTdEd4dkNMR3RrQnBrMldNdkxveXBFOXNrdVZHZmY3OG5mZjZn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fdEVwT0RaUWpRbDR2Q0dGQjJqU2NrV0ZvaDRQa0dXYlRiVEFUODVfQmZkdzNvcGNsczhYaWdJS1E1ek5XeXpkTFdHcXJFR2FRVHgzZDFYSEtRSGgt?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56dk5fLWJIY2I5dkRoSW1MSlZIN3E1bF8waDhuUzYxbFhGN1Z5ZkV4NDVkY2ZIbmw3MWNSazRfdTJJcTBwTXhuY0g4QUNpdG5MQjRhWUxUX0VwdFdOdzhIRUxpSV8?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01T3RXLWt6TkdOYy1JOTl4cUIyOGxfWG01Y3J5ZUFlSnQwOEp4X2dJTndxWFg1LUxNcEh4QzFtVjk2R2wxWjNxMm9FUVZCMG9tZV95emdNbnFjRm1WYl9Za09pWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TcDg2dUZDY1dKeEF1bG83UTRRWHppN1pEV0xRMF9IRHBEcXUxZldlZzZhNnNBTW92NGtyOWRuVVJxTUVrUkNEZkowNFlmcHRjM3kwVTNMeDRzQWxUX1NXc2JwdHVUaWYtcG1fUExTUUVKcDl4cFNR?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByLW8tYU9DcWh3NzNFaHNUNjNnRzVXbkdvdFIwQXZjOHhObmpNeTRacF8wV3RobGJlS2xlVXRnWktjbXFHOWVYV1lQd3FpUzNwRDV2eHdwTFd2MjZBblJZS3JlcVNKQVBTbWhFUF9GTVo0M0k5bjkzM21n?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9INjZwZnFXS0otZlVGczdRTFFtMkpHMzA0c211ZmJyQzRQRE1GU2NHOS1Wb0lqLVE0QUJ3c2U4OTlKQk01M3pQODVaNnU0VEJmYlpDcFpaVURHampzZXB3LUVsR1FfdE10aHc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBndTFYSWliTTRuNjdfMGl4R3JBZGxuZjVJU1ItQWlwcjZKNV9TbXpvRGd2NWlPN0lQYUVyWHZtYWJDZ2hiSGV0ektPV2s5QjNsWXRWaDJhTTd5SUY0emo1VDZhM1FzaEk?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 03:19 AM IST",
+      "brief": "5 New Films & TV Shows That Are Essential Viewing Over The Christmas Period. Covered by Vogue and British Vogue.",
+      "image": "images/5-new-films-tv-shows-that-are-essential-viewing-over-the-chr.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
       "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
@@ -193,6 +290,11 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Day1vZTJvZU0tX05val9IUFlWS0FWMUZ1QTA2TnA4b0lReHExXzU2VjMtOUg1cEFFTXNWbEpXdzBjNFpITUROcUEwMWpQMzNRZEN4R0gwX2RzUGVBNldqa29MU3rSAWpBVV95cUxPNHg5QTJQWW1VVVBodWhIck5lYTdpWHRRQ1paUVlRWUdNd2xNaDNYZG1yckFXX1NONGtVQmdhVUlORUkyOEU5S1pZM1lrMGVUNEtrNmYwQ2xRTWdDWmlFd05DZXRVaTB4cl93?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aDEtMjFQdjM4ME9QdG9iSVNjb1FoY0w5a0swVURVc0Fnazh6NzFlMkhEVkprWW5FQndlUTlmUHVOdXY0VUdvTkF4cG5RNWJDOUtUZnluODNWQWJjQmM0VEdnLS1jamY2MVFXT2s4N0RXbnlya0cwdg?oc=5"
+        },
+        {
           "outlet": "The Root",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTFLM2pzbHlLRzAwUTlXbUVQdFBTZGlpb3NVU2FsaWwyWTgyX2RjcUI3QlFpYS1hUzRXR3N0U1hSNGVmdnRrVTRkNUpGcFU0a21jU0FwUXMtaTNNLWM5RjdLNm5jSWlNZmxpdHh5VTBJaXlVQVFOMm9aa1lHYktlT1prSlRoN3VRYTJ0amRsNTdXUQ?oc=5"
@@ -211,11 +313,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EdE5NMWZHQmI1TjVXNUNnaWM1dXhmMU01RlpUTXVBWEc3T0hSSGpBdU12aUxZcnF3Ri0tcmh5THpoeElwM2U4QzJ0SG12VTE2NHdjQTFVQTlCQ0Vzc1NUbmR2SDNnTngyVl9IeEgtdHNJX3BE?oc=5"
-        },
-        {
-          "outlet": "ELLE Australia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOF9qNWw5cFdhd25YVHBrQ3lKajdITDhfbktadElNLUpWWjlVdnpiNE1JcTNOV0gyZ0xFRXVvTmdJeENDR0lpSFZpZ1A3bGIwdmM5azhvRWhYU2FUZzNDa2xuUktvc010eVlBbi1fNmQtak51ZTVROFE3eVZzUmJWYVVrbWlJMlhCSTgxWG8wN0puY3Fo?oc=5"
         },
         {
           "outlet": "Yahoo",
@@ -265,6 +362,11 @@
         {
           "outlet": "Harper's Bazaar",
           "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74678394/meghan-markle-best-fashion-moments-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
         },
         {
@@ -303,19 +405,9 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VN2ZIMG5oa0pWLTVkUzh2X3plQm1ScWplVUNLaDBKMU1FcjlOSHBIako3MjJBVDdMeUZXRy1ZVVZpR3pMTzVMZVNkaHI3U2VhZ05kdlR2bF9GV2xJUjB0WGQ2cG80ekh4MU40Vl9qNHp2RE9PRDVxc1piVmQ?oc=5"
         },
         {
-          "outlet": "L'Officiel Philippines",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5"
-        },
-        {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEZ1dG5Dd0tQcS1GZWM5bVdZRjl5ZnpJY19RZ1luMm91YWJPU3BDNjJEbkRWNUNlcngyTmQ3OFp4aTg3U0lqMHh5VUJYWk51b1RaYW9BMno3X08yb3V0dUFnZ2hWczcxdzZ4VGhIdGVVeHY0YnRIWGJkQ0NEUERqWC04TWw1YThCcE1famJB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oRk1fdFpsVzZXOU5tVXJOZThGdGY1NWtrSTNSb3BaUHl4WmVHMUg4UjJfVzNQdVJsMUk2ZV8zTGZ1eHB6Tm9laU5uSFAwcE94MDNnaGc4Nl9aVE54cFBNUE9ZZEZjbGxXbGdzZ2h3M2I4My1yaXpoTkkwc3c?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -331,11 +423,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaG53WUNESWx1U2RIOHJhTzNWdmUzaHJ1ZWdJT1RzM2ttbkYwcEdPVmJydUZaX1dIRnR2M2RTVjEyM19pd2FpTHlwaHJWWklodGg0V2RPdkEtUWprc3lHQ2k5Rm1zZXByZVZtS1Q0RGtYUDczeXpBeGNOTS1meHZxY3k2aWs?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84V2NFZTlHS2psMmxSM1JUNnpsaDZmS3J1dXhMdkRuaXNwdk1lM1E5cEdqcVBXNXZ1WjRKa0FONHV2YUpJZnB2cjQyYVhaMDZoOEtuZ1pfZUtFb1gwZEp1emlOdEFtWWptcEhyRGN3SUpQTVBZZ3ZkRQ?oc=5"
         },
         {
           "outlet": "Elle",
@@ -365,6 +452,11 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZNXBMeDZmZWZ3R2ljOW16WG4wRGxhSnFrZFQwSlB4YUhIVFliLXdKdjRQLTdVZnlOeDV6VVh1SldyTkxOWHU4bDFiVHMxd3J1Tm9FN0NLMDM0OGFQLVRJWjFkZTlocmw0RG5WTm1IbE1sbUxsbFpTTQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QeGducVJGb3dvbGpCOW93UkJfbDlWcGRjT1IxanlvUGtaRjZfcldFZmg2dHhCOW1hbXVBRjhNVVZURnJlRkIxQ3ZGbWlFckF2cG80XzY1b0pKV1hFT1BPU0dBN281emdGWERKV3hXbXNuM19vNmVZ?oc=5"
         },
         {
@@ -381,6 +473,11 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHN6cjhzUlhZNUMtX0ZOb2dESkx6eEVic3JxaTJvVUxCY3JGMk5YNEExYkxXQ0wzRHdaTzBOakpsSl94SDlXOG84NzhKMlBKeTU0R09jb0ZVWUdvZ3ZxUmt5VG9qTC1qc0pZVk5jSEt5UWU0czNkdkNYczZqejM1dmZqTGU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9scXhDQVpteXFGSUpXNXByM0p0SHpfSmphTWFpUzFONXpGOXR3c0psdFlJaDdDdkVDZHVBSlF6LVRzM0RreWxndFVESFBWTnpEZUNfakJpSmdlUXpxY1hhU0VuTnNJSHZrUmszMUVSN0tucW9JbGVv?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -405,7 +502,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KYnZ1aFNGcGQtdzBUdVk4cW95cFVlWkdfUUpfY1BVOU9nY0FDaHRZSkk1SmxnaUZaRmJNeWl6amstNTNPMXRnV05DQlEtSEhLdmFjc3FLaUFyaG8wRjJwZ0RCcE9uX2VSMEpDMW9keklTTU1NbVpwdXZLMm8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uQlNzbHNSdVBsblNmdHQ4Tlhvd3JRMGNLZzc4LXBGMWktMXBXRTZNS3JJTXNmejRSRHpUQXRwczRSdlRWS2NQbUpYMWNyOVhyVUx0R2dYZ3lqdnoyS3gybk9tVVBPbWc0OFMyekNIeUxYdkdXV2pUZUZB?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -425,17 +522,22 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yNzcxZGRVWVUtb09keXVPeDJndTJBMDhsal9hYTVJdFJyb014RGN4TmNmSE1DbWFyNC0wSFdaVmFFRUhJcnlfbHBHbDJETnJQeFVfak14M0lSR1lsU3pYRk1fajJjZl93MWtJeUFRUmttX3M?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWZuMFBoc0hiYzdmQWdfN0Z4Z2hOd0l5Y2lPdE9adTAtN25veUhYSF9Hd2N1ZzBQTU9OZEZaa29ZQTBYTGxtMlRySmRPWXRvVE1fWVZaUTdBUWtfVWg4NFh5N2dSZjQ5OWk4REdzMllVbGJmZlRBRE9sd1BDR0xmRA?oc=5"
         }
       ],
-      "source_count": 20,
+      "source_count": 18,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "22 Dec 2026, 02:04 AM IST",
-      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 20 outlets, including Red Carpet Fashion Awards and Luxury London.",
-      "image_credit": "Vogue",
+      "published_at_ist": "22 Dec 2026, 03:16 AM IST",
+      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 18 outlets, including Red Carpet Fashion Awards and Luxury London.",
       "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co",
@@ -606,52 +708,15 @@
           "outlet": "Zee Business",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVByZ2d2MkdhZlRab0NQUHRlRi1WYUhFaUlpd244RTgzc3F4SDJ4RDN3dHdCT3FwalpPOG9fb1dpRE5QS2plMDNBN09XTExhNGliUGlLSnRDUFJFTGRoeG1zYzA5WWZvXzY4M3BZVUx5ZWZSLVVoMnZxcWIxX3owR3o3RmJ2TEx1RllfYjhacGllbnFXa1V5d3NHcDV0Q2NkUVd0WXdXMFZ6eXR3SHZwS0RHdlhNTTRuSjlGZWlSZGVNbkRRQ2NyMDVZQQ?oc=5"
-        },
-        {
-          "outlet": "India.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTNUODloUTZ6Q1E2aFppajZtN0Y2NFZJT0VWczJQdDQ0QnU4aUEtUS01c0ZSXy1QMkFoX2NaQnoxYk04eDNNUE9CTjRNNXBkemRNVmItRkNIWFBNRHRnQ0lsSm0wbW94S3YxTWotVGFIeUlrMkYxOWc1eXpxUmZ5OWZvdGdjYVhtQkpWSlkyaUs5ZnRqX252bjBXT0tCSkFhSzYwdGN1UGl6dXM5ekViZkVidnRvcGh6blN6QnFKa29CdFhHWGxZ0gHMAUFVX3lxTE5mYy1pZW9UNlI5czhnMUZheHBZVlh0YUlPWUF1WGtYS3NHQ0NsYjZhbmU1RzVpcTUtbFF3ZjZZOUY2M2VOVWlQTVVkVTMycVZaYWxacXhSWER2VXRPUkNVcmhYQ3FhaWJDc0dvU1phRE41U1VSUWE3ZUdaclJITE5OWXJRcTMxV0hqVFY0dS1RNzZ0eG45MjhGUXFLUUtqV1BlNURYdnAxYnFGbVZtb3pSN3dKVXJQTS1ZNE1iekk2YUFKUGdCQklzLTFsUQ?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "20 Dec 2026, 12:56 PM IST",
-      "brief": "Zee Media Fashion Week 2026: Leena Singh, Rina Dhaka and Sanjana Jon showcase collections on opening day. Covered by 3 outlets, including WION and Zee Business.",
-      "image": "images/zee-media-fashion-week-2026-leena-singh-rina-dhaka-and-sanja.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "nigerian-fashion-in-2026-on-and-off-the-runway-the-guardian-",
-      "headline": "Nigerian fashion in 2026, on and off the runway - The Guardian Nigeria News",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vietnam.vn",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JN1Z5Ym1rRGdHaE9RdmtpNzVsQ3FYdUVNRG9qbUp6eTRXV3ltWGF6ZEV2MkhCQ05ydi1NX1N1blcyc2hIZ2NkRHZFQXpwVGZJcTl1ZVRQQ29rME5SZDFZM0gxU0syNFE?oc=5"
-        },
-        {
-          "outlet": "The Guardian Nigeria News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YclR1b2RtU1JqdUV1bVRYYlFoYXl6NnBrbmFGNlN0Z0xtQklfZ3BhdGtjbUtwdnpOOENTX2hRSnlFZ25DZGtiU2xmWGtvTmNNQjdhd0pmWGp2SW9iRUZMQ2pvV3NZMlBjaF9yNTVra3kxbDJhbmpfaHFnMmo?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 11:21 AM IST",
-      "brief": "Nigerian fashion in 2026, on and off the runway. Covered by Vietnam.vn and The Guardian Nigeria News.",
-      "image": "images/nigerian-fashion-in-2026-on-and-off-the-runway-the-guardian-.jpg",
-      "image_kind": "photo",
+      "published_at_ist": "20 Dec 2026, 12:56 PM IST",
+      "brief": "Zee Media Fashion Week 2026: Leena Singh, Rina Dhaka and Sanjana Jon showcase collections on opening day. Covered by WION and Zee Business.",
+      "image": "images/zee-media-fashion-week-2026-leena-singh-rina-dhaka-and-sanja.jpg",
+      "image_kind": "placeholder",
       "image_credit": ""
     }
   ]
