@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 10:24 UTC",
+  "generated_at": "2026-12-21 10:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:03 PM IST",
+      "newest_ist": "21 Dec 2026, 03:39 PM IST",
       "newest_age_hours": 0.8,
       "error": null
     },
@@ -17,7 +17,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:03 PM IST",
+      "newest_ist": "21 Dec 2026, 03:39 PM IST",
       "newest_age_hours": 0.8,
       "error": null
     },
@@ -26,8 +26,8 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "21 Dec 2026, 03:50 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -35,26 +35,26 @@
       "ok": true,
       "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "21 Dec 2026, 03:50 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:15 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:15 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:53 PM IST",
+      "newest_ist": "21 Dec 2026, 04:21 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 13.7,
+      "newest_age_hours": 14.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 45.4,
+      "newest_age_hours": 45.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 9.9,
+      "newest_age_hours": 10.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:53 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -126,33 +126,33 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:36 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 32,
+      "items": 31,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 7.1,
+      "newest_age_hours": 7.6,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 03:54 PM IST",
+  "generated_at_ist": "21 Dec 2026, 04:24 PM IST",
   "story_count": 13,
-  "us_count": 8,
+  "us_count": 9,
   "uk_count": 1,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
     "fashion-week": 2,
     "editorial": 1,
@@ -203,21 +203,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVNwWThDdHhTNUREQzdPZG1nRkJjaEpWN3Yzclk2aEpvNjlPM1pzblVhTlhPUllsZ2ppR2EyQ3JVNjRJTElCeWJfdUhKSTBYMnJRaDM1eUM5WmNWRUJUQ2tDdFM1MzVsWWFyS3FfVUprZmFsWUFnM3o3NzNYODhqMFBRTXdndnBoYmdkYw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HNDFNZTRmdnk2MERELVJOejlsSXFrS1YybFdpMkdlNUNiNUtJN0VfYS1sU2dERzhldTAwcm05dUxCeXA5cnNHNU56YmRPbThpelhLd2VaQkFZLVEtWU52VmJvYWtabDhkRURmUFYwTjZ4dzRuODdGOUJmbHo?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VWnJRTEt5d1Raek1VclVmMTFMNC1rTkp4ZjZ4V3B0LTYxdG9mWWkzSjl3dUtHenJNUldQd0dteFczUjBUR3MzOHJtUFZ3X1Q2bFR1cmRBY2lHRmRnZm9jQ21TcnBHQnFzU2VjcGVaTkNtdE52RWJXLUpB?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -327,12 +312,27 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZU81bER6d2RDcE9ueDZnU25tZDdlSG5MUjhUb01TYml1QVpIS3dPbWtnRWlPNG5lem5RN0pqd0pkZFI1MFY2Q0N4dlVVMU9BZi1YM01BemZaM1ZVVk5rc3lRZ1M1a2tPM2UxMm80aS1ZLW9ld0E?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pVm1HSWk3endoeG1mVjZJN2hIZWNPTTFKY2RiNjc2UE1sUktQdXhYUnNPTnpZQXo5VmxUNnpDVTlIUXBYMm9JcFh1QkN5VG1IQ2p2ckVGQ0JyeWlhakpuREpOOGt0M0d2MmRnaHMxRG53OFhYcUp1THJ3LVFtUQ?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43WllhU1pQR0Etc0xLal9YZUc2dmtqTlIwamljanFCbnFBbGZCdktNQjhLMmloZXVfNUMtaG5Dcm5QRTk0bUo2Q0NLdUU5ZXM3ZDhZaXYwLThFRnFiLU1VcDB5WjlGalJyTEZCa2dVU0c3T2g3?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VWnJRTEt5d1Raek1VclVmMTFMNC1rTkp4ZjZ4V3B0LTYxdG9mWWkzSjl3dUtHenJNUldQd0dteFczUjBUR3MzOHJtUFZ3X1Q2bFR1cmRBY2lHRmRnZm9jQ21TcnBHQnFzU2VjcGVaTkNtdE52RWJXLUpB?oc=5"
         },
         {
           "outlet": "Who What Wear",
@@ -565,11 +565,6 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85YjB0Y19SOW1NZ054bDMwUE4ySjFpUDFNSUJOVDJWZXNJcUszcVJSR2xhazlzX1lhWTJYcGpwa1NyUmdtT2s3YXFsY0dXVkhiYmZoN2ZmMlI2YVFzb096UTRISUhsRFdqVjQyNU0xS2tVOWNrd2tGTHl3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5M21sb2JqaUh0c2pESFJGclo2UlF2RFV3UFF2emVqRnk3ZmpvYy1JNVVJZTV4ajJ3OWV1MXNSZzUtRk4wcW1NVHlpQVF2QnZMUkE?oc=5"
         },
         {
@@ -601,7 +596,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:06 AM IST",
+      "published_at_ist": "21 Dec 2026, 06:39 AM IST",
       "brief": "Video | On the red carpet of the RTÉ Sport Awards. Covered by IMDb and RTE.ie.",
       "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
       "image_kind": "photo",
@@ -701,7 +696,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUlzT0g1Zlk2dlgxRllXRjd0UDV1Yy0wblgxUElNOEFmU2x1S01oUl81RGtKLTE1cG15SzFlQzhad0k2TFo2Q2EyNEF0SjhDN0pfSFNtN2d1aGlFU3hzaTVPc19PMGg4aDRtRjBCQXFDT3ZrdlZ0WTFGSTFFbDYySw?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -790,7 +785,7 @@
       "headline": "We asked 20 celebrities for their travel style hacks. These were their answers - SMH.com.au",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -806,18 +801,13 @@
           "outlet": "The Age",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGJJYWdqaHI0YnhJbmVTc19OT0RwSlpwR2Rzd0dfZjc0VVBZYVlPTUo3aFFUR25oQU5ZeUw3RWFlS2UzZHc0NGY0YlFjQzFocEQyTENtZ1Jfbm1MY0VjV0dHUURNa1JJcmFjZVpFbFA4eUxEUXBlam5tMDNDZjNNNE15Nng1VEN0c1F1dF9lRnVWbG9CM2NSUW5GSlhLSFQxeWFZb3FpMUs5YmxuTGg0VFNHUWFmZ2RoNDFJT0FTa3Z6OUhqOXVjRTRDS09UbWtQUTA2Wl9sT3FnUQ?oc=5"
-        },
-        {
-          "outlet": "WAtoday",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWxjMlVvbUhEczRPYjE4bE9MQnJUdFIyZlVMMUhLNGhfUFJoLU9zbGpqaXRYYUI1UHE1SlZXTlNENks3bVF6VnlXME5vcXA1U1ZQei1wOXpqZ0d3aTFEOGFWUEUxbWZZb3pwVVN0WnMzbHU3YS1RVVR0bzR2b0hCS2ZGeVpxZS1rVC1naVVhZHlKTldJRzJHSlJmNjZCYjI2NVRqeEdlUVJpcHJaSTgxTkdTTVhnd29rVjRodDB5Njh1R1hjaUM2a3BoM3hNS1VqU1UwUU5xZmFVOTQ?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 11:30 PM IST",
-      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by 3 outlets, including SMH.com.au and The Age.",
+      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by SMH.com.au and The Age.",
       "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
       "image_kind": "photo",
       "image_credit": ""
