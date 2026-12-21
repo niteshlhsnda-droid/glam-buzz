@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 12:24 UTC",
+  "generated_at": "2026-12-21 12:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:27 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 06:04 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,34 +17,34 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:27 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "21 Dec 2026, 06:04 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 60,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:50 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "21 Dec 2026, 06:07 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 70,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 03:50 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "21 Dec 2026, 06:07 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:30 PM IST",
+      "newest_ist": "21 Dec 2026, 05:57 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -53,7 +53,7 @@
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 05:30 PM IST",
+      "newest_ist": "21 Dec 2026, 05:57 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -63,7 +63,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 15.7,
+      "newest_age_hours": 16.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:49 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 47.4,
+      "newest_age_hours": 47.9,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 11.9,
+      "newest_ist": "21 Dec 2026, 06:16 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 04:43 PM IST",
+      "newest_ist": "21 Dec 2026, 05:14 PM IST",
       "newest_age_hours": 1.2,
       "error": null
     },
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:36 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -144,24 +144,117 @@
       "items": 9,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:59 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 05:54 PM IST",
-  "story_count": 14,
+  "generated_at_ist": "21 Dec 2026, 06:24 PM IST",
+  "story_count": 13,
   "us_count": 10,
   "uk_count": 1,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 6,
-    "fashion-week": 4,
+    "fashion-week": 3,
     "editorial": 1,
     "celebrity-style": 2,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-best-dressed-stars-of-the-week-went-fabulously-festive-v",
+      "headline": "The Best Dressed Stars of the Week Went Fabulously Festive - Vogue",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Root",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTFLM2pzbHlLRzAwUTlXbUVQdFBTZGlpb3NVU2FsaWwyWTgyX2RjcUI3QlFpYS1hUzRXR3N0U1hSNGVmdnRrVTRkNUpGcFU0a21jU0FwUXMtaTNNLWM5RjdLNm5jSWlNZmxpdHh5VTBJaXlVQVFOMm9aa1lHYktlT1prSlRoN3VRYTJ0amRsNTdXUQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Vy1qSzRwdFRoWDVRM2hySHdERzFIdWRPUzhHN0RjckJoYlpCbUNlYy01SEVtWWFUMHdBUzVacEJlWmpvOF80cVhLY2NEZGYwSUp2RXlsQTA0QmpMdTc3Y0FfYV9pTmU1Q2xsdzRvSDNjWDFVenVfZjdxV2k4YlE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IYVhzaTZQTXcwdDhUMi1rOUphWGxnQlU3dVFYdWJKX1lFNnZkc19xeGpySzVwSVpYTV95Y1FHX1ZwQmt4UVFiWVVCeVBXcG5QVFM5anBuY0tZbGxVb2VucGdUUDRrRWF2dXNYeHBKMzBxNEhu?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUlzT0g1Zlk2dlgxRllXRjd0UDV1Yy0wblgxUElNOEFmU2x1S01oUl81RGtKLTE1cG15SzFlQzhad0k2TFo2Q2EyNEF0SjhDN0pfSFNtN2d1aGlFU3hzaTVPc19PMGg4aDRtRjBCQXFDT3ZrdlZ0WTFGSTFFbDYySw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 06:04 PM IST",
+      "brief": "The Best Dressed Stars of the Week Went Fabulously Festive. Covered by 4 outlets, including The Root and Vogue.",
+      "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "make-a-wish-kids-walked-the-avengers-doomsday-red-carpet-imd",
+      "headline": "Make-a-Wish kids walked the Avengers: Doomsday red carpet - IMDb",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MNW91QUh0VmFILVQtaFozYk9vLWE5TlFYTXN3eFhjVURuUW9yeFl6R3JJYnREZVZfRThzdmxmR2FPVkdyM1B5NWRtT3Jzbk5fX3V0QnQxWXg3NUZrY0RVTlI5aTdpSEU?oc=5"
+        },
+        {
+          "outlet": "Disney+",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjZrbDZBMDVtU290SnRCMEplblNsamFaNElDdVpCbkNsNTlRbGUtbDJ5QTh6bnJ3Q0RqN2Q0ZnVMYnVyU2dBcDYxOTJUNXNnWTVKU2lOYUxCV0d1aWJEeVBZc21DOEUyanBkWjlWWlVzZkQ3Znctcl96R2p1eUZReEVMV1FTOUpsSExN?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "21 Dec 2026, 04:58 PM IST",
+      "brief": "Make-a-Wish kids walked the Avengers: Doomsday red carpet. Covered by IMDb and Disney+.",
+      "image": "images/make-a-wish-kids-walked-the-avengers-doomsday-red-carpet-imd.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie",
       "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
@@ -182,7 +275,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85YjB0Y19SOW1NZ054bDMwUE4ySjFpUDFNSUJOVDJWZXNJcUszcVJSR2xhazlzX1lhWTJYcGpwa1NyUmdtT2s3YXFsY0dXVkhiYmZoN2ZmMlI2YVFzb096UTRISUhsRFdqVjQyNU0xS2tVOWNrd2tGTHl3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -193,21 +291,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJZU9yQmw5YVE1djlweHphUmZzMF9sV3lYa3UwVENRVlRyemdzWHJnMXNPZ3ZTZHZkOHlGMnR0c2l6VzFjcE1KWnZJNy1naGxO?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNei1Jd2dzZ2FhVWw1dHUtOTdhUEE1YWIxMU54SkZyUVREbzhuRjBsVUxsdm1Bb2Zta2gwQXN3cTlkcHJVUlMxV1d0R2QxRURQYl9hZUYtR2FZdVpKYXVzS1dRMnlRWkl6NnJ1ODB1WHFYOEJ5TXYwNW1aVE9rVmRvYTlZNlFTR191Q1EtMmwtOA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
         }
       ],
       "source_count": 2,
@@ -218,37 +301,6 @@
       "image": "images/video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "vadodara-fashion-week-5-0-brings-creative-collections-to-the",
-      "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University - The Tribune",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOWM4SU8tOTI5ME5UTklnaHNQSU4zM3NyZjhvbmlHU3V1Zk41ak1MOWNZenFaWXBoSElYSndyRjZrbFdKVzgyR1pZS3JhLUZ3UzFTOG1wTW93QVZNWVU0czZpbEZSYUdkai05bjU0MjF4NkVPSzVLZFBPVkFWSWZWTkZVSkw1T19LVk0tcTdNeDdnOXM5eGRLajZJaU96NDMyTTVUdnI0X25kcEcyNFp6Qnl4QkNZUXZpQ1ZXLVJNcDZjTlNqQ1JiS3dnQdIBzwFBVV95cUxPT2ttejNuUk5tS3JCNGowSmEwYjVBaXRzcHI1MjA2b0hOa015Q1JEOVoya1p1R0NiekxTUzRsMy1pdU02Q09HalI0cG91NU84bC1oTzNkYWxiNGNVa0VsWnQ0SVRyQm1KYzdGMFNoWkNWOERIUUFDWlBxYjlJb0xVQmtRUk5jb0g2cDVpS3pDSkdTQVQ3c1dfZzNkYkxEcGJWYURkaHVGMEtRdnF2cXZvclZlQ01Hc3FPSXgzYXdLOTdQYU4tOVZOUmZUMm1WOUU?oc=5"
-        },
-        {
-          "outlet": "TheWire.in",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcHdzOHBhRGNNU0wzb0pzUm1ZWmh5N2hRUmFnYnVSNHJGeTFORzZnRk1lTXRWLV9KNHJPR1NOS2Y1ZnJfWnhBcVlTNzA2aUtMRDlnWm84RTF6MXRUQlA5NHpUSlU3V0FXb0U4LTBXdDZqQnJFQ0RSejdjRUt1VlpKbkstUnhjTXlvMTk4cTFFeFhLVkNOWkY1RVBwR05YQnpFYXdVeUdoMWFiRzE4b3g5ZF9kOURjU0x6eklBaDZreG9oTm82YW5pZVZoV1A3UTZQcDdzeUtXSXVHZmh3alp2cjd3RDPSAeQBQVVfeXFMTnB3czhwYURjTVNMM29Kc1JtWVpoeTdoUVJhZ2J1UjRyRnkxTkc2Z0ZNZU10Vi1fSjRyT0dTTktmNWZyX1p4QXFZUzcwNmlLTEQ5Z1pvOEUxejF0VEJQOTR6VEpVN1dBV29FOC0wV3Q2akJyRUNEUno3Y0VLdVZaSm5LLVJ4Y015bzE5OHExRXhYS1ZDTlpGNUVQcEdOWEJ6RWF3VXlHaDFhYkcxOG94OWRfZDlEY1NMenpJQWg2a3hvaE5vNmFuaWVWaFdQN1E2UHA3c3lLV0l1R2Zod2padnI3d0Qz?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 03:44 PM IST",
-      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by The Tribune and TheWire.in.",
-      "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "ines-by-ines-di-santo-fashion-week-collection-wedding-spring",
@@ -310,22 +362,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zVU1jbi1zSTdzLXBCQ3JZcDdtN3l3b3VyR1RMblRjb0hSRjNHUlZTcW4tWWlVd2g4MnZoaHNUMlJnNTV1OGwxWXZfTmZOTnhkU0VwYzVPaEhJSkpQVS11blZfYjJaYlpqRjROVnJlLW9leFE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91V2lLTXhFdEhsTzJNMlhXV2pkVlA3dTNOUk9ROFU2Sm9aUUhUWGZFUlNKUkJaQTNER1BWeE1qSHJUUzRsVXRDWjNJNkE0VXdNU0dUbFVLdHFfTTJrMmRhY3J4VlpzRWdaX2VTc3dkeFJJTHhO?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uQlNzbHNSdVBsblNmdHQ4Tlhvd3JRMGNLZzc4LXBGMWktMXBXRTZNS3JJTXNmejRSRHpUQXRwczRSdlRWS2NQbUpYMWNyOVhyVUx0R2dYZ3lqdnoyS3gybk9tVVBPbWc0OFMyekNIeUxYdkdXV2pUZUZB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zdmVMZU5aYzZ0WlVGTEp0cm5FSWVLX0w0TGFVemtZQlN5Q09oa2xCSGk2OENvMkNwRWx2VjVtWFliazhxdTVlUVB6WXhCWTZzQ2R2cW56UkJEMFh4OENsQWVSeUhndGRnYURET0FSN3BKQ0U?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjVpLWMwa2oxVTFaZzhuUlJ0ZXlGZU1PWUtHWjZRZWdBYU4ySmh0LTQxNmFCdDY0Y054V2FSSzJiQXdwNjdqemhqSGZ1T3FkeG9vUE9hUjhSRFhqcUZaZ3pkYzdZVllWbjVOSTd3T0tCTGhxSndkVlptcmNoX1ZNSjNn?oc=5"
         },
         {
           "outlet": "Elle",
@@ -390,7 +437,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zdmVMZU5aYzZ0WlVGTEp0cm5FSWVLX0w0TGFVemtZQlN5Q09oa2xCSGk2OENvMkNwRWx2VjVtWFliazhxdTVlUVB6WXhCWTZzQ2R2cW56UkJEMFh4OENsQWVSeUhndGRnYURET0FSN3BKQ0U?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3NsVE9vMzQ1bWw0c1NiMFRzQUxEUFZ2YXJhbVZscWZnamt4S0ZXa1lfaDhJOGV3dkloOG14NTdyOFotT2tCcVpCcUZvbG1SZC1tdmVkUk1wX3hxcmFrSVU4MWQ4c29yakhNdnFhbS1Zdi1uaDdOUWhTUW5jTnRSc01hNmpaZw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWGo1WGw3Vi1FTTYtQ2drS0xHbFpZYlQya2RrZGVwbnFzOUJfQzhreGVZVFNGX1lSRC1jbGd6c3RWdkJqTEtkaFdBWmlNbWlfamVFYTdJRno3dk5PVFRiQVQwaFNsOGZwa1U4TWdSaUlLWjJ3alNLczQ2b24wcDBYZTZMVDFmdw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -401,21 +458,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TemJFY2gyeUx2XzJNNHcyTndlT25GMjFyNGVzLW1HM3dQRTBGNDEzMXU2dUtrRU9TdERCWXNaX1M0V3BDN2MwZEcxbkdJZ0c0MVNsa01FN1Y5Z05yTXM4a3duOTk2LTVabFI1OXZ6aWNhaTVKX3UzeA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZU81bER6d2RDcE9ueDZnU25tZDdlSG5MUjhUb01TYml1QVpIS3dPbWtnRWlPNG5lem5RN0pqd0pkZFI1MFY2Q0N4dlVVMU9BZi1YM01BemZaM1ZVVk5rc3lRZ1M1a2tPM2UxMm80aS1ZLW9ld0E?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pVm1HSWk3endoeG1mVjZJN2hIZWNPTTFKY2RiNjc2UE1sUktQdXhYUnNPTnpZQXo5VmxUNnpDVTlIUXBYMm9JcFh1QkN5VG1IQ2p2ckVGQ0JyeWlhakpuREpOOGt0M0d2MmRnaHMxRG53OFhYcUp1THJ3LVFtUQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43WllhU1pQR0Etc0xLal9YZUc2dmtqTlIwamljanFCbnFBbGZCdktNQjhLMmloZXVfNUMtaG5Dcm5QRTk0bUo2Q0NLdUU5ZXM3ZDhZaXYwLThFRnFiLU1VcDB5WjlGalJyTEZCa2dVU0c3T2g3?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -469,7 +511,8 @@
       "published_at_ist": "21 Dec 2026, 03:06 PM IST",
       "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 10 outlets, including dscene magazine and la Repubblica.",
       "image": "images/ines-by-ines-di-santo-fashion-week-collection-wedding-spring.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "5-new-films-tv-shows-that-are-essential-viewing-over-the-chr",
@@ -638,38 +681,6 @@
       "image_credit": ""
     },
     {
-      "id": "avengers-doomsday-marvel-s-superheroes-gather-on-the-red-car",
-      "headline": "Avengers: Doomsday: Marvel’s Superheroes Gather on the Red Carpet - Hollywood PQ",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Disney+",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjZrbDZBMDVtU290SnRCMEplblNsamFaNElDdVpCbkNsNTlRbGUtbDJ5QTh6bnJ3Q0RqN2Q0ZnVMYnVyU2dBcDYxOTJUNXNnWTVKU2lOYUxCV0d1aWJEeVBZc21DOEUyanBkWjlWWlVzZkQ3Znctcl96R2p1eUZReEVMV1FTOUpsSExN?oc=5"
-        },
-        {
-          "outlet": "Hollywood PQ",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDZoeThjaFFWclY4RmVENG5BQmdEWkZ3ZWZVV1J4Z0toMmV1aUlicTNGVkw1VXRwZkZWNThFaWl6Z1VIVjBKMU1RbjUyUC0yRjFUZ0t2SjRFLTRKTTF6MWhkMVhLeGNMbTEtZU9TT0hJWkVPN2tBQktiTkE3UjM1UnFJb1JKeDNMbXRJMlFNM0dLaGpV?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 06:18 AM IST",
-      "brief": "Avengers: Doomsday: Marvel’s Superheroes Gather on the Red Carpet. Covered by Disney+ and Hollywood PQ.",
-      "image": "images/avengers-doomsday-marvel-s-superheroes-gather-on-the-red-car.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "danny-devito-makes-rare-red-carpet-appearance-with-his-ex-rh",
       "headline": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids - E! News",
       "summary": "",
@@ -698,63 +709,6 @@
       "published_at_ist": "21 Dec 2026, 05:41 AM IST",
       "brief": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids - E! News. Covered by Yahoo and E! News.",
       "image": "images/danny-devito-makes-rare-red-carpet-appearance-with-his-ex-rh.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-best-dressed-stars-of-the-week-went-fabulously-festive-v",
-      "headline": "The Best Dressed Stars of the Week Went Fabulously Festive - Vogue",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Vy1qSzRwdFRoWDVRM2hySHdERzFIdWRPUzhHN0RjckJoYlpCbUNlYy01SEVtWWFUMHdBUzVacEJlWmpvOF80cVhLY2NEZGYwSUp2RXlsQTA0QmpMdTc3Y0FfYV9pTmU1Q2xsdzRvSDNjWDFVenVfZjdxV2k4YlE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IYVhzaTZQTXcwdDhUMi1rOUphWGxnQlU3dVFYdWJKX1lFNnZkc19xeGpySzVwSVpYTV95Y1FHX1ZwQmt4UVFiWVVCeVBXcG5QVFM5anBuY0tZbGxVb2VucGdUUDRrRWF2dXNYeHBKMzBxNEhu?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 02:40 AM IST",
-      "brief": "The Best Dressed Stars of the Week Went Fabulously Festive. Covered by 3 outlets, including IMDb and Harper's Bazaar.",
-      "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -815,7 +769,7 @@
       "headline": "We asked 20 celebrities for their travel style hacks. These were their answers - SMH.com.au",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -831,13 +785,18 @@
           "outlet": "The Age",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGJJYWdqaHI0YnhJbmVTc19OT0RwSlpwR2Rzd0dfZjc0VVBZYVlPTUo3aFFUR25oQU5ZeUw3RWFlS2UzZHc0NGY0YlFjQzFocEQyTENtZ1Jfbm1MY0VjV0dHUURNa1JJcmFjZVpFbFA4eUxEUXBlam5tMDNDZjNNNE15Nng1VEN0c1F1dF9lRnVWbG9CM2NSUW5GSlhLSFQxeWFZb3FpMUs5YmxuTGg0VFNHUWFmZ2RoNDFJT0FTa3Z6OUhqOXVjRTRDS09UbWtQUTA2Wl9sT3FnUQ?oc=5"
+        },
+        {
+          "outlet": "WAtoday",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMWxjMlVvbUhEczRPYjE4bE9MQnJUdFIyZlVMMUhLNGhfUFJoLU9zbGpqaXRYYUI1UHE1SlZXTlNENks3bVF6VnlXME5vcXA1U1ZQei1wOXpqZ0d3aTFEOGFWUEUxbWZZb3pwVVN0WnMzbHU3YS1RVVR0bzR2b0hCS2ZGeVpxZS1rVC1naVVhZHlKTldJRzJHSlJmNjZCYjI2NVRqeEdlUVJpcHJaSTgxTkdTTVhnd29rVjRodDB5Njh1R1hjaUM2a3BoM3hNS1VqU1UwUU5xZmFVOTQ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "20 Dec 2026, 11:30 PM IST",
-      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by SMH.com.au and The Age.",
+      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by 3 outlets, including SMH.com.au and The Age.",
       "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
       "image_kind": "photo",
       "image_credit": ""
