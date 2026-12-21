@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 01:24 UTC",
+  "generated_at": "2026-12-21 01:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:44 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "21 Dec 2026, 07:08 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:44 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "21 Dec 2026, 07:08 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 62,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 71,
+      "items": 70,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_ist": "21 Dec 2026, 06:56 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_ist": "21 Dec 2026, 06:56 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 06:50 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "21 Dec 2026, 07:21 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:22 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 36.4,
+      "newest_age_hours": 36.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:16 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 9.8,
+      "newest_age_hours": 10.3,
       "error": null
     },
     {
@@ -144,23 +144,80 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 21.8,
+      "newest_age_hours": 22.3,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 06:54 AM IST",
+  "generated_at_ist": "21 Dec 2026, 07:24 AM IST",
   "story_count": 8,
-  "us_count": 7,
+  "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 2,
+    "celebrity-style": 2,
+    "red-carpet": 3,
     "fashion-week": 2,
-    "celebrity-style": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
+      "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVdXSXl6a3MzNnZNQ1hXMGdobWhoVkFwVmFqenlHcFo5dHBlN3pjdkR2YkpBbTROaDVTSHNNbHJuTzRMZHItRXp2YzJzZHFGblhMY05IdXlhcjM4UFU5VHlyYzltelFNQjAzb3FiZWNkaTMyZFdhaDFUb2d5RkJ1ek43eGNXV2oxZ3c?oc=5"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74752629/kylie-jenner-timothee-chalamet-coordinated-leather-looks-after-snl-december-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
+        },
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTFWSnVFOHo1aER0enBNXzlvSlBQVnpwNHE4UjNzTkJXT3F6aHhrMXlLblpLdkZ5bUt2OHRYcm53SUdWR3l5di1FdU9SRV8wNlZqLXNUdkdyODU5c0FIeWtadUwtaFNEYkhyOFNodHRnM1lYNmE5bGQ0bXNhSWdQNWdpYV9oVW4tb2xsUmhuZzJMX1h0ZjhNWTZ5R05fOVJTMDk1NlJYQjZ6X0pFTkU3bw?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXV4WFF0OTFMRzluTGFYQWw2NW1OaGF6Rm41MlhkbDFUMEJVNENYNjdKSlBwM2Z3ZFFOanVKZzZZUk5UVjJCcFZFN0UwY2JMZFhob1RIdnluRTlNd0JERmZwSEtBbHdUbnd5MUZXMjdhTkpraGhTLVdaSGhUMnhQN0k1S3QzYUNtbEFyUmcxQkJTMGhKZHhGTW16bjNkR3p0ZVRZaWQzVEN4UHVrVWk3SFI0b2JHN2ZGX3lpUkEtVk5OSnMxTHR4QVY5blc?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODhBOFAwdnVSR2dTeENJcXNyb1U0aE8yS055WTBaZUpNVTBkT0d4TXBWaHFWNmtPUkpWSGExRGJ1Mm1YZlpETmd4MmxDbndmQVppRjkteXJLSmRucE1tRXdTLVJGc0IxSDcxNHUzZDFsQ0lnaXlCT0xsLUJkc084ZnMxVTkzem9EYTNfOWhQWmJmRktWUVFLVXJMWm0tTTVUTlVMRw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 06:56 AM IST",
+      "brief": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL'. Covered by 6 outlets, including Who What Wear and Elle.",
+      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "video-on-the-red-carpet-of-the-rt-sport-awards-rt-rte-ie",
       "headline": "Video | On the red carpet of the RTÉ Sport Awards | RTÉ - RTE.ie",
@@ -181,17 +238,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrUktJSnlYb0FBcVdDS05xaFl1RnBEQUhjZGkyLWVKeTlEbUNEX2dJV2x4ZE1kemV3TVFLbTZQUWdNWTNsbVdobGJrenJTN1Frc1ZVaGFCM0o2Sm5KdnY1SEdBOVRVeHFFRzdLcGJTUFpqQWQ0R3dkVjZfc0w?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aUTdaMWp2NVZuNTdiZ1NkWjgwUEYzVVZvMG5IUXhvMzJUUU1hU29lYUxNUFpnUkYxV0xzY2N4WTg4enFsOE9kZUdteVllaFFpRERiTEp3WmVDNnY1UXViaEF6TjJaMWdjcjZHUEVSRDlZMzhYNU5Qeg?oc=5"
         },
         {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DTTBLcUdTMmxZMXZyeFFoV19OZFBhVVZEcHlxOGZlQjJRdWphUElkbTFqdUFHZ3hISDNlc0dkakFIWVdveXpvVkU5aFpBaGJkRkg0NjhPaDVIN1hCV0VjOHZZUHd4UQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNei1Jd2dzZ2FhVWw1dHUtOTdhUEE1YWIxMU54SkZyUVREbzhuRjBsVUxsdm1Bb2Zta2gwQXN3cTlkcHJVUlMxV1d0R2QxRURQYl9hZUYtR2FZdVpKYXVzS1dRMnlRWkl6NnJ1ODB1WHFYOEJ5TXYwNW1aVE9rVmRvYTlZNlFTR191Q1EtMmwtOA?oc=5"
         },
         {
           "outlet": "RTE.ie",
@@ -237,7 +289,8 @@
       "published_at_ist": "21 Dec 2026, 05:41 AM IST",
       "brief": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids - E! News. Covered by Yahoo and E! News.",
       "image": "images/danny-devito-makes-rare-red-carpet-appearance-with-his-ex-rh.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "ines-by-ines-di-santo-fashion-week-collection-wedding-spring",
@@ -252,6 +305,31 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Vy1qSzRwdFRoWDVRM2hySHdERzFIdWRPUzhHN0RjckJoYlpCbUNlYy01SEVtWWFUMHdBUzVacEJlWmpvOF80cVhLY2NEZGYwSUp2RXlsQTA0QmpMdTc3Y0FfYV9pTmU1Q2xsdzRvSDNjWDFVenVfZjdxV2k4YlE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IYVhzaTZQTXcwdDhUMi1rOUphWGxnQlU3dVFYdWJKX1lFNnZkc19xeGpySzVwSVpYTV95Y1FHX1ZwQmt4UVFiWVVCeVBXcG5QVFM5anBuY0tZbGxVb2VucGdUUDRrRWF2dXNYeHBKMzBxNEhu?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44RlkzNjYxU3FUcXQxWjlKR0hkbEFlSm0ycG4wRzZZWmR2M293czBmZVR4aU5PRXZCQ05CTDFXMGkwOV9kQnhSczZHa0JBbnFjelozZnc1aEhrNlhNdU9KRzJsbGl3OGNHM0VrNGVtdWFaQWlMU0d5cWtZcnpYLTA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEE1dkR2eUhuZm8wNlc0OU5VRExFcG1sZnU1VW1uejJWOTViMVRkaGozdndkUy0tcXFNazYySE9GZjQyWkVmN2g1M0JmVUhVTGM4VURwOEI2cnRuWnRjbjZxZThQR3pDdkxnMUpGZWxKUkw2MDNuSXN4M3RLdnU0cFlLT2pCR2lPYktpQW5B?oc=5"
@@ -262,24 +340,9 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkpRRmQ2WTFVeXpyVEhOSGw3TTdpMkFRUXFMelhtX2lKRkRsLV9MY2otMF9RUXF5VHVlV19SM3dORW1EejgxNmZ2emJTeEdiMkVpaGVkRS1VNm14TkM0NUI1SFR5NlJJeldJc2VSRkhLVTI3dHhnRlBXWEVqdERlWnl3djlvUlBMMEZEeTFCTlF5WDM1RWc?oc=5"
         },
         {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjZMM19kTWlBSXVBQ1hKWWNoNlVxcDFidVExRkF0dVNLdGlLZDNIQjdpWHVHY05oLWtOVHVsMzV4R3d4bXVOdUttWkk3N2NiMzRtcmJnWUFNZzRTLXVJTE9SUFVORkd2bHQzUUYyODRaUjNfYi1OekcwWU1xdmFzalQwZ1ptcGtwXzBvbUNiSkREaTEwNEFGcVJKMA?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74709267/best-dressed-celebrities-2026/"
         },
         {
           "outlet": "Fashionista",
@@ -290,31 +353,6 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/fashion-brands-production-strategy-sudden-demand-viral-2"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Y19mZXdoek54YzVQd1dsVVpyLXVvMTlENzZPYkM2S1dfYlZWb05TT2c1YnF2ejNYa1Q5OFhvSTM0RXBGRHFQbHF2amZMa1phZjM0REt6OWJ3TjE1Wm1UZEFUcUxmRDFVMmV0cW1ENGxsdDYy?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5td3h1RmNuMXd4X21ZS2dMemJoclBxbnp6Sk9uLS1JTTR2TXUtb1U4dlllRDF3T29HWVpNSzNldTlLUGNWR2M1YjJWN3pMZG9OM0J5dkpHeVdXakN1U3hTdS1IcXpfOUhLZW9TekV2TFV5YXM?oc=5"
-        },
-        {
-          "outlet": "Yahoo News UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
-        },
-        {
-          "outlet": "Femina",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1pjZGRTRDhxWWNrU3BGWUlNUm9IRTEyMENKemlVRWpyUTJJaTlGZjYyUWpENDhUajlKVk85WFBPVGtvMzFtYTV4ako3S1dQRmlFamVKa1ozMnhhXzEtVXRhNEYyM1piOU1IeGdDbGlteTh4dWN6VGpUTU1oSDhSTG85ZTFrMk5manlyb0hsclFOQ3kxRl9mQ1ZmcF8zcnFaLVYzRzU0SVFJNmU2cl9lOGlEVGp2cTRTNlNIdGVqMjLSAb8BQVVfeXFMT3BET3p2RVZyTDNDRlZzNWEyZ3YwM0xWN05nQjkyR21HaGV3YVM3R1ZvN3RLX3ZNZ2R6dEVmb0V0TmFiVUhzRVI5TUNLQzd2VWFPTzU5RmczRWRFcHVkMVQ1OUZ6WTMxQ2lNMjI0YVl3MU5vMFNCZnZkSHlTTHlneDY5RXJPTWhRWktuYWctTVVCLTRMTjZsclg3THQ4SzE2ZnROZnpjSFBqUXdSVTNiZjFYLWFfQnRMSUppa2ZSc1k?oc=5"
         },
         {
           "outlet": "Elle",
@@ -330,21 +368,6 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/story/how-to-style-a-flannel"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3RYekZZYWVxMUl0eWc3X01GTGZoMGJrQnZwZ2hLdVh3WnJTdklLV2Y1a0JVbE9CbDFZNk1TWHdVLTRscWpHc0FSdHJJT19YTWNDV05HSTdTLUVRUUNuOVVSWWxuRmFqa2RZblVDTXkwaG1zdXlLVHFWa29PbjgtRUZva1BqaXZsZElncUNBeTdIN2JI?oc=5"
-        },
-        {
-          "outlet": "Livemint",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGQzaUdlUDlLdUdsUTJha0FsMWpQenVaMDhfRG15Nm9wU0JONXprcVpscDhiaVRaM25WQXdRa1pCTXRSbkd6ZDFYOC1MZkdyM19iTVFaSlpKYXJRbGtkRjZSWDU5bkRtQm1YZVJuQkVtNDhfTmVNbnRmZjVNZ0hzVjdVNzRqY1c5c0c2YTc3bEdOZmdzaXpWTUNKcXg1T28wbUxiZnR0TdIBrAFBVV95cUxOamlIVnFWLU14NTFZS3Y1eEhFZGJzOGtMbjV0S0cwZnJEOUtQUmVmYkpqU2REcWZvLUdzMi1VY3BmMTh4YXVtSW5VNEFmS0tlZTA5UV9senpMdTdyRWxRbmJ4MjVWU3RKd0VZU2hpeTdBbDFHdUlYYWVJb1JlNXc3ZHR0M05aZmRINVlrOTk3OEpyUE5LcE9Oamk3TVhRaldrRWpBbHI1OERVMFQx?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MEtUWXlVMnFhenB1VnBqUzdNU2xwLWJqcnRkc1RBaUlqQUtGc2V6bUkxZnZzMXJyUS1tVkpkZzkyWERDRGVJcDhUazFjdFpnQUM2NG85a1U3WUpHeHNLdVU2WTNyTTlHdXBtVUdXUXdsUzN6SXZR?oc=5"
         },
         {
           "outlet": "la Repubblica",
@@ -384,17 +407,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RVXpIalJLbWRZZkh6alFDdmFQODd2MFBnTEE5RHN4QkJ1TDk5NU5UemlHWWp6VmNXcnhjRFZqempBM091ZUR6WUhDbWtfeWhLcHBYMXVXU1hnOUVnbG9ZNWFaaWp3NW9rbFBMQTQyaDRGTHpXdzZHR1g3cnZQNlk?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNtSlBoeGlSWkFfRUdvNEI3WXNEelpzcTNnSEFvVU1BcVByTFFfejZhcmFqek8zSFAwTmxMeGEwakRNdFc4bkQzd0xpZGxKSTNHZFFyQy0yT3oxUjNtNE84eVlaakducjY0cU05ZmxEb1JseXNxa0NJLTdhNTRsaw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMWZBRVp0NEZfM1RZYjhCR01pX1BlSG9vcWp5ckhNbVhUZWY3NHg4T2h6T0tDYmlhcXhHWFh4bGpqb2RfMTREOGNlSWI2emdMcUhRZ2V3cnBCOWt0M3ExWWVqbVU2cFJtYUxQZ1RualpBdW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CdmdIdk5xamtZcUd6VlVnM1FMYzNtVnJia1E0SkU3MnpYVGRHNlVZV3p2SDhvTVZVNHI3R0c0M2NHa21jOUx5WnA1cGxZeEpmN2xrdXlfeWpaalZEcV9BX01zeXZjOVpnUmw0X2s1bl82YkhnVkYtQ2JB?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -404,7 +422,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TME9odzhLQTZKLUNzQU54a2Y3WnAwZ1hERzctVXd4dHBnMW1MWjRLR3lfaVZrdG5VX0pjdEUtSG51bkxDTjUzQk5SX1lWeFdTcEFDQ0Jsek9YTTBfaWV3d0twSWtyTndqSG5uNnctOU9ybF95RG5EM3FseHVrWUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEZ1dG5Dd0tQcS1GZWM5bVdZRjl5ZnpJY19RZ1luMm91YWJPU3BDNjJEbkRWNUNlcngyTmQ3OFp4aTg3U0lqMHh5VUJYWk51b1RaYW9BMno3X08yb3V0dUFnZ2hWczcxdzZ4VGhIdGVVeHY0YnRIWGJkQ0NEUERqWC04TWw1YThCcE1famJB?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -502,97 +520,76 @@
           "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller"
         }
       ],
-      "source_count": 15,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 05:30 AM IST",
-      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 15 outlets, including Vogue and Red Carpet Fashion Awards.",
+      "brief": "Ines By Ines Di Santo - Fashion Week - Collection - Wedding - Spring-Summer 2025 - New York. Covered by 10 outlets, including IMDb and Harper's Bazaar.",
       "image": "images/ines-by-ines-di-santo-fashion-week-collection-wedding-spring.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
-      "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Marie Claire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTFWSnVFOHo1aER0enBNXzlvSlBQVnpwNHE4UjNzTkJXT3F6aHhrMXlLblpLdkZ5bUt2OHRYcm53SUdWR3l5di1FdU9SRV8wNlZqLXNUdkdyODU5c0FIeWtadUwtaFNEYkhyOFNodHRnM1lYNmE5bGQ0bXNhSWdQNWdpYV9oVW4tb2xsUmhuZzJMX1h0ZjhNWTZ5R05fOVJTMDk1NlJYQjZ6X0pFTkU3bw?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXV4WFF0OTFMRzluTGFYQWw2NW1OaGF6Rm41MlhkbDFUMEJVNENYNjdKSlBwM2Z3ZFFOanVKZzZZUk5UVjJCcFZFN0UwY2JMZFhob1RIdnluRTlNd0JERmZwSEtBbHdUbnd5MUZXMjdhTkpraGhTLVdaSGhUMnhQN0k1S3QzYUNtbEFyUmcxQkJTMGhKZHhGTW16bjNkR3p0ZVRZaWQzVEN4UHVrVWk3SFI0b2JHN2ZGX3lpUkEtVk5OSnMxTHR4QVY5blc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODhBOFAwdnVSR2dTeENJcXNyb1U0aE8yS055WTBaZUpNVTBkT0d4TXBWaHFWNmtPUkpWSGExRGJ1Mm1YZlpETmd4MmxDbndmQVppRjkteXJLSmRucE1tRXdTLVJGc0IxSDcxNHUzZDFsQ0lnaXlCT0xsLUJkc084ZnMxVTkzem9EYTNfOWhQWmJmRktWUVFLVXJMWm0tTTVUTlVMRw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74752629/kylie-jenner-timothee-chalamet-coordinated-leather-looks-after-snl-december-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 12:11 AM IST",
-      "brief": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL'. Covered by 5 outlets, including Marie Claire and ELLE.",
-      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "we-asked-20-celebrities-for-their-travel-style-hacks-these-w",
-      "headline": "We asked 20 celebrities for their travel style hacks. These were their answers - SMH.com.au",
+      "id": "smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o",
+      "headline": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026 - British Vogue",
       "summary": "",
       "date": "2026-12-20",
-      "region": "US",
-      "category": "celebrity-style",
+      "region": "US+UK",
+      "category": "red-carpet",
       "topics": [
-        "celebrity-style"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "SMH.com.au",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTd1cEU0czF6M3FGbkpYaUZsYXpUdkhPaWkwTGwyVzU1UXZrck9IM01TLTZXN2FZQWV0OVdwTFM2Um5tV3pwZk9KRkV4eTV6WWhObGstWnVpUnc5aXdiSUNXSmhWU1JQNEZXWkdCdmh1QV9ZbXBVcXlhb2xWM2xOc2hpcm5mdjZERTZUVnZxMklrSGtJeUdZU2hFNEhSMlVCVVZzY0JVc2JscTBheXp6ZklSTVJIT1ZfOGFsWmpKdkR6TV9BdjBxYzJKdGJTa3p2UkJVOG53?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3RYekZZYWVxMUl0eWc3X01GTGZoMGJrQnZwZ2hLdVh3WnJTdklLV2Y1a0JVbE9CbDFZNk1TWHdVLTRscWpHc0FSdHJJT19YTWNDV05HSTdTLUVRUUNuOVVSWWxuRmFqa2RZblVDTXkwaG1zdXlLVHFWa29PbjgtRUZva1BqaXZsZElncUNBeTdIN2JI?oc=5"
         },
         {
-          "outlet": "The Age",
+          "outlet": "Yahoo News UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMGJJYWdqaHI0YnhJbmVTc19OT0RwSlpwR2Rzd0dfZjc0VVBZYVlPTUo3aFFUR25oQU5ZeUw3RWFlS2UzZHc0NGY0YlFjQzFocEQyTENtZ1Jfbm1MY0VjV0dHUURNa1JJcmFjZVpFbFA4eUxEUXBlam5tMDNDZjNNNE15Nng1VEN0c1F1dF9lRnVWbG9CM2NSUW5GSlhLSFQxeWFZb3FpMUs5YmxuTGg0VFNHUWFmZ2RoNDFJT0FTa3Z6OUhqOXVjRTRDS09UbWtQUTA2Wl9sT3FnUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tTDBackFQbXE5dDlMbEpMbEJMc2RhVVdKenZZcnRNdmU0eUlnNVYybjd0QlZhZ1d0c0p6UmVWMWIwTlFzbjJCamN1X050LWlvbkcxRWlRQnBzalVCZUhZUExuWUljQ2pUNVdMVDhuWlplOU91RlU4?oc=5"
+        },
+        {
+          "outlet": "Femina",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1pjZGRTRDhxWWNrU3BGWUlNUm9IRTEyMENKemlVRWpyUTJJaTlGZjYyUWpENDhUajlKVk85WFBPVGtvMzFtYTV4ako3S1dQRmlFamVKa1ozMnhhXzEtVXRhNEYyM1piOU1IeGdDbGlteTh4dWN6VGpUTU1oSDhSTG85ZTFrMk5manlyb0hsclFOQ3kxRl9mQ1ZmcF8zcnFaLVYzRzU0SVFJNmU2cl9lOGlEVGp2cTRTNlNIdGVqMjLSAb8BQVVfeXFMT3BET3p2RVZyTDNDRlZzNWEyZ3YwM0xWN05nQjkyR21HaGV3YVM3R1ZvN3RLX3ZNZ2R6dEVmb0V0TmFiVUhzRVI5TUNLQzd2VWFPTzU5RmczRWRFcHVkMVQ1OUZ6WTMxQ2lNMjI0YVl3MU5vMFNCZnZkSHlTTHlneDY5RXJPTWhRWktuYWctTVVCLTRMTjZsclg3THQ4SzE2ZnROZnpjSFBqUXdSVTNiZjFYLWFfQnRMSUppa2ZSc1k?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelRTRG9OaGo3Z0lsVmxlX0ZPLXpMdW53SmVBQTg2WnJBNlJud29uZURtZ0pzNWwyaTdPT3c2bWZQZV9ka19pYzd2UzJ3LW5xYnZTemttT3FrWDVXUEI3R3hrVkRzZlp0RnVOaHdQWWRxZ2lVTkNTMG1zaGhqSFI2WFFDTjJpanJtVFVXSkNOc3JPelNYNGd3ZHo1YnllUlkxZDNQXzlEWUY?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45cWFrUnVKc2doMUVPSTRuTGMyUVNMYWJ2Vm8xT3AxVlh3Q2JZejVDcGVBTHVlbDFuRU1EMkQ0WEpmdVpGeDgxeERTLVBhN3h1SFV4ZktzenBTMUlqUkpoT2k1Sld1LW1iNUZyUmp1VTZpeVFxMGc?oc=5"
+        },
+        {
+          "outlet": "Livemint",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGQzaUdlUDlLdUdsUTJha0FsMWpQenVaMDhfRG15Nm9wU0JONXprcVpscDhiaVRaM25WQXdRa1pCTXRSbkd6ZDFYOC1MZkdyM19iTVFaSlpKYXJRbGtkRjZSWDU5bkRtQm1YZVJuQkVtNDhfTmVNbnRmZjVNZ0hzVjdVNzRqY1c5c0c2YTc3bEdOZmdzaXpWTUNKcXg1T28wbUxiZnR0TdIBrAFBVV95cUxOamlIVnFWLU14NTFZS3Y1eEhFZGJzOGtMbjV0S0cwZnJEOUtQUmVmYkpqU2REcWZvLUdzMi1VY3BmMTh4YXVtSW5VNEFmS0tlZTA5UV9senpMdTdyRWxRbmJ4MjVWU3RKd0VZU2hpeTdBbDFHdUlYYWVJb1JlNXc3ZHR0M05aZmRINVlrOTk3OEpyUE5LcE9Oamk3TVhRaldrRWpBbHI1OERVMFQx?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00MEtUWXlVMnFhenB1VnBqUzdNU2xwLWJqcnRkc1RBaUlqQUtGc2V6bUkxZnZzMXJyUS1tVkpkZzkyWERDRGVJcDhUazFjdFpnQUM2NG85a1U3WUpHeHNLdVU2WTNyTTlHdXBtVUdXUXdsUzN6SXZR?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 11:30 PM IST",
-      "brief": "We asked 20 celebrities for their travel style hacks. These were their answers. Covered by SMH.com.au and The Age.",
-      "image": "images/we-asked-20-celebrities-for-their-travel-style-hacks-these-w.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 12:10 AM IST",
+      "brief": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026. Covered by 6 outlets, including Yahoo and Yahoo News UK.",
+      "image_credit": "Vogue",
+      "image": "images/smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "zee-media-fashion-week-2026-leena-j-singh-brings-indian-heri",
@@ -657,11 +654,11 @@
       "image_credit": ""
     },
     {
-      "id": "kendall-jenner-and-jacob-elordi-twin-in-2026-s-biggest-jacke",
-      "headline": "Kendall Jenner and Jacob Elordi Twin in 2026's Biggest Jacket Trends - Marie Claire",
+      "id": "kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a",
+      "headline": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR",
       "summary": "",
       "date": "2026-12-19",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -677,16 +674,20 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmFBaXBhLWpnc0h1Rjd2cDBId24wczg4RUx1NkpwY2kyN09uMWRhQWc0cUJXSU41Y0RURk52UVRGZThtN0VfV2hRQ2hzVTN6VmxlbWJ2Qzl3VXVFS21OSVhOT2NtUEZOR0NDbmViZENDbXk0UE5vLTZ5cGF5YnMwWmR1NzQwTDhCdmZhWEh3SlJSWnlCQ0xXbGJ0Uml2aTQwWUt1dElvZFZmVm5adEdWTGY3UVh3bk50dDBZUHJ3?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "20 Dec 2026, 12:43 AM IST",
-      "brief": "Kendall Jenner and Jacob Elordi Twin in 2026's Biggest Jacket Trends. Covered by Marie Claire and Harper's Bazaar.",
-      "image": "images/kendall-jenner-and-jacob-elordi-twin-in-2026-s-biggest-jacke.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
+      "brief": "Kendall Jenner and Jacob Elordi Give Their Couple Style an Après-Ski Twist - Harper's BAZAAR. Covered by 3 outlets, including Marie Claire and Harper's Bazaar.",
+      "image": "images/kendall-jenner-and-jacob-elordi-give-their-couple-style-an-a.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-debuted-a-new-haircut-during-a-night-out-with-j",
