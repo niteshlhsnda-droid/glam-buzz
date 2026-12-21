@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 05:24 UTC",
+  "generated_at": "2026-12-21 05:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 53,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 65,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:50 AM IST",
+      "newest_ist": "21 Dec 2026, 11:21 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 02:10 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "19 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 40.4,
+      "newest_age_hours": 40.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 06:00 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:25 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 09:44 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 28,
       "undated_dropped": 0,
       "newest_ist": "20 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 13.8,
+      "newest_age_hours": 14.3,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 10:54 AM IST",
+  "generated_at_ist": "21 Dec 2026, 11:24 AM IST",
   "story_count": 12,
   "us_count": 9,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 6,
-    "celebrity-style": 3,
     "fashion-week": 2,
+    "celebrity-style": 3,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -191,63 +191,6 @@
       "brief": "'Amir' premiere night: Dennis Trillo, Argus Aspiras, Glaiza De Castro walk red carpet. Covered by Facebook and GMA Network.",
       "image": "images/amir-premiere-night-dennis-trillo-argus-aspiras-glaiza-de-ca.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
-      "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVdXSXl6a3MzNnZNQ1hXMGdobWhoVkFwVmFqenlHcFo5dHBlN3pjdkR2YkpBbTROaDVTSHNNbHJuTzRMZHItRXp2YzJzZHFGblhMY05IdXlhcjM4UFU5VHlyYzltelFNQjAzb3FiZWNkaTMyZFdhaDFUb2d5RkJ1ek43eGNXV2oxZ3c?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74752629/kylie-jenner-timothee-chalamet-coordinated-leather-looks-after-snl-december-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
-        },
-        {
-          "outlet": "Marie Claire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTFWSnVFOHo1aER0enBNXzlvSlBQVnpwNHE4UjNzTkJXT3F6aHhrMXlLblpLdkZ5bUt2OHRYcm53SUdWR3l5di1FdU9SRV8wNlZqLXNUdkdyODU5c0FIeWtadUwtaFNEYkhyOFNodHRnM1lYNmE5bGQ0bXNhSWdQNWdpYV9oVW4tb2xsUmhuZzJMX1h0ZjhNWTZ5R05fOVJTMDk1NlJYQjZ6X0pFTkU3bw?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXV4WFF0OTFMRzluTGFYQWw2NW1OaGF6Rm41MlhkbDFUMEJVNENYNjdKSlBwM2Z3ZFFOanVKZzZZUk5UVjJCcFZFN0UwY2JMZFhob1RIdnluRTlNd0JERmZwSEtBbHdUbnd5MUZXMjdhTkpraGhTLVdaSGhUMnhQN0k1S3QzYUNtbEFyUmcxQkJTMGhKZHhGTW16bjNkR3p0ZVRZaWQzVEN4UHVrVWk3SFI0b2JHN2ZGX3lpUkEtVk5OSnMxTHR4QVY5blc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODhBOFAwdnVSR2dTeENJcXNyb1U0aE8yS055WTBaZUpNVTBkT0d4TXBWaHFWNmtPUkpWSGExRGJ1Mm1YZlpETmd4MmxDbndmQVppRjkteXJLSmRucE1tRXdTLVJGc0IxSDcxNHUzZDFsQ0lnaXlCT0xsLUJkc084ZnMxVTkzem9EYTNfOWhQWmJmRktWUVFLVXJMWm0tTTVUTlVMRw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "21 Dec 2026, 06:56 AM IST",
-      "brief": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL'. Covered by 6 outlets, including Who What Wear and Elle.",
-      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -411,11 +354,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9INERrSFBnQW1uT2RqdTV1Nl9hSzk1YTBIVTJWTFYwVVhuc3VZVy1td081VDBvUTYzNXZjMi11Y3NoY2JvcmpEZ01paGNHSjg1ZGNYQ2ZVYmFlRDV6eWhXX0JRMUJJUGRGZVUyVlg4TDIzcmh6bzdfVXN0aWdnQQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wQjVzZkRDbjJ0YzM1Q3d6WnAzWXNlVlRMZkRDSHF4NlNEbS1YeDZteGZ1dDdSSmdWZEFJZkdIT241NDBldENlS3IzUUcyN194cG9INHMwc0dfejJocUczRFFUZktVVXU2RU02dWNtYVlWZmRucTBFM3luQVotQQ?oc=5"
         },
         {
@@ -427,6 +365,16 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RVXpIalJLbWRZZkh6alFDdmFQODd2MFBnTEE5RHN4QkJ1TDk5NU5UemlHWWp6VmNXcnhjRFZqempBM091ZUR6WUhDbWtfeWhLcHBYMXVXU1hnOUVnbG9ZNWFaaWp3NW9rbFBMQTQyaDRGTHpXdzZHR1g3cnZQNlk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sZUlsT1JhZHBEdDZHODBVaGh0aGd6RnNzVHVaNUVMTjJaR3hITm15WERQVEFNeFZqZUlmM3ZybGRRT05IVmtHQl8zMFRjVGZsSVpSUmVySGVyUE03YTZlNWhlUWQtTGJYM2YxeC0wazdxejg5R1E?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZktIdEZMNjNoeGQzN2JYWTFHV0t6bTd0RklqRHljTDJ1QXBUZnd1RDdyaTB2VjR6YktJMUZiRVpGdTNqZDBxMXpTaVhhMGZIRXpXZHFrMlpOT05kR0pPUDctVkhXZGlBQTZ0YzJmaGdVRGVHRTJIa0JVeVR2aFhERl9ycUVKaWE5?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -639,6 +587,58 @@
       "image": "images/the-best-dressed-stars-of-the-week-went-fabulously-festive-v.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
+      "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTFWSnVFOHo1aER0enBNXzlvSlBQVnpwNHE4UjNzTkJXT3F6aHhrMXlLblpLdkZ5bUt2OHRYcm53SUdWR3l5di1FdU9SRV8wNlZqLXNUdkdyODU5c0FIeWtadUwtaFNEYkhyOFNodHRnM1lYNmE5bGQ0bXNhSWdQNWdpYV9oVW4tb2xsUmhuZzJMX1h0ZjhNWTZ5R05fOVJTMDk1NlJYQjZ6X0pFTkU3bw?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOXV4WFF0OTFMRzluTGFYQWw2NW1OaGF6Rm41MlhkbDFUMEJVNENYNjdKSlBwM2Z3ZFFOanVKZzZZUk5UVjJCcFZFN0UwY2JMZFhob1RIdnluRTlNd0JERmZwSEtBbHdUbnd5MUZXMjdhTkpraGhTLVdaSGhUMnhQN0k1S3QzYUNtbEFyUmcxQkJTMGhKZHhGTW16bjNkR3p0ZVRZaWQzVEN4UHVrVWk3SFI0b2JHN2ZGX3lpUkEtVk5OSnMxTHR4QVY5blc?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOODhBOFAwdnVSR2dTeENJcXNyb1U0aE8yS055WTBaZUpNVTBkT0d4TXBWaHFWNmtPUkpWSGExRGJ1Mm1YZlpETmd4MmxDbndmQVppRjkteXJLSmRucE1tRXdTLVJGc0IxSDcxNHUzZDFsQ0lnaXlCT0xsLUJkc084ZnMxVTkzem9EYTNfOWhQWmJmRktWUVFLVXJMWm0tTTVUTlVMRw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74752629/kylie-jenner-timothee-chalamet-coordinated-leather-looks-after-snl-december-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 12:11 AM IST",
+      "brief": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL'. Covered by 5 outlets, including Marie Claire and ELLE.",
+      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o",
