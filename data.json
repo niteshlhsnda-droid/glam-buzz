@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 17:27 UTC",
+  "generated_at": "2026-12-21 17:57 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,7 +73,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:53 PM IST",
+      "newest_ist": "21 Dec 2026, 11:24 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -82,8 +82,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "21 Dec 2026, 11:15 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 10:05 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -100,8 +100,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 10:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "21 Dec 2026, 11:16 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -159,50 +159,17 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "21 Dec 2026, 10:57 PM IST",
-  "story_count": 4,
-  "us_count": 4,
+  "generated_at_ist": "21 Dec 2026, 11:27 PM IST",
+  "story_count": 3,
+  "us_count": 3,
   "uk_count": 0,
   "us_uk_count": 0,
   "category_counts": {
-    "beauty": 1,
     "celebrity-style": 2,
     "red-carpet": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
-    {
-      "id": "kylie-jenner-unveils-shortest-hair-in-years-during-night-out",
-      "headline": "Kylie Jenner Unveils Shortest Hair in Years During Night Out With Jordyn Woods",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74749528/kylie-jenner-haircut-jordyn-woods-night-out-december-2026/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/kylie-jenner-shortest-hair-in-years-night-out-jordyn-woods-1239507872/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 10:00 PM IST",
-      "brief": "Kylie Jenner Unveils Shortest Hair in Years During Night Out With Jordyn Woods. Covered by Elle and WWD.",
-      "image": "images/kylie-jenner-unveils-shortest-hair-in-years-during-night-out.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
-    },
     {
       "id": "the-hot-list-20-must-have-pieces-according-to-instagram-s-fa",
       "headline": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
