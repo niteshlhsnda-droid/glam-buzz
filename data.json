@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 08:27 UTC",
+  "generated_at": "2026-12-22 08:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 64,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 93,
+      "items": 94,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 12:44 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:04 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:04 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:52 PM IST",
+      "newest_ist": "22 Dec 2026, 02:23 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 10.7,
+      "newest_age_hours": 11.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 17.5,
+      "newest_age_hours": 18.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 11.8,
+      "newest_age_hours": 12.3,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:40 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 27,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 9,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 11:39 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 01:57 PM IST",
+  "generated_at_ist": "22 Dec 2026, 02:27 PM IST",
   "story_count": 8,
-  "us_count": 5,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "fashion-week": 4,
+    "fashion-week": 3,
     "beauty": 1,
-    "red-carpet": 2,
-    "celebrity-style": 1
+    "celebrity-style": 2,
+    "red-carpet": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -166,7 +166,7 @@
       "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -194,19 +194,9 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mcmZCRG0xeVEtRGoxZmVwRUdHc05VY19EV29waHB0VVZlbkZQZEVTdFBvNnVaWi0zOGFXQUR6enl3aE5sVHB3ekFWdVlLUDR6am5VRUExUlUxb01wRWVPNU4yenpmZXU4Vm9tYzc3bw?oc=5"
         },
         {
-          "outlet": "The Root",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTFLM2pzbHlLRzAwUTlXbUVQdFBTZGlpb3NVU2FsaWwyWTgyX2RjcUI3QlFpYS1hUzRXR3N0U1hSNGVmdnRrVTRkNUpGcFU0a21jU0FwUXMtaTNNLWM5RjdLNm5jSWlNZmxpdHh5VTBJaXlVQVFOMm9aa1lHYktlT1prSlRoN3VRYTJ0amRsNTdXUQ?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
-        },
-        {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53WEt3TzFTb3JDMldBUUM1cFZLUXA5RUlZaHZ0RHdTUnJGbXZoUzZ5eXI0R0sxMDRMX1Z1VUU5YkM1NkZSQXUtYjJPSFlDc3NrUFBMTmctakNnUWVkbXJCRTgtaVQ0TE1UNEFXYWlISm9mX2I5RVZhNUZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRvbWhhVEdMSHJlTVp1ek9YZDF2cXhuWW0zbXNNOHAxRFp0XzlvQk1IblBNVGFhODhRRU0tV3dVYkxLZDV5SlZhRXZiY1VtZFphWlUwYkE3WkdzWFU4bjh6Uksxa19iTFhCQjNBbGtxRmtNOVR5QW9VUGNkcFRPTm9ocU9SU2wwTVFiakpJMUM?oc=5"
         },
         {
           "outlet": "Fashionista",
@@ -221,11 +211,6 @@
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3ByR3ZCSjdfTjBFNWhfTlhFQk9JempIb1JWQ0RIZVpKTmlMY1plYTUwdVhiQmx4akFrMElQVUVkNUpYeVdma3d4bHA4T3piNEJqeTAwY2tvT3VwOVVTTWFjbGtSamFMMWM5Y0thTnQ4VGw3cnlDcTZvQU9VVWV1cTZKLUxFZElLTUJkYkVZUllDcC03aHhfRGlIcGNiSmtHTEJoUTBsLXpwRzgzektUMw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2REQURxOTFhaU8xT05xVnQ2dXFReWJEOERsVHl1ZHB1cmlzRllrWmFrbGdQTDZFdWZkVnB3S2VTSUJNR3JCX2c0ODBRMzUtOVh6cXg2c01DbVp4OVNKbWRlY2pmRG93a2ZjLUNYSVRSU05jcUFBYUN6NTdBTV9kLXdFXzRQS2JTaXAwaGpCUkJYejZkUnc?oc=5"
         },
         {
@@ -236,12 +221,7 @@
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclk1UURfNGxOT1VUdHpRNjZ3a2JsYzR0U29DS0FGNVZKWHNrUmQ0VnJJVi00S1FBVkxkYy00Vk5SWjIxSmVKUm02R1Z2eWw3cnFuSUhHcHdGTkVaV3RieUZMbklBdGJLS3dLWkhEMDBEbThncFFwNkt1Yzg0YUVrRG1yWnhlZzUzRkx3SVFKR3MxWXNPaXNGSDgtaWtRMkZubEN4Y2J3WUdpYzdJM1l2b2x2TDNYQlE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm1wdEdqNEUyYjlwX1RXc0dMZTk5eDhzOVJGTDk4VnFhNTAtQ2tBWU12MVlMU3N3SzVVNEw2ZkM0MlFackV3WlZ1b25zQUs1d0U1OXVTYm5NUTZnTi1EUzhjMWNJVmswVmZzbDlsVkdrcE5oWHBMNnlzbzNsUkNFNE9wNGVsVi14LXZCdk11eThoSTBTdEQ0RXdRTlJQSDVicVJWT21iMWhuc1Z1SWlfWTB5VUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -294,6 +274,21 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbE16N0FWNFBoQVlaNjNTcXJXMm1mTFpiTkFPMGRjc3BrenMtaUFSZmp6bGlXdG94SmlWSklSdlhfREJaQ052NEtHT3hSSG5DOVpSNW5PWDZXWmRjb0hlQzNXd3o5c0NEaDJuMTl1WVU0elRjb1FNUEpldXk1ZGQxR05jZnhyV2ZBZlZrZUV1NGx3QkpSeE5teXBmU3ljZUcwTUk3YW5BSUZxV3JDT0E?oc=5"
         },
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3ByR3ZCSjdfTjBFNWhfTlhFQk9JempIb1JWQ0RIZVpKTmlMY1plYTUwdVhiQmx4akFrMElQVUVkNUpYeVdma3d4bHA4T3piNEJqeTAwY2tvT3VwOVVTTWFjbGtSamFMMWM5Y0thTnQ4VGw3cnlDcTZvQU9VVWV1cTZKLUxFZElLTUJkYkVZUllDcC03aHhfRGlIcGNiSmtHTEJoUTBsLXpwRzgzektUMw?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclk1UURfNGxOT1VUdHpRNjZ3a2JsYzR0U29DS0FGNVZKWHNrUmQ0VnJJVi00S1FBVkxkYy00Vk5SWjIxSmVKUm02R1Z2eWw3cnFuSUhHcHdGTkVaV3RieUZMbklBdGJLS3dLWkhEMDBEbThncFFwNkt1Yzg0YUVrRG1yWnhlZzUzRkx3SVFKR3MxWXNPaXNGSDgtaWtRMkZubEN4Y2J3WUdpYzdJM1l2b2x2TDNYQlE?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm1wdEdqNEUyYjlwX1RXc0dMZTk5eDhzOVJGTDk4VnFhNTAtQ2tBWU12MVlMU3N3SzVVNEw2ZkM0MlFackV3WlZ1b25zQUs1d0U1OXVTYm5NUTZnTi1EUzhjMWNJVmswVmZzbDlsVkdrcE5oWHBMNnlzbzNsUkNFNE9wNGVsVi14LXZCdk11eThoSTBTdEQ0RXdRTlJQSDVicVJWT21iMWhuc1Z1SWlfWTB5VUQ?oc=5"
+        },
+        {
           "outlet": "Sortir à Paris",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3FRdWJNMHh6ZjNlVi1OUjM4SXVPb09QeHJNQUNVbmQyZ05EZXotbFBPOTlaQk5oS3hVQjNTNERVRkRXZWdaNUd0N09TdFFURDYyWjRhdjBHRVZsQzJ3bDluY3dtcmdHcHpRbjdBYk9vMGdBQjNmSFhOcmhmZERyOHRvTEFjOFRHQkJRZnZCZGtwbDhGVUhKRUstNng1RGNZUjZ1elV6VVBUTW5GLVl2SXIxLXdxWjBXMUg5czM0RC1PbW42ZFRyTG00Mm5RQ1RYcGdQUVlISzlUT1A3VWF0WGo5dWZtQWhHMmJEMW5UY1VCLWpsSXlDandkSWNwaUI0Mm1ENWJWU05CZHM?oc=5"
@@ -344,11 +339,11 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5"
         }
       ],
-      "source_count": 14,
+      "source_count": 13,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "22 Dec 2026, 01:30 PM IST",
-      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 15 outlets, including SMH.com.au and The Kit.",
+      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 14 outlets, including SMH.com.au and The Kit.",
       "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -454,6 +449,37 @@
       "image": "images/trichologists-answer-the-6-most-searched-haircare-queries-of.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav",
+      "headline": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000 - People.com",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74735206/taylor-swift-travis-kelce-chiefs-patriots-game-december-2026-photos/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTVTRUdjcWFnNTJRdWRqbmJWcDVadGtQNGhrQmhMcUlITVJfOFBMNWtXU1kxRllKMmdqVmV0ZnA3OFRzOEg4MWNuZXF1RXBiNEVyMC0wcEdqVGVfckd6bk10RUpQdHpRajdIVFZsMmNIb0FsbjktNUhWbmc0YmxnV3VrZXg2dlJ1UUlURjB1VDZtSmVFZjJnQjVR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 07:45 AM IST",
+      "brief": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000. Covered by Elle and People.com.",
+      "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
@@ -639,42 +665,6 @@
       "image": "images/kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "zee-media-fashion-week-2026-joins-hands-with-danj-entertainm",
-      "headline": "Zee Media Fashion Week 2026 joins hands with DANJ Entertainment to showcase new and veteran runway stars - India.com",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "India.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQkk2UHJBU1dHUG1HZEZ6cklxWWtWYy1tUGExaFFXQXBWS3o4SkRwdjFNWGFKakFpRmh2cTlfcnU5MGRsaDdUYkdaMThhV0NBYWsyVnpQQ1llcUp3X1BBM3JjREM3ZmNUekxnUERWYldySFlnQkVMOFBKR1pheER5UlE3aG1NVlRlNFJwcnhrQkI5bVI1enEwWUtrWkprbXBPTmRHZmFLSDV1UWs2OTNka21FcjRPX2VKdmZJMTJ1SFdkem8xdnlYRlFRRjJlanNWRWtJUTRR0gHbAUFVX3lxTE9PSFBwZDFZNGJxdFI3S0tnSTRjZFFXdWw0Q2JyTjhFTFNub2FFdnR3a0pqMEMxbWw4aFpEVlA4N3h4Tk9zaDJHOWM2ZXJRZjZORzhpcy12cElxTGIwZmtjYXpkejAySHNYOTdqZWJJdzl0SE9QdTJsQ2xsT3hlc3VfVUFmRUlieTRZRVZMa3FNX0dPREJwOGF6U0VfZmhoakdHek45MXNvSnoyaUpnMUZGNmZURkozeFB4SUtwblFkOFBqeVJ1VFZQcWd1STFlQ0lReDRPYXA4X2FxTQ?oc=5"
-        },
-        {
-          "outlet": "India.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTWM0YW1QY1VXWXVpWkUyN2VhU2dqZENTQ0FqeFR5UHJYQjJaZVpUVUJzWjFwNFRqVkE0NThhaWZkTUZVOUc2TWZFRS1IM2NLZ09UZWQ5V216cGtibjAyQVFDVmVGMkxUWUltLW40Q3R6MEhCdExMTWkwenphbkY1bE9TalZXU29XNU94TlRtWnpDLWZtZnljalp0UmhybExXOTc0N3VGeElMd2I4UThka1pJWkZGX2xTTHdlTEVRSGJ1OGUzNC1HQklWWERHR2NReHlSZTNzY1BhMXJjeXfSAeMBQVVfeXFMT2hyanZzWTkta0VadUhhWlBFLW9idXU1TVd2MnRmdi1MV2RkSmhSeHMyME50OGF1YzA2djZ5eGJOcE9tTl92R3BfMDVGVFBrYjlvSVc2cmtxM2hSS0VwQVRUWGp0QkowWFlUMkVZcU5qZnJ4VjFIWk43ZGVLTUV4LWxWOHlXdXFtZ1Y5eGt4a19Ld01pWUdqNHlZdDZtUVZVZ2xHenBObng0TWxWMkVhZUdTWWlmUWNhWTlPMjFpcjdTQWROZDFBNzdPam9FRmowUHJycGFQYlBzdXoxVzJlamZrVW8?oc=5"
-        },
-        {
-          "outlet": "WION",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU0xyTVZYRllxRzhBX2dNUlRJaUEyM0lnWHZ4YjVWV3BqM2VZTjVLZjFGMGJqdmEyTEJibmw2d1VZNjVHWWd3SU96VmNobWh6bFRaV20wb096WkFpX0ZTRUlwUWVCMS1KLUJxVk1yWk1Qc1dfMG12LWdGRW12TEJPaXQtLTJzZDRpcTdITVdncDRibDJFSTF5ZUkzOWN1cmdPZkRLdDlSYm5HNnIwSlkyWlhNSjdkMmxZOUFyd1BNcnBKRGZpS21meGQ5N0w1VFM3V2xUYlVsU1ZHWXBCa09NYzlMcW9FOHBidHhxT1FfTmp2dnF3MmVF0gH8AUFVX3lxTE9UUE9uYzdfLTNZUGhydWEzZ1BBOHFmN3pzdXE4STVFWHZlZE9SRllBQkp5ZjN2eWZ3dm1kZEpOcXBlUllVaVJfUnVlYXc1MHdqOVBjRmlXWjBnZmNrSVhhblFVWmxYNmoydnhvWWVnemVwYlpNWXA1cUlmNDlJN2NlZkFnUlVkWXJvejMyaHp3bC1EeVRGSVVTc2YyYkF1cmE3bURHTWItLVFIUFQxdm1VcTgtUWoxWjVRc1JLbDRuZ2VDdmp2am1vbUNheWI1TkExQmNIT0NDMWwyTHJIX3pVWkd3WEdNLXRBM3lERmdsTDdLWFVDbWJmOS1aSQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 05:57 PM IST",
-      "brief": "Zee Media Fashion Week 2026 joins hands with DANJ Entertainment to showcase new and veteran runway stars. Covered by India.com and WION.",
-      "image": "images/zee-media-fashion-week-2026-joins-hands-with-danj-entertainm.jpg",
-      "image_kind": "photo"
     }
   ]
 }
