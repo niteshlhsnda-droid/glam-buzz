@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 05:27 UTC",
+  "generated_at": "2026-12-22 05:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 84,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 8.5,
+      "newest_ist": "22 Dec 2026, 06:58 AM IST",
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 90,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:28 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_ist": "22 Dec 2026, 06:58 AM IST",
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 10:52 AM IST",
+      "newest_ist": "22 Dec 2026, 11:24 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 7.7,
+      "newest_age_hours": 8.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 8.8,
+      "newest_age_hours": 9.3,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:40 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 11:21 PM IST",
-      "newest_age_hours": 11.6,
+      "newest_age_hours": 12.1,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 9,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:44 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 10:57 AM IST",
+  "generated_at_ist": "22 Dec 2026, 11:27 AM IST",
   "story_count": 7,
   "us_count": 5,
   "uk_count": 1,
@@ -246,29 +246,9 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFVHcDI0Nm93UFZxNElqNDByUGVzb1pnU2ZSOEVveVlEeXpGSEcyalVERlRuRFRKVW1mbHo0eTdSU3d5YjVXbDZYRmVQbWdCS3FzbWlrZ2ZmbE1LUHpUWkdEclVFcGxRUnNDSmNRRHltSkNCTHdmNEtyVGVQV1d1eWJ0ZkdlOVM4SkJlNThkanQwMXJPbEIwTVpEeGlZMUZUSElFamhORDlmNFNO?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzVIT05zRzFDUTdJVFdaUm5uZGZacFpSVE9tQXZPc1NCSjFobVNRUEhVdXVxLV9FeEpYSVc1R2QyeDdMMU1PRXBzV1AzUzRFNHNLRWtQZ1VtT2JVSTJ6a1ZSMUVidE1lY1N1R1pub1QwaFZ3bTM4TFNzbGlqWDRNMnBYajRZb1kxTV92MXg4SzN6al9Gc01yaENhT2pUNGFFVFFUZUF4dENnNDNrY3Aza1p3?oc=5"
-        },
-        {
           "outlet": "The Kit",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Day1vZTJvZU0tX05val9IUFlWS0FWMUZ1QTA2TnA4b0lReHExXzU2VjMtOUg1cEFFTXNWbEpXdzBjNFpITUROcUEwMWpQMzNRZEN4R0gwX2RzUGVBNldqa29MU3rSAZQCQVVfeXFMTUNoWndkcGE0d1FJME1qQk5PaS1CRUxialVsaF9MX1MyaDRGQ1B5SWwwb0Q0Z0tzdVhNdGtKVFNUaUE1aVRKNE4zY2pHdmQyZ2lZM0tfOFlQd2NIc19hX2pNVnAzWVBCbFlmdFA4dXBTZjdHWEVRWm02SHdqaFRMSFdkbzl1N1UwRVY2aXBMVGdxSVB2Qk4xdzQwRzRlNWZQVVJRWjVPV2U2VGVpUGZVbEp6cG1yMW9DYlFaZTdfdzNPb3lxaEgzZTFETkN4RFpnOGd1dW9WSV9zNmZCalhWYkFoQWtLTHdKU19janFrbm9FMnFlcHRRcldwQjY2OHc4WVo4bmV0X2xnTzVyOGhqOVJpbE1E?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllyVW9mZnl0NlJ0eFE4dVhENTFoWEQyUzdmUW0xRThLMnlybnRnbjVPT0VVNFNZc2QxM19KVHBfYkVfU0xYbnZLbnNObTVTZXZENTd4QTNHeGE2U3FWX284cVJHWEdfQ3RyVmhpbGwtVDJDQmxmNVZ5cUxNMl9nNHQ4Zlhvb2QzSXBqbUIxbXZIenFtQ0NvMUYwM1hnQ2JyTEhoRU5uNUhWcDVqVm1XMFNVWU4?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5vRnBFYk5ZbkgtUWV0dVNyUGYwX1lONldNY3NuVlRrVFQ3dHhvdDNlNzdFQ21sOTdqU2ZLUVZ2ajNLZHhFbmpYUldZN3ZVQUZsa0FJYUZOSUw0b0ljcTctSVhQSVpHX1g3elpVRk16bDlwMjE3dEJTalozdjNaSy1lSC1KcHpjVkMzV3N2ZGhPejZROHl6YWlPWWU5M1lzWmtZY0NHbnVrelZndlEweWdwZGp1cEJ0Z241YQ?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -283,12 +263,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRvbWhhVEdMSHJlTVp1ek9YZDF2cXhuWW0zbXNNOHAxRFp0XzlvQk1IblBNVGFhODhRRU0tV3dVYkxLZDV5SlZhRXZiY1VtZFphWlUwYkE3WkdzWFU4bjh6Uksxa19iTFhCQjNBbGtxRmtNOVR5QW9VUGNkcFRPTm9ocU9SU2wwTVFiakpJMUM?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MG82UnRGeFJEOHpFMmlfWFY5VVduaWFtVVpTc2xZMXFrVUwwS21Mclltdy0zOTJTeXVfZWVSTjVLS2JteHdWVkJvLV9LN3BPODZYQVV1dWVPNEtmcFowLTM0elA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aDEtMjFQdjM4ME9QdG9iSVNjb1FoY0w5a0swVURVc0Fnazh6NzFlMkhEVkprWW5FQndlUTlmUHVOdXY0VUdvTkF4cG5RNWJDOUtUZnluODNWQWJjQmM0VEdnLS1jamY2MVFXT2s4N0RXbnlya0cwdg?oc=5"
         },
         {
           "outlet": "The Root",
@@ -309,21 +284,6 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/story/how-to-style-a-flannel"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3ByR3ZCSjdfTjBFNWhfTlhFQk9JempIb1JWQ0RIZVpKTmlMY1plYTUwdVhiQmx4akFrMElQVUVkNUpYeVdma3d4bHA4T3piNEJqeTAwY2tvT3VwOVVTTWFjbGtSamFMMWM5Y0thTnQ4VGw3cnlDcTZvQU9VVWV1cTZKLUxFZElLTUJkYkVZUllDcC03aHhfRGlIcGNiSmtHTEJoUTBsLXpwRzgzektUMw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclk1UURfNGxOT1VUdHpRNjZ3a2JsYzR0U29DS0FGNVZKWHNrUmQ0VnJJVi00S1FBVkxkYy00Vk5SWjIxSmVKUm02R1Z2eWw3cnFuSUhHcHdGTkVaV3RieUZMbklBdGJLS3dLWkhEMDBEbThncFFwNkt1Yzg0YUVrRG1yWnhlZzUzRkx3SVFKR3MxWXNPaXNGSDgtaWtRMkZubEN4Y2J3WUdpYzdJM1l2b2x2TDNYQlE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm1wdEdqNEUyYjlwX1RXc0dMZTk5eDhzOVJGTDk4VnFhNTAtQ2tBWU12MVlMU3N3SzVVNEw2ZkM0MlFackV3WlZ1b25zQUs1d0U1OXVTYm5NUTZnTi1EUzhjMWNJVmswVmZzbDlsVkdrcE5oWHBMNnlzbzNsUkNFNE9wNGVsVi14LXZCdk11eThoSTBTdEQ0RXdRTlJQSDVicVJWT21iMWhuc1Z1SWlfWTB5VUQ?oc=5"
         },
         {
           "outlet": "Girls United",
