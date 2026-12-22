@@ -1,53 +1,51 @@
 {
-  "generated_at": "2026-12-22 17:27 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Red Carpet"
-  ],
+  "generated_at": "2026-12-22 17:57 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "22 Dec 2026, 11:04 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 10:44 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "22 Dec 2026, 11:04 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 92,
+      "items": 91,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:44 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -56,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:44 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -65,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:29 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -82,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 09:41 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "22 Dec 2026, 11:01 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -91,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 10:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "22 Dec 2026, 11:24 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 09:48 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "22 Dec 2026, 10:50 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -127,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 10:08 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "22 Dec 2026, 10:26 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -137,7 +135,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:07 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -146,15 +144,15 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 10:57 PM IST",
+  "generated_at_ist": "22 Dec 2026, 11:27 PM IST",
   "story_count": 11,
-  "us_count": 5,
-  "uk_count": 2,
-  "us_uk_count": 4,
+  "us_count": 9,
+  "uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
     "celebrity-style": 3,
     "editorial": 2,
@@ -169,7 +167,7 @@
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -225,6 +223,11 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllyVW9mZnl0NlJ0eFE4dVhENTFoWEQyUzdmUW0xRThLMnlybnRnbjVPT0VVNFNZc2QxM19KVHBfYkVfU0xYbnZLbnNObTVTZXZENTd4QTNHeGE2U3FWX284cVJHWEdfQ3RyVmhpbGwtVDJDQmxmNVZ5cUxNMl9nNHQ4Zlhvb2QzSXBqbUIxbXZIenFtQ0NvMUYwM1hnQ2JyTEhoRU5uNUhWcDVqVm1XMFNVWU4?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5vRnBFYk5ZbkgtUWV0dVNyUGYwX1lONldNY3NuVlRrVFQ3dHhvdDNlNzdFQ21sOTdqU2ZLUVZ2ajNLZHhFbmpYUldZN3ZVQUZsa0FJYUZOSUw0b0ljcTctSVhQSVpHX1g3elpVRk16bDlwMjE3dEJTalozdjNaSy1lSC1KcHpjVkMzV3N2ZGhPejZROHl6YWlPWWU5M1lzWmtZY0NHbnVrelZndlEweWdwZGp1cEJ0Z241YQ?oc=5"
         },
         {
           "outlet": "Yahoo Life UK",
@@ -327,11 +330,6 @@
           "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
         },
         {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/london-fashion-week-fall-2027-schedule"
-        },
-        {
           "outlet": "dscene magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5"
@@ -375,7 +373,8 @@
       "published_at_ist": "22 Dec 2026, 10:30 PM IST",
       "brief": "Lily-Rose Depp stuns on the cover of Elle’s February 2027 issue. Covered by Fashionista and Page Six.",
       "image": "images/lily-rose-depp-stuns-on-the-cover-of-elle-s-february-2027-is.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "all-i-want-for-christmas-is-mariah-carey-s-aspen-wardrobe-vo",
@@ -514,11 +513,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMdEZ5ck91VDlmQ3pVcGVIMGEwYnc0NkJOdGE0UmdKR193M2RSdG5iQlZjeVBETDFZUmxxdFB1TVNXcDRwQzdDelN1OFMwX2tJQjluTEVMQ0s2bU42cGZYNDlKMkY3aUc5R2c5b21oUm8?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
         },
         {
@@ -546,7 +540,7 @@
       "headline": "‘Beverly Hills, 90210’ alum Jennie Garth steps out with her look-alike daughters during rare family outing - Page Six",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -620,7 +614,7 @@
       "headline": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026 - Cosmopolitan",
       "summary": "",
       "date": "2026-12-22",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -652,7 +646,7 @@
       "headline": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment - NDTV Sports",
       "summary": "",
       "date": "2026-12-22",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
