@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-22 06:27 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "People Style"
-  ],
+  "generated_at": "2026-12-22 06:57 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -20,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 06:58 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_ist": "22 Dec 2026, 02:30 AM IST",
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 92,
+      "items": 88,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:58 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -47,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -56,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 11:54 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 12:27 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 15.5,
+      "newest_age_hours": 16.0,
       "error": null
     },
     {
@@ -110,17 +108,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 9.8,
+      "newest_age_hours": 10.3,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "22 Dec 2026, 10:40 AM IST",
+      "newest_age_hours": 1.8,
+      "error": null
     },
     {
       "feed": "Page Six Style",
@@ -128,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -137,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 11:21 PM IST",
-      "newest_age_hours": 12.6,
+      "newest_age_hours": 13.1,
       "error": null
     },
     {
@@ -146,23 +144,54 @@
       "items": 11,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 11:39 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 11:57 AM IST",
-  "story_count": 7,
+  "generated_at_ist": "22 Dec 2026, 12:27 PM IST",
+  "story_count": 8,
   "us_count": 5,
   "uk_count": 1,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
+    "celebrity-style": 2,
     "red-carpet": 2,
     "fashion-week": 3,
-    "editorial": 1,
-    "celebrity-style": 1
+    "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav",
+      "headline": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000 - People.com",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74735206/taylor-swift-travis-kelce-chiefs-patriots-game-december-2026-photos/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTVTRUdjcWFnNTJRdWRqbmJWcDVadGtQNGhrQmhMcUlITVJfOFBMNWtXU1kxRllKMmdqVmV0ZnA3OFRzOEg4MWNuZXF1RXBiNEVyMC0wcEdqVGVfckd6bk10RUpQdHpRajdIVFZsMmNIb0FsbjktNUhWbmc0YmxnV3VrZXg2dlJ1UUlURjB1VDZtSmVFZjJnQjVR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 07:45 AM IST",
+      "brief": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000. Covered by Elle and People.com.",
+      "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
       "headline": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment - NDTV Sports",
@@ -200,7 +229,7 @@
       "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
       "summary": "",
       "date": "2026-12-21",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -265,12 +294,27 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aDEtMjFQdjM4ME9QdG9iSVNjb1FoY0w5a0swVURVc0Fnazh6NzFlMkhEVkprWW5FQndlUTlmUHVOdXY0VUdvTkF4cG5RNWJDOUtUZnluODNWQWJjQmM0VEdnLS1jamY2MVFXT2s4N0RXbnlya0cwdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRvbWhhVEdMSHJlTVp1ek9YZDF2cXhuWW0zbXNNOHAxRFp0XzlvQk1IblBNVGFhODhRRU0tV3dVYkxLZDV5SlZhRXZiY1VtZFphWlUwYkE3WkdzWFU4bjh6Uksxa19iTFhCQjNBbGtxRmtNOVR5QW9VUGNkcFRPTm9ocU9SU2wwTVFiakpJMUM?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MG82UnRGeFJEOHpFMmlfWFY5VVduaWFtVVpTc2xZMXFrVUwwS21Mclltdy0zOTJTeXVfZWVSTjVLS2JteHdWVkJvLV9LN3BPODZYQVV1dWVPNEtmcFowLTM0elA?oc=5"
         },
         {
           "outlet": "The Root",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcTFLM2pzbHlLRzAwUTlXbUVQdFBTZGlpb3NVU2FsaWwyWTgyX2RjcUI3QlFpYS1hUzRXR3N0U1hSNGVmdnRrVTRkNUpGcFU0a21jU0FwUXMtaTNNLWM5RjdLNm5jSWlNZmxpdHh5VTBJaXlVQVFOMm9aa1lHYktlT1prSlRoN3VRYTJ0amRsNTdXUQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53WEt3TzFTb3JDMldBUUM1cFZLUXA5RUlZaHZ0RHdTUnJGbXZoUzZ5eXI0R0sxMDRMX1Z1VUU5YkM1NkZSQXUtYjJPSFlDc3NrUFBMTmctakNnUWVkbXJCRTgtaVQ0TE1UNEFXYWlISm9mX2I5RVZhNUZ3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43aDEtMjFQdjM4ME9QdG9iSVNjb1FoY0w5a0swVURVc0Fnazh6NzFlMkhEVkprWW5FQndlUTlmUHVOdXY0VUdvTkF4cG5RNWJDOUtUZnluODNWQWJjQmM0VEdnLS1jamY2MVFXT2s4N0RXbnlya0cwdg?oc=5"
         },
         {
           "outlet": "Elle",
