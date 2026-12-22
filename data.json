@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 20:57 UTC",
+  "generated_at": "2026-12-22 21:27 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:02 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:02 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 79,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 94,
+      "items": 86,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:32 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:33 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "23 Dec 2026, 02:30 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:04 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "23 Dec 2026, 02:56 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:22 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "23 Dec 2026, 02:04 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 32,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -144,24 +144,66 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 7.6,
+      "newest_age_hours": 8.1,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 02:27 AM IST",
+  "generated_at_ist": "23 Dec 2026, 02:57 AM IST",
   "story_count": 14,
   "us_count": 11,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
+    "red-carpet": 3,
     "editorial": 4,
     "celebrity-style": 3,
     "beauty": 1,
-    "red-carpet": 3,
     "fashion-week": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026",
+      "headline": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026 - Cosmopolitan",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 02:56 AM IST",
+      "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by 4 outlets, including The Hollywood Reporter and WWD.",
+      "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
     {
       "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
       "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen - Vogue",
@@ -232,9 +274,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 12:52 AM IST",
       "brief": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing. Covered by WWD and Vogue.",
-      "image_credit": "Vogue",
       "image": "images/rihanna-and-a-ap-rocky-riff-on-corporate-holiday-party-dress.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
@@ -273,7 +315,7 @@
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -306,54 +348,14 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFVHcDI0Nm93UFZxNElqNDByUGVzb1pnU2ZSOEVveVlEeXpGSEcyalVERlRuRFRKVW1mbHo0eTdSU3d5YjVXbDZYRmVQbWdCS3FzbWlrZ2ZmbE1LUHpUWkdEclVFcGxRUnNDSmNRRHltSkNCTHdmNEtyVGVQV1d1eWJ0ZkdlOVM4SkJlNThkanQwMXJPbEIwTVpEeGlZMUZUSElFamhORDlmNFNO?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
-        },
-        {
           "outlet": "Brisbane Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlNjWmIwY19TNVBYNW9MY1czbTBMdVhENEh4d3NvWUtUczZNVHl3dW1sNEpmcUs3YUIzNDE0WGk5R1h6dFFJTVFqWDlNb2VFdGQ4QjBsckVYQUEtSFRhbjJkSGc3UkFSS2FuSEhzTE5HZVczSEVuTEtKWnI5Vi11UFdjTnd2M1NoTWd5b1BMU2x4SVVTeWRmM1pYbW43WlNKMEM4WlhDVWpGa0J5VWdLVlpNT0JFQlZJb0k4a3lvc243SkxrS0FCRUZOblg1T0ZHSEE?oc=5"
         },
         {
-          "outlet": "Yahoo Life UK",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzBTdjZsVWRDc2tObTFadkljeFdfWVJ2aDZoNWZaM3phZXJDWUIySlpuUEVDR0E4R2dVNkdmZFQ5Si1kRTVWdVJxTUxLQTZiVFBwVEJFLTNoMHV2X3FtaDVuTzNQendWV0wtZVNUeWxISlBFaGpZeUZLVXBoUE9SQWhIYTdyQ2s?oc=5"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbE16N0FWNFBoQVlaNjNTcXJXMm1mTFpiTkFPMGRjc3BrenMtaUFSZmp6bGlXdG94SmlWSklSdlhfREJaQ052NEtHT3hSSG5DOVpSNW5PWDZXWmRjb0hlQzNXd3o5c0NEaDJuMTl1WVU0elRjb1FNUEpldXk1ZGQxR05jZnhyV2ZBZlZrZUV1NGx3QkpSeE5teXBmU3ljZUcwTUk3YW5BSUZxV3JDT0E?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3ByR3ZCSjdfTjBFNWhfTlhFQk9JempIb1JWQ0RIZVpKTmlMY1plYTUwdVhiQmx4akFrMElQVUVkNUpYeVdma3d4bHA4T3piNEJqeTAwY2tvT3VwOVVTTWFjbGtSamFMMWM5Y0thTnQ4VGw3cnlDcTZvQU9VVWV1cTZKLUxFZElLTUJkYkVZUllDcC03aHhfRGlIcGNiSmtHTEJoUTBsLXpwRzgzektUMw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclk1UURfNGxOT1VUdHpRNjZ3a2JsYzR0U29DS0FGNVZKWHNrUmQ0VnJJVi00S1FBVkxkYy00Vk5SWjIxSmVKUm02R1Z2eWw3cnFuSUhHcHdGTkVaV3RieUZMbklBdGJLS3dLWkhEMDBEbThncFFwNkt1Yzg0YUVrRG1yWnhlZzUzRkx3SVFKR3MxWXNPaXNGSDgtaWtRMkZubEN4Y2J3WUdpYzdJM1l2b2x2TDNYQlE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm1wdEdqNEUyYjlwX1RXc0dMZTk5eDhzOVJGTDk4VnFhNTAtQ2tBWU12MVlMU3N3SzVVNEw2ZkM0MlFackV3WlZ1b25zQUs1d0U1OXVTYm5NUTZnTi1EUzhjMWNJVmswVmZzbDlsVkdrcE5oWHBMNnlzbzNsUkNFNE9wNGVsVi14LXZCdk11eThoSTBTdEQ0RXdRTlJQSDVicVJWT21iMWhuc1Z1SWlfWTB5VUQ?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -366,11 +368,6 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
         },
         {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74742978/most-popular-beauty-product-2026/"
-        },
-        {
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-fashion-purchases-finds-2026-shopping-buys"
@@ -381,16 +378,36 @@
           "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
         },
         {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbE16N0FWNFBoQVlaNjNTcXJXMm1mTFpiTkFPMGRjc3BrenMtaUFSZmp6bGlXdG94SmlWSklSdlhfREJaQ052NEtHT3hSSG5DOVpSNW5PWDZXWmRjb0hlQzNXd3o5c0NEaDJuMTl1WVU0elRjb1FNUEpldXk1ZGQxR05jZnhyV2ZBZlZrZUV1NGx3QkpSeE5teXBmU3ljZUcwTUk3YW5BSUZxV3JDT0E?oc=5"
+        },
+        {
           "outlet": "BN Style",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74742978/most-popular-beauty-product-2026/"
         }
       ],
-      "source_count": 11,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "22 Dec 2026, 10:44 PM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 12 outlets, including Complex and The Zoe Report.",
+      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 11 outlets, including Complex and The Zoe Report.",
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -442,47 +459,7 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQk9BWnRMQzM1NkZ1WjJ3dm5Jemp2cGFVcXVrZXZ1TTkyZ1VVOW1RbHotQ3BaTlh6SWNaX3ozdURsWEFZTWh0Tm9MQkF2elNKalJLM1p3akFHbUhLMXRYZk9YcXI3b21EbGVKaQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
           "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/engagement-ring-trends-2027"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -493,6 +470,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -512,7 +494,27 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/engagement-ring-trends-2027"
         },
         {
           "outlet": "British Vogue",
@@ -542,6 +544,16 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
         }
       ],
@@ -553,6 +565,68 @@
       "image": "images/trichologists-answer-the-6-most-searched-haircare-queries-of.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
+      "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vanity Teen",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Nb1FYdlhWNGJTdkZNWFpPcGNVaE9zd2xjcUhjN0Fsd1pDWDNtekNiemtPRGZvV3pXRWlWMTFXRk84Z1dSYWJmVEJrbEtpSEZxazJjbXp0ZE9hdUpqZG8wVzl0Rjl0Z0d5d1hTdk1DQ1ZKeURrZmlMUVFsNGFuZw?oc=5"
+        },
+        {
+          "outlet": "la Repubblica",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQW1Nal9feVhQSHZFajd5Sjc3YlRvYVFnQ3dyTjN6NzAzVHM3OTljdjlLQmJCVDdQb3dnMmRhWkFiWWRPUTNKQWVTRDNKdW02VnMyeFpFaUhMTjZkS0UzOGoxeDNWZ3p5UmlwVlI4VXBpWFliTVZsdUVsOUlFMEp2WWcteHp5bDhfWE5QakI5MUdQcmVQMVhQZDB1UVBiWDBOa2FMR25oLUJhZGRQNUxXZlBHY2pfanFGX0xKZ0t2WDRsUmo1RTJoRURTY0c?oc=5"
+        },
+        {
+          "outlet": "dscene magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5"
+        },
+        {
+          "outlet": "Sortir à Paris",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3FRdWJNMHh6ZjNlVi1OUjM4SXVPb09QeHJNQUNVbmQyZ05EZXotbFBPOTlaQk5oS3hVQjNTNERVRkRXZWdaNUd0N09TdFFURDYyWjRhdjBHRVZsQzJ3bDluY3dtcmdHcHpRbjdBYk9vMGdBQjNmSFhOcmhmZERyOHRvTEFjOFRHQkJRZnZCZGtwbDhGVUhKRUstNng1RGNZUjZ1elV6VVBUTW5GLVl2SXIxLXdxWjBXMUg5czM0RC1PbW42ZFRyTG00Mm5RQ1RYcGdQUVlISzlUT1A3VWF0WGo5dWZtQWhHMmJEMW5UY1VCLWpsSXlDandkSWNwaUI0Mm1ENWJWU05CZHM?oc=5"
+        },
+        {
+          "outlet": "Sortir à Paris",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMjA2RUQ1YUEwOFU0eURNWU9PQ1ZVcTdOMXFFS0dBbG1yS3VFTDRubkFMazYtcHRaVHpOSG5sZFJyV0RUbGVNWmdXN1NOSFc1VlA4QnVablZ4Rzc0ZGpGb1QtbExWSFY4Q2huTUpwcEhMNnI0TXQ3M3lfU3ZjeGJJZ0Q4X0cyb2Q3WTVCVnRkRmcwNlFEZ1hQMFhMb24tUm10N3FMVzlZTm5xeE9zdlVhbldtUUludGVFWE85VTFYaFlZNWc0d1RkUVhESVMwUVo1d0k0YjJEc0RLT2pWLTFHVDBBbjdZaXlEcVQ5ZXE5NUxnZ2dvdXVQWFRJUWY1b2pQTDhFcWdFbDJYNjJTM0E?oc=5"
+        },
+        {
+          "outlet": "Sortir à Paris",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW92cTNFd3pWREtSN1ZVTmE0VzRDYlZOclBqNGNkUm4ydU1QajR5T24xNFBxTTk0a2RrRllIS2tQbVY1eEFZVTlfQUhnWXlITGwySEU3YlV4blA2RDlOcFI1ajVQa2JfcVEwOFhxdWNibHdNTGtPSVU0aU5ZazVLUkxpZkRoZ004elR2MlVFX29Qc1pvTVNPVjY0bXItTVd4eXRvN0Z2aWFKUEZ0Tmt5TVByTVZXX3JCOS13SHVQekpNclFMdHVKTXZSY2pXYW9WV1JxMjJiV3ltSXNKdVBtM3doek9DVlRobkJpTW40QVVqT0d4cWtyQU9uaDB4QQ?oc=5"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3VRZGp2ZGZIcW0teE9iQ1o3SlRNcjR4TTRZQU4wd1NUUzhYZTJJcklTRWFuc25vX0lmZFVzSFZvUUdVbFlfdWgxbFVycnZCcmlvV282elNnakgwTWtCdm9Oamt5X1hWVEM5b2xpMUFhejZrXzU1RDdMQUNJVFZMMUpBcW5ZbTl0Q0NQOUpn?oc=5"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "22 Dec 2026, 10:04 PM IST",
+      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 6 outlets, including Vanity Teen and la Repubblica.",
+      "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "beverly-hills-90210-alum-jennie-garth-steps-out-with-her-loo",
@@ -629,85 +703,6 @@
       "image_credit": ""
     },
     {
-      "id": "the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026",
-      "headline": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026 - Cosmopolitan",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
-        },
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 07:30 PM IST",
-      "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by Cosmopolitan and Who What Wear.",
-      "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
-      "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Sortir à Paris",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3FRdWJNMHh6ZjNlVi1OUjM4SXVPb09QeHJNQUNVbmQyZ05EZXotbFBPOTlaQk5oS3hVQjNTNERVRkRXZWdaNUd0N09TdFFURDYyWjRhdjBHRVZsQzJ3bDluY3dtcmdHcHpRbjdBYk9vMGdBQjNmSFhOcmhmZERyOHRvTEFjOFRHQkJRZnZCZGtwbDhGVUhKRUstNng1RGNZUjZ1elV6VVBUTW5GLVl2SXIxLXdxWjBXMUg5czM0RC1PbW42ZFRyTG00Mm5RQ1RYcGdQUVlISzlUT1A3VWF0WGo5dWZtQWhHMmJEMW5UY1VCLWpsSXlDandkSWNwaUI0Mm1ENWJWU05CZHM?oc=5"
-        },
-        {
-          "outlet": "Sortir à Paris",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMjA2RUQ1YUEwOFU0eURNWU9PQ1ZVcTdOMXFFS0dBbG1yS3VFTDRubkFMazYtcHRaVHpOSG5sZFJyV0RUbGVNWmdXN1NOSFc1VlA4QnVablZ4Rzc0ZGpGb1QtbExWSFY4Q2huTUpwcEhMNnI0TXQ3M3lfU3ZjeGJJZ0Q4X0cyb2Q3WTVCVnRkRmcwNlFEZ1hQMFhMb24tUm10N3FMVzlZTm5xeE9zdlVhbldtUUludGVFWE85VTFYaFlZNWc0d1RkUVhESVMwUVo1d0k0YjJEc0RLT2pWLTFHVDBBbjdZaXlEcVQ5ZXE5NUxnZ2dvdXVQWFRJUWY1b2pQTDhFcWdFbDJYNjJTM0E?oc=5"
-        },
-        {
-          "outlet": "Sortir à Paris",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW92cTNFd3pWREtSN1ZVTmE0VzRDYlZOclBqNGNkUm4ydU1QajR5T24xNFBxTTk0a2RrRllIS2tQbVY1eEFZVTlfQUhnWXlITGwySEU3YlV4blA2RDlOcFI1ajVQa2JfcVEwOFhxdWNibHdNTGtPSVU0aU5ZazVLUkxpZkRoZ004elR2MlVFX29Qc1pvTVNPVjY0bXItTVd4eXRvN0Z2aWFKUEZ0Tmt5TVByTVZXX3JCOS13SHVQekpNclFMdHVKTXZSY2pXYW9WV1JxMjJiV3ltSXNKdVBtM3doek9DVlRobkJpTW40QVVqT0d4cWtyQU9uaDB4QQ?oc=5"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3VRZGp2ZGZIcW0teE9iQ1o3SlRNcjR4TTRZQU4wd1NUUzhYZTJJcklTRWFuc25vX0lmZFVzSFZvUUdVbFlfdWgxbFVycnZCcmlvV282elNnakgwTWtCdm9Oamt5X1hWVEM5b2xpMUFhejZrXzU1RDdMQUNJVFZMMUpBcW5ZbTl0Q0NQOUpn?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "22 Dec 2026, 08:55 AM IST",
-      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 3 outlets, including Sortir à Paris and Fashionista.",
-      "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
       "headline": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment - NDTV Sports",
       "summary": "",
@@ -744,7 +739,7 @@
       "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University - First India",
       "summary": "",
       "date": "2026-12-21",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -760,13 +755,18 @@
           "outlet": "The Tribune",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeC1rQU5hUm9SSTg2SDJQX1ZxSGM5akc2U1Z6YlNyTlBKX1NzenVBcG5IOXY4S25HVUJja0VZejlMNFV1MjNfbEx6MXZBd2g2cW1WNU9OTndqZ1p5QjFjcXZUVGlicW53bnpGMWsxelItUGtFMkJkeXJnczJoazBRYldwZDE0b2VqYV9hYTJqM0VpUC0zbWllUUU0bnExUU9uWDFzMURQSDB5a1YyeG5mdGJyczhRTzBpRkh4MkZQcGxKTmRrbmxkTlpPNjNvUlREM1NmVGtoYXBhTGZwN0g2RC1GZzQ4SmRHUUhN0gHrAUFVX3lxTE14LWtBTmFSb1JJODZIMlBfVnFIYzlqRzZTVnpiU3JOUEpfU3N6dUFwbkg5djhLbkdVQmNrRVl6OUw0VXUyM19sTHoxdkF3aDZxbVY1T05Od2pnWnlCMWNxdlRUaWJxbnduekYxazF6Ui1Qa0UyQmR5cmdzMmhrMFFiV3BkMTRvZWphX2FhMmozRWlQLTNtaWVRRTRucTFRT25YMXMxRFBIMHlrVjJ4bmZ0YnJzOFFPMGlGSHgyRlBwbEpOZGtubGROWk82M29SVEQzU2ZUa2hhcGFMZnA3SDZELUZnNDhKZEdRSE0?oc=5"
+        },
+        {
+          "outlet": "TheWire.in",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcHdzOHBhRGNNU0wzb0pzUm1ZWmh5N2hRUmFnYnVSNHJGeTFORzZnRk1lTXRWLV9KNHJPR1NOS2Y1ZnJfWnhBcVlTNzA2aUtMRDlnWm84RTF6MXRUQlA5NHpUSlU3V0FXb0U4LTBXdDZqQnJFQ0RSejdjRUt1VlpKbkstUnhjTXlvMTk4cTFFeFhLVkNOWkY1RVBwR05YQnpFYXdVeUdoMWFiRzE4b3g5ZF9kOURjU0x6eklBaDZreG9oTm82YW5pZVZoV1A3UTZQcDdzeUtXSXVHZmh3alp2cjd3RDPSAeQBQVVfeXFMTnB3czhwYURjTVNMM29Kc1JtWVpoeTdoUVJhZ2J1UjRyRnkxTkc2Z0ZNZU10Vi1fSjRyT0dTTktmNWZyX1p4QXFZUzcwNmlLTEQ5Z1pvOEUxejF0VEJQOTR6VEpVN1dBV29FOC0wV3Q2akJyRUNEUno3Y0VLdVZaSm5LLVJ4Y015bzE5OHExRXhYS1ZDTlpGNUVQcEdOWEJ6RWF3VXlHaDFhYkcxOG94OWRfZDlEY1NMenpJQWg2a3hvaE5vNmFuaWVWaFdQN1E2UHA3c3lLV0l1R2Zod2padnI3d0Qz?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "21 Dec 2026, 10:34 PM IST",
-      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by First India and The Tribune.",
+      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by 3 outlets, including First India and The Tribune.",
       "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
       "image_kind": "photo",
       "image_credit": ""
