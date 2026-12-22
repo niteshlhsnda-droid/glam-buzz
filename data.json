@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 20:27 UTC",
+  "generated_at": "2026-12-22 20:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:45 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 01:02 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:45 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 01:02 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 87,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 90,
+      "items": 94,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:04 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:33 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "23 Dec 2026, 02:04 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:22 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:53 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "23 Dec 2026, 01:26 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 32,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -144,18 +144,17 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 7.1,
+      "newest_age_hours": 7.6,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 01:57 AM IST",
+  "generated_at_ist": "23 Dec 2026, 02:27 AM IST",
   "story_count": 14,
-  "us_count": 12,
+  "us_count": 11,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 3,
   "category_counts": {
-    "editorial": 3,
-    "designer": 1,
+    "editorial": 4,
     "celebrity-style": 3,
     "beauty": 1,
     "red-carpet": 3,
@@ -196,19 +195,19 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 01:30 AM IST",
       "brief": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen. Covered by Vogue and Harper's Bazaar.",
-      "image_credit": "Vogue",
       "image": "images/kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
-      "id": "rihanna-and-a-ap-rocky-put-their-own-spin-on-holiday-party-d",
-      "headline": "Rihanna and A$AP Rocky Put Their Own Spin on Holiday Party Dressing With Vintage Mugler and Chanel",
+      "id": "rihanna-and-a-ap-rocky-riff-on-corporate-holiday-party-dress",
+      "headline": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing - Vogue",
       "summary": "",
       "date": "2026-12-22",
       "region": "US",
-      "category": "designer",
+      "category": "editorial",
       "topics": [
-        "designer"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -226,21 +225,16 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/rihanna-asap-rocky-mugler-chanel-awge-holiday-party-1239509858/"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "23 Dec 2026, 12:52 AM IST",
-      "brief": "Rihanna and A$AP Rocky Put Their Own Spin on Holiday Party Dressing With Vintage Mugler and Chanel. Covered by WWD and Vogue.",
-      "image": "images/rihanna-and-a-ap-rocky-put-their-own-spin-on-holiday-party-d.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing. Covered by WWD and Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/rihanna-and-a-ap-rocky-riff-on-corporate-holiday-party-dress.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
@@ -279,7 +273,7 @@
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -315,21 +309,6 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzVIT05zRzFDUTdJVFdaUm5uZGZacFpSVE9tQXZPc1NCSjFobVNRUEhVdXVxLV9FeEpYSVc1R2QyeDdMMU1PRXBzV1AzUzRFNHNLRWtQZ1VtT2JVSTJ6a1ZSMUVidE1lY1N1R1pub1QwaFZ3bTM4TFNzbGlqWDRNMnBYajRZb1kxTV92MXg4SzN6al9Gc01yaENhT2pUNGFFVFFUZUF4dENnNDNrY3Aza1p3?oc=5"
-        },
-        {
-          "outlet": "The Kit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Day1vZTJvZU0tX05val9IUFlWS0FWMUZ1QTA2TnA4b0lReHExXzU2VjMtOUg1cEFFTXNWbEpXdzBjNFpITUROcUEwMWpQMzNRZEN4R0gwX2RzUGVBNldqa29MU3rSAZQCQVVfeXFMTUNoWndkcGE0d1FJME1qQk5PaS1CRUxialVsaF9MX1MyaDRGQ1B5SWwwb0Q0Z0tzdVhNdGtKVFNUaUE1aVRKNE4zY2pHdmQyZ2lZM0tfOFlQd2NIc19hX2pNVnAzWVBCbFlmdFA4dXBTZjdHWEVRWm02SHdqaFRMSFdkbzl1N1UwRVY2aXBMVGdxSVB2Qk4xdzQwRzRlNWZQVVJRWjVPV2U2VGVpUGZVbEp6cG1yMW9DYlFaZTdfdzNPb3lxaEgzZTFETkN4RFpnOGd1dW9WSV9zNmZCalhWYkFoQWtLTHdKU19janFrbm9FMnFlcHRRcldwQjY2OHc4WVo4bmV0X2xnTzVyOGhqOVJpbE1E?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllyVW9mZnl0NlJ0eFE4dVhENTFoWEQyUzdmUW0xRThLMnlybnRnbjVPT0VVNFNZc2QxM19KVHBfYkVfU0xYbnZLbnNObTVTZXZENTd4QTNHeGE2U3FWX284cVJHWEdfQ3RyVmhpbGwtVDJDQmxmNVZ5cUxNMl9nNHQ4Zlhvb2QzSXBqbUIxbXZIenFtQ0NvMUYwM1hnQ2JyTEhoRU5uNUhWcDVqVm1XMFNVWU4?oc=5"
         },
         {
           "outlet": "Brisbane Times",
@@ -407,11 +386,11 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
         }
       ],
-      "source_count": 12,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "22 Dec 2026, 10:44 PM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 13 outlets, including Complex and The Zoe Report.",
+      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 12 outlets, including Complex and The Zoe Report.",
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -463,12 +442,7 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQk9BWnRMQzM1NkZ1WjJ3dm5Jemp2cGFVcXVrZXZ1TTkyZ1VVOW1RbHotQ3BaTlh6SWNaX3ozdURsWEFZTWh0Tm9MQkF2elNKalJLM1p3akFHbUhLMXRYZk9YcXI3b21EbGVKaQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -488,22 +462,57 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
+          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
           "url": "https://www.vogue.com/article/engagement-ring-trends-2027"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -529,31 +538,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -720,7 +704,8 @@
       "published_at_ist": "22 Dec 2026, 08:55 AM IST",
       "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 3 outlets, including Sortir à Paris and Fashionista.",
       "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
@@ -755,48 +740,6 @@
       "image_credit": ""
     },
     {
-      "id": "govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co",
-      "headline": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week - Big News Network.com",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Big News Network.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWDNueVdOSXZfR1FZTWU1LVNvSUVFemRHbHQtRm1MNDRRY1NvTTFIQzJlWG13N0tVTExFRVpFb01ETkY0R0NhYW9TMWJPbmxEQU9tVkJVVGdYX0dFUVQ2UHlhdllsZEV6SDY0TTJYUkJxOEJiM1k5T1ZqSlNLMTRvT0hiaEsta0h0V3kya0Jtbi03OG9LekZzOGd4NVFfWVE5OUhWbjNiY0FUWVc2ZUJ5Yk5iNkc0bzcyQ2dac0c0OEpmNHhGWnVMMERVdFdJQjhla3NuMzFsX29WMTc3?oc=5"
-        },
-        {
-          "outlet": "Lokmat Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzVVT0w5b1c2Vk1JT09WTldRb2tqcTNLNzR2SDRpQUdxbEw2Ql9CQ3pYbHV4clRFcV82Z19BVDctR09sMXItcDg0d3hEYjBSdTViWFBPMlItdkY5TjMtQi02cE4ybWxSZkQ4SGNuU0FNUTVZbkkzTXZWWjZMbUxhOVlJY3BnNTBKUlJrR2E3dnhhekkySDNLdHRSbTA1TUMwWXpIenpaWHExRVptdGRGb05FUUlvM0RYeHhsbzlUUjdrTnZ1SERoTFJwQWxTWkJQaERn0gHYAUFVX3lxTE54aXE2SlNPLUlxeVJwaGtMS3UxY3pZUGp0cFdNSEhHa0dsUUoyM1pJU2tLamh2SS1IZ1NsWW8yQjJVME5UTHF0S2NDemJPUm9ReVlKVVRMZW1CdHNCT01BbFNGdlNJT1BGTnJzTlVpQ2NmSjFlUFUxbjhyeTdzb3UtbUs0VU1Qam9yZmFoYnVxSnFPSHA5SlNDakQwcjlKVENFaTFCZV9Bck9rRDk3cHk3RFMtVl9BUGd4UUYxX2NKaWtnOTVUMXNxVkhaZF95UXZablJlaEdodg?oc=5"
-        },
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUdIB-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUQ?oc=5"
-        },
-        {
-          "outlet": "India's News.Net",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3BMNS16WE4tUkdBTEZSRzdJZ09ScXE3U3Y5aFBvYUFyTV9oeHlrQWlmb3cxTXVCeGV6S3BKbUtQcUs3amwwSnJLeWtUVmZHZ1V2cWR3WXFnNV9CVGh2dW5MVGVwRU9qdlhwSEdsS2d2d3ZSYV9ad2JTa0ZucTVyZ01mdVlzdGFjb3lYVHhzXzB1V1J5eTdVVUJSWTl0VFFaRlAteGVJdVRBZ1JZbFNFZS1CRzdDSHByV0xicVE5cjgybjRUNDQ2cGVIdVdfeW5BMFBnNEJ2WQ?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "22 Dec 2026, 01:54 AM IST",
-      "brief": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week. Covered by 4 outlets, including Big News Network.com and Lokmat Times.",
-      "image": "images/govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "vadodara-fashion-week-5-0-brings-creative-collections-to-the",
       "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University - First India",
       "summary": "",
@@ -825,6 +768,43 @@
       "published_at_ist": "21 Dec 2026, 10:34 PM IST",
       "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by First India and The Tribune.",
       "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co",
+      "headline": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week - Big News Network.com",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Big News Network.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWDNueVdOSXZfR1FZTWU1LVNvSUVFemRHbHQtRm1MNDRRY1NvTTFIQzJlWG13N0tVTExFRVpFb01ETkY0R0NhYW9TMWJPbmxEQU9tVkJVVGdYX0dFUVQ2UHlhdllsZEV6SDY0TTJYUkJxOEJiM1k5T1ZqSlNLMTRvT0hiaEsta0h0V3kya0Jtbi03OG9LekZzOGd4NVFfWVE5OUhWbjNiY0FUWVc2ZUJ5Yk5iNkc0bzcyQ2dac0c0OEpmNHhGWnVMMERVdFdJQjhla3NuMzFsX29WMTc3?oc=5"
+        },
+        {
+          "outlet": "Lokmat Times",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzVVT0w5b1c2Vk1JT09WTldRb2tqcTNLNzR2SDRpQUdxbEw2Ql9CQ3pYbHV4clRFcV82Z19BVDctR09sMXItcDg0d3hEYjBSdTViWFBPMlItdkY5TjMtQi02cE4ybWxSZkQ4SGNuU0FNUTVZbkkzTXZWWjZMbUxhOVlJY3BnNTBKUlJrR2E3dnhhekkySDNLdHRSbTA1TUMwWXpIenpaWHExRVptdGRGb05FUUlvM0RYeHhsbzlUUjdrTnZ1SERoTFJwQWxTWkJQaERn0gHYAUFVX3lxTE54aXE2SlNPLUlxeVJwaGtMS3UxY3pZUGp0cFdNSEhHa0dsUUoyM1pJU2tLamh2SS1IZ1NsWW8yQjJVME5UTHF0S2NDemJPUm9ReVlKVVRMZW1CdHNCT01BbFNGdlNJT1BGTnJzTlVpQ2NmSjFlUFUxbjhyeTdzb3UtbUs0VU1Qam9yZmFoYnVxSnFPSHA5SlNDakQwcjlKVENFaTFCZV9Bck9rRDk3cHk3RFMtVl9BUGd4UUYxX2NKaWtnOTVUMXNxVkhaZF95UXZablJlaEdodg?oc=5"
+        },
+        {
+          "outlet": "The Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUdIB-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 08:24 PM IST",
+      "brief": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week. Covered by 3 outlets, including Big News Network.com and Lokmat Times.",
+      "image": "images/govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
