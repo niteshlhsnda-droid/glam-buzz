@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-22 04:27 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-22 04:57 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,35 +19,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 09:49 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 10:10 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 84,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 06:02 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "22 Dec 2026, 02:30 AM IST",
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 89,
+      "items": 87,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 06:02 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "22 Dec 2026, 04:55 AM IST",
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:10 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 09:54 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 10:25 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 6.7,
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     },
     {
@@ -116,8 +118,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 09:23 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "22 Dec 2026, 09:45 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -126,36 +128,36 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 30,
+      "items": 31,
       "undated_dropped": 0,
-      "newest_ist": "21 Dec 2026, 07:42 PM IST",
-      "newest_age_hours": 14.3,
+      "newest_ist": "21 Dec 2026, 11:21 PM IST",
+      "newest_age_hours": 11.1,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 9,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:44 AM IST",
-      "newest_age_hours": 4.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 09:57 AM IST",
-  "story_count": 6,
+  "generated_at_ist": "22 Dec 2026, 10:27 AM IST",
+  "story_count": 7,
   "us_count": 5,
   "uk_count": 1,
-  "us_uk_count": 0,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 2,
-    "fashion-week": 2,
+    "fashion-week": 3,
     "editorial": 1,
     "celebrity-style": 1
   },
@@ -258,12 +260,12 @@
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5vRnBFYk5ZbkgtUWV0dVNyUGYwX1lONldNY3NuVlRrVFQ3dHhvdDNlNzdFQ21sOTdqU2ZLUVZ2ajNLZHhFbmpYUldZN3ZVQUZsa0FJYUZOSUw0b0ljcTctSVhQSVpHX1g3elpVRk16bDlwMjE3dEJTalozdjNaSy1lSC1KcHpjVkMzV3N2ZGhPejZROHl6YWlPWWU5M1lzWmtZY0NHbnVrelZndlEweWdwZGp1cEJ0Z241YQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllyVW9mZnl0NlJ0eFE4dVhENTFoWEQyUzdmUW0xRThLMnlybnRnbjVPT0VVNFNZc2QxM19KVHBfYkVfU0xYbnZLbnNObTVTZXZENTd4QTNHeGE2U3FWX284cVJHWEdfQ3RyVmhpbGwtVDJDQmxmNVZ5cUxNMl9nNHQ4Zlhvb2QzSXBqbUIxbXZIenFtQ0NvMUYwM1hnQ2JyTEhoRU5uNUhWcDVqVm1XMFNVWU4?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdllyVW9mZnl0NlJ0eFE4dVhENTFoWEQyUzdmUW0xRThLMnlybnRnbjVPT0VVNFNZc2QxM19KVHBfYkVfU0xYbnZLbnNObTVTZXZENTd4QTNHeGE2U3FWX284cVJHWEdfQ3RyVmhpbGwtVDJDQmxmNVZ5cUxNMl9nNHQ4Zlhvb2QzSXBqbUIxbXZIenFtQ0NvMUYwM1hnQ2JyTEhoRU5uNUhWcDVqVm1XMFNVWU4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVW5vRnBFYk5ZbkgtUWV0dVNyUGYwX1lONldNY3NuVlRrVFQ3dHhvdDNlNzdFQ21sOTdqU2ZLUVZ2ajNLZHhFbmpYUldZN3ZVQUZsa0FJYUZOSUw0b0ljcTctSVhQSVpHX1g3elpVRk16bDlwMjE3dEJTalozdjNaSy1lSC1KcHpjVkMzV3N2ZGhPejZROHl6YWlPWWU5M1lzWmtZY0NHbnVrelZndlEweWdwZGp1cEJ0Z241YQ?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -425,11 +427,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fdEVwT0RaUWpRbDR2Q0dGQjJqU2NrV0ZvaDRQa0dXYlRiVEFUODVfQmZkdzNvcGNsczhYaWdJS1E1ek5XeXpkTFdHcXJFR2FRVHgzZDFYSEtRSGgt?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56dk5fLWJIY2I5dkRoSW1MSlZIN3E1bF8waDhuUzYxbFhGN1Z5ZkV4NDVkY2ZIbmw3MWNSazRfdTJJcTBwTXhuY0g4QUNpdG5MQjRhWUxUX0VwdFdOdzhIRUxpSV8?oc=5"
         },
         {
@@ -555,6 +552,42 @@
       "image": "images/12-best-sweaters-for-women-you-can-easily-layer-according-to.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "vadodara-fashion-week-5-0-brings-creative-collections-to-the",
+      "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University - First India",
+      "summary": "",
+      "date": "2026-12-21",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "First India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjN0RTczWEdKYTBvR0FKNFl5bHlrdF9tU2hfS3FZUjE2X3ZLZGdLZVpaZ3dJeE9lQl9wTFJkaVVOOHFIN21fejhuOHJNVHktdF9oeGJlaVY5NlhPaEU1T0VBZUJ3MHN6V2RreW1RT0V4TGpDWVZzeDZSTUZDTW5GWGJpWUxlMG5Bb0JjZlJ0eVd4cGpIbFZIbzZmSXVmS1NkZ1VhYU1yM2FSNGRyRHdqYURiZUw0TDdXTzVtSzV1c2cyRUVIR3dzVTVYUQ?oc=5"
+        },
+        {
+          "outlet": "The Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeC1rQU5hUm9SSTg2SDJQX1ZxSGM5akc2U1Z6YlNyTlBKX1NzenVBcG5IOXY4S25HVUJja0VZejlMNFV1MjNfbEx6MXZBd2g2cW1WNU9OTndqZ1p5QjFjcXZUVGlicW53bnpGMWsxelItUGtFMkJkeXJnczJoazBRYldwZDE0b2VqYV9hYTJqM0VpUC0zbWllUUU0bnExUU9uWDFzMURQSDB5a1YyeG5mdGJyczhRTzBpRkh4MkZQcGxKTmRrbmxkTlpPNjNvUlREM1NmVGtoYXBhTGZwN0g2RC1GZzQ4SmRHUUhN0gHrAUFVX3lxTE14LWtBTmFSb1JJODZIMlBfVnFIYzlqRzZTVnpiU3JOUEpfU3N6dUFwbkg5djhLbkdVQmNrRVl6OUw0VXUyM19sTHoxdkF3aDZxbVY1T05Od2pnWnlCMWNxdlRUaWJxbnduekYxazF6Ui1Qa0UyQmR5cmdzMmhrMFFiV3BkMTRvZWphX2FhMmozRWlQLTNtaWVRRTRucTFRT25YMXMxRFBIMHlrVjJ4bmZ0YnJzOFFPMGlGSHgyRlBwbEpOZGtubGROWk82M29SVEQzU2ZUa2hhcGFMZnA3SDZELUZnNDhKZEdRSE0?oc=5"
+        },
+        {
+          "outlet": "TheWire.in",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcHdzOHBhRGNNU0wzb0pzUm1ZWmh5N2hRUmFnYnVSNHJGeTFORzZnRk1lTXRWLV9KNHJPR1NOS2Y1ZnJfWnhBcVlTNzA2aUtMRDlnWm84RTF6MXRUQlA5NHpUSlU3V0FXb0U4LTBXdDZqQnJFQ0RSejdjRUt1VlpKbkstUnhjTXlvMTk4cTFFeFhLVkNOWkY1RVBwR05YQnpFYXdVeUdoMWFiRzE4b3g5ZF9kOURjU0x6eklBaDZreG9oTm82YW5pZVZoV1A3UTZQcDdzeUtXSXVHZmh3alp2cjd3RDPSAeQBQVVfeXFMTnB3czhwYURjTVNMM29Kc1JtWVpoeTdoUVJhZ2J1UjRyRnkxTkc2Z0ZNZU10Vi1fSjRyT0dTTktmNWZyX1p4QXFZUzcwNmlLTEQ5Z1pvOEUxejF0VEJQOTR6VEpVN1dBV29FOC0wV3Q2akJyRUNEUno3Y0VLdVZaSm5LLVJ4Y015bzE5OHExRXhYS1ZDTlpGNUVQcEdOWEJ6RWF3VXlHaDFhYkcxOG94OWRfZDlEY1NMenpJQWg2a3hvaE5vNmFuaWVWaFdQN1E2UHA3c3lLV0l1R2Zod2padnI3d0Qz?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 10:34 PM IST",
+      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by 3 outlets, including First India and The Tribune.",
+      "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
