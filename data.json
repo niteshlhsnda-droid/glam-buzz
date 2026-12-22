@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-22 05:57 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-22 06:27 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "People Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -18,25 +20,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:32 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 86,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:58 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 90,
+      "items": 92,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:58 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 11:24 AM IST",
+      "newest_ist": "22 Dec 2026, 11:54 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:45 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 8.2,
+      "newest_age_hours": 8.7,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 15.0,
+      "newest_age_hours": 15.5,
       "error": null
     },
     {
@@ -108,17 +110,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 10:40 AM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Page Six Style",
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 09:04 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -135,20 +137,20 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 11:21 PM IST",
-      "newest_age_hours": 12.1,
+      "newest_age_hours": 12.6,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 9,
+      "items": 11,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:44 AM IST",
-      "newest_age_hours": 5.7,
+      "newest_ist": "22 Dec 2026, 11:39 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 11:27 AM IST",
+  "generated_at_ist": "22 Dec 2026, 11:57 AM IST",
   "story_count": 7,
   "us_count": 5,
   "uk_count": 1,
