@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-22 14:27 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Page Six Style"
-  ],
+  "generated_at": "2026-12-22 14:57 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "22 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -19,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "22 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 94,
+      "items": 97,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -47,7 +45,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -56,16 +54,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
-      "items": 30,
+      "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 07:53 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 08:09 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:44 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -118,26 +116,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 07:15 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "22 Dec 2026, 07:50 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "22 Dec 2026, 08:17 PM IST",
+      "newest_age_hours": 0.2,
+      "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 28,
+      "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 06:32 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "22 Dec 2026, 08:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -146,23 +144,60 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 07:57 PM IST",
+  "generated_at_ist": "22 Dec 2026, 08:27 PM IST",
   "story_count": 9,
   "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 4,
     "celebrity-style": 2,
+    "red-carpet": 4,
     "beauty": 1,
     "fashion-week": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav",
+      "headline": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000 - People.com",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/taylor-swift-game-day-outfits"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74735206/taylor-swift-travis-kelce-chiefs-patriots-game-december-2026-photos/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTVTRUdjcWFnNTJRdWRqbmJWcDVadGtQNGhrQmhMcUlITVJfOFBMNWtXU1kxRllKMmdqVmV0ZnA3OFRzOEg4MWNuZXF1RXBiNEVyMC0wcEdqVGVfckd6bk10RUpQdHpRajdIVFZsMmNIb0FsbjktNUhWbmc0YmxnV3VrZXg2dlJ1UUlURjB1VDZtSmVFZjJnQjVR?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "22 Dec 2026, 08:09 PM IST",
+      "brief": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000. Covered by 3 outlets, including Vogue and Elle.",
+      "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026",
       "headline": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026 - Cosmopolitan",
@@ -192,7 +227,8 @@
       "published_at_ist": "22 Dec 2026, 07:30 PM IST",
       "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by Cosmopolitan and Who What Wear.",
       "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
@@ -225,11 +261,6 @@
           "outlet": "Luxury London",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mcmZCRG0xeVEtRGoxZmVwRUdHc05VY19EV29waHB0VVZlbkZQZEVTdFBvNnVaWi0zOGFXQUR6enl3aE5sVHB3ekFWdVlLUDR6am5VRUExUlUxb01wRWVPNU4yenpmZXU4Vm9tYzc3bw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2REQURxOTFhaU8xT05xVnQ2dXFReWJEOERsVHl1ZHB1cmlzRllrWmFrbGdQTDZFdWZkVnB3S2VTSUJNR3JCX2c0ODBRMzUtOVh6cXg2c01DbVp4OVNKbWRlY2pmRG93a2ZjLUNYSVRSU05jcUFBYUN6NTdBTV9kLXdFXzRQS2JTaXAwaGpCUkJYejZkUnc?oc=5"
         },
         {
           "outlet": "Fashionista",
@@ -382,9 +413,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "22 Dec 2026, 07:00 PM IST",
       "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 16 outlets, including SMH.com.au and The Kit.",
-      "image_credit": "Elle",
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "trichologists-answer-the-6-most-searched-haircare-queries-of",
@@ -537,38 +568,6 @@
       "published_at_ist": "22 Dec 2026, 04:01 PM IST",
       "brief": "Best-dressed celebrities of December 2026: the looks not to miss, from Anya Taylor-Joy to Charli XCX - Harper's BAZAAR. Covered by Harper's BAZAAR and Yahoo Life UK.",
       "image": "images/best-dressed-celebrities-of-december-2026-the-looks-not-to-m.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav",
-      "headline": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000 - People.com",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74735206/taylor-swift-travis-kelce-chiefs-patriots-game-december-2026-photos/"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTVTRUdjcWFnNTJRdWRqbmJWcDVadGtQNGhrQmhMcUlITVJfOFBMNWtXU1kxRllKMmdqVmV0ZnA3OFRzOEg4MWNuZXF1RXBiNEVyMC0wcEdqVGVfckd6bk10RUpQdHpRajdIVFZsMmNIb0FsbjktNUhWbmc0YmxnV3VrZXg2dlJ1UUlURjB1VDZtSmVFZjJnQjVR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 07:45 AM IST",
-      "brief": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000. Covered by Elle and People.com.",
-      "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
