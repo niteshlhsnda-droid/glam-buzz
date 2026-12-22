@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:27 UTC",
+  "generated_at": "2026-12-22 00:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:14 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:14 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 80,
+      "items": 77,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 01:54 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 86,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 01:54 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_ist": "22 Dec 2026, 06:02 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 04:30 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 04:30 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:53 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "22 Dec 2026, 06:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:24 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 9.5,
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 02:08 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:13 AM IST",
+      "newest_ist": "22 Dec 2026, 05:45 AM IST",
       "newest_age_hours": 0.7,
       "error": null
     },
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 05:03 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "22 Dec 2026, 05:47 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "21 Dec 2026, 07:42 PM IST",
-      "newest_age_hours": 10.3,
+      "newest_age_hours": 10.8,
       "error": null
     },
     {
@@ -144,23 +144,54 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 05:44 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     }
   ],
-  "generated_at_ist": "22 Dec 2026, 05:57 AM IST",
-  "story_count": 6,
-  "us_count": 4,
+  "generated_at_ist": "22 Dec 2026, 06:27 AM IST",
+  "story_count": 7,
+  "us_count": 5,
   "uk_count": 1,
   "us_uk_count": 1,
   "category_counts": {
-    "fashion-week": 3,
+    "fashion-week": 4,
     "editorial": 1,
-    "celebrity-style": 1,
-    "red-carpet": 1
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "vadodara-fashion-week-5-0-brings-creative-collections-to-the",
+      "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University - Ahmedabad Mirror",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeC1rQU5hUm9SSTg2SDJQX1ZxSGM5akc2U1Z6YlNyTlBKX1NzenVBcG5IOXY4S25HVUJja0VZejlMNFV1MjNfbEx6MXZBd2g2cW1WNU9OTndqZ1p5QjFjcXZUVGlicW53bnpGMWsxelItUGtFMkJkeXJnczJoazBRYldwZDE0b2VqYV9hYTJqM0VpUC0zbWllUUU0bnExUU9uWDFzMURQSDB5a1YyeG5mdGJyczhRTzBpRkh4MkZQcGxKTmRrbmxkTlpPNjNvUlREM1NmVGtoYXBhTGZwN0g2RC1GZzQ4SmRHUUhN0gHrAUFVX3lxTE14LWtBTmFSb1JJODZIMlBfVnFIYzlqRzZTVnpiU3JOUEpfU3N6dUFwbkg5djhLbkdVQmNrRVl6OUw0VXUyM19sTHoxdkF3aDZxbVY1T05Od2pnWnlCMWNxdlRUaWJxbnduekYxazF6Ui1Qa0UyQmR5cmdzMmhrMFFiV3BkMTRvZWphX2FhMmozRWlQLTNtaWVRRTRucTFRT25YMXMxRFBIMHlrVjJ4bmZ0YnJzOFFPMGlGSHgyRlBwbEpOZGtubGROWk82M29SVEQzU2ZUa2hhcGFMZnA3SDZELUZnNDhKZEdRSE0?oc=5"
+        },
+        {
+          "outlet": "Ahmedabad Mirror",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkpnRzNnS0tUbDlmQlVJZ2V4S3hKeDd0RUMxVWVjNVJITEpfTHlaSTlGTWNqTkdrMmVNZHMxMW1HWVFaM1dwcVItTDBEaGxWUHpfVjZGal8wdGZHR3NOTlNteGs2enF2Q01rUXcxWktQazVJdDI2ZF9SME1ZWUpjZTFIbnNnejUzdXNXSWUteTRVZ0xzM2lrVkxOeEpZYjJQVU1rV1h5SGhlWWgwNmxMTHBpb29KRVotYWJFbW5VN1ZmcTJ2bWlvcnVzc3I?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 06:02 AM IST",
+      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections to The Runway at Parul University. Covered by The Tribune and Ahmedabad Mirror.",
+      "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
       "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
@@ -239,16 +270,6 @@
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pUHVPeW9IUlJoTU1LcHVIenJILWZzTV9wdHVvSFRvT2dxS1dQMkhvZms1XzBSNnZOVEVBWmdyQk9zTmFucFlwSA?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53WEt3TzFTb3JDMldBUUM1cFZLUXA5RUlZaHZ0RHdTUnJGbXZoUzZ5eXI0R0sxMDRMX1Z1VUU5YkM1NkZSQXUtYjJPSFlDc3NrUFBMTmctakNnUWVkbXJCRTgtaVQ0TE1UNEFXYWlISm9mX2I5RVZhNUZ3?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlRiSUs5Vzl4SnNKcDdHVURaSmJrNkEzTkhNd2hHS05tQktYVmJIdlVHb3FnM29PRUlUSm9ZQzJteEh4aXY5SzN6dmdseHJWUWg2emZ0WWVSZUJ4LVlmQ1B2ek54VEFSVHpYNUg0XzEwd2NXV3htZ1VGV0ZZU1V0Xzg5Uy1XZlBYU2xZTkVUSWpieS0t?oc=5"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/g71231506/best-fall-winter-2026-campaigns/"
@@ -314,11 +335,11 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5"
         }
       ],
-      "source_count": 15,
+      "source_count": 14,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "22 Dec 2026, 03:21 AM IST",
-      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 16 outlets, including Harper's BAZAAR and Harper's Bazaar.",
+      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by 15 outlets, including Harper's BAZAAR and Harper's Bazaar.",
       "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -500,49 +521,22 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "vadodara-fashion-week-5-0-brings-creative-collections-to-the",
-      "headline": "Vadodara Fashion Week 5.0 Brings Creative Collections To The Runway At Parul University - Outlook Business",
-      "summary": "",
-      "date": "2026-12-21",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeC1rQU5hUm9SSTg2SDJQX1ZxSGM5akc2U1Z6YlNyTlBKX1NzenVBcG5IOXY4S25HVUJja0VZejlMNFV1MjNfbEx6MXZBd2g2cW1WNU9OTndqZ1p5QjFjcXZUVGlicW53bnpGMWsxelItUGtFMkJkeXJnczJoazBRYldwZDE0b2VqYV9hYTJqM0VpUC0zbWllUUU0bnExUU9uWDFzMURQSDB5a1YyeG5mdGJyczhRTzBpRkh4MkZQcGxKTmRrbmxkTlpPNjNvUlREM1NmVGtoYXBhTGZwN0g2RC1GZzQ4SmRHUUhN0gHrAUFVX3lxTE14LWtBTmFSb1JJODZIMlBfVnFIYzlqRzZTVnpiU3JOUEpfU3N6dUFwbkg5djhLbkdVQmNrRVl6OUw0VXUyM19sTHoxdkF3aDZxbVY1T05Od2pnWnlCMWNxdlRUaWJxbnduekYxazF6Ui1Qa0UyQmR5cmdzMmhrMFFiV3BkMTRvZWphX2FhMmozRWlQLTNtaWVRRTRucTFRT25YMXMxRFBIMHlrVjJ4bmZ0YnJzOFFPMGlGSHgyRlBwbEpOZGtubGROWk82M29SVEQzU2ZUa2hhcGFMZnA3SDZELUZnNDhKZEdRSE0?oc=5"
-        },
-        {
-          "outlet": "Outlook Business",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQklzY196ZEx6WGJ1UGZxRkxiNWMwRW5RblJSRXUtanFmcmxJWEM3QWdDQzI3RjlZc3RxV21DODE3bEpHV2dKXzZTVVdrcVAzOHBwd0U1TGQ2VHp2NGhmOWVSd2t4UkxBb1lQVS02dHQwTmtKVmtxVEYzdzN2UnU0Z1NmX2UxeXppMDVDQV8xUHNOS0stQWVtRXpTeTdOSEdpUERVc0U1V3k1WmNJbkptZ3dKdGl0UDBaQ1pCV3VMMmhaLUx3czBnUnlEVW9ZSWx4WnZ5bdIB4gFBVV95cUxQeDJhdTNSbU9iZXIzWlowMkZyZk5TZVVpLTdENGhKdmFYaXhCZWRUUV9GWVZ0U2VVdkFqV1NUS0hBNF80eEpfakVGUHQ2QVRjZ1loMC1rdVFpTTJnZHFIOVJUUGVmUVAzN0R2Njk2MU5TblNFSkJlNVYzOUZqMXBfeEgwNmJEOHcybHhUZkJmQUtLd0F1S0xRV3NTVDJTVFRWbnNRekVBVWpnUTVTcGo5c1I3Vy1Ed0RpbGpLQWkwWldDaVZxQk5RVHA5MnA4ZDRSWExWdm00S3lVMi16MUJmMXpR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 07:23 PM IST",
-      "brief": "Vadodara Fashion Week 5.0 Brings Creative Collections To The Runway At Parul University. Covered by The Tribune and Outlook Business.",
-      "image": "images/vadodara-fashion-week-5-0-brings-creative-collections-to-the.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
-      "headline": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks",
+      "id": "kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea",
+      "headline": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL' - Marie Claire",
       "summary": "",
       "date": "2026-12-20",
       "region": "US",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTFWSnVFOHo1aER0enBNXzlvSlBQVnpwNHE4UjNzTkJXT3F6aHhrMXlLblpLdkZ5bUt2OHRYcm53SUdWR3l5di1FdU9SRV8wNlZqLXNUdkdyODU5c0FIeWtadUwtaFNEYkhyOFNodHRnM1lYNmE5bGQ0bXNhSWdQNWdpYV9oVW4tb2xsUmhuZzJMX1h0ZjhNWTZ5R05fOVJTMDk1NlJYQjZ6X0pFTkU3bw?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -554,12 +548,44 @@
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
         }
       ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "21 Dec 2026, 12:11 AM IST",
+      "brief": "Kylie Jenner and Timothée Chalamet Double Up on Matching Leather-on-Leather Outfits Post-'SNL'. Covered by 3 outlets, including Marie Claire and Elle.",
+      "image": "images/kylie-jenner-and-timoth-e-chalamet-double-up-on-matching-lea.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "zee-media-fashion-week-2026-leena-singh-rina-dhaka-and-sanja",
+      "headline": "Zee Media Fashion Week 2026: Leena Singh, Rina Dhaka and Sanjana Jon showcase collections on opening day - WION",
+      "summary": "",
+      "date": "2026-12-20",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WION",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU0xyTVZYRllxRzhBX2dNUlRJaUEyM0lnWHZ4YjVWV3BqM2VZTjVLZjFGMGJqdmEyTEJibmw2d1VZNjVHWWd3SU96VmNobWh6bFRaV20wb096WkFpX0ZTRUlwUWVCMS1KLUJxVk1yWk1Qc1dfMG12LWdGRW12TEJPaXQtLTJzZDRpcTdITVdncDRibDJFSTF5ZUkzOWN1cmdPZkRLdDlSYm5HNnIwSlkyWlhNSjdkMmxZOUFyd1BNcnBKRGZpS21meGQ5N0w1VFM3V2xUYlVsU1ZHWXBCa09NYzlMcW9FOHBidHhxT1FfTmp2dnF3MmVF0gH8AUFVX3lxTE9UUE9uYzdfLTNZUGhydWEzZ1BBOHFmN3pzdXE4STVFWHZlZE9SRllBQkp5ZjN2eWZ3dm1kZEpOcXBlUllVaVJfUnVlYXc1MHdqOVBjRmlXWjBnZmNrSVhhblFVWmxYNmoydnhvWWVnemVwYlpNWXA1cUlmNDlJN2NlZkFnUlVkWXJvejMyaHp3bC1EeVRGSVVTc2YyYkF1cmE3bURHTWItLVFIUFQxdm1VcTgtUWoxWjVRc1JLbDRuZ2VDdmp2am1vbUNheWI1TkExQmNIT0NDMWwyTHJIX3pVWkd3WEdNLXRBM3lERmdsTDdLWFVDbWJmOS1aSQ?oc=5"
+        },
+        {
+          "outlet": "Zee Business",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVByZ2d2MkdhZlRab0NQUHRlRi1WYUhFaUlpd244RTgzc3F4SDJ4RDN3dHdCT3FwalpPOG9fb1dpRE5QS2plMDNBN09XTExhNGliUGlLSnRDUFJFTGRoeG1zYzA5WWZvXzY4M3BZVUx5ZWZSLVVoMnZxcWIxX3owR3o3RmJ2TEx1RllfYjhacGllbnFXa1V5d3NHcDV0Q2NkUVd0WXdXMFZ6eXR3SHZwS0RHdlhNTTRuSjlGZWlSZGVNbkRRQ2NyMDVZQQ?oc=5"
+        }
+      ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 10:48 PM IST",
-      "brief": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks. Covered by Elle and Harper's Bazaar.",
-      "image": "images/kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i.jpg",
+      "published_at_ist": "20 Dec 2026, 12:56 PM IST",
+      "brief": "Zee Media Fashion Week 2026: Leena Singh, Rina Dhaka and Sanjana Jon showcase collections on opening day. Covered by WION and Zee Business.",
+      "image": "images/zee-media-fashion-week-2026-leena-singh-rina-dhaka-and-sanja.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
