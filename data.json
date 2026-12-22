@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 22:27 UTC",
+  "generated_at": "2026-12-22 22:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 04:18 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 04:18 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:14 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 92,
+      "items": 91,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:14 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 03:38 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 8.5,
+      "newest_age_hours": 9.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 03:32 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 03:38 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 9.1,
+      "newest_age_hours": 9.6,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 03:57 AM IST",
-  "story_count": 13,
-  "us_count": 10,
+  "generated_at_ist": "23 Dec 2026, 04:27 AM IST",
+  "story_count": 14,
+  "us_count": 11,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 4,
-    "editorial": 3,
+    "editorial": 4,
     "celebrity-style": 2,
     "beauty": 1,
     "fashion-week": 3
@@ -208,7 +208,7 @@
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 02:59 AM IST",
+      "published_at_ist": "23 Dec 2026, 03:01 AM IST",
       "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by 5 outlets, including WWD and The Hollywood Reporter.",
       "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
       "image_kind": "placeholder",
@@ -250,6 +250,42 @@
       "image": "images/kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "rihanna-and-a-ap-rocky-riff-on-corporate-holiday-party-dress",
+      "headline": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing - Vogue",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFpLTWpnVnhXdHEzVktZU2ZJVUQ1OHd2NmViVHhuQVJ5LW9KZV9mcFo1aDVTSWpGbWVIR1BkTjZ3VXV4a0pSSjhBVnZ6eDhMcm5hVVNrc3dfdFpWVU13bFVnTy0wNTNaX19mbWpJWTJsQmVBc1gzXzdtUm9MOVh2cUo0QTloUmZ1TVE2b2ExVzZkUy1RVHVZd2JlRjN3emZzLUNIdDBhalNfQQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWxNcXVuTGtfMHlXbWNVM1pRTGQ0MGtoVlR6UV9OaVFaR2ZJOWFMWUVkRkplRG5SczQ2TDB1elRSLXB0c21hRDFoNnhfemhDaHZTWVYtZGlEc3c4bkFwQ2xPZkhDdlhLOEsydWVhdEJueHBpc3VLOGJKSE8zemhhNjh4anRERWZlYVdPbGZCcFUtcGNkZ2hR?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 12:52 AM IST",
+      "brief": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing. Covered by WWD and Vogue.",
+      "image": "images/rihanna-and-a-ap-rocky-riff-on-corporate-holiday-party-dress.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
@@ -321,19 +357,9 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFVHcDI0Nm93UFZxNElqNDByUGVzb1pnU2ZSOEVveVlEeXpGSEcyalVERlRuRFRKVW1mbHo0eTdSU3d5YjVXbDZYRmVQbWdCS3FzbWlrZ2ZmbE1LUHpUWkdEclVFcGxRUnNDSmNRRHltSkNCTHdmNEtyVGVQV1d1eWJ0ZkdlOVM4SkJlNThkanQwMXJPbEIwTVpEeGlZMUZUSElFamhORDlmNFNO?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMmJUbHpMVlpIVVFJSnVSTFBuLTBpcjd2VEwtTExvVFBGTVNYX21qeElBMlpLVUtMcV83cmNWcFVWS0luNmhfYldtcWJOTlQxRldob0M4a0FkdVBEM0FzQXJhNy0?oc=5"
-        },
-        {
           "outlet": "Brisbane Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlNjWmIwY19TNVBYNW9MY1czbTBMdVhENEh4d3NvWUtUczZNVHl3dW1sNEpmcUs3YUIzNDE0WGk5R1h6dFFJTVFqWDlNb2VFdGQ4QjBsckVYQUEtSFRhbjJkSGc3UkFSS2FuSEhzTE5HZVczSEVuTEtKWnI5Vi11UFdjTnd2M1NoTWd5b1BMU2x4SVVTeWRmM1pYbW43WlNKMEM4WlhDVWpGa0J5VWdLVlpNT0JFQlZJb0k4a3lvc243SkxrS0FCRUZOblg1T0ZHSEE?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
         },
         {
           "outlet": "Yahoo Life UK",
@@ -341,9 +367,9 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzBTdjZsVWRDc2tObTFadkljeFdfWVJ2aDZoNWZaM3phZXJDWUIySlpuUEVDR0E4R2dVNkdmZFQ5Si1kRTVWdVJxTUxLQTZiVFBwVEJFLTNoMHV2X3FtaDVuTzNQendWV0wtZVNUeWxISlBFaGpZeUZLVXBoUE9SQWhIYTdyQ2s?oc=5"
         },
         {
-          "outlet": "Vogue",
+          "outlet": "Fashionista",
           "type": "news",
-          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
+          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -358,7 +384,12 @@
         {
           "outlet": "Fashionista",
           "type": "news",
-          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
+          "url": "https://fashionista.com/2026/12/best-fashion-purchases-finds-2026-shopping-buys"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
         },
         {
           "outlet": "Harper's BAZAAR",
@@ -366,19 +397,9 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbE16N0FWNFBoQVlaNjNTcXJXMm1mTFpiTkFPMGRjc3BrenMtaUFSZmp6bGlXdG94SmlWSklSdlhfREJaQ052NEtHT3hSSG5DOVpSNW5PWDZXWmRjb0hlQzNXd3o5c0NEaDJuMTl1WVU0elRjb1FNUEpldXk1ZGQxR05jZnhyV2ZBZlZrZUV1NGx3QkpSeE5teXBmU3ljZUcwTUk3YW5BSUZxV3JDT0E?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Page Six",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3ByR3ZCSjdfTjBFNWhfTlhFQk9JempIb1JWQ0RIZVpKTmlMY1plYTUwdVhiQmx4akFrMElQVUVkNUpYeVdma3d4bHA4T3piNEJqeTAwY2tvT3VwOVVTTWFjbGtSamFMMWM5Y0thTnQ4VGw3cnlDcTZvQU9VVWV1cTZKLUxFZElLTUJkYkVZUllDcC03aHhfRGlIcGNiSmtHTEJoUTBsLXpwRzgzektUMw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclk1UURfNGxOT1VUdHpRNjZ3a2JsYzR0U29DS0FGNVZKWHNrUmQ0VnJJVi00S1FBVkxkYy00Vk5SWjIxSmVKUm02R1Z2eWw3cnFuSUhHcHdGTkVaV3RieUZMbklBdGJLS3dLWkhEMDBEbThncFFwNkt1Yzg0YUVrRG1yWnhlZzUzRkx3SVFKR3MxWXNPaXNGSDgtaWtRMkZubEN4Y2J3WUdpYzdJM1l2b2x2TDNYQlE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm1wdEdqNEUyYjlwX1RXc0dMZTk5eDhzOVJGTDk4VnFhNTAtQ2tBWU12MVlMU3N3SzVVNEw2ZkM0MlFackV3WlZ1b25zQUs1d0U1OXVTYm5NUTZnTi1EUzhjMWNJVmswVmZzbDlsVkdrcE5oWHBMNnlzbzNsUkNFNE9wNGVsVi14LXZCdk11eThoSTBTdEQ0RXdRTlJQSDVicVJWT21iMWhuc1Z1SWlfWTB5VUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
         },
         {
           "outlet": "BN Style",
@@ -386,19 +407,14 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
         },
         {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
+        },
+        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74742978/most-popular-beauty-product-2026/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-fashion-purchases-finds-2026-shopping-buys"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
         }
       ],
       "source_count": 11,
@@ -760,18 +776,13 @@
           "outlet": "Lokmat Times",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzVVT0w5b1c2Vk1JT09WTldRb2tqcTNLNzR2SDRpQUdxbEw2Ql9CQ3pYbHV4clRFcV82Z19BVDctR09sMXItcDg0d3hEYjBSdTViWFBPMlItdkY5TjMtQi02cE4ybWxSZkQ4SGNuU0FNUTVZbkkzTXZWWjZMbUxhOVlJY3BnNTBKUlJrR2E3dnhhekkySDNLdHRSbTA1TUMwWXpIenpaWHExRVptdGRGb05FUUlvM0RYeHhsbzlUUjdrTnZ1SERoTFJwQWxTWkJQaERn0gHYAUFVX3lxTE54aXE2SlNPLUlxeVJwaGtMS3UxY3pZUGp0cFdNSEhHa0dsUUoyM1pJU2tLamh2SS1IZ1NsWW8yQjJVME5UTHF0S2NDemJPUm9ReVlKVVRMZW1CdHNCT01BbFNGdlNJT1BGTnJzTlVpQ2NmSjFlUFUxbjhyeTdzb3UtbUs0VU1Qam9yZmFoYnVxSnFPSHA5SlNDakQwcjlKVENFaTFCZV9Bck9rRDk3cHk3RFMtVl9BUGd4UUYxX2NKaWtnOTVUMXNxVkhaZF95UXZablJlaEdodg?oc=5"
-        },
-        {
-          "outlet": "The Tribune",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUdIB-wFBVV95cUxNRGlrQnZOQ3dja2luMnR1ZUw4Mmd2dlJ1TlRUZkp0aVdFZlJacFh0MEpRVy00akZid1dsODdWLWkyZWtrYzJYekxKdDYxczFwbmpIdzB1N20zY0k4VWxLOXBHSEVDUjRRdUNGYXMzQTVOOEpIeUJGQ0prWkl3WktGbUdKSjVDZU9Sc19ncm1jV25sbDVoY2N4S1JDNFkwcG1SRG9CRVRkb2NJNmg1b2dfMzJ4Qm81WENHa2g4cVM5VGZ5Y2FNT1VJbGdMVEpuRHlXSHVuTHR2SjVtU3BHVjVlSmI0WURKTzlUbnoxVFhMMTZJc0pSTklYX0FrUQ?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "21 Dec 2026, 08:24 PM IST",
-      "brief": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week. Covered by 3 outlets, including Big News Network.com and Lokmat Times.",
+      "brief": "Govind Kumar Singh unveils PARIJAAT, RAINUSH's Bridal 2027 collection, at Bangalore Times Fashion Week. Covered by Big News Network.com and Lokmat Times.",
       "image": "images/govind-kumar-singh-unveils-parijaat-rainush-s-bridal-2027-co.jpg",
       "image_kind": "photo",
       "image_credit": ""
