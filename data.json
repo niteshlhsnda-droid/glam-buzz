@@ -1,61 +1,72 @@
 {
-  "generated_at": "2026-12-23 05:57 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-23 06:27 UTC",
+  "feeds_ok": 6,
+  "feeds_failed": [
+    "Google News — US Red Carpet",
+    "Google News — UK Red Carpet",
+    "Google News — US Fashion Week",
+    "Google News — UK Fashion Week",
+    "Google News — US Celebrity Style",
+    "Google News — UK Celebrity Style",
+    "People Style",
+    "Page Six Style",
+    "Vogue UK",
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:34 AM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:34 AM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 77,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:40 AM IST",
-      "newest_age_hours": 4.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 85,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:40 AM IST",
-      "newest_age_hours": 4.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 58,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:26 AM IST",
-      "newest_age_hours": 0.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 56,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:26 AM IST",
-      "newest_age_hours": 0.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
@@ -63,7 +74,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 11:00 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -72,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:43 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -81,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -90,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -108,242 +119,61 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 16.0,
+      "newest_age_hours": 16.5,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 08:12 AM IST",
-      "newest_age_hours": 3.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 2.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue UK",
-      "ok": true,
-      "items": 30,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 11.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 13,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 08:52 AM IST",
-      "newest_age_hours": 2.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 11:27 AM IST",
-  "story_count": 10,
-  "us_count": 8,
+  "generated_at_ist": "23 Dec 2026, 11:57 AM IST",
+  "story_count": 4,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 0,
   "category_counts": {
-    "beauty": 1,
-    "red-carpet": 3,
-    "celebrity-style": 1,
-    "editorial": 4,
-    "fashion-week": 1
+    "celebrity-style": 2,
+    "editorial": 1,
+    "red-carpet": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "trichologists-answer-the-6-most-searched-haircare-queries-of",
-      "headline": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year - British Vogue",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "US+UK",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 11:00 AM IST",
-      "brief": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year. Covered by Vogue and British Vogue.",
-      "image": "images/trichologists-answer-the-6-most-searched-haircare-queries-of.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
-      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
-        },
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
-        },
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 10:34 AM IST",
-      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 5 outlets, including WWD and The Hollywood Reporter.",
-      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
-      "image_kind": "photo",
-      "image_credit": "WWD"
-    },
-    {
-      "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
-      "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
+      "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
+      "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
       "summary": "",
       "date": "2026-12-22",
       "region": "US",
@@ -353,118 +183,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Complex",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnhVOTNVV3psdC1ieW03c3ctWVZodWdPR2VkRkpYcndtbmdPdWRIcllhQnk5dlB5MktqX1lFaml6Vk1HN05Fam14ZzAwUmw4MldzMXNVWlloV0o2S0NIUF8wd2hKbWtEcmd1NTVXYUV3cWpSLW1hcmVNcTgwNWNtMEdB?oc=5"
-        },
-        {
-          "outlet": "The Zoe Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VLUtTMk1Kdzh3dXN5dTlHSThlVXVYNmk0ZjJ5RkRNT3hya21Wa3lFRDJ0UGpBV1o0RXpfWUdNUDZlckd5c3RzLWJRcnNuMlppOUVFbnpiSWdTc1I5TnQ0N0tPUVByOFFmRUZldXZuNEhmTWNh?oc=5"
-        },
-        {
-          "outlet": "SMH.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmRMTUVhOHNQcWhaZzJmUFU3YVI1WGhTVFJTckgySkxOanJ4eEJfOS15ZkJhVjlzUmRpMmRMM0xIRXQ2Vmg1M1NRRThlclB2ZDhIc3QzaXppZWlFeTVKV3o1U1hQOFdTSGNoR1Y5OGoyWlZsWlBidUhGVGRfejZEQU5SS21VT0d6bk9iYnp5dW1aR1hacE9MNEt2Z1ByR3kwOTR1U29uRjU2aEdjQy1peDVrRVl2TVpkOGY4VFM2TGZ2ZUpK?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2REQURxOTFhaU8xT05xVnQ2dXFReWJEOERsVHl1ZHB1cmlzRllrWmFrbGdQTDZFdWZkVnB3S2VTSUJNR3JCX2c0ODBRMzUtOVh6cXg2c01DbVp4OVNKbWRlY2pmRG93a2ZjLUNYSVRSU05jcUFBYUN6NTdBTV9kLXdFXzRQS2JTaXAwaGpCUkJYejZkUnc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFVHcDI0Nm93UFZxNElqNDByUGVzb1pnU2ZSOEVveVlEeXpGSEcyalVERlRuRFRKVW1mbHo0eTdSU3d5YjVXbDZYRmVQbWdCS3FzbWlrZ2ZmbE1LUHpUWkdEclVFcGxRUnNDSmNRRHltSkNCTHdmNEtyVGVQV1d1eWJ0ZkdlOVM4SkJlNThkanQwMXJPbEIwTVpEeGlZMUZUSElFamhORDlmNFNO?oc=5"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74678394/meghan-markle-best-fashion-moments-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-fashion-purchases-finds-2026-shopping-buys"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15SmE1NTZFTXNSVFozOGNRRHpYNV9iM0ZzQzRYbUZUbHNoUkpZcEFmLVdBNTA1bzhLRENaRElVTG1Vc0ZJbkY5ZmdRLVZoaWplREF4dFV1QXNtU2UxMTZaNDNTaWhScGpZem54SnVkUDJFV1U?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
-        },
-        {
-          "outlet": "BN Style",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbE16N0FWNFBoQVlaNjNTcXJXMm1mTFpiTkFPMGRjc3BrenMtaUFSZmp6bGlXdG94SmlWSklSdlhfREJaQ052NEtHT3hSSG5DOVpSNW5PWDZXWmRjb0hlQzNXd3o5c0NEaDJuMTl1WVU0elRjb1FNUEpldXk1ZGQxR05jZnhyV2ZBZlZrZUV1NGx3QkpSeE5teXBmU3ljZUcwTUk3YW5BSUZxV3JDT0E?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74742978/most-popular-beauty-product-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
-        }
-      ],
-      "source_count": 9,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 04:31 AM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 10 outlets, including Complex and The Zoe Report.",
-      "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
-    },
-    {
-      "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
-      "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen - Vogue",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFM4Ri1feTEwcWQxQzYta2JhMjYzNWNkN2Vac0NfRW5yTUlkNUJ4R0FUX21XeE11ZmdEWHJDY0dNa2RyTF9fbTMxUUZnd1NDeEJTOXJwMHItN1NYczlBaFFMOWY0c0o1LXZXMTdWM0ZMYTdlUE02Ui00UThpNlU0SDFHVERpRm15cktDUndNSjAxZw?oc=5"
-        },
         {
           "outlet": "Vogue",
           "type": "news",
@@ -484,102 +202,6 @@
       "image": "images/kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
-      "headline": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway - British Vogue",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/talita-von-furstenberg-and-rocco-brignone-wedding"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5haHhwaVZ5U2JJSEVpQzFOTHBxTVk0OXVtMlJCMy1RQjZuUTlMZTRfUE9KTGxWQkxkdnR4RHZQWFEzdWRKQnlRTzdodzlndlVtZVFpV19PMk9tYlZTeUxoSjFtblRBZkF4WkxfNnpEUQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 12:14 AM IST",
-      "brief": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway. Covered by Vogue and British Vogue.",
-      "image": "images/talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "lily-rose-depp-covers-elle-s-february-2027-issue-in-cutout-m",
-      "headline": "Lily-Rose Depp covers Elle’s February 2027 issue in cutout Mugler - Page Six",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUNXWmR6eGtlSXN0a2I1aHAyTGRsdERqamZUR3B5cGNfTVZ2dkc2VkdTOXdWZkZYSnh5dC04TjhWZkZIamFFd1ZfU3cxSVktajdia1luVEtnd28tdmUxa1hYV1NNQ2VvbkxqaFlHMTd6ZkRGT2V3RUNDNlRTcGJKMF9YWWxBd2lBcXB3VHBscGw3cW9CNWRianZ4Vmc2dDRwemc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 10:30 PM IST",
-      "brief": "Lily-Rose Depp covers Elle’s February 2027 issue in cutout Mugler. Covered by Fashionista and Page Six.",
-      "image": "images/lily-rose-depp-covers-elle-s-february-2027-issue-in-cutout-m.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "beverly-hills-90210-alum-jennie-garth-steps-out-with-her-loo",
-      "headline": "‘Beverly Hills, 90210’ alum Jennie Garth steps out with her look-alike daughters during rare family outing - Page Six",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGwtTWtyX3JvVzJBODBETVRIalF4aFR2X0tZaFRodTQ2NFZQR0E0ck1qVmFSTmNzLThSWEVyQ1NoSFN6VnVxakhnMFI0OTFiVnRmYXhGTDduMVk3bkNWSVhmeENPek5RVEJNNFJuTVhJT2c4NnZiTmFicmtKM3ZiLUJFR2U0dGF1XzlKVWhtejFzR2s0eFowVEl3Y2xGamdxdEtFeGNn?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTJ5T1JjQVNHWHdmVnpvVW1DT2MxUC1yMHNRb3lUQ2w3ODZTaEs3d0x0WXpDbWNyWGdBRnBGTmQzN0I3SElTc2FrYnZDaGVaSWItUVd2LXhlUjBxdWlCdl9WZWxGRTlmQmFKdWNEY1Byank0eTVqcnE4R1EtZFJxTjdaSWFFVDl4N0gxZFdMSlRKTmREU3hZ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 09:42 PM IST",
-      "brief": "‘Beverly Hills, 90210’ alum Jennie Garth steps out with her look-alike daughters during rare family outing. Covered by E! News and Page Six.",
-      "image": "images/beverly-hills-90210-alum-jennie-garth-steps-out-with-her-loo.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "taylor-swift-s-look-at-travis-kelce-s-pre-christmas-chiefs-g",
@@ -614,46 +236,56 @@
       "image_credit": ""
     },
     {
-      "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
-      "headline": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris",
+      "id": "the-27-best-fashion-purchases-fashionista-editors-made-in-20",
+      "headline": "The 27 Best Fashion Purchases Fashionista Editors Made in 2026",
       "summary": "",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "region": "US",
-      "category": "fashion-week",
+      "category": "celebrity-style",
       "topics": [
-        "fashion-week"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Sortir à Paris",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3FRdWJNMHh6ZjNlVi1OUjM4SXVPb09QeHJNQUNVbmQyZ05EZXotbFBPOTlaQk5oS3hVQjNTNERVRkRXZWdaNUd0N09TdFFURDYyWjRhdjBHRVZsQzJ3bDluY3dtcmdHcHpRbjdBYk9vMGdBQjNmSFhOcmhmZERyOHRvTEFjOFRHQkJRZnZCZGtwbDhGVUhKRUstNng1RGNZUjZ1elV6VVBUTW5GLVl2SXIxLXdxWjBXMUg5czM0RC1PbW42ZFRyTG00Mm5RQ1RYcGdQUVlISzlUT1A3VWF0WGo5dWZtQWhHMmJEMW5UY1VCLWpsSXlDandkSWNwaUI0Mm1ENWJWU05CZHM?oc=5"
+          "url": "https://www.vogue.com/article/on-the-podcast-the-fashion-moments-that-defined-2026"
         },
         {
-          "outlet": "Sortir à Paris",
+          "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMjA2RUQ1YUEwOFU0eURNWU9PQ1ZVcTdOMXFFS0dBbG1yS3VFTDRubkFMazYtcHRaVHpOSG5sZFJyV0RUbGVNWmdXN1NOSFc1VlA4QnVablZ4Rzc0ZGpGb1QtbExWSFY4Q2huTUpwcEhMNnI0TXQ3M3lfU3ZjeGJJZ0Q4X0cyb2Q3WTVCVnRkRmcwNlFEZ1hQMFhMb24tUm10N3FMVzlZTm5xeE9zdlVhbldtUUludGVFWE85VTFYaFlZNWc0d1RkUVhESVMwUVo1d0k0YjJEc0RLT2pWLTFHVDBBbjdZaXlEcVQ5ZXE5NUxnZ2dvdXVQWFRJUWY1b2pQTDhFcWdFbDJYNjJTM0E?oc=5"
+          "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74678394/meghan-markle-best-fashion-moments-2026/"
         },
         {
-          "outlet": "Sortir à Paris",
+          "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW92cTNFd3pWREtSN1ZVTmE0VzRDYlZOclBqNGNkUm4ydU1QajR5T24xNFBxTTk0a2RrRllIS2tQbVY1eEFZVTlfQUhnWXlITGwySEU3YlV4blA2RDlOcFI1ajVQa2JfcVEwOFhxdWNibHdNTGtPSVU0aU5ZazVLUkxpZkRoZ004elR2MlVFX29Qc1pvTVNPVjY0bXItTVd4eXRvN0Z2aWFKUEZ0Tmt5TVByTVZXX3JCOS13SHVQekpNclFMdHVKTXZSY2pXYW9WV1JxMjJiV3ltSXNKdVBtM3doek9DVlRobkJpTW40QVVqT0d4cWtyQU9uaDB4QQ?oc=5"
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74724576/best-celebrity-couples-fashion-2026/"
         },
         {
           "outlet": "Fashionista",
           "type": "news",
-          "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
+          "url": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-fashion-purchases-finds-2026-shopping-buys"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "21 Dec 2026, 10:20 PM IST",
-      "brief": "Paris Haute Couture Fashion Week Spring-Summer 2027: the shows to watch via livestream and video - Sortir à Paris. Covered by Sortir à Paris and Fashionista.",
-      "image": "images/paris-haute-couture-fashion-week-spring-summer-2027-the-show.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "22 Dec 2026, 07:00 PM IST",
+      "brief": "The 27 Best Fashion Purchases Fashionista Editors Made in 2026. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
+      "image_credit": "Vogue",
+      "image": "images/the-27-best-fashion-purchases-fashionista-editors-made-in-20.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
