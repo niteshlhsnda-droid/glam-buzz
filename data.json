@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-23 13:57 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Vogue UK"
-  ],
+  "generated_at": "2026-12-23 14:27 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:09 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -20,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:09 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 90,
+      "items": 89,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:32 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "23 Dec 2026, 07:52 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 97,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:32 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "23 Dec 2026, 07:52 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 05:51 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "23 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 05:51 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "23 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 07:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -73,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -91,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "23 Dec 2026, 07:34 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:15 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -109,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 24.0,
+      "newest_ist": "23 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_ist": "23 Dec 2026, 06:30 PM IST",
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -128,17 +126,17 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:02 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 30,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "23 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 5.5,
+      "error": null
     },
     {
       "feed": "Elle UK",
@@ -146,22 +144,123 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:04 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 07:27 PM IST",
-  "story_count": 9,
-  "us_count": 8,
+  "generated_at_ist": "23 Dec 2026, 07:57 PM IST",
+  "story_count": 8,
+  "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 3,
   "category_counts": {
-    "celebrity-style": 3,
-    "red-carpet": 4,
-    "editorial": 2
+    "red-carpet": 3,
+    "celebrity-style": 2,
+    "editorial": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
+      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KSDlUT3UxWXpmVzJLYktPNVRPcDlWV0I3LUJNb3B6NWxVTndscGxjajZhTTNhcEcweXdFMkppZVJJelZnR25LZmEwYnYyWURJR19ZRXVHTXp4dldPNTZOWjkzVjdyZ1VGM0swOVhaRFVRNWhHdkVBdXVB?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdU54eWpnVEJxUGpKQzhueGFXUlRKdUc0Q0p3YldlWjBpN2k4aGwzektzVDU0UFlkYjFpdlpINmROaUNHbVl2cGFDMTBscmdTVWd2WU94dzdUQjI3NEFkNnlvZXBHR2czWnlSNDlLOHBCaC1r?oc=5"
+        },
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
+        },
+        {
+          "outlet": "HuffPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn?oc=5"
+        },
+        {
+          "outlet": "News.com.au",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3duZ3FYeUlNVGtBWE9VVHM0U3JjWEdMLW1BR0FLd3lRandVLWxSS3NlR3JwbHg1b0hCdFN2bURfZm1LSTZxWTVrbTB6NzZPYm41T1ZJZi1WTlphU0QtS3FkR19BRlF2YTdEbUUxVHRUcDdKd3RQWGQxaXBfNFdFUGVrLWY0V2YxYkx4Sg?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTzRTenBmMU5ucHZSRS1uUlhXeW80cjY1b1A1QlNFYkxjUV8tQXZpY2RyNHZvN0lndk1sQ0xVaTVMTE56XzBXdEI5SE8tQklYblg5eGhNNWFWUVl5NnJ1YklNOVNCWnZMdTN1ck5tcVYwQmdIT0w4UEdEWHJTdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
+        }
+      ],
+      "source_count": 8,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 07:30 PM IST",
+      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 8 outlets, including Cosmopolitan and AOL.com.",
+      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
@@ -210,146 +309,132 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
         },
         {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
+        },
+        {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74678394/meghan-markle-best-fashion-moments-2026/"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 07:15 PM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 5 outlets, including GMA Network and Harper's Bazaar.",
+      "published_at_ist": "23 Dec 2026, 07:30 PM IST",
+      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 6 outlets, including GMA Network and Harper's Bazaar.",
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye",
-      "headline": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked - Cosmopolitan",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdU54eWpnVEJxUGpKQzhueGFXUlRKdUc0Q0p3YldlWjBpN2k4aGwzektzVDU0UFlkYjFpdlpINmROaUNHbVl2cGFDMTBscmdTVWd2WU94dzdUQjI3NEFkNnlvZXBHR2czWnlSNDlLOHBCaC1r?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
-        },
-        {
-          "outlet": "News.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFV4ZzR1YmlyWHlBcldsYnhMQm9PMWx4M3NJM2VPVTRtSGhuWVp6WUE1akpYWldTMUp3d1FmMUpkX29JMjVWVDYwQThXOG1zSUptM1RYN0hhT3lKRVZZRU1VeFJacUZ3Q0ZPOEJlYmM0ODczejJscjFhRDdzTGZrd1lLVzNldmRSdUlIYQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMHBKUVR4ZlhIZDg5ZGhtTVhEVmFPR0ZvVGNVVGhIM1UxcDhxQkhjWXlfNVgta2c4b1RrbGUtYkZzNmprak1QdVdUU3lNcFJwNkRfRHNsMXAzRWR5c1p2Ym9sQXRoaWhDazQ2aGFLQ1BnSWhndmpuUndn?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjI1LTVxSk1zRGJfY3FZM0szblFPSGRBb1dNWW5ram4zQ240bU9rZUEzYzlqSGlzcEFUOVZrSmZwcWdvdWwybFlZRDIyYXdmY29aVUF4elJKaHFkelV0QWlCTXp6QUJOREFsWHhiLWtZTENMdTM2aS13Mjk0bndRV2dIN0otMnVWVFE?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 06:30 PM IST",
-      "brief": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked. Covered by 5 outlets, including Cosmopolitan and WWD.",
-      "image": "images/ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "talita-von-f-rstenberg-wore-custom-oscar-de-la-renta-to-marr",
-      "headline": "Talita von Fürstenberg Wore Custom Oscar de la Renta to Marry Rocco Brignone at Their Families’ Fabled Mexican Hideaway",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/talita-von-furstenberg-and-rocco-brignone-wedding"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXVaTHhXX09TMzNYc2MySl9jZ1lfemczaXNCYzRZQUlFWE50RFlVUlRrdXE3aFF1ZFczYnFuQVhWU0ZrNmU1dC1FcWlYZE8yODNMdFFDVVRwXzVNdFZKemgxdl9XbmcxQUJoLVNWTm43OGF6TWgtVU9LeDJLX01CWGJldzlpb0k1T1k0LWhSS3BocFdFSTdQTC05dFlvaEpfVmhrSWl6N2Mzc2RRSUE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 02:33 AM IST",
-      "brief": "Talita von Fürstenberg Wore Custom Oscar de la Renta to Marry Rocco Brignone at Their Families’ Fabled Mexican Hideaway. Covered by Vogue and People.com.",
-      "image_credit": "Vogue",
-      "image": "images/talita-von-f-rstenberg-wore-custom-oscar-de-la-renta-to-marr.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
       "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen - Vogue",
       "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
+      "date": "2026-12-23",
+      "region": "US+UK",
       "category": "editorial",
       "topics": [
         "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRVpZQzR1a051ZDN0ZFZBcWJxajZhMXQ0OXE5dWoxNkhaZ0dqdlN3dWtqVURUYmE2Qm8wWFZxc3RWcEZJVGFxYzdEX0tud19EeHdxcmVHZDZydG1BMjh5N2tRNGxTRzJk?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/vogue-editors-dream-airbnbs"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3YVVRY1p1cXpBSHRjcnBkbEFWaHBvR1RZTGx6cm9NLWdFNUlGeEJoQWpUWDdIZ2Vqd3JNazd3U044Yl8tT3BTRVhTT0pxZlZFSjh0TVFZZmxxTUQyczA0TFRvVlFKZXFP?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13ZXBzVURRa3hXR0t6XzVBUTJsakhCRDBZYU1VNmJNekZRanluNkxJa3ZOZkNJbVNFdW9OT2R1Qjh6QVY2YmE5MnpSNUNMWVg0SENpZm44Vl9NUGt6eVVuVktuVTBQcUZDZVpEQVJONXgxVGZTeHJZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
+        },
         {
           "outlet": "Vogue",
           "type": "news",
@@ -364,14 +449,56 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 01:30 AM IST",
-      "brief": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen. Covered by Vogue and Harper's Bazaar.",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 04:30 PM IST",
+      "brief": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen. Covered by 3 outlets, including Vogue and British Vogue.",
       "image": "images/kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
+      "headline": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway - British Vogue",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US+UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/talita-von-furstenberg-and-rocco-brignone-wedding"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXVaTHhXX09TMzNYc2MySl9jZ1lfemczaXNCYzRZQUlFWE50RFlVUlRrdXE3aFF1ZFczYnFuQVhWU0ZrNmU1dC1FcWlYZE8yODNMdFFDVVRwXzVNdFZKemgxdl9XbmcxQUJoLVNWTm43OGF6TWgtVU9LeDJLX01CWGJldzlpb0k1T1k0LWhSS3BocFdFSTdQTC05dFlvaEpfVmhrSWl6N2Mzc2RRSUE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5haHhwaVZ5U2JJSEVpQzFOTHBxTVk0OXVtMlJCMy1RQjZuUTlMZTRfUE9KTGxWQkxkdnR4RHZQWFEzdWRKQnlRTzdodzlndlVtZVFpV19PMk9tYlZTeUxoSjFtblRBZkF4WkxfNnpEUQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 02:33 AM IST",
+      "brief": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway. Covered by 3 outlets, including Vogue and People.com.",
+      "image": "images/talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco.jpg",
       "image_kind": "photo"
     },
     {
@@ -499,38 +626,6 @@
       "published_at_ist": "22 Dec 2026, 08:09 PM IST",
       "brief": "Taylor Swift’s Look at Travis Kelce’s Pre-Christmas Chiefs Game Is a Familiar Throwback. Covered by Vogue and Elle.",
       "image": "images/taylor-swift-s-look-at-travis-kelce-s-pre-christmas-chiefs-g.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i",
-      "headline": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks",
-      "summary": "",
-      "date": "2026-12-20",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74752629/kylie-jenner-timothee-chalamet-coordinated-leather-looks-after-snl-december-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74752369/kylie-jenner-timothee-chalamet-matching-black-leather-looks-snl-after-party-photos/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "20 Dec 2026, 10:48 PM IST",
-      "brief": "Kylie Jenner and Timothée Chalamet Hit the SNL After-Party in Matching Leather Looks. Covered by Elle and Harper's Bazaar.",
-      "image": "images/kylie-jenner-and-timoth-e-chalamet-hit-the-snl-after-party-i.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
