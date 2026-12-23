@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 02:57 UTC",
+  "generated_at": "2026-12-23 03:27 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:47 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:47 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:32 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 93,
+      "items": 88,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:32 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 04:52 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_ist": "23 Dec 2026, 06:08 AM IST",
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 56,
+      "items": 55,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 04:52 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_ist": "23 Dec 2026, 06:08 AM IST",
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:11 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:43 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:11 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 13.0,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:17 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 08:12 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "23 Dec 2026, 08:17 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 30,
+      "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 8.2,
+      "newest_age_hours": 8.7,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 13.6,
+      "newest_age_hours": 14.1,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 08:27 AM IST",
-  "story_count": 10,
-  "us_count": 7,
+  "generated_at_ist": "23 Dec 2026, 08:57 AM IST",
+  "story_count": 11,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "celebrity-style": 2,
-    "red-carpet": 3,
+    "red-carpet": 4,
     "editorial": 3,
     "beauty": 1,
     "fashion-week": 1
@@ -167,7 +167,7 @@
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -188,11 +188,6 @@
           "outlet": "SMH.com.au",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmRMTUVhOHNQcWhaZzJmUFU3YVI1WGhTVFJTckgySkxOanJ4eEJfOS15ZkJhVjlzUmRpMmRMM0xIRXQ2Vmg1M1NRRThlclB2ZDhIc3QzaXppZWlFeTVKV3o1U1hQOFdTSGNoR1Y5OGoyWlZsWlBidUhGVGRfejZEQU5SS21VT0d6bk9iYnp5dW1aR1hacE9MNEt2Z1ByR3kwOTR1U29uRjU2aEdjQy1peDVrRVl2TVpkOGY4VFM2TGZ2ZUpK?oc=5"
-        },
-        {
-          "outlet": "Brisbane Times",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlNjWmIwY19TNVBYNW9MY1czbTBMdVhENEh4d3NvWUtUczZNVHl3dW1sNEpmcUs3YUIzNDE0WGk5R1h6dFFJTVFqWDlNb2VFdGQ4QjBsckVYQUEtSFRhbjJkSGc3UkFSS2FuSEhzTE5HZVczSEVuTEtKWnI5Vi11UFdjTnd2M1NoTWd5b1BMU2x4SVVTeWRmM1pYbW43WlNKMEM4WlhDVWpGa0J5VWdLVlpNT0JFQlZJb0k4a3lvc243SkxrS0FCRUZOblg1T0ZHSEE?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -265,11 +260,11 @@
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
         }
       ],
-      "source_count": 11,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "23 Dec 2026, 04:31 AM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 12 outlets, including Complex and The Zoe Report.",
+      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 11 outlets, including Complex and The Zoe Report.",
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -302,24 +297,9 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdU54eWpnVEJxUGpKQzhueGFXUlRKdUc0Q0p3YldlWjBpN2k4aGwzektzVDU0UFlkYjFpdlpINmROaUNHbVl2cGFDMTBscmdTVWd2WU94dzdUQjI3NEFkNnlvZXBHR2czWnlSNDlLOHBCaC1r?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFV4ZzR1YmlyWHlBcldsYnhMQm9PMWx4M3NJM2VPVTRtSGhuWVp6WUE1akpYWldTMUp3d1FmMUpkX29JMjVWVDYwQThXOG1zSUptM1RYN0hhT3lKRVZZRU1VeFJacUZ3Q0ZPOEJlYmM0ODczejJscjFhRDdzTGZrd1lLVzNldmRSdUlIYQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMHBKUVR4ZlhIZDg5ZGhtTVhEVmFPR0ZvVGNVVGhIM1UxcDhxQkhjWXlfNVgta2c4b1RrbGUtYkZzNmprak1QdVdUU3lNcFJwNkRfRHNsMXAzRWR5c1p2Ym9sQXRoaWhDazQ2aGFLQ1BnSWhndmpuUndn?oc=5"
         },
         {
           "outlet": "Cosmopolitan",
@@ -327,11 +307,11 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "23 Dec 2026, 03:01 AM IST",
-      "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by 5 outlets, including WWD and The Hollywood Reporter.",
+      "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by 4 outlets, including WWD and The Hollywood Reporter.",
       "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -627,6 +607,37 @@
       "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
+      "headline": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment - NDTV Sports",
+      "summary": "",
+      "date": "2026-12-22",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "MARCA",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcFpHWG4yZndxMXNiTVc2WHI5dDNUMUgzYjBycVFDbGFSQ2xaS0pBUWxzYm16QWlhZXM1a0JlekxhbVFJOTE4SEdSQnJnczhDRHdHUXliNmZ4RFN0N2IyZThOUnE3dXNERDJBNE9rQ2RHcUxVR3ppS0xOekVYcWVTZGN2UDJUakI2R3BndXdESUN2c0NNOHk2aDNheUxfbG1vNGFDSmM5aHZXcWVqODFfY1I2SnZMZTBCWi1YZUM1YjJ5eWhJLVk0aTN1YUsyM3VsOWQ1ZDV2XzZxSkJG0gHcAUFVX3lxTE9LQ241ak1ud3M1UW0zSThuWDV5MFRCYUZHZHo4ZHJNSGtKcHpYSjU0clc3RDhGRzhjZ1hzalZ2NTczTnFWamNhM3dzbElwTWNXZlY1QkQ1ZDRDS04yUUI5SUNocVFjdnV1WFdBYS1hcTJreWhoNFFMY2dOZ1BTNDM5TkF1WERxYXRxR1ljZ1NVbExvejM2SE5GMG1XZ3J0MXo3VW43ZlBoR1JrUW52Y1AxMi1fY1VvUU5VbWtaYTExaHdNYWZFaHlfRi1obDdBQlExVTMzTG9yWnVwWlg?oc=5"
+        },
+        {
+          "outlet": "NDTV Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTBhQUttOGV1aTgzTmpZSEpmOUs0ZXJQdGlvX0N2YTZTOENDelhiZlo2MjQ0cGFaWHVVY2ltdW01b0Q5bVZ1R2V0aHdLSlQ0M05lcG1LSlVLRnNyX2VaeURmNmhISFVCVW1OQ3RJUnVwTXJQZjNNbzVsSUVZVWVPWU5XeU0tUUZEcmdMeFJQZE9tUUlCbWFiU016b0hCMWNtenBoZVNpRWp4UEJOMThDQlhXeGNYOEZlSExLV0xJNXpkdDR5MkJRVnJ3UGFWZnpZTlZveHRDdlN5UQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "22 Dec 2026, 06:03 AM IST",
+      "brief": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment. Covered by MARCA and NDTV Sports.",
+      "image": "images/taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
