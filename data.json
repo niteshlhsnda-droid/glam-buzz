@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-23 03:27 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-23 03:57 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:47 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 09:01 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,8 +19,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:47 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 09:01 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -27,16 +29,16 @@
       "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:32 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 94,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:32 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -45,16 +47,16 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:08 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 55,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:08 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -63,7 +65,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:11 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:43 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:11 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:12 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -125,8 +127,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 08:17 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "23 Dec 2026, 08:57 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -135,33 +137,85 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 13,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 14.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 08:57 AM IST",
+  "generated_at_ist": "23 Dec 2026, 09:27 AM IST",
   "story_count": 11,
   "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
-    "celebrity-style": 2,
     "red-carpet": 4,
-    "editorial": 3,
+    "celebrity-style": 1,
+    "editorial": 4,
     "beauty": 1,
     "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
+      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
+        },
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 09:01 AM IST",
+      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 5 outlets, including Yahoo News Singapore and Cosmopolitan.",
+      "image_credit": "WWD",
+      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
@@ -268,53 +322,6 @@
       "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026",
-      "headline": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026 - Cosmopolitan",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
-        },
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 03:01 AM IST",
-      "brief": "The 31 Most Unforgettable Celebrity Red Carpet Looks of 2026. Covered by 4 outlets, including WWD and The Hollywood Reporter.",
-      "image": "images/the-31-most-unforgettable-celebrity-red-carpet-looks-of-2026.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
@@ -572,14 +579,14 @@
       "image_credit": ""
     },
     {
-      "id": "travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav",
-      "headline": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000 - People.com",
+      "id": "taylor-swift-s-look-at-travis-kelce-s-pre-christmas-chiefs-g",
+      "headline": "Taylor Swift’s Look at Travis Kelce’s Pre-Christmas Chiefs Game Is a Familiar Throwback",
       "summary": "",
       "date": "2026-12-22",
       "region": "US",
-      "category": "celebrity-style",
+      "category": "editorial",
       "topics": [
-        "celebrity-style"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -592,21 +599,16 @@
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/culture/celebrities/a74735206/taylor-swift-travis-kelce-chiefs-patriots-game-december-2026-photos/"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTVTRUdjcWFnNTJRdWRqbmJWcDVadGtQNGhrQmhMcUlITVJfOFBMNWtXU1kxRllKMmdqVmV0ZnA3OFRzOEg4MWNuZXF1RXBiNEVyMC0wcEdqVGVfckd6bk10RUpQdHpRajdIVFZsMmNIb0FsbjktNUhWbmc0YmxnV3VrZXg2dlJ1UUlURjB1VDZtSmVFZjJnQjVR?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "22 Dec 2026, 08:09 PM IST",
-      "brief": "Travis Kelce Rolls Up to Chiefs’ Primetime Game in Denim-Heavy Look Worth Nearly $7,000. Covered by 3 outlets, including Vogue and Elle.",
-      "image": "images/travis-kelce-rolls-up-to-chiefs-primetime-game-in-denim-heav.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Taylor Swift’s Look at Travis Kelce’s Pre-Christmas Chiefs Game Is a Familiar Throwback. Covered by Vogue and Elle.",
+      "image_credit": "Vogue",
+      "image": "images/taylor-swift-s-look-at-travis-kelce-s-pre-christmas-chiefs-g.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi",
@@ -637,7 +639,8 @@
       "published_at_ist": "22 Dec 2026, 06:03 AM IST",
       "brief": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment. Covered by MARCA and NDTV Sports.",
       "image": "images/taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "paris-haute-couture-fashion-week-spring-summer-2027-the-show",
