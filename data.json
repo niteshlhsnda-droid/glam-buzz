@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 05:27 UTC",
+  "generated_at": "2026-12-23 05:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:34 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:34 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 77,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:40 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:40 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "ok": true,
       "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:20 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "23 Dec 2026, 11:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:20 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "23 Dec 2026, 11:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:15 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "23 Dec 2026, 11:00 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:43 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 15.5,
+      "newest_age_hours": 16.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:12 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 10.7,
+      "newest_age_hours": 11.2,
       "error": null
     },
     {
@@ -144,24 +144,146 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:52 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 10:57 AM IST",
+  "generated_at_ist": "23 Dec 2026, 11:27 AM IST",
   "story_count": 10,
   "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
+    "beauty": 1,
     "red-carpet": 3,
     "celebrity-style": 1,
     "editorial": 4,
-    "beauty": 1,
     "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "trichologists-answer-the-6-most-searched-haircare-queries-of",
+      "headline": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year - British Vogue",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US+UK",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 11:00 AM IST",
+      "brief": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year. Covered by Vogue and British Vogue.",
+      "image": "images/trichologists-answer-the-6-most-searched-haircare-queries-of.jpg",
+      "image_kind": "photo",
+      "image_credit": "Vogue"
+    },
     {
       "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
       "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
@@ -280,6 +402,11 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15SmE1NTZFTXNSVFozOGNRRHpYNV9iM0ZzQzRYbUZUbHNoUkpZcEFmLVdBNTA1bzhLRENaRElVTG1Vc0ZJbkY5ZmdRLVZoaWplREF4dFV1QXNtU2UxMTZaNDNTaWhScGpZem54SnVkUDJFV1U?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -421,128 +548,6 @@
       "image": "images/lily-rose-depp-covers-elle-s-february-2027-issue-in-cutout-m.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "trichologists-answer-the-6-most-searched-haircare-queries-of",
-      "headline": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year - British Vogue",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US+UK",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNjkzRm1id3QwWWtrTE9pVTNyUndLeUlpSU5xMjdRdHlpdDB5X090NFBqUm1kOWtVenpiVVFiMUtJM3JvNlRkNFB5QlQxZjBqazRudmFGWkxveEI3RFViYTJaOEgxb3lpbFBV?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SGV3TUZUd0ZUMWJvMzJMQTNtQzdDUEtMeW9Ka1NyT3UxQW1KTDJtelBwVDBoeTdJb0lTTGZqZExXNUdmbEtzNXFhX0JCTzBVclAySmctQmFzcFFmOU9XbWdwb3BiZmVsdDgwMlM0eWFxRzJLZ0hUN3p3?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/engagement-ring-trends-2027"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 10:07 PM IST",
-      "brief": "Trichologists Answer The 6 Most-Searched Haircare Queries Of This Year. Covered by Vogue and British Vogue.",
-      "image": "images/trichologists-answer-the-6-most-searched-haircare-queries-of.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
     },
     {
       "id": "beverly-hills-90210-alum-jennie-garth-steps-out-with-her-loo",
