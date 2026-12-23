@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 14:27 UTC",
+  "generated_at": "2026-12-23 14:57 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:09 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "23 Dec 2026, 08:13 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:09 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "23 Dec 2026, 08:13 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 89,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 97,
+      "items": 99,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 56,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 28,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 07:50 PM IST",
+      "newest_ist": "23 Dec 2026, 08:22 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:15 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "23 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:02 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "23 Dec 2026, 07:46 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -135,131 +135,73 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 15,
+      "items": 18,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:04 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "23 Dec 2026, 08:25 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 07:57 PM IST",
+  "generated_at_ist": "23 Dec 2026, 08:27 PM IST",
   "story_count": 8,
   "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 3,
     "celebrity-style": 2,
-    "editorial": 3
+    "red-carpet": 2,
+    "editorial": 3,
+    "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
-      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
+      "id": "the-best-dressed-celebrities-of-2026-kept-fashion-interestin",
+      "headline": "The Best Dressed Celebrities Of 2026 Kept Fashion Interesting - The Zoe Report",
       "summary": "",
       "date": "2026-12-23",
       "region": "US",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Cosmopolitan",
+          "outlet": "Luxury London",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVno2UTBhVEJfWHBwQkU3blI5MEF0ZFhqZ09YZzNsaUg5YUE3RTVwM2NkcGlVbEtpTDRFVXJuSUhhbHh6UGF6ZXI1MDNuSEdvWFBYU3NUZ0dzZkh5LXIyZjFhN21VUnlDUjhGRmQtWQ?oc=5"
         },
         {
-          "outlet": "AOL.com",
+          "outlet": "Complex",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnhVOTNVV3psdC1ieW03c3ctWVZodWdPR2VkRkpYcndtbmdPdWRIcllhQnk5dlB5MktqX1lFaml6Vk1HN05Fam14ZzAwUmw4MldzMXNVWlloV0o2S0NIUF8wd2hKbWtEcmd1NTVXYUV3cWpSLW1hcmVNcTgwNWNtMEdB?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KSDlUT3UxWXpmVzJLYktPNVRPcDlWV0I3LUJNb3B6NWxVTndscGxjajZhTTNhcEcweXdFMkppZVJJelZnR25LZmEwYnYyWURJR19ZRXVHTXp4dldPNTZOWjkzVjdyZ1VGM0swOVhaRFVRNWhHdkVBdXVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVdJb3ZSZ2h6MnBydy1tRVV1aXMzaGVzcjBJSGpndHJTY1U3QWtFaXY3UXVUdy1uWVFCOWgxME5WMFVtQkRQT21GcWI3Tm85YThyRHM5RGJxdVdaMzMzbDFMRG03aTN1Q2ZsZDV2bDZ0TDNjWU5TTmd4VjVwUU5XbVk1aUt0SWFWaVQ2d3N3ZklQSDBzRGdFUFlRbnZwcmZtTmc?oc=5"
         },
         {
-          "outlet": "WWD",
+          "outlet": "The Zoe Report",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdU54eWpnVEJxUGpKQzhueGFXUlRKdUc0Q0p3YldlWjBpN2k4aGwzektzVDU0UFlkYjFpdlpINmROaUNHbVl2cGFDMTBscmdTVWd2WU94dzdUQjI3NEFkNnlvZXBHR2czWnlSNDlLOHBCaC1r?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
-        },
-        {
-          "outlet": "HuffPost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn?oc=5"
-        },
-        {
-          "outlet": "News.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3duZ3FYeUlNVGtBWE9VVHM0U3JjWEdMLW1BR0FLd3lRandVLWxSS3NlR3JwbHg1b0hCdFN2bURfZm1LSTZxWTVrbTB6NzZPYm41T1ZJZi1WTlphU0QtS3FkR19BRlF2YTdEbUUxVHRUcDdKd3RQWGQxaXBfNFdFUGVrLWY0V2YxYkx4Sg?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTzRTenBmMU5ucHZSRS1uUlhXeW80cjY1b1A1QlNFYkxjUV8tQXZpY2RyNHZvN0lndk1sQ0xVaTVMTE56XzBXdEI5SE8tQklYblg5eGhNNWFWUVl5NnJ1YklNOVNCWnZMdTN1ck5tcVYwQmdIT0w4UEdEWHJTdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VLUtTMk1Kdzh3dXN5dTlHSThlVXVYNmk0ZjJ5RkRNT3hya21Wa3lFRDJ0UGpBV1o0RXpfWUdNUDZlckd5c3RzLWJRcnNuMlppOUVFbnpiSWdTc1I5TnQ0N0tPUVByOFFmRUZldXZuNEhmTWNh?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 07:30 PM IST",
-      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 8 outlets, including Cosmopolitan and AOL.com.",
-      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "23 Dec 2026, 08:13 PM IST",
+      "brief": "The Best Dressed Celebrities Of 2026 Kept Fashion Interesting. Covered by 4 outlets, including Luxury London and Complex.",
+      "image": "images/the-best-dressed-celebrities-of-2026-kept-fashion-interestin.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
@@ -329,6 +271,107 @@
       "image_credit": ""
     },
     {
+      "id": "ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye",
+      "headline": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked - Cosmopolitan",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KSDlUT3UxWXpmVzJLYktPNVRPcDlWV0I3LUJNb3B6NWxVTndscGxjajZhTTNhcEcweXdFMkppZVJJelZnR25LZmEwYnYyWURJR19ZRXVHTXp4dldPNTZOWjkzVjdyZ1VGM0swOVhaRFVRNWhHdkVBdXVB?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZdU54eWpnVEJxUGpKQzhueGFXUlRKdUc0Q0p3YldlWjBpN2k4aGwzektzVDU0UFlkYjFpdlpINmROaUNHbVl2cGFDMTBscmdTVWd2WU94dzdUQjI3NEFkNnlvZXBHR2czWnlSNDlLOHBCaC1r?oc=5"
+        },
+        {
+          "outlet": "The Hollywood Reporter",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PRGl2WGI4MHJjUmQ5aDZ4ZHpOakx4OXltS2trekx6Z2pGZ21sdGhFOWFaSjMzQjZlLTBObEFaaFFjd0RWVjFCU3FsN3ZRZTY4aGdNeEJRaDZYMnhROFRmWUpDNkt6Z0hUVkVldUxocjBFZGVxOElYeGtB?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFV4ZzR1YmlyWHlBcldsYnhMQm9PMWx4M3NJM2VPVTRtSGhuWVp6WUE1akpYWldTMUp3d1FmMUpkX29JMjVWVDYwQThXOG1zSUptM1RYN0hhT3lKRVZZRU1VeFJacUZ3Q0ZPOEJlYmM0ODczejJscjFhRDdzTGZrd1lLVzNldmRSdUlIYQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMHBKUVR4ZlhIZDg5ZGhtTVhEVmFPR0ZvVGNVVGhIM1UxcDhxQkhjWXlfNVgta2c4b1RrbGUtYkZzNmprak1QdVdUU3lNcFJwNkRfRHNsMXAzRWR5c1p2Ym9sQXRoaWhDazQ2aGFLQ1BnSWhndmpuUndn?oc=5"
+        },
+        {
+          "outlet": "News.com.au",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3duZ3FYeUlNVGtBWE9VVHM0U3JjWEdMLW1BR0FLd3lRandVLWxSS3NlR3JwbHg1b0hCdFN2bURfZm1LSTZxWTVrbTB6NzZPYm41T1ZJZi1WTlphU0QtS3FkR19BRlF2YTdEbUUxVHRUcDdKd3RQWGQxaXBfNFdFUGVrLWY0V2YxYkx4Sg?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTzRTenBmMU5ucHZSRS1uUlhXeW80cjY1b1A1QlNFYkxjUV8tQXZpY2RyNHZvN0lndk1sQ0xVaTVMTE56XzBXdEI5SE8tQklYblg5eGhNNWFWUVl5NnJ1YklNOVNCWnZMdTN1ck5tcVYwQmdIT0w4UEdEWHJTdw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
+        }
+      ],
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 06:30 PM IST",
+      "brief": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked. Covered by 6 outlets, including Cosmopolitan and AOL.com.",
+      "image": "images/ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
       "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen - Vogue",
       "summary": "",
@@ -389,6 +432,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQk9BWnRMQzM1NkZ1WjJ3dm5Jemp2cGFVcXVrZXZ1TTkyZ1VVOW1RbHotQ3BaTlh6SWNaX3ozdURsWEFZTWh0Tm9MQkF2elNKalJLM1p3akFHbUhLMXRYZk9YcXI3b21EbGVKaQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -466,6 +514,37 @@
       "image_credit": ""
     },
     {
+      "id": "paris-fashion-week-2027-dates-full-calendar-for-menswear-wom",
+      "headline": "Paris Fashion Week 2027 Dates: Full Calendar for Menswear, Womenswear and Haute Couture - Oui Speak Fashion",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Oui Speak Fashion",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QcXZCdHJVWGpidmRJdWdubUVLVG5lc1JINXh5a3BoLURyWkt4T0dBYzVRakhqcERXTk9aMmJkWDllMFMtcm50cWdLSkFLejZldnNkWlJrTkdDazV5aEktazBB?oc=5"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 08:19 AM IST",
+      "brief": "Paris Fashion Week 2027 Dates: Full Calendar for Menswear, Womenswear and Haute Couture. Covered by Oui Speak Fashion and Fashionista.",
+      "image": "images/paris-fashion-week-2027-dates-full-calendar-for-menswear-wom.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco",
       "headline": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway - British Vogue",
       "summary": "",
@@ -499,38 +578,7 @@
       "published_at_ist": "23 Dec 2026, 02:33 AM IST",
       "brief": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway. Covered by 3 outlets, including Vogue and People.com.",
       "image": "images/talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "the-best-dressed-celebrities-of-2026-kept-fashion-interestin",
-      "headline": "The Best Dressed Celebrities Of 2026 Kept Fashion Interesting - The Zoe Report",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Complex",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnhVOTNVV3psdC1ieW03c3ctWVZodWdPR2VkRkpYcndtbmdPdWRIcllhQnk5dlB5MktqX1lFaml6Vk1HN05Fam14ZzAwUmw4MldzMXNVWlloV0o2S0NIUF8wd2hKbWtEcmd1NTVXYUV3cWpSLW1hcmVNcTgwNWNtMEdB?oc=5"
-        },
-        {
-          "outlet": "The Zoe Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VLUtTMk1Kdzh3dXN5dTlHSThlVXVYNmk0ZjJ5RkRNT3hya21Wa3lFRDJ0UGpBV1o0RXpfWUdNUDZlckd5c3RzLWJRcnNuMlppOUVFbnpiSWdTc1I5TnQ0N0tPUVByOFFmRUZldXZuNEhmTWNh?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 10:44 PM IST",
-      "brief": "The Best Dressed Celebrities Of 2026 Kept Fashion Interesting. Covered by Complex and The Zoe Report.",
-      "image": "images/the-best-dressed-celebrities-of-2026-kept-fashion-interestin.jpg",
-      "image_kind": "placeholder",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -563,38 +611,6 @@
       "brief": "‘Beverly Hills, 90210’ alum Jennie Garth steps out with her look-alike daughters during rare family outing. Covered by E! News and Page Six.",
       "image": "images/beverly-hills-90210-alum-jennie-garth-steps-out-with-her-loo.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "her-issa-rae-red-carpet-interview-went-viral-it-inspired-the",
-      "headline": "Her Issa Rae Red Carpet Interview Went Viral. It Inspired the New Thriller “Followers” — See the Cover! (Exclusive) - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVk4wV0tuY1JNZDZ3MFFnYmZieEZ0TklKNllkWlN2Um0xTEI5d1RaM2l0MWRMZlJGOWhCRHFoVFpvbUJlLXdGczFTNXJfTlBTLTV6ZWRzckZVSWRPVHI4S2hRWFJhT2ZlN25PLUZ6a3QyMkZoRWxLS2lSUUhhOWRkNTl4UXFscVhJdkN0b0p5RmU4SWhtV2NfdFBTSS1PTTA?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PNTlIVlRHaDBjLUU3Z1lucWZuaGVEbWpWNWZFMHhpQ183eHkycDRkajdnWGd4Q1BfalFKdzhsUm5hazd5RmNZaEt5d3Q4c3Jpa0VHTUc4RVFvQm5TVzdhdldidU5tcVB1akxSWDBXaHpYcVF2U1RYNw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "22 Dec 2026, 09:30 PM IST",
-      "brief": "Her Issa Rae Red Carpet Interview Went Viral. It Inspired the New Thriller “Followers”. Covered by People.com and AOL.co.uk.",
-      "image": "images/her-issa-rae-red-carpet-interview-went-viral-it-inspired-the.jpg",
-      "image_kind": "placeholder",
       "image_credit": ""
     },
     {
