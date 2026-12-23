@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 17:57 UTC",
+  "generated_at": "2026-12-23 18:27 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 09:55 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 09:55 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 91,
+      "items": 93,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 55,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 56,
+      "items": 55,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 11:25 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "23 Dec 2026, 11:53 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "23 Dec 2026, 11:43 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 11:22 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:52 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "23 Dec 2026, 11:43 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 10:10 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "23 Dec 2026, 11:06 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 09:56 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "23 Dec 2026, 10:38 PM IST",
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 32,
+      "items": 33,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 09:28 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 11:27 PM IST",
-  "story_count": 5,
-  "us_count": 3,
+  "generated_at_ist": "23 Dec 2026, 11:57 PM IST",
+  "story_count": 6,
+  "us_count": 4,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 1,
-    "celebrity-style": 3,
+    "celebrity-style": 4,
     "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -165,7 +165,7 @@
       "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
       "summary": "",
       "date": "2026-12-23",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -208,14 +208,14 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KSDlUT3UxWXpmVzJLYktPNVRPcDlWV0I3LUJNb3B6NWxVTndscGxjajZhTTNhcEcweXdFMkppZVJJelZnR25LZmEwYnYyWURJR19ZRXVHTXp4dldPNTZOWjkzVjdyZ1VGM0swOVhaRFVRNWhHdkVBdXVB?oc=5"
+        },
+        {
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelFWOUVtUHplU2VfdWY2SzVjT3gyU3Y1U1A5NUx3Q3Q1TWVjN1FiZTJHLXFncHE3OHBCanhEU2FiZHh1S0VUYjFKVUNxNnlaUkY1a1Q2RGlHLVdYeWZwbDVHbGtOMDhjcm9uLTRuRXM1RzZQblRQNzY2Nm1QTmR6R3JBQVV3TlhpOTg1TFJBUFlOenEtbV9hSEdFR0wyVG9WS25heEhTZ3J0Zw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -233,6 +233,11 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3duZ3FYeUlNVGtBWE9VVHM0U3JjWEdMLW1BR0FLd3lRandVLWxSS3NlR3JwbHg1b0hCdFN2bURfZm1LSTZxWTVrbTB6NzZPYm41T1ZJZi1WTlphU0QtS3FkR19BRlF2YTdEbUUxVHRUcDdKd3RQWGQxaXBfNFdFUGVrLWY0V2YxYkx4Sg?oc=5"
+        },
+        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
@@ -243,19 +248,44 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
         },
         {
-          "outlet": "Cosmopolitan",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
         },
         {
-          "outlet": "AOL.co.uk",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUxZSEk1bUxHS1FoUjNjUWFkZERfMS1RbWFGbGlScnluZkE1OUlVLVd1Sy1uTDhSWTZQdmU2c3MzeHJaTWZpNmVtY240aFM4cGtKUEFuYjkwSHc2cFdiTFV5NnFrdlVtUDIzUVd6UUdtSEd0RVpKNlhiYmFibDlaeWNR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
         },
         {
-          "outlet": "HuffPost",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn0gGTAUFVX3lxTE1STm9IdWJmc2ZzbnJ4U2RxVW4zVnNUM012MVFKbG9GVXhlel9jY2p3SG4tOGN4SEpZUk5BbkdmNm9XWE5QY25LRW9XQTJmT1NneHR0cjJxczk4SmQzYVZHOTZJNGZmUjA1ZUJIWXVEQ3lROXhEUmROM09KVkNpOFFqWV9SVlJUcWdUUDdCVUZmRG8zZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFV4ZzR1YmlyWHlBcldsYnhMQm9PMWx4M3NJM2VPVTRtSGhuWVp6WUE1akpYWldTMUp3d1FmMUpkX29JMjVWVDYwQThXOG1zSUptM1RYN0hhT3lKRVZZRU1VeFJacUZ3Q0ZPOEJlYmM0ODczejJscjFhRDdzTGZrd1lLVzNldmRSdUlIYQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMHBKUVR4ZlhIZDg5ZGhtTVhEVmFPR0ZvVGNVVGhIM1UxcDhxQkhjWXlfNVgta2c4b1RrbGUtYkZzNmprak1QdVdUU3lNcFJwNkRfRHNsMXAzRWR5c1p2Ym9sQXRoaWhDazQ2aGFLQ1BnSWhndmpuUndn?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObmFvcTdQbjhSa19YNkRUdGkwWjk1WlVvNFI3ZXo0QnkteGhmRWUtSG1MWkNDb1R6SmQ4eHhHMUx5WS1zZ1U3SC0wZ3RKZUlJaTVycFpHWUVwSllwX0Y4WHl0dXludFoyWEo3MXVZelFKRkE4NFV2ZXlZOXkxX3R4UA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PRGl2WGI4MHJjUmQ5aDZ4ZHpOakx4OXltS2trekx6Z2pGZ21sdGhFOWFaSjMzQjZlLTBObEFaaFFjd0RWVjFCU3FsN3ZRZTY4aGdNeEJRaDZYMnhROFRmWUpDNkt6Z0hUVkVldUxocjBFZGVxOElYeGtB?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KTzRTenBmMU5ucHZSRS1uUlhXeW80cjY1b1A1QlNFYkxjUV8tQXZpY2RyNHZvN0lndk1sQ0xVaTVMTE56XzBXdEI5SE8tQklYblg5eGhNNWFWUVl5NnJ1YklNOVNCWnZMdTN1ck5tcVYwQmdIT0w4UEdEWHJTdw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
         },
         {
           "outlet": "Complex",
@@ -263,9 +293,44 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnhVOTNVV3psdC1ieW03c3ctWVZodWdPR2VkRkpYcndtbmdPdWRIcllhQnk5dlB5MktqX1lFaml6Vk1HN05Fam14ZzAwUmw4MldzMXNVWlloV0o2S0NIUF8wd2hKbWtEcmd1NTVXYUV3cWpSLW1hcmVNcTgwNWNtMEdB?oc=5"
         },
         {
-          "outlet": "The Zoe Report",
+          "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VLUtTMk1Kdzh3dXN5dTlHSThlVXVYNmk0ZjJ5RkRNT3hya21Wa3lFRDJ0UGpBV1o0RXpfWUdNUDZlckd5c3RzLWJRcnNuMlppOUVFbnpiSWdTc1I5TnQ0N0tPUVByOFFmRUZldXZuNEhmTWNh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaTE1GSUgzX1pGYWpjTXl4WmRCcGkxYzBnX0VDaS1WdUFlLTQxM0pHSmF0U0NNQzV1QlpmZ3kyeVpWekltVWJOVXoyb3JYbHlRdlRiX3NvaGVlTXlVMG1FdHdLdUxQVzZQMlZsUFpPcXVZZDF0bjlJNU1HU3lqUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
         },
         {
           "outlet": "Luxury London",
@@ -273,9 +338,104 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVno2UTBhVEJfWHBwQkU3blI5MEF0ZFhqZ09YZzNsaUg5YUE3RTVwM2NkcGlVbEtpTDRFVXJuSUhhbHh6UGF6ZXI1MDNuSEdvWFBYU3NUZ0dzZkh5LXIyZjFhN21VUnlDUjhGRmQtWQ?oc=5"
         },
         {
-          "outlet": "WWD",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2hybnFXVmpMeE01MW5pLUhycVE4ZEZuYW5hMnhYejUxS2h5c0cwLVFLQm82NlVWaUlBRUpiTkNPSnQ3X2FlYVJ2WTEzeTJYSGtCZm0xMHZCUkVPaWRIRmRxQnA2ejE2SE9EMWNmQm5QZ1k0MmF4RlNhdXlxa0N5YVJEM25IWHZyZlhWMXhxaXVfSG8xSlNpTEpjVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1lZZS02RUxXVjE5blJNY1I1aGs4LWF4dE5KaERCdHJ1TTlBZ3hfTFN0djA3X0FmT2lEY1RDNVVSXzRsRWdrS0RFMVc2U24wOXQ0UVVDckpRS2lnTTVhNnBiVXNxWnA1d004SkZDRVIxb3hQa2lYOWhJS2Q5dVlNOE9ZUzhYRnJkT2EzQQ?oc=5"
+        },
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVdJb3ZSZ2h6MnBydy1tRVV1aXMzaGVzcjBJSGpndHJTY1U3QWtFaXY3UXVUdy1uWVFCOWgxME5WMFVtQkRQT21GcWI3Tm85YThyRHM5RGJxdVdaMzMzbDFMRG03aTN1Q2ZsZDV2bDZ0TDNjWU5TTmd4VjVwUU5XbVk1aUt0SWFWaVQ2d3N3ZklQSDBzRGdFUFlRbnZwcmZtTmc?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRVpZQzR1a051ZDN0ZFZBcWJxajZhMXQ0OXE5dWoxNkhaZ0dqdlN3dWtqVURUYmE2Qm8wWFZxc3RWcEZJVGFxYzdEX0tud19EeHdxcmVHZDZydG1BMjh5N2tRNGxTRzJk?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/vogue-editors-dream-airbnbs"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3YVVRY1p1cXpBSHRjcnBkbEFWaHBvR1RZTGx6cm9NLWdFNUlGeEJoQWpUWDdIZ2Vqd3JNazd3U044Yl8tT3BTRVhTT0pxZlZFSjh0TVFZZmxxTUQyczA0TFRvVlFKZXFP?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13ZXBzVURRa3hXR0t6XzVBUTJsakhCRDBZYU1VNmJNekZRanluNkxJa3ZOZkNJbVNFdW9OT2R1Qjh6QVY2YmE5MnpSNUNMWVg0SENpZm44Vl9NUGt6eVVuVktuVTBQcUZDZVpEQVJONXgxVGZTeHJZ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMdEZ5ck91VDlmQ3pVcGVIMGEwYnc0NkJOdGE0UmdKR193M2RSdG5iQlZjeVBETDFZUmxxdFB1TVNXcDRwQzdDelN1OFMwX2tJQjluTEVMQ0s2bU42cGZYNDlKMkY3aUc5R2c5b21oUm8?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFM4Ri1feTEwcWQxQzYta2JhMjYzNWNkN2Vac0NfRW5yTUlkNUJ4R0FUX21XeE11ZmdEWHJDY0dNa2RyTF9fbTMxUUZnd1NDeEJTOXJwMHItN1NYczlBaFFMOWY0c0o1LXZXMTdWM0ZMYTdlUE02Ui00UThpNlU0SDFHVERpRm15cktDUndNSjAxZw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
         }
       ],
       "source_count": 15,
@@ -288,11 +448,11 @@
       "image_credit": ""
     },
     {
-      "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
-      "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
+      "id": "celebrity-fashion-milestones-in-2026-gma-entertainment-gma-n",
+      "headline": "Celebrity fashion milestones in 2026 | GMA Entertainment - GMA Network",
       "summary": "",
       "date": "2026-12-23",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -335,11 +495,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWU5ZHdvN3NXYWFGR1RXdnVCWHZLWWcxYU5meXNIbVRWUEtOQkdiSWM4blVMVGx6WXRYV0RaaEhmdjcwSTB2YzgySE9qLUJ1ZWpNM1U0QmQwNU5SMDFhMmdOT0cwQ1NITXNqanhObFF1a0hBNk1Vc20yazVBSWMtcWdPcDMxcnl3MmlZN3pfSQ?oc=5"
         },
         {
-          "outlet": "BN Style",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTZfQXdZalU5aWY4OTBPS1VUc1lHV0llVVdWNEpwZ1VGS0NRN1RBaVh5YjFiVkxPUHFtdEsyWHVsX2Q3NTJEeDNlcG90eXV1QjhINVIyWFRmdE5jRVhUUUpEaGtSSmJ1RnNPMFJWVU1qOFo4SVBORDlHbEdUWVpRMXlrYnlfQ1U?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
@@ -358,130 +513,57 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74678394/meghan-markle-best-fashion-moments-2026/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92djBQaVR3LTZ5OEhHYndKRk83MTVwLUU3aGlKNF9SanUzZ3h1TGdEbEV2NEFNdjNvX3pRSk5sb0pJWFVHN0ItZmhCUi1aNHpIMVl1eFdReHc0azlhdDRBb1Z1aU9GNGhTRkVuTVNB?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQ29SSWNfY0RrTVdWd05PaHlmblN1ZTZPc2tmbi00Y25TdGMxS1B6MVJUa2FqS1dzRTFjRHBmdU9KMzNNRzBaTEJVRTNZeUxaV0JIOGItUHBnenRnZWJONVQ4cDlwQ0RKemc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaTd1clE0Tml6cnJrR08tVEVJVWkycVEwREY5a1BuandBQ041RktOSG9Ha2puSXhTcVp4a05TdzNJSVA4enhyeUFOYlRHVFRJd1d6aUFNc1BTV3pqbjNZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aWXVnbjRhWW5zY0ZDbnhkQVJBWVhxMWJqa0o3MGF4WmJDUmgwRXdlY0pueGJfNFlGQldid1JINEhuS1lMeGNwb0s4UGZGZDhpZUxRUmFpUEl2eHFMVmwyRURyb215Y0RhMU53NDFn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y3U4X2l4RnVkamdycS1oZEE5dHRyMFZwNl9LMzktdG1sWUVlUlI1OUZWTFZVZ1FpcnUxcDNCdWdhWFV3UnpuR2hTekYwSzlxMkw0SFF1RGlyTEVocU9NLXlGYk9Nakk?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3YVVRY1p1cXpBSHRjcnBkbEFWaHBvR1RZTGx6cm9NLWdFNUlGeEJoQWpUWDdIZ2Vqd3JNazd3U044Yl8tT3BTRVhTT0pxZlZFSjh0TVFZZmxxTUQyczA0TFRvVlFKZXFP?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13ZXBzVURRa3hXR0t6XzVBUTJsakhCRDBZYU1VNmJNekZRanluNkxJa3ZOZkNJbVNFdW9OT2R1Qjh6QVY2YmE5MnpSNUNMWVg0SENpZm44Vl9NUGt6eVVuVktuVTBQcUZDZVpEQVJONXgxVGZTeHJZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nMkpRREJabnRlSTc3RTdCc180RkNRM2RMd1ZjcDltQlY1QUR4Tlp1OGRyNlBTTkZwbVNYTVhab1R0dE1aalNXMUhGT1NpbjFlTENsRTA2MWZZUVhFSTdMNnRwTk9EZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVFRfN3MwRmZkaTl6TDZkLUwwc0JTYXhIMU9mUllwUExQcW5ZRDBYR01NRFpEYnc0UTdPc0luT1VHNDQ1ZkJQTEwzY2lvUzVaeFBwN1dtU3p4cktTRnUyYWlmQ3pwQ0xBbjVXVlRXeTVIU0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFM4Ri1feTEwcWQxQzYta2JhMjYzNWNkN2Vac0NfRW5yTUlkNUJ4R0FUX21XeE11ZmdEWHJDY0dNa2RyTF9fbTMxUUZnd1NDeEJTOXJwMHItN1NYczlBaFFMOWY0c0o1LXZXMTdWM0ZMYTdlUE02Ui00UThpNlU0SDFHVERpRm15cktDUndNSjAxZw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "23 Dec 2026, 10:30 PM IST",
-      "brief": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026. Covered by 8 outlets, including GMA Network and Harper's Bazaar.",
-      "image": "images/from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the.jpg",
+      "brief": "Celebrity fashion milestones in 2026. Covered by 6 outlets, including GMA Network and Harper's Bazaar.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/celebrity-fashion-milestones-in-2026-gma-entertainment-gma-n.jpg",
       "image_kind": "photo"
+    },
+    {
+      "id": "the-20-best-celebrity-street-style-looks-of-2026-belong-on-y",
+      "headline": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard - Cosmopolitan",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2hybnFXVmpMeE01MW5pLUhycVE4ZEZuYW5hMnhYejUxS2h5c0cwLVFLQm82NlVWaUlBRUpiTkNPSnQ3X2FlYVJ2WTEzeTJYSGtCZm0xMHZCUkVPaWRIRmRxQnA2ejE2SE9EMWNmQm5QZ1k0MmF4RlNhdXlxa0N5YVJEM25IWHZyZlhWMXhxaXVfSG8xSlNpTEpjVQ?oc=5"
+        },
+        {
+          "outlet": "HuffPost",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn0gGTAUFVX3lxTE1STm9IdWJmc2ZzbnJ4U2RxVW4zVnNUM012MVFKbG9GVXhlel9jY2p3SG4tOGN4SEpZUk5BbkdmNm9XWE5QY25LRW9XQTJmT1NneHR0cjJxczk4SmQzYVZHOTZJNGZmUjA1ZUJIWXVEQ3lROXhEUmROM09KVkNpOFFqWV9SVlJUcWdUUDdCVUZmRG8zZw?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUxZSEk1bUxHS1FoUjNjUWFkZERfMS1RbWFGbGlScnluZkE1OUlVLVd1Sy1uTDhSWTZQdmU2c3MzeHJaTWZpNmVtY240aFM4cGtKUEFuYjkwSHc2cFdiTFV5NnFrdlVtUDIzUVd6UUdtSEd0RVpKNlhiYmFibDlaeWNR?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 08:37 PM IST",
+      "brief": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard. Covered by 4 outlets, including WWD and HuffPost.",
+      "image": "images/the-20-best-celebrity-street-style-looks-of-2026-belong-on-y.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "gilded-age-star-louisa-jacobson-reveals-the-throwback-fashio",
