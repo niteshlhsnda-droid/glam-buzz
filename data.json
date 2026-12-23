@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 19:57 UTC",
+  "generated_at": "2026-12-23 20:27 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,7 +73,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 01:22 AM IST",
+      "newest_ist": "24 Dec 2026, 01:54 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:10 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -91,8 +91,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 01:17 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "24 Dec 2026, 01:34 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:24 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -159,13 +159,13 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 01:27 AM IST",
-  "story_count": 2,
-  "us_count": 2,
+  "generated_at_ist": "24 Dec 2026, 01:57 AM IST",
+  "story_count": 1,
+  "us_count": 1,
   "uk_count": 0,
   "us_uk_count": 0,
   "category_counts": {
-    "celebrity-style": 2
+    "celebrity-style": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -212,40 +212,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 01:14 AM IST",
       "brief": "Are Fashion Students Designing for the Algorithm? (Best of 2026). Covered by 3 outlets, including Elle and Harper's Bazaar.",
-      "image_credit": "Elle",
       "image": "images/are-fashion-students-designing-for-the-algorithm-best-of-202.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double",
-      "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
-      "summary": "",
-      "date": "2026-12-22",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74749462/kendall-jenner-jacob-elordi-apres-ski-couple-style-aspen-photos/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 01:30 AM IST",
-      "brief": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen. Covered by Vogue and Harper's Bazaar.",
-      "image": "images/kendall-jenner-jacob-elordi-dakota-johnson-and-mgk-do-double.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     }
   ]
 }
