@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-22 23:57 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-23 00:27 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — US Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 05:30 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,8 +19,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 04:18 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 05:30 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -27,7 +29,7 @@
       "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -36,25 +38,25 @@
       "items": 92,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 01:53 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 59,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 2.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_ist": "23 Dec 2026, 04:52 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -63,7 +65,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 05:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 03:38 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:49 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:39 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:53 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:14 AM IST",
-      "newest_age_hours": 5.2,
+      "newest_age_hours": 5.7,
       "error": null
     },
     {
@@ -144,15 +146,15 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 06:52 PM IST",
-      "newest_age_hours": 10.6,
+      "newest_age_hours": 11.1,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 05:27 AM IST",
+  "generated_at_ist": "23 Dec 2026, 05:57 AM IST",
   "story_count": 12,
-  "us_count": 9,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 5,
   "category_counts": {
     "celebrity-style": 2,
     "red-carpet": 4,
@@ -331,7 +333,7 @@
       "headline": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen - Vogue",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US",
+      "region": "US+UK",
       "category": "editorial",
       "topics": [
         "editorial"
@@ -623,7 +625,7 @@
       "headline": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment - NDTV Sports",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -631,21 +633,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NDTV Sports",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTBhQUttOGV1aTgzTmpZSEpmOUs0ZXJQdGlvX0N2YTZTOENDelhiZlo2MjQ0cGFaWHVVY2ltdW01b0Q5bVZ1R2V0aHdLSlQ0M05lcG1LSlVLRnNyX2VaeURmNmhISFVCVW1OQ3RJUnVwTXJQZjNNbzVsSUVZVWVPWU5XeU0tUUZEcmdMeFJQZE9tUUlCbWFiU016b0hCMWNtenBoZVNpRWp4UEJOMThDQlhXeGNYOEZlSExLV0xJNXpkdDR5MkJRVnJ3UGFWZnpZTlZveHRDdlN5UQ?oc=5"
-        },
-        {
           "outlet": "MARCA",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcFpHWG4yZndxMXNiTVc2WHI5dDNUMUgzYjBycVFDbGFSQ2xaS0pBUWxzYm16QWlhZXM1a0JlekxhbVFJOTE4SEdSQnJnczhDRHdHUXliNmZ4RFN0N2IyZThOUnE3dXNERDJBNE9rQ2RHcUxVR3ppS0xOekVYcWVTZGN2UDJUakI2R3BndXdESUN2c0NNOHk2aDNheUxfbG1vNGFDSmM5aHZXcWVqODFfY1I2SnZMZTBCWi1YZUM1YjJ5eWhJLVk0aTN1YUsyM3VsOWQ1ZDV2XzZxSkJG0gHcAUFVX3lxTE9LQ241ak1ud3M1UW0zSThuWDV5MFRCYUZHZHo4ZHJNSGtKcHpYSjU0clc3RDhGRzhjZ1hzalZ2NTczTnFWamNhM3dzbElwTWNXZlY1QkQ1ZDRDS04yUUI5SUNocVFjdnV1WFdBYS1hcTJreWhoNFFMY2dOZ1BTNDM5TkF1WERxYXRxR1ljZ1NVbExvejM2SE5GMG1XZ3J0MXo3VW43ZlBoR1JrUW52Y1AxMi1fY1VvUU5VbWtaYTExaHdNYWZFaHlfRi1obDdBQlExVTMzTG9yWnVwWlg?oc=5"
+        },
+        {
+          "outlet": "NDTV Sports",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTBhQUttOGV1aTgzTmpZSEpmOUs0ZXJQdGlvX0N2YTZTOENDelhiZlo2MjQ0cGFaWHVVY2ltdW01b0Q5bVZ1R2V0aHdLSlQ0M05lcG1LSlVLRnNyX2VaeURmNmhISFVCVW1OQ3RJUnVwTXJQZjNNbzVsSUVZVWVPWU5XeU0tUUZEcmdMeFJQZE9tUUlCbWFiU016b0hCMWNtenBoZVNpRWp4UEJOMThDQlhXeGNYOEZlSExLV0xJNXpkdDR5MkJRVnJ3UGFWZnpZTlZveHRDdlN5UQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "22 Dec 2026, 06:03 AM IST",
-      "brief": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment. Covered by NDTV Sports and MARCA.",
+      "brief": "Taylor Swift’s Oscar Buzz Could Finally Give Travis Kelce His Long-Awaited Hollywood Red Carpet Moment. Covered by MARCA and NDTV Sports.",
       "image": "images/taylor-swift-s-oscar-buzz-could-finally-give-travis-kelce-hi.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
