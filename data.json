@@ -1,53 +1,51 @@
 {
-  "generated_at": "2026-12-23 08:57 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Red Carpet"
-  ],
+  "generated_at": "2026-12-23 09:27 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "23 Dec 2026, 02:37 PM IST",
+      "newest_age_hours": 0.3,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:14 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "23 Dec 2026, 02:37 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 11:51 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 96,
+      "items": 97,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 11:51 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "23 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "23 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 01:42 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "23 Dec 2026, 02:35 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 9.9,
+      "newest_age_hours": 10.4,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 04:56 AM IST",
-      "newest_age_hours": 9.5,
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "22 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 19.0,
+      "newest_age_hours": 19.5,
       "error": null
     },
     {
@@ -119,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -128,46 +126,46 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:57 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 29,
+      "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_ist": "23 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 14,
+      "items": 15,
       "undated_dropped": 0,
-      "newest_ist": "23 Dec 2026, 12:02 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "23 Dec 2026, 02:04 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     }
   ],
-  "generated_at_ist": "23 Dec 2026, 02:27 PM IST",
-  "story_count": 9,
-  "us_count": 3,
-  "uk_count": 2,
-  "us_uk_count": 4,
+  "generated_at_ist": "23 Dec 2026, 02:57 PM IST",
+  "story_count": 8,
+  "us_count": 6,
+  "uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 4,
     "celebrity-style": 1,
     "editorial": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "the-wildest-red-carpet-photos-of-2026-news-com-au",
-      "headline": "The wildest red carpet photos of 2026 - News.com.au",
+      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
+      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
       "summary": "",
       "date": "2026-12-23",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -180,33 +178,48 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "The Hollywood Reporter",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
+          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFV4ZzR1YmlyWHlBcldsYnhMQm9PMWx4M3NJM2VPVTRtSGhuWVp6WUE1akpYWldTMUp3d1FmMUpkX29JMjVWVDYwQThXOG1zSUptM1RYN0hhT3lKRVZZRU1VeFJacUZ3Q0ZPOEJlYmM0ODczejJscjFhRDdzTGZrd1lLVzNldmRSdUlIYQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xMHBKUVR4ZlhIZDg5ZGhtTVhEVmFPR0ZvVGNVVGhIM1UxcDhxQkhjWXlfNVgta2c4b1RrbGUtYkZzNmprak1QdVdUU3lNcFJwNkRfRHNsMXAzRWR5c1p2Ym9sQXRoaWhDazQ2aGFLQ1BnSWhndmpuUndn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
+        },
+        {
+          "outlet": "Cosmopolitan",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 12:57 PM IST",
-      "brief": "The wildest red carpet photos of 2026. Covered by News.com.au and IMDb.",
-      "image": "images/the-wildest-red-carpet-photos-of-2026-news-com-au.jpg",
-      "image_kind": "placeholder",
+      "source_count": 6,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 01:05 PM IST",
+      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 6 outlets, including News.com.au and The Hollywood Reporter.",
+      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -277,11 +290,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWswbjV0TVdUa21RYzI2cklFYjg5aWR1UHg4WVBlcHZTRHJKUngtdnRQUXVJSkZuWXE2ZktRWU54V001eHU2MnB2ZWozUUQtNF9fVWxfSm0xNklLUlJJSDNaejdIOFlJT2VBR0Rrd2VMdVZlVGNKOTNBUHdxVmhZSmE1YXpjTVdpc05zM3Bn?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026"
-        },
-        {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaTE1GSUgzX1pGYWpjTXl4WmRCcGkxYzBnX0VDaS1WdUFlLTQxM0pHSmF0U0NNQzV1QlpmZ3kyeVpWekltVWJOVXoyb3JYbHlRdlRiX3NvaGVlTXlVMG1FdHdLdUxQVzZQMlZsUFpPcXVZZDF0bjlJNU1HU3lqUQ?oc=5"
@@ -332,11 +340,6 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWmVMQW9fMTNtX2hpUFkzSWVmY0JTeTlDMTc0TGE2di1VcVZsSldnMkF1c3BxTWU4ZzJCOUUwVFVVVHpCRl8zQUJYdkNyX3p6aHdVWWFFS29naklPNHpXU2FkNjRJTm13OWlRakRGUU4?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026"
-        },
-        {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
@@ -352,68 +355,11 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z",
-      "headline": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen - Yahoo News Singapore",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUTJlUVliZUh5anI5RlpWQ2FxcFRLdjUzSEYtTHN2TVl1WDFOci1zMnFmLVo2MmY4NnhMVU41UXhoSjVJX2ZiWHk2bHpFM1J2cktIenRpZXBMZHJRMzVvQ2dBd1VPZmZjQzB5WEphY2FOR0xLTDUxVnR4Q1VnMk9hRTVUbE5kMVhSdjNHYlhPX05hZjFEZHVMWXg2dHZJVllzWExwVHhzQmlKRWpmcDdHZEQ0VQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXVGSDlBcnBLaHBxOFFLVWxfUjNDci1HdVBKNmR0Si1BQXlLalU4RldtRWo3RGtTRU9zblM3d3RVU243eTVHdUx0ZkNVV3VaNG80UWFjcUNQRy1ubVNwQS1FbmkzRDAyMlRqQkZuWHZRbDZLT1A3QjBBYXQ3My1mTXFHSU56LVU?oc=5"
-        },
-        {
-          "outlet": "The Hollywood Reporter",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajBQTmJpazVIYnVoeDcwRzBBTmVBZDNMZzFZb19CbjRVWmp1TVF1dmhFa0tfUUZHN0tDR2diRk9qc0RBRmQ1SnJrXzVyNWRaTjZRR1R6Zm1BNkxwcWFZRERiZ1RIYmtTQTJtWnhTcmVPX05pXzVSZm9fTjZnenA3T09SMGVNUm1XaHRPWFlBZ0NOS3BXTnNoeWVfekUyRnM?oc=5"
-        },
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDBScFNiSE9aVldfY1dTa0JVU2V1Y195eXVReXQ0N3FqU3ZDRHNsTTBDbGw5am1RZk9SR0REcWxOWWRITjFNTHdwWXRfOHhwb0Y4aUxTRmxKN3h3OHlvQ1pWaFd6Y280UHBIamlLUlZOMVh3allZWjFOZDd5bFVwRTVuVGVYNWlrZVNEUFpTS0R0eFEyMzVzVklzQQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442/"
-        },
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ReXliQy1GYVBaQk9aYXhGMi1KYlJva3JqVzBPdGY2bGpuNjJYVUQ4dWo4eVBZMEJCZldfVVpCZDZXQ3NJY294RndVWElNTEs4MFFUQlUyN29BLXVVRnZ0anlyLU9IOTRkR1Jyd2RQZUxlMFEw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3ROOEtxZnUydWQySGhMOGxVMVprMENwaV9QVEhBVmpVOWptMmhkbUdqR2hPU0NJQnZETG1ody0tMTdRLXVlREpnS0JncjNTZzY2Nm9lV1JMSjh5aTZ2Q3h4djV0aXBYOFYxLU12UElocFB3cUpOMXk2cXBMUnExM0dmM3V1V0hiU2pib2dTcEtFbkdheUxTRl9LREotdw?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 10:34 AM IST",
-      "brief": "26 Of The Most Iconic Red Carpet Looks Of The '90s That Gen Z Has Never Seen. Covered by 5 outlets, including WWD and The Hollywood Reporter.",
-      "image": "images/26-of-the-most-iconic-red-carpet-looks-of-the-90s-that-gen-z.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "from-davido-chioma-adeleke-to-priscilla-ojo-and-juma-jux-the",
       "headline": "From Davido & Chioma Adeleke To Priscilla Ojo and Juma Jux, These Celebrity Couples Gave Us Memorable Fashion Moments in 2026 - BN Style",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -538,16 +484,21 @@
           "url": "https://www.vogue.com/slideshow/talita-von-furstenberg-and-rocco-brignone-wedding"
         },
         {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXVaTHhXX09TMzNYc2MySl9jZ1lfemczaXNCYzRZQUlFWE50RFlVUlRrdXE3aFF1ZFczYnFuQVhWU0ZrNmU1dC1FcWlYZE8yODNMdFFDVVRwXzVNdFZKemgxdl9XbmcxQUJoLVNWTm43OGF6TWgtVU9LeDJLX01CWGJldzlpb0k1T1k0LWhSS3BocFdFSTdQTC05dFlvaEpfVmhrSWl6N2Mzc2RRSUE?oc=5"
+        },
+        {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5haHhwaVZ5U2JJSEVpQzFOTHBxTVk0OXVtMlJCMy1RQjZuUTlMZTRfUE9KTGxWQkxkdnR4RHZQWFEzdWRKQnlRTzdodzlndlVtZVFpV19PMk9tYlZTeUxoSjFtblRBZkF4WkxfNnpEUQ?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "23 Dec 2026, 12:14 AM IST",
-      "brief": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway. Covered by Vogue and British Vogue.",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "23 Dec 2026, 02:33 AM IST",
+      "brief": "Talita Von Fürstenberg Wore Oscar De La Renta To Marry Rocco Brignone At Their Families’ Fabled Mexican Hideaway. Covered by 3 outlets, including Vogue and People.com.",
       "image": "images/talita-von-f-rstenberg-wore-oscar-de-la-renta-to-marry-rocco.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -589,7 +540,7 @@
       "headline": "‘Beverly Hills, 90210’ alum Jennie Garth steps out with her look-alike daughters during rare family outing - Page Six",
       "summary": "",
       "date": "2026-12-22",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
