@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 22:57 UTC",
+  "generated_at": "2026-12-23 23:27 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 04:13 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "items": 90,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 10:55 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:39 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_age_hours": 4.3,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 57,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 55,
+      "items": 54,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 04:26 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 04:52 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:10 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:16 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 01:55 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_ist": "24 Dec 2026, 04:05 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 33,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "23 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 04:27 AM IST",
+  "generated_at_ist": "24 Dec 2026, 04:57 AM IST",
   "story_count": 6,
   "us_count": 4,
   "uk_count": 0,
@@ -324,12 +324,17 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oLXEtLXF4M1NucDNzVWlWVHI1Qjk5VlZFMFVzaFpUdTFudzNmb0ZtM3NhX1ZJZ255Tkw0TWFIZFJzRmZlcGpLUFFvbXhuaEZfQ19EMjg0Q0l5djZXMllvUnZLQVRxSHFHcWpfVENEZGxSWGhkelNr?oc=5"
         },
         {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fN3UtMVZva3V1VUVHR1RUeFRuX29fSElBNmVvWW90UWhycUtXcFNXd1RjRGJTd3MzWjdCSHMxaWt3MGxnclRZVEVMUXRYOV9pcHE4VkdhVG9GUndzbzV2TnRlYjdodExCLTBYYmd6U21uMlRGZFA0RVJR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94cnBOQkctdkswUldvbnhPbmg0YlBBMFozbHZ1UU9xUklKY2JFamJ4Sjh1Ry1MblFPYVlHRzZTblR2R09lWkpLaUIwcHBtejFHQ1daUVc3OFJ2OUVaejQ3cE05UWtYTWlzY2dzTUZvR2lIWXlENmY2Qw?oc=5"
         },
         {
           "outlet": "Vogue",
