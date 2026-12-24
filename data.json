@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-24 07:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-24 07:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — UK Red Carpet"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,25 +11,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:29 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 12:29 PM IST",
-      "newest_age_hours": 0.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 94,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_ist": "24 Dec 2026, 06:19 AM IST",
+      "newest_age_hours": 7.1,
       "error": null
     },
     {
@@ -35,8 +37,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_ist": "24 Dec 2026, 10:00 AM IST",
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 56,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 12:54 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 01:21 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 10.4,
+      "newest_age_hours": 10.9,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:31 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 9.1,
+      "newest_age_hours": 9.6,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:03 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -126,16 +128,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:56 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 28,
+      "items": 27,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -144,11 +146,11 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:20 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 12:54 PM IST",
+  "generated_at_ist": "24 Dec 2026, 01:24 PM IST",
   "story_count": 7,
   "us_count": 5,
   "uk_count": 0,
@@ -196,11 +198,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -283,9 +280,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "24 Dec 2026, 12:30 PM IST",
       "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by Vogue and British Vogue.",
-      "image_credit": "Vogue",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove",
@@ -320,8 +317,8 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye",
-      "headline": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked - Cosmopolitan",
+      "id": "liquid-gold-gucci-and-cartier-diamonds-amal-clooney-s-8-best",
+      "headline": "Liquid Gold Gucci And Cartier Diamonds: Amal Clooney’s 8 Best Looks Of The Year - British Vogue",
       "summary": "",
       "date": "2026-12-24",
       "region": "US",
@@ -345,16 +342,6 @@
           "outlet": "The Kit",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYY29XQVlRVFI1UG5DTHQyWVJJSGQzVXRfWkMyMGhDVWljbFJrc2c1cGFxR1BXNmlvMURjTkFWbzZ6X0hhQnoxTW9vVlNpdGFYQXpFR2t1U2pveFp2RUJUZFJCYm9ZaE9URXZpYkhlenhLMDc3ZGlwcURwSmJyYmvSAYQBQVVfeXFMT3hIaTJYNVpLaUFIN19NTUJ5NTg1MGgzLWJKQzIyWXFxcU1Ud2RtazJuS3VOa2RwT2pSRFpBWmM3UzJvdml5RHpVN1lDWFV4b3BHdTFuT1d0X0xaTTRTSTVEQTk5VHRKbzMtVEVnMUJBaWt2SnJuMmlaWHJqM0pSUU1kcTF0?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
         },
         {
           "outlet": "News.com.au",
@@ -437,14 +424,13 @@
           "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
         }
       ],
-      "source_count": 15,
+      "source_count": 13,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 11:28 AM IST",
-      "brief": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked. Covered by 15 outlets, including Who What Wear and Complex.",
-      "image": "images/ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Liquid Gold Gucci And Cartier Diamonds: Amal Clooney’s 8 Best Looks Of The Year. Covered by 13 outlets, including Who What Wear and Complex.",
+      "image": "images/liquid-gold-gucci-and-cartier-diamonds-amal-clooney-s-8-best.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
@@ -491,6 +477,11 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Designboom",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MdmdnSkZCdmFuaEpXVE5rQXQtTWgyQktidzJvRnlCVGU1T0ZHX1JpYWZxNUxmdWtWUGFHRHdOOW1zelVuQVVyXzBoUENrZkEwdDIzSFVIaUdVOTkwdnM1WXVrMnVXTVd3VTJCdmphbXRkdHEydzd6MQ?oc=5"
+        },
+        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
@@ -516,11 +507,11 @@
           "url": "https://fashionista.com/2026/12/fashion-careers-fashion-design-schools-students-social-media-presence-2"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 01:14 AM IST",
-      "brief": "Are Fashion Students Designing for the Algorithm? (Best of 2026). Covered by 3 outlets, including Elle and Harper's Bazaar.",
+      "brief": "Are Fashion Students Designing for the Algorithm? (Best of 2026). Covered by 4 outlets, including Designboom and Elle.",
       "image": "images/are-fashion-students-designing-for-the-algorithm-best-of-202.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
