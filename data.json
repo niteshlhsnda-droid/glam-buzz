@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 08:54 UTC",
+  "generated_at": "2026-12-24 09:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:08 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:04 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 89,
+      "items": 94,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:20 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_ist": "24 Dec 2026, 01:10 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -35,26 +35,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:45 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_ist": "24 Dec 2026, 10:12 AM IST",
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 02:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:31 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 10.6,
+      "newest_age_hours": 11.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 14.3,
+      "newest_age_hours": 14.8,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:03 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:10 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 30,
+      "items": 29,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:20 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 02:24 PM IST",
+  "generated_at_ist": "24 Dec 2026, 02:54 PM IST",
   "story_count": 8,
   "us_count": 4,
   "uk_count": 0,
@@ -220,11 +220,6 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rQlRiaUdiaFNVTWRXTC1XaTczWjE1X3JuNEZQc1l5ankzQTdjd09FS0ozQlFRcVkxbHRFaUZ0VU9UWTF4UE8zOWliaHhqb3I1UzFGSXE0akdDbU1ZVEQ0Z1Z1WHZLWWFMa19IcDE1Q1Fob002dUtLTw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iX0dxdmQtQXM4bDQzejB5M3YtUE5XOXptQ1VtVU9kQ3NkUm91YU1YZ3NORkdrSEZKTHpyQkg1eXdkeWg4REFPYzl1ZFA3Umk1ZjhnX1A4Uzc0cHU5a2gyRERndTlpUWtJc2N5TzZjenNEek8xbG5nZQ?oc=5"
         },
         {
@@ -265,11 +260,6 @@
         {
           "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTlLWTh0SmUzUEpMdTNtUHY4TF9iTVF0Ymk5Z0FGTGJfdU1Id0J1alY0MHFhU3BnOFVGd1BqWENWMVpHY1Q3Q3ZNWnc3WHR2ajZkcDZabGpreFJybS1KSEVvU2ZFdHROQ2xRSWdidXdUNGV1eklMR2ZYdi1BekExb2Zmbw?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDJyVzV6MWhRcThnR2JjWE94VXpRWHczTTNTcFRXaUdCeExScU1uYm9KR3JrVmxLSXVocVVyLVpfejdnSTh3M0FQdGJTeHVPNldFSTl5cDZvTG9JN0ZKbENPbFM4V0lxdFUzRXpKVWJsX2lKSFZ6dDlIOXhaZjRqTWpjQQ?oc=5"
         },
         {
@@ -298,11 +288,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnp2bEpsdW9qVnVfM0lEV0U3SU5ZZm1PQkhKbHE5andnQXJlMm1qVHNqNjF2TTVUV0w2a21yZnQ4SmU3cmt2S0hpcUQtOUd2VnA5YlhGakhKQVJYVjBzbGkwZ2ppbWJhVm9hQ0xXOUhwT2dtbnl0SkV1cHJ3V3doek4tQQ?oc=5"
         },
         {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjQ0Y0VKemVUMWZwU0tvRUhiRDlfblBKR0MxZW1xZnF2VEFxbkhYNkV1WTBHUUpHdEJpU01peXI4SFhvZDhSTUExQWRiVGZaWUtCbnJXRldJNVUyT3M0XzBsZmtlQjJWb0lfNUtZRkJfMVdMekc1ZTBjS1QtUkFrS2FQNA?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yVEt5MFE5UW1hbXg5eHhaTmV5U2NIREhyTUdQWkR0RWtnUjlXaklUeXZ6MzBrT09oUFNjdXFYRkFaYzV4N0pIbGh4Rkg0MTNpbDNCdQ?oc=5"
@@ -328,11 +313,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpWmhqS2lvbGE2VzFGWUZhZlZGUHNwbTFuWWQyY0Y4ZHN1UjNFRklHSDBTS1pmVTlrd19jcmgxRi1VQUxnd21sZy16Sk1CZzBJM2VXOQ?oc=5"
         },
         {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNV9NWGtEYlZRdmdYcXljOG1MbW1xM0V3dzVzLTZXTUV1dzFsU3FfWU5ORWNYaThpQ0NUMTByS084V0J0b0tZWVl2M0MwRGQ4SUZ2a2RUSlc0NDRkcWlwNEVGSmlnOFlHeHB4UlRjdkZib0kzT0xwQlJNRk9yOC1mbTFGOA?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11U29mYThMRENZMy0wd3RLdHZpQndpSGlBVjBhajhfbEtSRWJDVjliekFhZW96YXJHakQyakpSRFpjVFZsRlV6R3dsZDNpeFlLcG9vdw?oc=5"
@@ -344,7 +324,8 @@
       "published_at_ist": "24 Dec 2026, 02:08 PM IST",
       "brief": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr. Covered by 6 outlets, including news.sbs.co.kr and mnews.sbs.co.kr.",
       "image": "images/enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
@@ -381,12 +362,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -457,11 +443,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
         }
       ],
       "source_count": 2,
