@@ -1,7 +1,12 @@
 {
-  "generated_at": "2026-12-24 15:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-24 16:24 UTC",
+  "feeds_ok": 12,
+  "feeds_failed": [
+    "Google News — US Fashion Week",
+    "Google News — UK Fashion Week",
+    "Google News — US Celebrity Style",
+    "Google News — UK Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +14,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:24 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -18,52 +23,52 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:24 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 82,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 4.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 88,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 4.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 58,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 07:27 PM IST",
-      "newest_age_hours": 2.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 57,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 07:27 PM IST",
-      "newest_age_hours": 2.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 09:51 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -71,8 +76,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "24 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -80,8 +85,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "24 Dec 2026, 09:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -90,7 +95,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 08:36 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -99,7 +104,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 17.6,
+      "newest_age_hours": 18.1,
       "error": null
     },
     {
@@ -108,7 +113,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -116,8 +121,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "24 Dec 2026, 08:45 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -126,7 +131,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:46 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -135,7 +140,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -144,19 +149,19 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 05:12 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 09:24 PM IST",
-  "story_count": 7,
-  "us_count": 5,
+  "generated_at_ist": "24 Dec 2026, 09:54 PM IST",
+  "story_count": 6,
+  "us_count": 4,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "editorial": 1,
     "red-carpet": 2,
-    "celebrity-style": 4
+    "celebrity-style": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -188,11 +193,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mVzZ1TERXeUEtUEtoWC1lWTNIVGxwZnBKRnlmZXUwUUdoZDRvVkxjMzQ1MUdMbnRSRFBibmstZzgzNU5oc3ZhR1pKT0ZTclpkUThoNWo5MEhoQjhOcHlHMU9tVngyb2J3YjdWYUg0dw?oc=5"
         },
         {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks"
@@ -221,11 +221,6 @@
           "outlet": "W Magazine",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnR0RmdiekR0N1J3WC16RHpUbGlKeUoya2RKdWs0TDhVenE1Z0k4WU5LQVM0SWxmay1XWWxiSDJwYlBtc00tQmNaR0dNRlVwWDliR3VKaEdCTG5nNGVvZ19RR0dVd2pqRmZ1MmpleXZDbTFBT2R2N2o1dUc3OXAwbWVRelFYd09aSF9Rb293cw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySG04aEpRZWY3eldpMTB1dnpUT19yN2dqSkdNVndoNDU5eTA3dUYwUmNvYjk1TXZpM0hsQTFxQXhadTEwMVpRak9hTUNzRTdnVmp2Yk9xUXlFdHg4eElxSURaTG5mYmxxRG9scQ?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -338,16 +333,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91bFo4cFNNMml0Vll2VklsVmdyQ3NwUHRmZ1BZNUVCUGNBbUJnSjdScnQ5SFBzQ1cxc05oRlo4b3ducER0ckRLek84eXlic0dfeV9ubjZaQXdhOFZlbE50SWx4WGFJWkFTZ2dFZk5rSmpKUVBobnFIcHZfU0I?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEppdmlxZ3RoVTRVRC1ydGhxd095aWwxbXlBOVBVc3l0VUhyNW5ZU21ORVBQV0JhLWlFclJlNThLc3VEeHQxVjI3cXM4Y190MkhDeG90TDM0S0YydlEwVi0wYXl0OHNjX01oenpUZGFrcjV5R1J0NXU0TndhT2ZHZHo4M2NTT3VZdFRr?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
@@ -373,11 +358,11 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         }
       ],
-      "source_count": 10,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 06:52 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 10 outlets, including WWD and Playbill.",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 9 outlets, including WWD and Playbill.",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -681,58 +666,6 @@
       "image": "images/are-fashion-students-designing-for-the-algorithm-best-of-202.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "the-20-best-celebrity-street-style-looks-of-2026-belong-on-y",
-      "headline": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard - Cosmopolitan",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX2hybnFXVmpMeE01MW5pLUhycVE4ZEZuYW5hMnhYejUxS2h5c0cwLVFLQm82NlVWaUlBRUpiTkNPSnQ3X2FlYVJ2WTEzeTJYSGtCZm0xMHZCUkVPaWRIRmRxQnA2ejE2SE9EMWNmQm5QZ1k0MmF4RlNhdXlxa0N5YVJEM25IWHZyZlhWMXhxaXVfSG8xSlNpTEpjVQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNnJfZG16UElOeHhoOTJOZmcyR0R6Y2ZjWFIxbzduQXFmZHBLSXp4R2dGZmZpd2dxc1hrbHJkTlptVzFUN2xER2VwRjdKWi1Hc2pBcXl2N3JmbFJRUExoSzNkRFkxcHBueFNkQjBxOVN4aXF2WjJFYWpzVnhkblR4dGJBSDE0UTVYUnZBRVplNHI4eXg4RHNnb2JXb3I3V3ox?oc=5"
-        },
-        {
-          "outlet": "HuffPost",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn0gGTAUFVX3lxTE1STm9IdWJmc2ZzbnJ4U2RxVW4zVnNUM012MVFKbG9GVXhlel9jY2p3SG4tOGN4SEpZUk5BbkdmNm9XWE5QY25LRW9XQTJmT1NneHR0cjJxczk4SmQzYVZHOTZJNGZmUjA1ZUJIWXVEQ3lROXhEUmROM09KVkNpOFFqWV9SVlJUcWdUUDdCVUZmRG8zZw?oc=5"
-        },
-        {
-          "outlet": "AOL.ca",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uTS1PbXQ2WHJ0NENaTGU2bHZoTTNLN1NqTFU4MC1neURCV3cwM01uNUZsclR2OFVsZkoxTXlTZ0J4ZW9LbFh2SXhkUXB4M1V0SllDV0kzUjJubE9PMWNGNm1fQUsza3FCSGRHVGR1M0xleTBTeDQtc2Q3OTJLdw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObUxZSEk1bUxHS1FoUjNjUWFkZERfMS1RbWFGbGlScnluZkE1OUlVLVd1Sy1uTDhSWTZQdmU2c3MzeHJaTWZpNmVtY240aFM4cGtKUEFuYjkwSHc2cFdiTFV5NnFrdlVtUDIzUVd6UUdtSEd0RVpKNlhiYmFibDlaeWNR?oc=5"
-        }
-      ],
-      "source_count": 6,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 08:37 PM IST",
-      "brief": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard. Covered by 6 outlets, including WWD and Yahoo.",
-      "image": "images/the-20-best-celebrity-street-style-looks-of-2026-belong-on-y.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     }
   ]
 }
