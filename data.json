@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 21:24 UTC",
+  "generated_at": "2026-12-24 21:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 77,
+      "items": 28,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:42 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 79,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 11:47 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_ist": "24 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:07 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:07 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 02:50 AM IST",
+      "newest_ist": "25 Dec 2026, 03:21 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 08:36 PM IST",
-      "newest_age_hours": 6.3,
+      "newest_ist": "25 Dec 2026, 03:07 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 23.1,
+      "newest_age_hours": 23.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:50 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "25 Dec 2026, 02:30 AM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 02:15 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "25 Dec 2026, 02:38 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 32,
+      "items": 31,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:34 PM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 02:54 AM IST",
-  "story_count": 8,
-  "us_count": 5,
+  "generated_at_ist": "25 Dec 2026, 03:24 AM IST",
+  "story_count": 9,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 3,
-    "celebrity-style": 4,
+    "celebrity-style": 5,
     "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -189,7 +189,8 @@
       "published_at_ist": "25 Dec 2026, 02:32 AM IST",
       "brief": "The best red carpet outfits of 2026: Zendaya, Taylor Swift and others - www.dukagjini.com. Covered by www.dukagjini.com and Page Six.",
       "image": "images/the-best-red-carpet-outfits-of-2026-zendaya-taylor-swift-and.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
@@ -204,6 +205,16 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fdTJVMk8xY29IZWZtVFZpQlJvT0FPTTdReUFfdGJSeklQOU1wUnZYUEJIYmFHbWZYbWpnYVdkSVJwdHFsSl9DaUlpRkxNYnJtNXh4Wi11N29BUFJ6bjY4MzFSQlBxemF1c1FJcGJFZHZCQzBObk5namZR?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
+        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
@@ -217,18 +228,13 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 10:34 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including ELLE and Elle.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -515,16 +521,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnp2bEpsdW9qVnVfM0lEV0U3SU5ZZm1PQkhKbHE5andnQXJlMm1qVHNqNjF2TTVUV0w2a21yZnQ4SmU3cmt2S0hpcUQtOUd2VnA5YlhGakhKQVJYVjBzbGkwZ2ppbWJhVm9hQ0xXOUhwT2dtbnl0SkV1cHJ3V3doek4tQQ?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yVEt5MFE5UW1hbXg5eHhaTmV5U2NIREhyTUdQWkR0RWtnUjlXaklUeXZ6MzBrT09oUFNjdXFYRkFaYzV4N0pIbGh4Rkg0MTNpbDNCdQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ubnpYX1NacDh2Y1R2a2VEUGZSSXhucGwxMzR4OWZSNkx6ZlM0WEpWb0FQc0lSeFRUN2hvakRpejFOeW9wRzEyY29hU3IzcW9HUlQyUw?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQak5VOG9BYWN1OFFMUlh3OFBCNC1nZTJ5alIzcnNYVW91UktpREhWaWRsTUZORUNNaklxMy1SekpZelVLNnVmMm1ZME9CZm1FcDFITFZxbnlrUXdCcl9ZMVd3ZlNTcXJlNlhQOGhVZ3pUbENCR2dhWHNPaVZ5dkt6Tk1WNA?oc=5"
@@ -629,8 +625,8 @@
       "image_credit": ""
     },
     {
-      "id": "the-20-best-celebrity-street-style-looks-of-2026-belong-on-y",
-      "headline": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard - Cosmopolitan",
+      "id": "celebrity-denim-style-yahoo",
+      "headline": "Celebrity Denim Style - Yahoo",
       "summary": "",
       "date": "2026-12-23",
       "region": "US",
@@ -649,11 +645,32 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNnJfZG16UElOeHhoOTJOZmcyR0R6Y2ZjWFIxbzduQXFmZHBLSXp4R2dGZmZpd2dxc1hrbHJkTlptVzFUN2xER2VwRjdKWi1Hc2pBcXl2N3JmbFJRUExoSzNkRFkxcHBueFNkQjBxOVN4aXF2WjJFYWpzVnhkblR4dGJBSDE0UTVYUnZBRVplNHI4eXg4RHNnb2JXb3I3V3ox?oc=5"
-        },
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "23 Dec 2026, 08:37 PM IST",
+      "brief": "Celebrity Denim Style. Covered by WWD and Yahoo.",
+      "image": "images/celebrity-denim-style-yahoo.jpg",
+      "image_kind": "placeholder"
+    },
+    {
+      "id": "the-20-best-celebrity-street-style-looks-of-2026-belong-on-y",
+      "headline": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard - Cosmopolitan",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
-          "outlet": "HuffPost",
+          "outlet": "Cosmopolitan",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVOYmZfU0lSRWdTX2lMVnRkUGE3RmVfSzR6TDdvamFPLUx5eU5KTXVlMG8xTWsyaDNycHZjZ1RqOGNKbGRNbkU1UE10UmVWTGhNdjVCcmtOUV9uTjhDbkxSdUpwcUM1Sllhd09hcy16UzZwMXlNSzRHMzRBWTEwOWJraUp5R1dUY1pvQlZn0gGTAUFVX3lxTE1STm9IdWJmc2ZzbnJ4U2RxVW4zVnNUM012MVFKbG9GVXhlel9jY2p3SG4tOGN4SEpZUk5BbkdmNm9XWE5QY25LRW9XQTJmT1NneHR0cjJxczk4SmQzYVZHOTZJNGZmUjA1ZUJIWXVEQ3lROXhEUmROM09KVkNpOFFqWV9SVlJUcWdUUDdCVUZmRG8zZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
         },
         {
           "outlet": "AOL.co.uk",
@@ -664,18 +681,13 @@
           "outlet": "AOL.ca",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uTS1PbXQ2WHJ0NENaTGU2bHZoTTNLN1NqTFU4MC1neURCV3cwM01uNUZsclR2OFVsZkoxTXlTZ0J4ZW9LbFh2SXhkUXB4M1V0SllDV0kzUjJubE9PMWNGNm1fQUsza3FCSGRHVGR1M0xleTBTeDQtc2Q3OTJLdw?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMHBhcUw5LUotU1FwTEFCNkd2OGVKUEsybGhsejh3MzhtZUQtZFZENTlOTlRGSVNUU1Z3UmNFSjBuSG51c1lvUElmVEpjVUsyelVBYVNXT1VoTTdGU2F0U1dWUGo4ZGRGV3ZJamNhQWJTZEdYOXNPanJlQXpOejJfRWs1NE4xdFkyMGxlYXc3Q1AwRjF6eXcyODdR?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "23 Dec 2026, 08:37 PM IST",
-      "brief": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard. Covered by 6 outlets, including WWD and Yahoo.",
+      "published_at_ist": "23 Dec 2026, 07:30 PM IST",
+      "brief": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard. Covered by 3 outlets, including Cosmopolitan and AOL.co.uk.",
       "image": "images/the-20-best-celebrity-street-style-looks-of-2026-belong-on-y.jpg",
       "image_kind": "photo",
       "image_credit": ""
