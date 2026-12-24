@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-24 17:54 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Elle UK"
-  ],
+  "generated_at": "2026-12-24 18:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:59 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "24 Dec 2026, 11:25 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -19,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:59 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "24 Dec 2026, 11:25 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 79,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 6.6,
+      "newest_ist": "24 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 81,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 6.6,
+      "newest_ist": "24 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:11 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "24 Dec 2026, 08:56 PM IST",
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 08:56 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_ist": "24 Dec 2026, 10:11 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 11:24 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 11:51 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -73,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "24 Dec 2026, 11:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -82,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 11:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 11:36 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 08:36 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 19.6,
+      "newest_age_hours": 20.1,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:53 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "24 Dec 2026, 10:57 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -127,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:07 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "24 Dec 2026, 10:41 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -137,28 +135,28 @@
       "items": 32,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "24 Dec 2026, 10:34 PM IST",
+      "newest_age_hours": 1.3,
+      "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 11:24 PM IST",
-  "story_count": 6,
+  "generated_at_ist": "24 Dec 2026, 11:54 PM IST",
+  "story_count": 7,
   "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
     "editorial": 1,
-    "red-carpet": 2,
-    "celebrity-style": 3
+    "celebrity-style": 4,
+    "red-carpet": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -188,11 +186,6 @@
           "outlet": "Playbill",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OemtWWGxoSGp6ZXZPTGdVNEM5Y2pPUEJKak4tYmZQSUtxanR6cVplLVBNdFdTS0dlTW5GV0NzWEdUVlN2VGJUN3JsOG0zNHd0Rm1JVXo4OUxQVkRkRHFyTjd2cFpoT2xaM2ZlYVVKUXdoMVg5?oc=5"
-        },
-        {
-          "outlet": "Playbill",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mVzZ1TERXeUEtUEtoWC1lWTNIVGxwZnBKRnlmZXUwUUdoZDRvVkxjMzQ1MUdMbnRSRFBibmstZzgzNU5oc3ZhR1pKT0ZTclpkUThoNWo5MEhoQjhOcHlHMU9tVngyb2J3YjdWYUg0dw?oc=5"
         },
         {
           "outlet": "AOL.com",
@@ -405,6 +398,48 @@
       "image_credit": ""
     },
     {
+      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
+      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
+      "summary": "",
+      "date": "2026-12-24",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "24 Dec 2026, 10:34 PM IST",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
+      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
+      "image_kind": "photo",
+      "image_credit": "Elle"
+    },
+    {
       "id": "the-5-biggest-red-carpet-trends-of-2026-vogue",
       "headline": "The 5 Biggest Red Carpet Trends Of 2026 - Vogue",
       "summary": "",
@@ -611,11 +646,11 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
-      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
+      "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
+      "headline": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It",
       "summary": "",
       "date": "2026-12-23",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -623,28 +658,22 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
-        },
-        {
           "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+          "url": "https://www.harpersbazaar.com/beauty/hair/a74784397/victoria-beckham-wraparound-bun/"
         },
         {
-          "outlet": "Fashionista",
+          "outlet": "ELLE",
           "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSERoTVZpZWttY2N2YS0tdVdYVGc1STVHVENaQzVONXJDQkxuRWQ0THRBYTdUdVdiT1pzTW1VU1d3S1ktenp5bHFEWW5TWU92LUJTaThrdzNxdklIWDF6bkZ6RkE4djJCRG43NUhWUzd6Nm4zRmhJLXIxSVBDYXF0NXEyQ1M4QlM3WEJUd0hnZk56Z1FFdHg5N1BIRi0?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "24 Dec 2026, 01:14 AM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 3 outlets, including Elle and Harper's Bazaar.",
-      "image_credit": "Elle",
-      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "24 Dec 2026, 01:17 AM IST",
+      "brief": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It. Covered by Harper's Bazaar and ELLE.",
+      "image": "images/victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-.jpg",
       "image_kind": "photo"
     },
     {
