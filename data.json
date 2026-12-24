@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-24 09:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-24 10:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — UK Fashion Week"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:08 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "24 Dec 2026, 03:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,44 +19,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 02:04 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "24 Dec 2026, 03:40 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 93,
+      "items": 85,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:08 AM IST",
-      "newest_age_hours": 6.3,
+      "newest_ist": "24 Dec 2026, 01:10 PM IST",
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 10:12 AM IST",
-      "newest_age_hours": 5.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 11:33 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 03:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "24 Dec 2026, 03:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 12.9,
+      "newest_age_hours": 13.4,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 11:31 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "24 Dec 2026, 03:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 11.6,
+      "newest_age_hours": 12.1,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 15.3,
+      "newest_age_hours": 15.8,
       "error": null
     },
     {
@@ -116,8 +118,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 11:03 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_ist": "24 Dec 2026, 01:45 PM IST",
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:10 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -144,22 +146,129 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:20 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 03:24 PM IST",
-  "story_count": 8,
-  "us_count": 4,
+  "generated_at_ist": "24 Dec 2026, 03:54 PM IST",
+  "story_count": 9,
+  "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 4,
   "category_counts": {
     "red-carpet": 2,
     "editorial": 1,
-    "celebrity-style": 5
+    "celebrity-style": 5,
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "liquid-gold-gucci-and-cartier-diamonds-amal-clooney-s-8-best",
+      "headline": "Liquid Gold Gucci And Cartier Diamonds: Amal Clooney’s 8 Best Looks Of The Year - British Vogue",
+      "summary": "",
+      "date": "2026-12-24",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc25mWFpmT2FJVVY0OG16ZS1YY1lFUlM4VXVtM0lOZ2VxNUs4LTNCYnp2Wm1rcUxXRjl6Mk9hdGdzcWIyVFVTdmZURVdvbzVmN2lQY0I0UTVybVdYRmU1ZlRVYUxhTEVIVEFEaUgtNU1BdWd6dWpOUDk1WWk4em5IUU9XOA?oc=5"
+        },
+        {
+          "outlet": "Complex",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA?oc=5"
+        },
+        {
+          "outlet": "The Kit",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYY29XQVlRVFI1UG5DTHQyWVJJSGQzVXRfWkMyMGhDVWljbFJrc2c1cGFxR1BXNmlvMURjTkFWbzZ6X0hhQnoxTW9vVlNpdGFYQXpFR2t1U2pveFp2RUJUZFJCYm9ZaE9URXZpYkhlenhLMDc3ZGlwcURwSmJyYmvSAYQBQVVfeXFMT3hIaTJYNVpLaUFIN19NTUJ5NTg1MGgzLWJKQzIyWXFxcU1Ud2RtazJuS3VOa2RwT2pSRFpBWmM3UzJvdml5RHpVN1lDWFV4b3BHdTFuT1d0X0xaTTRTSTVEQTk5VHRKbzMtVEVnMUJBaWt2SnJuMmlaWHJqM0pSUU1kcTF0?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
+        },
+        {
+          "outlet": "News.com.au",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelFWOUVtUHplU2VfdWY2SzVjT3gyU3Y1U1A5NUx3Q3Q1TWVjN1FiZTJHLXFncHE3OHBCanhEU2FiZHh1S0VUYjFKVUNxNnlaUkY1a1Q2RGlHLVdYeWZwbDVHbGtOMDhjcm9uLTRuRXM1RzZQblRQNzY2Nm1QTmR6R3JBQVV3TlhpOTg1TFJBUFlOenEtbV9hSEdFR0wyVG9WS25heEhTZ3J0Zw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/amal-clooney-best-looks-2026"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWmVMQW9fMTNtX2hpUFkzSWVmY0JTeTlDMTc0TGE2di1VcVZsSldnMkF1c3BxTWU4ZzJCOUUwVFVVVHpCRl8zQUJYdkNyX3p6aHdVWWFFS29naklPNHpXU2FkNjRJTm13OWlRakRGUU4?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXYxS0hTdF91SE9RbUU1QmhkcFE1cnIxT3Jyd2pIZDlaSGVpQmwzbndJb0JaZ3dsN203NXFqYUNZNFllRFZNZ1J6RTlkU0xEWVNGdjJiV3Q1bFFjbklxdzJCUWdnQjV0aEdWVkxTTUdINmxFV0dndUprc1dBWlJZeS02bUhldGlWbTdmaFhPeDBHWTlXX0dtNzc4S1l2TVRnMTdQY3hn?oc=5"
+        },
+        {
+          "outlet": "Vogue Australia",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1ZHYkIxTmI5ZzlUM0NDWEpzd1otYzZWOHpwazZWcjFObDhtbGx4WWp3dXNOOEVSRng3TUVGRUZNRXpkdUFyM09ZUmRrZS1UOTFYLXJ6YWZMSU5xd2MtVTRwTzlrX0JQb3RkbkhuOWRCbkU4R0pHRU9MRXlSVFRqOWpkc0hCbG9td3hyeHpCbUw5QmNjR2lSZWFRRjN6VWpnc25sUjJ3TmVPYkxwRmVWWjJGZF96ajVlcWdJSUtnVjNsWHZzeDVNUUpQMjk4UkxhQXNfSFFqeEd2TlQ3cUHSAeMBQVVfeXFMTWJLbU1MRkpKM296aFg4VlRWQjRnRzd0X1NmRGRna3RVYmUwd1hnWmdKb1ZEVmY2NlRtU3FINzAtNUJkeDVoY2VISnluSTFSbjdiOTYxd0luNGFNZXRyNGVybklzZWctOV9WMVVaQUpuTnAtMnlGUVM1aFA0SWg4NjEwaUkzYkFHYlR1Z1JvTVB1VjJMRWFfQW9MemxkaUN4Z1h4RnhFVXhvRWVzMFhuRHlfUUdGWjFhd1ZwQ2twTVZydnhaUXBEYlNQOUFXSWdZS3JfelRDbFVoUkl4clNNQkZaY1U?oc=5"
+        },
+        {
+          "outlet": "Playbill",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OemtWWGxoSGp6ZXZPTGdVNEM5Y2pPUEJKak4tYmZQSUtxanR6cVplLVBNdFdTS0dlTW5GV0NzWEdUVlN2VGJUN3JsOG0zNHd0Rm1JVXo4OUxQVkRkRHFyTjd2cFpoT2xaM2ZlYVVKUXdoMVg5?oc=5"
+        },
+        {
+          "outlet": "Playbill",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mVzZ1TERXeUEtUEtoWC1lWTNIVGxwZnBKRnlmZXUwUUdoZDRvVkxjMzQ1MUdMbnRSRFBibmstZzgzNU5oc3ZhR1pKT0ZTclpkUThoNWo5MEhoQjhOcHlHMU9tVngyb2J3YjdWYUg0dw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySG04aEpRZWY3eldpMTB1dnpUT19yN2dqSkdNVndoNDU5eTA3dUYwUmNvYjk1TXZpM0hsQTFxQXhadTEwMVpRak9hTUNzRTdnVmp2Yk9xUXlFdHg4eElxSURaTG5mYmxxRG9scQ?oc=5"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/best-movies-of-2026"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-leggings-for-women-tested"
+        }
+      ],
+      "source_count": 12,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "24 Dec 2026, 03:31 PM IST",
+      "brief": "Liquid Gold Gucci And Cartier Diamonds: Amal Clooney’s 8 Best Looks Of The Year. Covered by 12 outlets, including Who What Wear and Complex.",
+      "image": "images/liquid-gold-gucci-and-cartier-diamonds-amal-clooney-s-8-best.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar",
       "headline": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr",
@@ -191,11 +300,6 @@
           "outlet": "Soompi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkV0cXlXaVJVT0djUjc4SVlOb05wdmVvWXBNVzFmb1RSRjZnWEJab2Z4ZldoSV9jaGlEVHVGVmwtWWlMZGZ5TUNIOUZmOUpVZ0FUR25lM2FDaUw4dGxFV3piVUs3NmRJR2RqTTROdTBEWk1JUkN0NUVPdlFWZ3NJRUtTWXI3c2RUM2tRSkZJR3ZGN1dQU3BEZVdSWk9UREE?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01M2F4WldFZXNFazBMb3hxdnpwbUwwTWtqSHpPOUdDRzBnc0R4TW9Ram9mREhsN1hsNXR4N3o2Q3NQSGRKM21hWk15Q3N2bEdGS2wwUFM5SERWZTg4YmhoSXFYck1QOVBfVkcyMHZTR0NFU0ZXaUlLQw?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -283,6 +387,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlZUbEptWWlrSVhxNjdNV1FTQnZ5UFNYcDdCcE1IZWUyOE0yRWJQdGItMVJSc2R0WWN5M1ZXeU9IZEtsWXF2UDNydFBLUG1ISVVUckxvZGFJOHgzZm1Gdk5TOWJLd0xpaWNhR0dubFBCY2lEMTNxQThBT01MMWc4ek85TQ?oc=5"
         },
         {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpWmhqS2lvbGE2VzFGWUZhZlZGUHNwbTFuWWQyY0Y4ZHN1UjNFRklHSDBTS1pmVTlrd19jcmgxRi1VQUxnd21sZy16Sk1CZzBJM2VXOQ?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnp2bEpsdW9qVnVfM0lEV0U3SU5ZZm1PQkhKbHE5andnQXJlMm1qVHNqNjF2TTVUV0w2a21yZnQ4SmU3cmt2S0hpcUQtOUd2VnA5YlhGakhKQVJYVjBzbGkwZ2ppbWJhVm9hQ0xXOUhwT2dtbnl0SkV1cHJ3V3doek4tQQ?oc=5"
@@ -311,11 +420,6 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFhldTlGNHlhRWdOX2Vyb3p1VW5SOTVfeEpRT2R0cGZqX0JzZW1PY0t0c3RYRERrZ1gyR1VCaXdUdWZRM1cxR0hBM1FtdTNQcG45bDdKZG5RRXZlVVI0OG9ERHNFVUxWMy03TVFaOFhFTURhamM5bEdzWklUUC00MUpHMA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpWmhqS2lvbGE2VzFGWUZhZlZGUHNwbTFuWWQyY0Y4ZHN1UjNFRklHSDBTS1pmVTlrd19jcmgxRi1VQUxnd21sZy16Sk1CZzBJM2VXOQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -383,6 +487,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueXN4LTI1RFRnVGdKclFSY3JNZ2ZoYXlabWpFd3NBSkpudmUzaVZrTWxkYmxKcnN5ODhBZi0yaGZlbzZQRkhEWEVROTNLYUpzRlFBWEUtckQ2bGRXVVE?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -492,116 +601,35 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye",
-      "headline": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked - Cosmopolitan",
+      "id": "the-best-beauty-products-of-2026-according-to-tastemakers",
+      "headline": "The Best Beauty Products of 2026, According to Tastemakers",
       "summary": "",
-      "date": "2026-12-24",
-      "region": "US+UK",
-      "category": "red-carpet",
+      "date": "2026-12-23",
+      "region": "US",
+      "category": "beauty",
       "topics": [
-        "red-carpet"
+        "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXYxS0hTdF91SE9RbUU1QmhkcFE1cnIxT3Jyd2pIZDlaSGVpQmwzbndJb0JaZ3dsN203NXFqYUNZNFllRFZNZ1J6RTlkU0xEWVNGdjJiV3Q1bFFjbklxdzJCUWdnQjV0aEdWVkxTTUdINmxFV0dndUprc1dBWlJZeS02bUhldGlWbTdmaFhPeDBHWTlXX0dtNzc4S1l2TVRnMTdQY3hn?oc=5"
-        },
-        {
-          "outlet": "Playbill",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OemtWWGxoSGp6ZXZPTGdVNEM5Y2pPUEJKak4tYmZQSUtxanR6cVplLVBNdFdTS0dlTW5GV0NzWEdUVlN2VGJUN3JsOG0zNHd0Rm1JVXo4OUxQVkRkRHFyTjd2cFpoT2xaM2ZlYVVKUXdoMVg5?oc=5"
-        },
-        {
-          "outlet": "Playbill",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mVzZ1TERXeUEtUEtoWC1lWTNIVGxwZnBKRnlmZXUwUUdoZDRvVkxjMzQ1MUdMbnRSRFBibmstZzgzNU5oc3ZhR1pKT0ZTclpkUThoNWo5MEhoQjhOcHlHMU9tVngyb2J3YjdWYUg0dw?oc=5"
-        },
-        {
-          "outlet": "The Kit",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYY29XQVlRVFI1UG5DTHQyWVJJSGQzVXRfWkMyMGhDVWljbFJrc2c1cGFxR1BXNmlvMURjTkFWbzZ6X0hhQnoxTW9vVlNpdGFYQXpFR2t1U2pveFp2RUJUZFJCYm9ZaE9URXZpYkhlenhLMDc3ZGlwcURwSmJyYmvSAYQBQVVfeXFMT3hIaTJYNVpLaUFIN19NTUJ5NTg1MGgzLWJKQzIyWXFxcU1Ud2RtazJuS3VOa2RwT2pSRFpBWmM3UzJvdml5RHpVN1lDWFV4b3BHdTFuT1d0X0xaTTRTSTVEQTk5VHRKbzMtVEVnMUJBaWt2SnJuMmlaWHJqM0pSUU1kcTF0?oc=5"
-        },
-        {
-          "outlet": "Cosmopolitan",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU1YOEVWY2FBYlBIVzlnMXFOb2Y5WVdSWFU0YW1OdUZ4a0lVcVBrUlRlRHhsUlUwSElBT2dhRWk1Y29oNkgzRUNtYTl0MzJMUXRBMEd1eHptV3BlZGRBRjBlME92aVFYSkVtTTFCZkhONE8tc09iMWY1NFpfcVRnZzNkZS1XaVIxX1dxSm41aXI?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZEZlUzNlYWhQQ21YTi1YekllOEVyQkxiSzVaLTI0ZGJyN3dIQmxUVjJROURMMHVtWjNESTJHMjExclF6NjNvZzM3Nlprbm00QWN6MFNjUV93Z1F2dm1ROS1ROUNES0JURVA4ZkJVOXFHX19yMmFRQUJR?oc=5"
-        },
-        {
-          "outlet": "News.com.au",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVJZV2lMR3R2bW96eklqVDlmOUxaek8zVUxKU2tpZ1l2YnBYSXlDX3pjR2RRSEtEaklGalh5WERfbjVGZExVckNOSUVhZGdEby1YUF9DeXpuX25rSFB2MS13djZaeHBCWndzTVNMeGZDa0hpUU9tX3YxVUk5dF9Od0hseFRZcVRzZ0pzM0liOXR4SG9raVd1VUVRVXFRNjBwdllrUWlremRKYTNnQUppSjJvNXRfRHZYVW1BRlI5TDc5LTNaRWVqdmFRcjE2cTZkbFFGRFJJSVpDYllKMmhjNENtSHZ1d0k?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOelFWOUVtUHplU2VfdWY2SzVjT3gyU3Y1U1A5NUx3Q3Q1TWVjN1FiZTJHLXFncHE3OHBCanhEU2FiZHh1S0VUYjFKVUNxNnlaUkY1a1Q2RGlHLVdYeWZwbDVHbGtOMDhjcm9uLTRuRXM1RzZQblRQNzY2Nm1QTmR6R3JBQVV3TlhpOTg1TFJBUFlOenEtbV9hSEdFR0wyVG9WS25heEhTZ3J0Zw?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/slideshow/amal-clooney-best-looks-2026"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWmVMQW9fMTNtX2hpUFkzSWVmY0JTeTlDMTc0TGE2di1VcVZsSldnMkF1c3BxTWU4ZzJCOUUwVFVVVHpCRl8zQUJYdkNyX3p6aHdVWWFFS29naklPNHpXU2FkNjRJTm13OWlRakRGUU4?oc=5"
-        },
-        {
-          "outlet": "Vogue Australia",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1ZHYkIxTmI5ZzlUM0NDWEpzd1otYzZWOHpwazZWcjFObDhtbGx4WWp3dXNOOEVSRng3TUVGRUZNRXpkdUFyM09ZUmRrZS1UOTFYLXJ6YWZMSU5xd2MtVTRwTzlrX0JQb3RkbkhuOWRCbkU4R0pHRU9MRXlSVFRqOWpkc0hCbG9td3hyeHpCbUw5QmNjR2lSZWFRRjN6VWpnc25sUjJ3TmVPYkxwRmVWWjJGZF96ajVlcWdJSUtnVjNsWHZzeDVNUUpQMjk4UkxhQXNfSFFqeEd2TlQ3cUHSAeMBQVVfeXFMTWJLbU1MRkpKM296aFg4VlRWQjRnRzd0X1NmRGRna3RVYmUwd1hnWmdKb1ZEVmY2NlRtU3FINzAtNUJkeDVoY2VISnluSTFSbjdiOTYxd0luNGFNZXRyNGVybklzZWctOV9WMVVaQUpuTnAtMnlGUVM1aFA0SWg4NjEwaUkzYkFHYlR1Z1JvTVB1VjJMRWFfQW9MemxkaUN4Z1h4RnhFVXhvRWVzMFhuRHlfUUdGWjFhd1ZwQ2twTVZydnhaUXBEYlNQOUFXSWdZS3JfelRDbFVoUkl4clNNQkZaY1U?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySG04aEpRZWY3eldpMTB1dnpUT19yN2dqSkdNVndoNDU5eTA3dUYwUmNvYjk1TXZpM0hsQTFxQXhadTEwMVpRak9hTUNzRTdnVmp2Yk9xUXlFdHg4eElxSURaTG5mYmxxRG9scQ?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-films-of-2026"
+          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
         },
         {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/best-movies-of-2026"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-leggings-for-women-tested"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
         }
       ],
-      "source_count": 12,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "24 Dec 2026, 10:34 AM IST",
-      "brief": "Ranking the 20 Best Red Carpet Looks of 2026, Because This Year Was Truly Stacked. Covered by 12 outlets, including WWD and Playbill.",
-      "image": "images/ranking-the-20-best-red-carpet-looks-of-2026-because-this-ye.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "24 Dec 2026, 02:05 AM IST",
+      "brief": "The Best Beauty Products of 2026, According to Tastemakers. Covered by Vogue and Harper's Bazaar.",
+      "image": "images/the-best-beauty-products-of-2026-according-to-tastemakers.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
