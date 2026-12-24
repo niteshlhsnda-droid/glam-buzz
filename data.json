@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:54 UTC",
+  "generated_at": "2026-12-24 04:24 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -57,7 +57,7 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Celebrity Style",
@@ -73,7 +73,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 09:19 AM IST",
+      "newest_ist": "24 Dec 2026, 09:50 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:10 AM IST",
-      "newest_age_hours": 8.2,
+      "newest_age_hours": 8.7,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:38 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 12:08 AM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 09:24 AM IST",
+  "generated_at_ist": "24 Dec 2026, 09:54 AM IST",
   "story_count": 2,
   "us_count": 2,
   "uk_count": 0,
@@ -204,7 +204,8 @@
       "published_at_ist": "24 Dec 2026, 02:05 AM IST",
       "brief": "The Best Beauty Products of 2026, According to Tastemakers. Covered by Vogue and Harper's Bazaar.",
       "image": "images/the-best-beauty-products-of-2026-according-to-tastemakers.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "are-fashion-students-designing-for-the-algorithm-best-of-202",
