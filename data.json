@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 14:24 UTC",
+  "generated_at": "2026-12-24 14:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:24 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:24 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 87,
+      "items": 86,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 94,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 04:47 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "24 Dec 2026, 06:40 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "24 Dec 2026, 08:21 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 16.1,
+      "newest_age_hours": 16.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 31,
+      "items": 30,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 05:12 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     }
   ],
-  "generated_at_ist": "24 Dec 2026, 07:54 PM IST",
-  "story_count": 8,
+  "generated_at_ist": "24 Dec 2026, 08:24 PM IST",
+  "story_count": 7,
   "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
     "editorial": 1,
-    "red-carpet": 3,
+    "red-carpet": 2,
     "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -275,12 +275,22 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -360,22 +370,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         }
       ],
       "source_count": 11,
@@ -607,38 +607,6 @@
       "image": "images/why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "i-did-the-research-these-are-the-13-best-dressed-couples-of-",
-      "headline": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. - Who What Wear",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc25mWFpmT2FJVVY0OG16ZS1YY1lFUlM4VXVtM0lOZ2VxNUs4LTNCYnp2Wm1rcUxXRjl6Mk9hdGdzcWIyVFVTdmZURVdvbzVmN2lQY0I0UTVybVdYRmU1ZlRVYUxhTEVIVEFEaUgtNU1BdWd6dWpOUDk1WWk4em5IUU9XOA?oc=5"
-        },
-        {
-          "outlet": "Complex",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aQ3VubWtOYmVDS1lRekhfZFpqa1Y5dE5ma1pLNDBid3dlRjlRa0VHM1JIOFM1R0V3TVZ5clBLUUpMY1RZckQweFJYOGx2dEdfZ3RfRnRISHFjUFA0MktaeF9JX0tVWnY5VDVYVkktX1VDR3l2cmdFSG1VSmhEajA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 11:15 AM IST",
-      "brief": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. Covered by Who What Wear and Complex.",
-      "image": "images/i-did-the-research-these-are-the-13-best-dressed-couples-of-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
