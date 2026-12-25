@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 17:24 UTC",
+  "generated_at": "2026-12-25 17:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:02 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "25 Dec 2026, 11:16 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:02 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "25 Dec 2026, 11:16 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 92,
+      "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 65,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:10 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:10 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 10:52 PM IST",
+      "newest_ist": "25 Dec 2026, 11:22 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:40 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 20.5,
+      "newest_age_hours": 21.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 06:47 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 43.1,
+      "newest_age_hours": 43.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 08:46 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "25 Dec 2026, 10:34 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 10.4,
+      "newest_age_hours": 10.9,
       "error": null
     },
     {
@@ -144,23 +144,54 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 05:24 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 10:54 PM IST",
-  "story_count": 11,
-  "us_count": 7,
+  "generated_at_ist": "25 Dec 2026, 11:24 PM IST",
+  "story_count": 12,
+  "us_count": 8,
   "uk_count": 1,
   "us_uk_count": 3,
   "category_counts": {
+    "red-carpet": 5,
     "beauty": 2,
-    "red-carpet": 4,
     "editorial": 2,
     "celebrity-style": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "emma-stone-zoe-salda-a-and-more-of-mara-roszak-s-celebrity-c",
+      "headline": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet - Yahoo News Singapore",
+      "summary": "",
+      "date": "2026-12-25",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWYzNGNtdFFIbWpXSFl6OHJhOXFvdUZrQ0RzUmFueTAzYUVVMXVCcFc3LVg5R3NuVlNra3p3NUlkWUtKT2tlLU5WLTYwQV9NQnFqaGdKS0I3LU5MbXhITW9XSzVQSGpLZmVFcmxCaHo5eklhd2IzbUNqTUhKb2FKb1lSbk5VN3ZKQXF1Q0RWdmdlajR3Q0VMMFRQTjl0QU1MemZacUZkWjV1TTB0bnBNdXBYQVZHNXk3dGhURQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXVVpKWVpmR3d2Sjdfc0J6VWs5MUh6M0F2QVBTX2NxSXd3RHVoV09rOVhrWVVkdS1Ea1JVek5ZT2lwUHJuZEVVR1M1elJXQlJ3dV9jdFhROFgzUDZjbTNKbU5xQTlVM3FVVkRBTFYyZWlBeWhf?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "25 Dec 2026, 11:16 PM IST",
+      "brief": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet. Covered by WWD and Yahoo News Singapore.",
+      "image": "images/emma-stone-zoe-salda-a-and-more-of-mara-roszak-s-celebrity-c.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "kate-middleton-chooses-nostalgic-side-swept-hairstyle-for-ch",
       "headline": "Kate Middleton Chooses 'Nostalgic' Side-Swept Hairstyle For Christmas, Reminiscent Of Early Days As Royal - ELLE",
@@ -336,9 +367,9 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb3F0dkpMeWdpaHIyUEdYYkpUWVhHMUZoa3hvVHpKclptaXRqWXl3TzdnWjlLeGpzN0dTRFk1X1V1Q2FjMlJESER2cHFkREt3aHpHY25ycVlhU3hIYXh6ajJfRTJoQlY3WTNfVzM2NnZZUnQ2Mko1SEg2S3c0NkhGYXdvZw?oc=5"
         },
         {
-          "outlet": "스포츠조선",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeG1Pb1JJdUJobm1kOTA4WEpuQnFmRjZXQ0RCQUVyUm91SF9OSUVnZE5pa2JjMW9ja1RHQUpiVDBWU2gxZ2U0dDdodWhSYTNDdENzY0Uxb2ZTUnBQRjZ4cUFwR3ZKN3BpQ2dCVjJYQlJMQ1M0ZHFIRFc5TDdjU1cxY0t1bw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObW4wSzJBNTZpaFVxcXloQmplaUhzMVBqdnNTbEhuaVZvZnhURTNvWU8tQ0wweU9BTXRDT2s1TXBuNUZXYVVOUzA5WGRTX1VNdGREOFNNYmpNWFhyVG1ERmtRZ2VjQy1fMmRJalJiczA1dVhJRU82b1RsZFRWQmZucw?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -353,22 +384,22 @@
         {
           "outlet": "스포츠조선",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeG1Pb1JJdUJobm1kOTA4WEpuQnFmRjZXQ0RCQUVyUm91SF9OSUVnZE5pa2JjMW9ja1RHQUpiVDBWU2gxZ2U0dDdodWhSYTNDdENzY0Uxb2ZTUnBQRjZ4cUFwR3ZKN3BpQ2dCVjJYQlJMQ1M0ZHFIRFc5TDdjU1cxY0t1bw?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdi1WYUhaQU5uU3VZSGh3N0VTUnYtekQtal9ZWWlqQ1lxRVBrVGFlOEpJeFE1N25wUUZ3WHBlSVZScjNGX3BUMnYtZWZVOFg4TmZSbWpzWHhIck5sbi1pQm9SbGJTUlh2eWZmU1JMOHJVNC1lcEVBdGN0cWttb3UxWUFDbw?oc=5"
         },
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wNnljYXR0Ri1IWVBrNUdCSUJORTlyVDh2Ul9mNVM1R2NjRXhQYldQalExb0VtaUQwZFZhUlpCYVNuUzVzVWpyTEloNGcxMXN0blRIYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U1BCc1FyOENUTTRFa29YWnFvTmU1SEVvZnh2NE5jSndrcFNNaDJTa09Jdy1pdG45ekotdWRuLXlDeHk2RWFPZlJFX2IzOXJsU1dSMQ?oc=5"
         },
         {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10R1RnczZzeGMzdWhoNlU4QTg4YkpHRkloSklJS29obnVpZ1VYdnVZSEhKemFIWWt2ZXl3SXRRV0lEd2dRZjhMd3NnTmxCRWk4RDdsZg?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlRLNV9UWHFCTkxIT0p6VTU3UFJaWUZ5QnB3MDhsdkVSN0xxWmVpYnQ2LUQtQ3gtVmZ2NnMxSXVwazZrcHpSOW9lbE5ldlk3WUNWaWV3dGNzWDJDTUdSZTU2YTd0bzZ0Zi1jWkc5T0djTFJ2M3BKaTRJb0M2RmpITTVlQQ?oc=5"
         },
         {
           "outlet": "news.sbs.co.kr",
@@ -568,7 +599,8 @@
       "published_at_ist": "25 Dec 2026, 08:47 AM IST",
       "brief": "Khloe Kardashian glitters in gold gown for Kardashian-Jenners’ 2026 Christmas party. Covered by KarloBag.eu and Page Six.",
       "image": "images/khloe-kardashian-glitters-in-gold-gown-for-kardashian-jenner.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar",
