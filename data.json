@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:24 UTC",
+  "generated_at": "2026-12-25 08:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 02:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "25 Dec 2026, 02:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -27,25 +27,25 @@
       "items": 81,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 57,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "25 Dec 2026, 02:19 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 34.1,
+      "newest_age_hours": 34.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:00 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 24,
+      "items": 25,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -144,20 +144,19 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 4.8,
+      "newest_age_hours": 5.3,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 01:54 PM IST",
-  "story_count": 12,
-  "us_count": 7,
-  "uk_count": 1,
-  "us_uk_count": 4,
+  "generated_at_ist": "25 Dec 2026, 02:24 PM IST",
+  "story_count": 10,
+  "us_count": 5,
+  "uk_count": 0,
+  "us_uk_count": 5,
   "category_counts": {
     "red-carpet": 5,
     "editorial": 1,
-    "celebrity-style": 5,
-    "beauty": 1
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -174,6 +173,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Soompi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTVyTG1rZFp0X3RBUE5QRjVJUFZ5eGg3TW9RazZ1THNISGxLTTVmcWg2QUJJRVljYVl6N2IzYUF2Rzh3bF9hSmxZMmsxY0txNTVDV09zRmtycXJqczhvSjNHLUR0WVBHSWZMcmZPQjBoSkRwZ3VpRkxybHlmd2d3WjBnSm8xUXRxRFB6ZjExaGpwaGRqd1ZXWlpQeW44UUdnemduWFpxb1Y3LW8taC1aRzh3NVVvT3M?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0hIVVRfTXZBVklyUER1R2VwRTEwMGZiMU1fazNQU2NfS0lFRW1DLWtCUXZRNEVkTU9UaHptdUJaQXpSOG14aXFFQ1R6eWxudzZ0bk9yZEpJSXI2Q1dQUGdUNGNJTkVJY0dKb3Rmd05SRENpdDdLXzA1UEJkVV9la0hlb9IBlwFBVV95cUxOSU90VEhBNllLYktmSUZwRHUtd2pwckhmME5xVjN1OF9EcVVmY0tzTXlFWVlyaUU1WElZeVZHNzFfUDQ4emtJMUIzUS0tcGlDSXRpNjQ0VzZvbzdMYm5MbHJiLWZQVEl1amtiNEV1OHctTmtjcU9FeUZRZTBldVM4NFc1MDRDWmVweGN1V3dDZEJwb3pMTW1v?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQzdKNzFHd05OMXUxUW1wR20zSERqY3B4djJ3VkdKZ2k2UmlSQlp6OFVabW1DWTQ5ZUNjd00wX3dDME1HNVdKUHFzMzY3c0hIVEktU2stLWFwOEh3eFgxT09TRUhzR3plSkFybXAtYlpxaGNmby1fbUh0X0R4akJXdw?oc=5"
@@ -182,11 +196,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjlNdkItR2RpbUw3M2R1TEZhbkpTRS1mT1pZWGNUU0VoMmIyUWxsM0R1dTVyQ1QtdTBqc0xDSUxfMjZNUWR3R1lGRzhmZ3VGWjRBeHBBM0hfMkhUbWMzSWtWSGtsd3dXNzFBT2VYVlJVMEREc01rR1pvMDNPMHJfcA?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHdORGJndVpmekhyTWNtR2tTV1ZxS1NBWTVVS1ppMWdnaFh3VWhtNnpUdmJXZnltRWV4Qm93dHQydElicC1HYXA4SGNGaTVJcktQTzdZSkZlOS1ObTVTUVJ1a2dZOVBCdG9EVlNMTnhzYnNadVVrdWpMWFNGTnFoRkhLMNIBlwFBVV95cUxOS3U3Nkpudk9jZjdsR3NCSEtndFhRQWYtSEhhbmRtQ0dNeWRRYzNPUmVtd3dlUGlDR29WRkZKelM5ZktvMkJTLW9objdZb1ctTHA5LTFSSHhvWXAxdlhkRjN3VWt1T1dZUVVoT2NTY29IbzN6WGhMWGVYLUROZ3BCQzFHT1RDQ3Fmd1RaSUNHTlZhbGZpYjdn?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -226,7 +235,7 @@
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56S1dnei13cDl4UklodnFfdnllUlBiMTEtTVNiZTVTbGR1S3R0TlMwRTVWdzl5WGRZY1Z2dzJTeXRGR3p6N2hDR1JfMFhlckJDUU56Zg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DWVVCbXhRaHpmeUR6UThrcjhBYkFSUWNONWFweGVIbWI4X3VXd25EVENRdmEyblItc0hmTUEwS01qTUc5Y2dvQ1dZVzl4eUNLaG9ibA?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -242,11 +251,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjVUYnpXb3JWRmFiVFQycFlmU2hDc19tLV9BMzFfTGxNblFfeEplT0V2Smx3VkM0SkdOUGJDdnJTcjNHaldfMHFTUnczTnNrUk0yYmk4VDZjVmZMMWxwQ2V3R0EzSEtqUXdjQmdpZWp0R3NURFlKTFhuRHVxdUtmeQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HQkVFZ3ViYmJzQkxWeEtaQXNEQ21iX0lvNmZGYUVTMF9XSmxhMElCd0Zuem1SY05aM2MxRlQxMmREUHNYNHZ2R05tTVF3N3FqcGM3Zw?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -279,19 +283,9 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDFjT3ZFRG56bjBaYlp1SnJSckFsMnU0Q1VQcDlfakZnX25jMnFudGVIcWgtU1g0dms3a2l1d00zaDR2OFBPbGNpN04yLUkzOWtIc3JFRHZTd2ZCRVUyMU9LbDRrS1JpYmJtUW1tZWU1eFVDdUFxTy0tazM4bEFKV0VCUQ?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSmJXdHQtTGpfMl95V0ZEVXhHdEd6UTlCTlRwSHBhX2pOa0FGVlJNLVVBcmN1ZVVjMjVwMGNXVTZOR0U1eWNQRUtpa0hnOGRVWEhRQw?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOejk3dW10V0lXY0xNWjZOekpZa0YwcERtYWF0RTZteEZmT1llNzg0QzNrcFAzZ2Jhb3Q3b3JqTVpOR3NLQUtmX2pRalBGdzd3TkNsdXhsV2ZfMHAtWVhwZ0hxUzVjT1R0QXdFeWc1N1FJdEhqM2hJcDdxVWF3bnFyb3IyTQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3NNbmptNGZtZ09nV0NYNHp2YXUwbXROOUF3aWJBNVVzWFd5ZTkzTEZBTzhSNzZGaXlNblkzU0tNa1k1RVZQbXJidDRubTR3dUZzb2pLdEJwSjdmdDZaN3VpbVJJcmQzSnZVOEFiZkJmVExHQmFNb2U3azdWd004Yg?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -317,6 +311,11 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdi1WYUhaQU5uU3VZSGh3N0VTUnYtekQtal9ZWWlqQ1lxRVBrVGFlOEpJeFE1N25wUUZ3WHBlSVZScjNGX3BUMnYtZWZVOFg4TmZSbWpzWHhIck5sbi1pQm9SbGJTUlh2eWZmU1JMOHJVNC1lcEVBdGN0cWttb3UxWUFDbw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U1BCc1FyOENUTTRFa29YWnFvTmU1SEVvZnh2NE5jSndrcFNNaDJTa09Jdy1pdG45ekotdWRuLXlDeHk2RWFPZlJFX2IzOXJsU1dSMQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -347,13 +346,18 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclBNMjlEbV93dm5jQl9FS2ZkYnlwRVpXaVMyUHJ3NmtUQTNfdldLUDhlQ3NoSzBRMVdtaFdTelpmbWY4M0RMWlZGWXd2dWJZTDNIRF9QeVpzLWRPMlVBZTVXbWhURS1nQWJMV2taV1RkU3pkQnVzbm1ETnRaSXdGT0xhYw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HN0JxLXViZkVjSkh6NEhhZU9lOHJIU0NlWmphMldfSDFkaUVLeFBQNXpNTWN4VEZUSm5uY2p5R0dyaE5XaGszRWMwM0c0cTVscFpSWA?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 01:30 PM IST",
-      "brief": "Group Aendeobeul Attends SBS Gayo Daejeon 30th Anniversary Red Carpet [Star Photo] - 스타뉴스. Covered by 5 outlets, including 스타뉴스 and Chosunbiz.",
+      "published_at_ist": "25 Dec 2026, 02:22 PM IST",
+      "brief": "Group Aendeobeul Attends SBS Gayo Daejeon 30th Anniversary Red Carpet [Star Photo] - 스타뉴스. Covered by 6 outlets, including Soompi and Chosunbiz.",
       "image": "images/group-aendeobeul-attends-sbs-gayo-daejeon-30th-anniversary-r.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -458,14 +462,74 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92djBQaVR3LTZ5OEhHYndKRk83MTVwLUU3aGlKNF9SanUzZ3h1TGdEbEV2NEFNdjNvX3pRSk5sb0pJWFVHN0ItZmhCUi1aNHpIMVl1eFdReHc0azlhdDRBb1Z1aU9GNGhTRkVuTVNB?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-best-shopping-in-nyc-according-to-vogue-staffers"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
         }
       ],
-      "source_count": 3,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "25 Dec 2026, 12:30 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 3 outlets, including Vogue and British Vogue.",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 6 outlets, including Vogue and British Vogue.",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -507,7 +571,7 @@
       "headline": "The best red carpet outfits of 2026: Zendaya, Taylor Swift and others - www.dukagjini.com",
       "summary": "",
       "date": "2026-12-24",
-      "region": "UK",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -595,100 +659,6 @@
       "published_at_ist": "25 Dec 2026, 01:58 AM IST",
       "brief": "Bianca Censori’s Wedding Corset Draws Comparisons to Kim Kardashian’s Met Gala Look. Covered by People.com and Page Six.",
       "image": "images/bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
-      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
-      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
-    },
-    {
-      "id": "the-10-best-celebrity-hair-transformations-of-the-year-from-",
-      "headline": "The 10 Best Celebrity Hair Transformations Of The Year, From Bobs To Bixies - British Vogue",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-best-shopping-in-nyc-according-to-vogue-staffers"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92djBQaVR3LTZ5OEhHYndKRk83MTVwLUU3aGlKNF9SanUzZ3h1TGdEbEV2NEFNdjNvX3pRSk5sb0pJWFVHN0ItZmhCUi1aNHpIMVl1eFdReHc0azlhdDRBb1Z1aU9GNGhTRkVuTVNB?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "24 Dec 2026, 10:16 PM IST",
-      "brief": "The 10 Best Celebrity Hair Transformations Of The Year, From Bobs To Bixies. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
-      "image": "images/the-10-best-celebrity-hair-transformations-of-the-year-from-.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
