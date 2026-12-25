@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-25 05:54 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "People Style"
-  ],
+  "generated_at": "2026-12-25 06:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 11:06 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "25 Dec 2026, 11:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -19,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 11:06 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "25 Dec 2026, 11:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -29,16 +27,16 @@
       "items": 81,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -46,17 +44,17 @@
       "ok": true,
       "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "25 Dec 2026, 11:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "25 Dec 2026, 11:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 11:20 AM IST",
+      "newest_ist": "25 Dec 2026, 11:49 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 06:55 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 9.0,
+      "newest_age_hours": 9.5,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 31.6,
+      "newest_age_hours": 32.1,
       "error": null
     },
     {
@@ -110,17 +108,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "25 Dec 2026, 06:45 AM IST",
+      "newest_age_hours": 5.2,
+      "error": null
     },
     {
       "feed": "Page Six Style",
@@ -128,43 +126,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 27,
+      "items": 28,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.0,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 18,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 11:24 AM IST",
-  "story_count": 12,
+  "generated_at_ist": "25 Dec 2026, 11:54 AM IST",
+  "story_count": 13,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 6,
+    "red-carpet": 7,
     "celebrity-style": 5,
     "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar",
-      "headline": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr",
+      "id": "singer-park-goon-attends-totalset-s-first-family-concert-red",
+      "headline": "Singer Park Goon Attends Totalset's First Family Concert Red Carpet [Star Photo] - 스타뉴스",
       "summary": "",
       "date": "2026-12-25",
       "region": "US",
@@ -175,9 +173,74 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJleTNfSEJ5OVBLLWlOVUZMLTYxX2JzTWg2OTl5U0pWVEpoZk9RSU5QUVNzQ2MxSXoxWDNYZG5hQ3JYLWJSektBUFh1bUg0ekhxV2RmalpFanBUVHBOclhrNHo3SDdQZWZaMWRuNlp6WXBsMXg3aGZ2cEk0UU16TA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVE5VZUFKTklscDJqWTJBbVhMeE5VbU94cmZkdmlQRVhsVU1GV3FNRE9EeGR1SVVaN2Y1LUp2ZTdHTFdZX3hSQ3RvSmcwZVRSRklqbmRxcDZTLVNlbVh0dVpycmlqZ0tMLVFNQW80cHNfU284cWhDbHJOMHRLcmxINg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblIwM21YcHJqZjdQblFMNlgwREZBeVVCWEZLNWVudnFUakROX0RWclcwV3Zici1fMVNKbkJjMm1OR056YnNsLURnSzlSWGRyc21OcUQ3VXNwNnVnaF9ST0xPSGE2X3drQWVkY3pZTkgyWS1Wc0hvUDA0ejBzWGdOQw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSmJXdHQtTGpfMl95V0ZEVXhHdEd6UTlCTlRwSHBhX2pOa0FGVlJNLVVBcmN1ZVVjMjVwMGNXVTZOR0U1eWNQRUtpa0hnOGRVWEhRQw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM29IcWREQWUxR3c3ZGFYeVpGN1RjcDVuSmNfeWcyd29md0VRRzEyNVo3RWFvbUdCWnlKWjlTaDEtWHQ2OUxtQkx1NlkyaXpmVlFDT2pmcTNCRTI3dERubGJZdlMzMUM2eG15VS1vOTl5UGN3QXZHQmdDZ2pld09DVg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3NNbmptNGZtZ09nV0NYNHp2YXUwbXROOUF3aWJBNVVzWFd5ZTkzTEZBTzhSNzZGaXlNblkzU0tNa1k1RVZQbXJidDRubTR3dUZzb2pLdEJwSjdmdDZaN3VpbVJJcmQzSnZVOEFiZkJmVExHQmFNb2U3azdWd004Yg?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpYzFyV2xIanRqd09kaGdEal9MRndMNW14NWx1T1BZbDQtZndlSXAzT0V0Z05QdFg5Rm9MOXN5X3hySlB0ekVQamlJSXZWbWcx?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42cUIyS2ZZcUduellac1lWd1hPbWs2QjZJM2cyRnpLS21lckg1NkFoLTJyYThZeUNadHcxVU9WWWxvUnlZaGJFbl9UOGNnNlYwdUM2eA?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlRLNV9UWHFCTkxIT0p6VTU3UFJaWUZ5QnB3MDhsdkVSN0xxWmVpYnQ2LUQtQ3gtVmZ2NnMxSXVwazZrcHpSOW9lbE5ldlk3WUNWaWV3dGNzWDJDTUdSZTU2YTd0bzZ0Zi1jWkc5T0djTFJ2M3BKaTRJb0M2RmpITTVlQQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZy1fM3dnVWZicThhekZNMVJ5MnpVeXhCRWJSR0NBREJ4cWVBbkQ5YVZSalZsVC00dDZjcngtLUozR1NNN0FZOWIwaGoxa1oxYjlJbTJIN21uMHAtcGtjMUZJS1M0WWhyTE52eF9teFEwblNuRXc4SUw3NXhCYU8xOW9TRQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbmR2SmhtVXRuWlQxeUZwUDQwN3hJcDNmSzFHMjEyZll3X0k0UHVUZ2R3WG16VFNOcmdkOG9nbGYtWUNrZVRGZWYxUU8yeWxXdnNvWQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFlBaUJJVnpoMXFyUDJTZndPLVp0VjdHcnFEQk9ybUg1aVU5X3ZKc0x5ZHU4Sm0zUmlNOW9GajdQdUlWaXFGck1QRnBqV3ZhTmhjUFpHUGNvSnZsYjZTRUNkTF8xdFlyV09KdVJsNnkxUE01WGJsSnEzdjNDSUx0ajRnaw?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclBNMjlEbV93dm5jQl9FS2ZkYnlwRVpXaVMyUHJ3NmtUQTNfdldLUDhlQ3NoSzBRMVdtaFdTelpmbWY4M0RMWlZGWXd2dWJZTDNIRF9QeVpzLWRPMlVBZTVXbWhURS1nQWJMV2taV1RkU3pkQnVzbm1ETnRaSXdGT0xhYw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd29FMGNEaFZLdVZ6UDViUGJKSDkyR2dFZjktSHhvdVNPWnVBeTUwVlpVRmtOYkhBYUx2Ny02SFdfSzlSM0FVQ25iRmJaNmhUZUdZN045RlBiYmFYUjFpUE1mY180bGw4bmNlYVNJY0k0UXVZbnNkU3ZudllXUFNfNw?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -188,41 +251,15 @@
           "outlet": "news.sbs.co.kr",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYTA1bzhGbnpRamFLeDdWeFh3SWNlajA1RklpWFlNeTdKOU5BaGJmekZ1eEVUOGIxeG9waVhwbDNTaU0zNndQRDZhNWRQdXZ1LVNLSVpBR2tQd0w1S3Jyb2NGeWFiUQ?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xME0xRl9nRXRTU3I2SHZHdmRlNUVnOGF2Y3cxSVV0Y1pwVEpTLUloc21RR3U5N0oxWnZzNldPOGxnVEhOTWJIbXR1N2EzQ3VjNTQ0RERJNVRSbHpDNml3bXhTaEx2QQ?oc=5"
-        },
-        {
-          "outlet": "Soompi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkV0cXlXaVJVT0djUjc4SVlOb05wdmVvWXBNVzFmb1RSRjZnWEJab2Z4ZldoSV9jaGlEVHVGVmwtWWlMZGZ5TUNIOUZmOUpVZ0FUR25lM2FDaUw4dGxFV3piVUs3NmRJR2RqTTROdTBEWk1JUkN0NUVPdlFWZ3NJRUtTWXI3c2RUM2tRSkZJR3ZGN1dQU3BEZVdSWk9UREE?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1odGxFQm5oYkgydzVwamJGZC0tYXpXWXhtMXJ1SHlSNTR0WU4xbnl2TExXTFYzVEI5TEV3aHhHS0NIQlo1Q0dXWUhTZVlqeXBnYTlvcQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZGRwMlVSdGJhM1EteTF6MFBKQ3AyS09KQkljeS1hNXFpcUs5aVRIMXNKUm9fN3gtaDJob3owRjZxUmtKeV94MGdRQWFWZmJRM2NUSlprM3REelhlYl93RG1EcGRzQzhHNkNkdE42bWk0UFgwTGU1UEI2Ukhpd2V6Q0VPVQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFhldTlGNHlhRWdOX2Vyb3p1VW5SOTVfeEpRT2R0cGZqX0JzZW1PY0t0c3RYRERrZ1gyR1VCaXdUdWZRM1cxR0hBM1FtdTNQcG45bDdKZG5RRXZlVVI0OG9ERHNFVUxWMy03TVFaOFhFTURhamM5bEdzWklUUC00MUpHMA?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 11:06 AM IST",
-      "brief": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr. Covered by 4 outlets, including 스포츠조선 and news.sbs.co.kr.",
-      "image": "images/enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "25 Dec 2026, 11:52 AM IST",
+      "brief": "Singer Park Goon Attends Totalset's First Family Concert Red Carpet [Star Photo] - 스타뉴스. Covered by 4 outlets, including 스타뉴스 and 매일경제.",
+      "image": "images/singer-park-goon-attends-totalset-s-first-family-concert-red.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "khloe-kardashian-glitters-in-a-gold-ball-gown-for-the-kardas",
@@ -293,7 +330,7 @@
       "headline": "Meg Stalter Says Her Viral Red Carpet Outfits Are All ‘Different Versions’ of Her (Exclusive) - People.com",
       "summary": "",
       "date": "2026-12-24",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -321,11 +358,42 @@
       "image_credit": ""
     },
     {
+      "id": "bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar",
+      "headline": "Bianca Censori’s Wedding Corset Draws Comparisons to Kim Kardashian’s Met Gala Look - People.com",
+      "summary": "",
+      "date": "2026-12-24",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGZ0V1M3dEU4Qnl3N09TNnhPbWFRM1NkWmFOTFRBaW82c1lVS3Npa09kRlc4eFBTbDhIeG9sWkR0TUY2cjJaRktNQzEtd3NrOGtJZUJNeXpCd0ZFVUQ0STBxLThpbV84SXd0bm5xZTg3aUNYSk1WNHFWVktPWjltOXhLdW0wOTVWNG1EXzhLVTdRcDRLLXNmWnlHUWNkaGIyRzBUWHNYR0hmN0E?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTFWQ2pud0dYS0JnZ3hEN195RVpDUmdlYkdCMnRvT0lScjdXT1Z6ajNBSHQyN1hYWXUtUzNmVzhQcUFSNXd5aU5OLU43YVR2bS0yN3pkbXhIbmtoMGc0c0MyMmNCaFFraUtPb25ocjBxMk1KRUlaU0tPRjE5MkFBQXd6cVRrTmdGaGJUUmFralNlX0x0WXM2ZUxJdWdOT2d5bXo3RzRicENvdGp6dTN3U040bm4?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "25 Dec 2026, 01:58 AM IST",
+      "brief": "Bianca Censori’s Wedding Corset Draws Comparisons to Kim Kardashian’s Met Gala Look. Covered by People.com and Page Six.",
+      "image": "images/bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "i-did-the-research-these-are-the-13-best-dressed-couples-of-",
       "headline": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. - Who What Wear",
       "summary": "",
       "date": "2026-12-24",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -354,7 +422,8 @@
       "published_at_ist": "25 Dec 2026, 01:41 AM IST",
       "brief": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. Covered by IMDb and Who What Wear.",
       "image": "images/i-did-the-research-these-are-the-13-best-dressed-couples-of-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
@@ -449,6 +518,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -693,7 +767,7 @@
       "headline": "The 20 Best Celebrity Street Style Looks of 2026 Belong on Your Moodboard - Cosmopolitan",
       "summary": "",
       "date": "2026-12-23",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
