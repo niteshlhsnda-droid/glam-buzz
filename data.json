@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 04:54 UTC",
+  "generated_at": "2026-12-25 05:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "25 Dec 2026, 10:39 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "25 Dec 2026, 10:39 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 80,
+      "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 83,
+      "items": 85,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "25 Dec 2026, 03:30 AM IST",
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 10:20 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "25 Dec 2026, 10:53 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 06:55 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:07 AM IST",
-      "newest_age_hours": 7.3,
+      "newest_ist": "25 Dec 2026, 10:31 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 30.6,
+      "newest_age_hours": 31.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 9.0,
+      "newest_age_hours": 9.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:17 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:16 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 31,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 10:24 AM IST",
-  "story_count": 13,
+  "generated_at_ist": "25 Dec 2026, 10:54 AM IST",
+  "story_count": 12,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 7,
+    "red-carpet": 6,
     "celebrity-style": 5,
     "editorial": 1
   },
@@ -189,7 +189,8 @@
       "published_at_ist": "25 Dec 2026, 08:47 AM IST",
       "brief": "Khloe Kardashian glitters in a gold ball gown for the Kardashians-Jenners annual Christmas party. Covered by KarloBag.eu and Page Six.",
       "image": "images/khloe-kardashian-glitters-in-a-gold-ball-gown-for-the-kardas.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "the-best-red-carpet-outfits-of-2026-zendaya-taylor-swift-and",
@@ -288,43 +289,6 @@
       "image_credit": ""
     },
     {
-      "id": "i-did-the-research-these-are-the-13-best-dressed-couples-of-",
-      "headline": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. - Who What Wear",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZy0xR1F3dWs5c1dRcDZyYkVxNEpyelhlVnV1Q3BsbERrSkN2S1ptVkJDN1VBVFpURmxrUGZRVnJzVDNtTWhzcDU5U0xmT3FzRWtxXzJKakxTcjE5cFY4MEpSMllsQlgwalBJZlRxa09zZVNuWlpTMVZjalJoV0E?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMnUzZy1zZ293RkEyRFhnNUYxWVhJMmdMYl83SVhpSkU0VFNDaXN5d2NpOWlhMGs4NGhYci1qQ19zeFJiYUZPc1dPNERFWGpwM1hlYmRzUHU2OW1MRFFkdW1uVVBCdlF5Rk4xS1FDQmhfaXhabE1RY0RZMFd1Ujczam02NA?oc=5"
-        },
-        {
-          "outlet": "Who What Wear",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc25mWFpmT2FJVVY0OG16ZS1YY1lFUlM4VXVtM0lOZ2VxNUs4LTNCYnp2Wm1rcUxXRjl6Mk9hdGdzcWIyVFVTdmZURVdvbzVmN2lQY0I0UTVybVdYRmU1ZlRVYUxhTEVIVEFEaUgtNU1BdWd6dWpOUDk1WWk4em5IUU9XOA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 01:41 AM IST",
-      "brief": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. Covered by IMDb and Who What Wear.",
-      "image": "images/i-did-the-research-these-are-the-13-best-dressed-couples-of-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
       "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
       "summary": "",
@@ -336,6 +300,16 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fdTJVMk8xY29IZWZtVFZpQlJvT0FPTTdReUFfdGJSeklQOU1wUnZYUEJIYmFHbWZYbWpnYVdkSVJwdHFsSl9DaUlpRkxNYnJtNXh4Wi11N29BUFJ6bjY4MzFSQlBxemF1c1FJcGJFZHZCQzBObk5namZR?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -350,18 +324,13 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including ELLE and Elle.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -595,7 +564,7 @@
       "headline": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr",
       "summary": "",
       "date": "2026-12-24",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -606,6 +575,11 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnp6VDBDQUdjNm5qNXZ1WURvbUxiOW9kcHhmaDFqN19HNngzTlkzbWpUYTBTTWRwazc0YkkyNUp5d2FDUVFXVXVxbXBhbzRMb0RrVklpTTU3SWFnbk10THVJS1lmTDJHUTBidzR6R3ZJcDhIMXI0aEsxMGlkRVdsb19nQQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Wc2dRT2hrU0R5TWhmZV9aN1hpQi1HOUdXTGU5eEdyQVRjSUpJb3hMcTk5V0h2MDR6ZUIzSFI4dDBRN21sYXIxVWdPUUhPeDA5OVBPdw?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -631,16 +605,6 @@
           "outlet": "Howl.link",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15RzkxTUczb1ZRemp6TGNtdktzLXgtNW9MdzVDTU5DNXFad1Rka09Hb3NsWERXQ21IUlZZ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDJyVzV6MWhRcThnR2JjWE94VXpRWHczTTNTcFRXaUdCeExScU1uYm9KR3JrVmxLSXVocVVyLVpfejdnSTh3M0FQdGJTeHVPNldFSTl5cDZvTG9JN0ZKbENPbFM4V0lxdFUzRXpKVWJsX2lKSFZ6dDlIOXhaZjRqTWpjQQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHdVZ3dmVmVSamJQSmRZVnpnRDI0RnYzek85Ni1MNnExZGlpcm1DVks3U2NQRHRfeG5RcWtpTGtnQ3hKM21vSzRyc0lqU25JZ3BGd0FCSTNybGlKeEtHU0RadU5OLUNmYzFjYlA2T1pOSHZYUUttRy1objFoeTA5ZVRkcw?oc=5"
         },
         {
           "outlet": "스포츠조선",
