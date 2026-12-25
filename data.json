@@ -1,16 +1,19 @@
 {
-  "generated_at": "2026-12-25 09:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-25 10:24 UTC",
+  "feeds_ok": 14,
+  "feeds_failed": [
+    "Google News — US Red Carpet",
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:00 PM IST",
-      "newest_age_hours": 0.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -18,43 +21,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 90,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 03:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 97,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 03:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:47 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:47 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -62,7 +65,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:20 PM IST",
+      "newest_ist": "25 Dec 2026, 03:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +75,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -81,7 +84,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 13.0,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -90,7 +93,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -99,7 +102,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 35.6,
+      "newest_age_hours": 36.1,
       "error": null
     },
     {
@@ -108,7 +111,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 14.0,
+      "newest_age_hours": 14.5,
       "error": null
     },
     {
@@ -117,7 +120,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 07:15 AM IST",
-      "newest_age_hours": 8.2,
+      "newest_age_hours": 8.7,
       "error": null
     },
     {
@@ -126,38 +129,38 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 24,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 16,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 6.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 03:24 PM IST",
-  "story_count": 9,
+  "generated_at_ist": "25 Dec 2026, 03:54 PM IST",
+  "story_count": 8,
   "us_count": 5,
-  "uk_count": 0,
-  "us_uk_count": 4,
+  "uk_count": 1,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 4,
     "editorial": 1,
     "beauty": 1,
-    "celebrity-style": 3
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -166,7 +169,7 @@
       "headline": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE",
       "summary": "",
       "date": "2026-12-25",
-      "region": "US+UK",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -201,16 +204,6 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObW4wSzJBNTZpaFVxcXloQmplaUhzMVBqdnNTbEhuaVZvZnhURTNvWU8tQ0wweU9BTXRDT2s1TXBuNUZXYVVOUzA5WGRTX1VNdGREOFNNYmpNWFhyVG1ERmtRZ2VjQy1fMmRJalJiczA1dVhJRU82b1RsZFRWQmZucw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjAxc04zNU1OUERXQkU5a0QyOHF4RXc1MmNLOWNJWjZIaDJyeWRPWFA3ZDFWZDFyMzFUOV9XQTFtbjZzdjVpaXRHUmtWcmpUck9Od0dWZW5DWHlUWU0tS0RhMjJiOThLUWtRcVVBc042cnRDeHlKQnllRFZTSmJGNA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTlBVGJkcGxtWWc5dTh6b0t0X3EtektDRk91cHc1V2U4SnEwb01GR0hqQnd4eVFMbk9sNDlqQjJqeUs3bnZqVXBockhVMGgzUTZfZWJKZkZHdlZobFBya1JqQnJCaGFGZHhiOWx2MENRWmY5OVROejJNbDFtejVrSg?oc=5"
         },
         {
@@ -221,7 +214,7 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWnp5RU9sNlZ5NkpFQXVkd0FWNFhPeW9tR1p2ZmVuTUhZZUF1WXo2NFVucUdlQUJwaUJ5WXNZalkwUDg0T19LQjhPR3BTZTFId3pRYjF6bmp5d3dtcVlMT3NYajAyV19RakdsUlNOdHdGUHUxR1BZNzdzMVFxb1hRcg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2VLUV8yeXJRMXo2TWNfSk9xLUs4WVNRSUZZUlhBcVowNEV2R3lXN2ZLZnlNTFRQLWFCRWJOV25BbTZ3bk1xSzdQTjJJa1F1WW03VEE5WHZHckJjc1M0Uno5WW5oTmw1WmM2aURFVmlMVlhqSW4xZTFOOE0wR1FwTg?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -254,11 +247,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUE1wYU52ak9qcXdwVXdVdnBMZElPTzlPZXNDcDN5NHBUcHZKVWFQcF81cDlqaE0zYTBvU2ZHZ2NSNmtTWUNvVjRtZlk1SkJfNlZQbWFvdmMwamFNcUgtOVJRcld3b05FblBOMHRhbGFNTDNsQmQ4TThzY2dxYkNhaw?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMjVUYnpXb3JWRmFiVFQycFlmU2hDc19tLV9BMzFfTGxNblFfeEplT0V2Smx3VkM0SkdOUGJDdnJTcjNHaldfMHFTUnczTnNrUk0yYmk4VDZjVmZMMWxwQ2V3R0EzSEtqUXdjQmdpZWp0R3NURFlKTFhuRHVxdUtmeQ?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HQkVFZ3ViYmJzQkxWeEtaQXNEQ21iX0lvNmZGYUVTMF9XSmxhMElCd0Zuem1SY05aM2MxRlQxMmREUHNYNHZ2R05tTVF3N3FqcGM3Zw?oc=5"
@@ -277,11 +265,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJleTNfSEJ5OVBLLWlOVUZMLTYxX2JzTWg2OTl5U0pWVEpoZk9RSU5QUVNzQ2MxSXoxWDNYZG5hQ3JYLWJSektBUFh1bUg0ekhxV2RmalpFanBUVHBOclhrNHo3SDdQZWZaMWRuNlp6WXBsMXg3aGZ2cEk0UU16TA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXlzXzVQMElJQTJ5MFhjMnF2TWZiVEduUGxJbVZKc0ZwY185V3QwSEdVdHpMdFdKYlRVMkNVQ2dLRk1UanR1Ym4tWWl2bkNnckZ3MlNWeWZGM1JybG1hOExmRXNhTHVCMl9kNkRVYVEwNVJkcDc3RnUzQ1Etdkc4Nw?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -351,11 +334,6 @@
         {
           "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2pZUmdSMkptTU82ZVRkZGE5bHVaT0ZQbjFrSmYxdm11V2JpbDE0MmRzR1FBaUdtYWZkanN3bkVBdzNKRGVNN3oyamQwTVRXMFkxTnZUQ1o0N0VObEh6YnRxQ2F4Zk5kZkxaTFVRMmxNbGc4emprS2Zyekt0MVg0aGhtQQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3Zsc1dXMzRfZDlLaVBfNVg1NUZMSElGeWVnbXl0bzUwSzhyOHFGZTNVZ0g3VU9TOGdsRDV4aVNGcUpOV3diN1E2dHM1NXA2VzVNLVY1aDZsbVQ4bkd0UVNRTDQ0bE4tbWlwYklIMGs2MVplNmNkZGVVWEVYZ1lWbFBRRQ?oc=5"
         },
         {
@@ -380,7 +358,8 @@
       "published_at_ist": "25 Dec 2026, 02:58 PM IST",
       "brief": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE. Covered by 7 outlets, including t2ONLINE and Chosunbiz.",
       "image": "images/jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
@@ -438,11 +417,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueXN4LTI1RFRnVGdKclFSY3JNZ2ZoYXlabWpFd3NBSkpudmUzaVZrTWxkYmxKcnN5ODhBZi0yaGZlbzZQRkhEWEVROTNLYUpzRlFBWEUtckQ2bGRXVVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3YVVRY1p1cXpBSHRjcnBkbEFWaHBvR1RZTGx6cm9NLWdFNUlGeEJoQWpUWDdIZ2Vqd3JNazd3U044Yl8tT3BTRVhTT0pxZlZFSjh0TVFZZmxxTUQyczA0TFRvVlFKZXFP?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -508,18 +482,13 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         }
       ],
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "25 Dec 2026, 12:30 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 6 outlets, including Vogue and British Vogue.",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 5 outlets, including Vogue and British Vogue.",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -730,38 +699,6 @@
       "image": "images/why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
-      "headline": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It",
-      "summary": "",
-      "date": "2026-12-23",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/hair/a74784397/victoria-beckham-wraparound-bun/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSERoTVZpZWttY2N2YS0tdVdYVGc1STVHVENaQzVONXJDQkxuRWQ0THRBYTdUdVdiT1pzTW1VU1d3S1ktenp5bHFEWW5TWU92LUJTaThrdzNxdklIWDF6bkZ6RkE4djJCRG43NUhWUzd6Nm4zRmhJLXIxSVBDYXF0NXEyQ1M4QlM3WEJUd0hnZk56Z1FFdHg5N1BIRi0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 01:17 AM IST",
-      "brief": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It. Covered by Harper's Bazaar and ELLE.",
-      "image": "images/victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     }
   ]
 }
