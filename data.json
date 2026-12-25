@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 11:24 UTC",
+  "generated_at": "2026-12-25 11:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 04:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 04:35 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 04:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 04:35 PM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 92,
+      "items": 91,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:18 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 99,
+      "items": 98,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:18 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 04:53 PM IST",
+      "newest_ist": "25 Dec 2026, 05:22 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 37.1,
+      "newest_age_hours": 37.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 15.5,
+      "newest_age_hours": 16.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 07:15 AM IST",
-      "newest_age_hours": 9.7,
+      "newest_age_hours": 10.2,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 04:54 PM IST",
+  "generated_at_ist": "25 Dec 2026, 05:24 PM IST",
   "story_count": 9,
-  "us_count": 6,
+  "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "editorial": 1,
     "red-carpet": 5,
@@ -229,11 +229,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW1GRER0WU1ETHBwMldBZUJ2bEZ5MV9qelEzSUhhVGZCU0RiUVg3bDlLWGdGc0JiVU9ENGJXaUxOaTZRMnR6eVFxNEVaQ0MwQ281LWJ2bjVnRE5oaXpSall5Y3ZDSjBJbkJ2RXNFWDRnb29WcDk2a0ZXeTFGUE9VNjNHc3FuSlU5U1RxRUd2Xy1mOWFDTV9R?oc=5"
@@ -291,6 +286,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         },
         {
@@ -302,13 +302,18 @@
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vMEdTdk8zT3NYNFNESUYyZzg0VXJ0em9NVHp6c1hNUGhZWnl6WlJXQ3hybzEyVFBkRDF6UzVaQ0g3ZUJHQ1l4UkdPNXo4a0h4V2M3RWJYa1pGNWRfZFJ0YnhJNDFWX2hmX3hJb3AxLVFSQ3BxX01oSlE4b25xZw?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "25 Dec 2026, 04:30 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 6 outlets, including Vogue and British Vogue.",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 7 outlets, including Vogue and British Vogue.",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -341,16 +346,16 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "25 Dec 2026, 04:30 PM IST",
       "brief": "The best red carpet looks of 2026. Covered by Los Angeles Times and Vogue.",
-      "image_credit": "Vogue",
       "image": "images/the-best-red-carpet-looks-of-2026-los-angeles-times.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as",
       "headline": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE",
       "summary": "",
       "date": "2026-12-25",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -358,9 +363,29 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVVvaEVaaUUzM3ZzVnBzeDdyVW5JREJXcEFOcVhQTkctblJXWmZORVd1cUxiSlJXaG9mWnpuSFJiMUgwNTgwRWlTRDVaNDhBX0o0WXo5THhZNWRGbGczUWxyeFpFNFpqcy15MlItS1dwNkpRWW1ZRkNBb0I1bGpIdW9Ha9IBlwFBVV95cUxOSkM0OXh2OVhadDE5Zm1HRnRTd3lyZm9ZVzhQaE1FZzg2OHh0akVjeml0d3o5dUVuVG1qVk13b2RuWkh0d1ZNeXJWYzNmTnZRQzVQcWFlTGdMaXVORDk2dVFtdWtUNHJESkZnQW9OMjdMQzdyT1dKem5NemRGdkpBdkh4bXhHa0xZYTBuU0tGU3NvMGpld29z?oc=5"
+        },
+        {
           "outlet": "t2ONLINE",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXE3a3RoaVlKdDZfUzhibjNNUkdXbVFSTzBLcmVLNkhTMVdrYnNucVFNTktfdWVqZzN3aUFrandZN3d2WnY2ZFNnQ1lldS15OFgwSEdtSjMzX2lvazBjaUVnQ0ViWUhsSTBnVFkySGZPR3pSZjhHaVlySzJSb0F3cGxkLUM1NkEtai1pNTB0V1ltT0NpTVgyQ25FcTlXQzA3QV80djU4a0hRVVlxZ2RvZnk4a1NzOGc1SVJFTktGYnRBVG5R?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZjNpcDFLT2FtemViaDd4RVZ4U1QwYkU0NWpubExsX09Fbm9weDA0WEZXR0VvYUJDVW1mMDBHaGtSWG0yQktLSWpVeDc1ZTZqbllTV3duMnBYMk1lSzU5bmY5OFJjNEgzN2dYLVE5MHAwQUJRZHY2YTEtem9Ua0VHVGE3MNIBlwFBVV95cUxPOGZNYTlmZFRxX3R3VTZUN0Q4aWttVlFxWEJ5am1oOFpOc1VjRWhqOGtwRXdVS2NHM1d5RG5rR3dXMHFjdERBd0xUaDBBVWpMOFVacllSVGVyNTBXWnFYd3RJdU1uWURZSjBXTkdZR3NLUUZSbVZ3SURSNlBFZ0FMOVcxUko4dk05dkNoTFRkNEVqVlQxa0pN?oc=5"
+        },
+        {
+          "outlet": "Soompi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTVyTG1rZFp0X3RBUE5QRjVJUFZ5eGg3TW9RazZ1THNISGxLTTVmcWg2QUJJRVljYVl6N2IzYUF2Rzh3bF9hSmxZMmsxY0txNTVDV09zRmtycXJqczhvSjNHLUR0WVBHSWZMcmZPQjBoSkRwZ3VpRkxybHlmd2d3WjBnSm8xUXRxRFB6ZjExaGpwaGRqd1ZXWlpQeW44UUdnemduWFpxb1Y3LW8taC1aRzh3NVVvT3M?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2pZUmdSMkptTU82ZVRkZGE5bHVaT0ZQbjFrSmYxdm11V2JpbDE0MmRzR1FBaUdtYWZkanN3bkVBdzNKRGVNN3oyamQwTVRXMFkxTnZUQ1o0N0VObEh6YnRxQ2F4Zk5kZkxaTFVRMmxNbGc4emprS2Zyekt0MVg0aGhtQQ?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -371,11 +396,6 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjlNdkItR2RpbUw3M2R1TEZhbkpTRS1mT1pZWGNUU0VoMmIyUWxsM0R1dTVyQ1QtdTBqc0xDSUxfMjZNUWR3R1lGRzhmZ3VGWjRBeHBBM0hfMkhUbWMzSWtWSGtsd3dXNzFBT2VYVlJVMEREc01rR1pvMDNPMHJfcA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -408,11 +428,6 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0ZpMG4zQlRmQ0lwcE9tMmJ3SzFFaWpNY1k4VTNuTjBheHIwTXdteXJIb0pMVEstZGUtbmZaYmx0dkFBejFON25FTERUQ2tQMXZycVV1RXQwTUNaNUo2eWd0LURPZVktRFpiTDUwWUJqdl9RbWp0bkZGa0tkOGcyQg?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DWVVCbXhRaHpmeUR6UThrcjhBYkFSUWNONWFweGVIbWI4X3VXd25EVENRdmEyblItc0hmTUEwS01qTUc5Y2dvQ1dZVzl4eUNLaG9ibA?oc=5"
@@ -433,6 +448,11 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HQkVFZ3ViYmJzQkxWeEtaQXNEQ21iX0lvNmZGYUVTMF9XSmxhMElCd0Zuem1SY05aM2MxRlQxMmREUHNYNHZ2R05tTVF3N3FqcGM3Zw?oc=5"
         },
         {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnd6VWlHdFl0QmU1OUt6RDNIU3ZxZFVpOG42QW9PUEYtaTROX056blRtU2ZXai1ueFBaZ1d5VnJjSWFmY2stUkp6RGtpNE9vYlZFY3E4c0JiNlBmc1o3Z3Z1cV83TDV3U0p4MHJzRnYtQ2M1TVN1SllWMlY1NVFpRw?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0ZlbmlaVkJKX2lGWDF2SExNSTl2bWRLMWhyQjFxc1BLVWozODRnVE9EMExiOTdQdkNma1NXQUlJSDJ0cWl4Q253emV4WkRiakh4SVZfemgxU0lCcXRnallkb1BPY0kwLUVyM3duUGJNMFFPXzNreDlHS0FfdG9pQzA1cw?oc=5"
@@ -441,11 +461,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnhBcVNjalBNMkdXSDBwRENNUUlwOVhfLXlLbTF5QW9mZzdIODlEbU51eFpKMnd0V2VUWUdkb3l4aHRLQk9LRjZWT0ltaG9ORTN6ZzduT2xxbHZsYnlSN0wyQnVXMld2a3d6TV9UOGx6ZnV2b1dzUVZqOVh4c1dJVQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJleTNfSEJ5OVBLLWlOVUZMLTYxX2JzTWg2OTl5U0pWVEpoZk9RSU5QUVNzQ2MxSXoxWDNYZG5hQ3JYLWJSektBUFh1bUg0ekhxV2RmalpFanBUVHBOclhrNHo3SDdQZWZaMWRuNlp6WXBsMXg3aGZ2cEk0UU16TA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -528,9 +543,9 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUE1wYU52ak9qcXdwVXdVdnBMZElPTzlPZXNDcDN5NHBUcHZKVWFQcF81cDlqaE0zYTBvU2ZHZ2NSNmtTWUNvVjRtZlk1SkJfNlZQbWFvdmMwamFNcUgtOVJRcld3b05FblBOMHRhbGFNTDNsQmQ4TThzY2dxYkNhaw?oc=5"
         },
         {
-          "outlet": "Soompi",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTVyTG1rZFp0X3RBUE5QRjVJUFZ5eGg3TW9RazZ1THNISGxLTTVmcWg2QUJJRVljYVl6N2IzYUF2Rzh3bF9hSmxZMmsxY0txNTVDV09zRmtycXJqczhvSjNHLUR0WVBHSWZMcmZPQjBoSkRwZ3VpRkxybHlmd2d3WjBnSm8xUXRxRFB6ZjExaGpwaGRqd1ZXWlpQeW44UUdnemduWFpxb1Y3LW8taC1aRzh3NVVvT3M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJleTNfSEJ5OVBLLWlOVUZMLTYxX2JzTWg2OTl5U0pWVEpoZk9RSU5QUVNzQ2MxSXoxWDNYZG5hQ3JYLWJSektBUFh1bUg0ekhxV2RmalpFanBUVHBOclhrNHo3SDdQZWZaMWRuNlp6WXBsMXg3aGZ2cEk0UU16TA?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -541,8 +556,8 @@
       "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 02:58 PM IST",
-      "brief": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE. Covered by 7 outlets, including t2ONLINE and Chosunbiz.",
+      "published_at_ist": "25 Dec 2026, 03:19 PM IST",
+      "brief": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE. Covered by 7 outlets, including Chosunbiz and t2ONLINE.",
       "image": "images/jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
