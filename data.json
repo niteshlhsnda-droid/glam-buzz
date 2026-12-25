@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-25 05:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-25 05:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "People Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 10:39 AM IST",
+      "newest_ist": "25 Dec 2026, 11:06 AM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
@@ -17,26 +19,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 10:39 AM IST",
+      "newest_ist": "25 Dec 2026, 11:06 AM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 30,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:54 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -45,16 +47,16 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 08:47 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 56,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 7.4,
+      "newest_ist": "25 Dec 2026, 08:47 AM IST",
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 10:53 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "25 Dec 2026, 11:20 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 06:55 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 8.5,
+      "newest_age_hours": 9.0,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 31.1,
+      "newest_age_hours": 31.6,
       "error": null
     },
     {
@@ -108,34 +110,34 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 9.5,
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 04:17 AM IST",
-      "newest_age_hours": 6.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Page Six Style",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:16 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "25 Dec 2026, 09:30 AM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 31,
+      "items": 27,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 12.0,
+      "newest_age_hours": 12.5,
       "error": null
     },
     {
@@ -144,11 +146,11 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:09 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 10:54 AM IST",
+  "generated_at_ist": "25 Dec 2026, 11:24 AM IST",
   "story_count": 12,
   "us_count": 9,
   "uk_count": 0,
@@ -160,6 +162,68 @@
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar",
+      "headline": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr",
+      "summary": "",
+      "date": "2026-12-25",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclBNMjlEbV93dm5jQl9FS2ZkYnlwRVpXaVMyUHJ3NmtUQTNfdldLUDhlQ3NoSzBRMVdtaFdTelpmbWY4M0RMWlZGWXd2dWJZTDNIRF9QeVpzLWRPMlVBZTVXbWhURS1nQWJMV2taV1RkU3pkQnVzbm1ETnRaSXdGT0xhYw?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQak5VOG9BYWN1OFFMUlh3OFBCNC1nZTJ5alIzcnNYVW91UktpREhWaWRsTUZORUNNaklxMy1SekpZelVLNnVmMm1ZME9CZm1FcDFITFZxbnlrUXdCcl9ZMVd3ZlNTcXJlNlhQOGhVZ3pUbENCR2dhWHNPaVZ5dkt6Tk1WNA?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYTA1bzhGbnpRamFLeDdWeFh3SWNlajA1RklpWFlNeTdKOU5BaGJmekZ1eEVUOGIxeG9waVhwbDNTaU0zNndQRDZhNWRQdXZ1LVNLSVpBR2tQd0w1S3Jyb2NGeWFiUQ?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xME0xRl9nRXRTU3I2SHZHdmRlNUVnOGF2Y3cxSVV0Y1pwVEpTLUloc21RR3U5N0oxWnZzNldPOGxnVEhOTWJIbXR1N2EzQ3VjNTQ0RERJNVRSbHpDNml3bXhTaEx2QQ?oc=5"
+        },
+        {
+          "outlet": "Soompi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkV0cXlXaVJVT0djUjc4SVlOb05wdmVvWXBNVzFmb1RSRjZnWEJab2Z4ZldoSV9jaGlEVHVGVmwtWWlMZGZ5TUNIOUZmOUpVZ0FUR25lM2FDaUw4dGxFV3piVUs3NmRJR2RqTTROdTBEWk1JUkN0NUVPdlFWZ3NJRUtTWXI3c2RUM2tRSkZJR3ZGN1dQU3BEZVdSWk9UREE?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1odGxFQm5oYkgydzVwamJGZC0tYXpXWXhtMXJ1SHlSNTR0WU4xbnl2TExXTFYzVEI5TEV3aHhHS0NIQlo1Q0dXWUhTZVlqeXBnYTlvcQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZGRwMlVSdGJhM1EteTF6MFBKQ3AyS09KQkljeS1hNXFpcUs5aVRIMXNKUm9fN3gtaDJob3owRjZxUmtKeV94MGdRQWFWZmJRM2NUSlprM3REelhlYl93RG1EcGRzQzhHNkNkdE42bWk0UFgwTGU1UEI2Ukhpd2V6Q0VPVQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFhldTlGNHlhRWdOX2Vyb3p1VW5SOTVfeEpRT2R0cGZqX0JzZW1PY0t0c3RYRERrZ1gyR1VCaXdUdWZRM1cxR0hBM1FtdTNQcG45bDdKZG5RRXZlVVI0OG9ERHNFVUxWMy03TVFaOFhFTURhamM5bEdzWklUUC00MUpHMA?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "25 Dec 2026, 11:06 AM IST",
+      "brief": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr. Covered by 4 outlets, including 스포츠조선 and news.sbs.co.kr.",
+      "image": "images/enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
     {
       "id": "khloe-kardashian-glitters-in-a-gold-ball-gown-for-the-kardas",
       "headline": "Khloe Kardashian glitters in a gold ball gown for the Kardashians-Jenners annual Christmas party - Page Six",
@@ -257,8 +321,8 @@
       "image_credit": ""
     },
     {
-      "id": "bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar",
-      "headline": "Bianca Censori’s Wedding Corset Draws Comparisons to Kim Kardashian’s Met Gala Look - People.com",
+      "id": "i-did-the-research-these-are-the-13-best-dressed-couples-of-",
+      "headline": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. - Who What Wear",
       "summary": "",
       "date": "2026-12-24",
       "region": "US",
@@ -269,24 +333,28 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "People.com",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGZ0V1M3dEU4Qnl3N09TNnhPbWFRM1NkWmFOTFRBaW82c1lVS3Npa09kRlc4eFBTbDhIeG9sWkR0TUY2cjJaRktNQzEtd3NrOGtJZUJNeXpCd0ZFVUQ0STBxLThpbV84SXd0bm5xZTg3aUNYSk1WNHFWVktPWjltOXhLdW0wOTVWNG1EXzhLVTdRcDRLLXNmWnlHUWNkaGIyRzBUWHNYR0hmN0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZy0xR1F3dWs5c1dRcDZyYkVxNEpyelhlVnV1Q3BsbERrSkN2S1ptVkJDN1VBVFpURmxrUGZRVnJzVDNtTWhzcDU5U0xmT3FzRWtxXzJKakxTcjE5cFY4MEpSMllsQlgwalBJZlRxa09zZVNuWlpTMVZjalJoV0E?oc=5"
         },
         {
-          "outlet": "Page Six",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTFWQ2pud0dYS0JnZ3hEN195RVpDUmdlYkdCMnRvT0lScjdXT1Z6ajNBSHQyN1hYWXUtUzNmVzhQcUFSNXd5aU5OLU43YVR2bS0yN3pkbXhIbmtoMGc0c0MyMmNCaFFraUtPb25ocjBxMk1KRUlaU0tPRjE5MkFBQXd6cVRrTmdGaGJUUmFralNlX0x0WXM2ZUxJdWdOT2d5bXo3RzRicENvdGp6dTN3U040bm4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMnUzZy1zZ293RkEyRFhnNUYxWVhJMmdMYl83SVhpSkU0VFNDaXN5d2NpOWlhMGs4NGhYci1qQ19zeFJiYUZPc1dPNERFWGpwM1hlYmRzUHU2OW1MRFFkdW1uVVBCdlF5Rk4xS1FDQmhfaXhabE1RY0RZMFd1Ujczam02NA?oc=5"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc25mWFpmT2FJVVY0OG16ZS1YY1lFUlM4VXVtM0lOZ2VxNUs4LTNCYnp2Wm1rcUxXRjl6Mk9hdGdzcWIyVFVTdmZURVdvbzVmN2lQY0I0UTVybVdYRmU1ZlRVYUxhTEVIVEFEaUgtNU1BdWd6dWpOUDk1WWk4em5IUU9XOA?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 01:58 AM IST",
-      "brief": "Bianca Censori’s Wedding Corset Draws Comparisons to Kim Kardashian’s Met Gala Look. Covered by People.com and Page Six.",
-      "image": "images/bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "25 Dec 2026, 01:41 AM IST",
+      "brief": "I Did The Research—These Are The 13 Best-Dressed Couples of 2026. Covered by IMDb and Who What Wear.",
+      "image": "images/i-did-the-research-these-are-the-13-best-dressed-couples-of-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
@@ -301,16 +369,6 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fdTJVMk8xY29IZWZtVFZpQlJvT0FPTTdReUFfdGJSeklQOU1wUnZYUEJIYmFHbWZYbWpnYVdkSVJwdHFsSl9DaUlpRkxNYnJtNXh4Wi11N29BUFJ6bjY4MzFSQlBxemF1c1FJcGJFZHZCQzBObk5namZR?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
@@ -324,13 +382,18 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including ELLE and Elle.",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -350,32 +413,27 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ySG04aEpRZWY3eldpMTB1dnpUT19yN2dqSkdNVndoNDU5eTA3dUYwUmNvYjk1TXZpM0hsQTFxQXhadTEwMVpRak9hTUNzRTdnVmp2Yk9xUXlFdHg4eElxSURaTG5mYmxxRG9scQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEppdmlxZ3RoVTRVRC1ydGhxd095aWwxbXlBOVBVc3l0VUhyNW5ZU21ORVBQV0JhLWlFclJlNThLc3VEeHQxVjI3cXM4Y190MkhDeG90TDM0S0YydlEwVi0wYXl0OHNjX01oenpUZGFrcjV5R1J0NXU0TndhT2ZHZHo4M2NTT3VZdFRr?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/slideshow/amal-clooney-best-looks-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks"
+          "url": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaTE1GSUgzX1pGYWpjTXl4WmRCcGkxYzBnX0VDaS1WdUFlLTQxM0pHSmF0U0NNQzV1QlpmZ3kyeVpWekltVWJOVXoyb3JYbHlRdlRiX3NvaGVlTXlVMG1FdHdLdUxQVzZQMlZsUFpPcXVZZDF0bjlJNU1HU3lqUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
         },
         {
-          "outlet": "British Vogue",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93SXFSM1dRdEo1MzcwS3RXT2VNM3pkcEVQMXcwbExhNERCaVM1UlRCdHZYSW01VXdqUmFNYmlXLTZaVXVfeXM1V3VjUy0yYlk4dFZhMWhoYU9VSnkyUTdZ?oc=5"
+          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
         },
         {
           "outlet": "British Vogue",
@@ -395,11 +453,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
         },
         {
@@ -410,17 +463,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3YVVRY1p1cXpBSHRjcnBkbEFWaHBvR1RZTGx6cm9NLWdFNUlGeEJoQWpUWDdIZ2Vqd3JNazd3U044Yl8tT3BTRVhTT0pxZlZFSjh0TVFZZmxxTUQyczA0TFRvVlFKZXFP?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QTWQydXNTTi1QVDRHUFZJNzZGMGNSeks0eldoaVFUTmVLQ2JmX2o1Z1IzVVFtRnlYM3d0bWVKaXprSHZEbndrOHE1Mk83QTNVMWhIdmVoa0JsLU9PS3RUMFBPZTZDU0w1d2xELVJ5WlJXSjg?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -431,11 +484,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92djBQaVR3LTZ5OEhHYndKRk83MTVwLUU3aGlKNF9SanUzZ3h1TGdEbEV2NEFNdjNvX3pRSk5sb0pJWFVHN0ItZmhCUi1aNHpIMVl1eFdReHc0azlhdDRBb1Z1aU9GNGhTRkVuTVNB?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -455,37 +503,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMd0xUZlFYcnRhTUdrUHl1SjAwY24wSEwzRmVqOWM4U0lUT2l1YzlyVUJudjUyYXp1NTA3bm9IanBYMHNVN0tKU1A5Zk03b3duXzl6UE9ETVdLdDYtaXR1T3lNckt1ekdIRVhSc0NJQnRxNERRVklMb3hyX2tsdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10amF3aWhweFhlM3VWNTZodGVramFZUDNscWo1czNYVl9YanlCYmt0UlFBZmsycjZ4aVFaVmFiekxUQ3J6OURTWVE3WXE2WVU5d09SY0FFM1VNNFQ4TWE1bmRqNmFIc2NObDdtaHMtZHo1RVE?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEppdmlxZ3RoVTRVRC1ydGhxd095aWwxbXlBOVBVc3l0VUhyNW5ZU21ORVBQV0JhLWlFclJlNThLc3VEeHQxVjI3cXM4Y190MkhDeG90TDM0S0YydlEwVi0wYXl0OHNjX01oenpUZGFrcjV5R1J0NXU0TndhT2ZHZHo4M2NTT3VZdFRr?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93SXFSM1dRdEo1MzcwS3RXT2VNM3pkcEVQMXcwbExhNERCaVM1UlRCdHZYSW01VXdqUmFNYmlXLTZaVXVfeXM1V3VjUy0yYlk4dFZhMWhoYU9VSnkyUTdZ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -495,7 +518,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKM19ia3R6MnJfVXZuZWpiTHFTelJzb1dodkkwcnA3azBMNUxzUkpoZGlJTGF6MVZ1ZDlFR2FhRzBzZVBjcGd0a1gxeV9nLVJVSF83VXZock14eWxhMXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92djBQaVR3LTZ5OEhHYndKRk83MTVwLUU3aGlKNF9SanUzZ3h1TGdEbEV2NEFNdjNvX3pRSk5sb0pJWFVHN0ItZmhCUi1aNHpIMVl1eFdReHc0azlhdDRBb1Z1aU9GNGhTRkVuTVNB?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
         },
         {
           "outlet": "Vogue",
@@ -558,88 +591,6 @@
       "image": "images/the-5-biggest-red-carpet-trends-of-2026-vogue.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar",
-      "headline": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnp6VDBDQUdjNm5qNXZ1WURvbUxiOW9kcHhmaDFqN19HNngzTlkzbWpUYTBTTWRwazc0YkkyNUp5d2FDUVFXVXVxbXBhbzRMb0RrVklpTTU3SWFnbk10THVJS1lmTDJHUTBidzR6R3ZJcDhIMXI0aEsxMGlkRVdsb19nQQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Wc2dRT2hrU0R5TWhmZV9aN1hpQi1HOUdXTGU5eEdyQVRjSUpJb3hMcTk5V0h2MDR6ZUIzSFI4dDBRN21sYXIxVWdPUUhPeDA5OVBPdw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjenNBTHRKMmdMcktFTnc2cmdwT0NhbFRaeGJmT3Axd2pONFdGUFExenc2ZlF6MUF1X0pUcmxxek9nd05aWEo1UUhOSTZFS2pqOERXLQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HOWkxQ2RfNkJxRmxMUDhJME1IU05saTN0dU1OeTRuT1BpSFd3ZHJMa2hCMGRDWkFTNEZWdEVoV2J2UU9XaTBkdTQyMk9rMFRvZWhQOA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1odGxFQm5oYkgydzVwamJGZC0tYXpXWXhtMXJ1SHlSNTR0WU4xbnl2TExXTFYzVEI5TEV3aHhHS0NIQlo1Q0dXWUhTZVlqeXBnYTlvcQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZGRwMlVSdGJhM1EteTF6MFBKQ3AyS09KQkljeS1hNXFpcUs5aVRIMXNKUm9fN3gtaDJob3owRjZxUmtKeV94MGdRQWFWZmJRM2NUSlprM3REelhlYl93RG1EcGRzQzhHNkNkdE42bWk0UFgwTGU1UEI2Ukhpd2V6Q0VPVQ?oc=5"
-        },
-        {
-          "outlet": "Howl.link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15RzkxTUczb1ZRemp6TGNtdktzLXgtNW9MdzVDTU5DNXFad1Rka09Hb3NsWERXQ21IUlZZ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQak5VOG9BYWN1OFFMUlh3OFBCNC1nZTJ5alIzcnNYVW91UktpREhWaWRsTUZORUNNaklxMy1SekpZelVLNnVmMm1ZME9CZm1FcDFITFZxbnlrUXdCcl9ZMVd3ZlNTcXJlNlhQOGhVZ3pUbENCR2dhWHNPaVZ5dkt6Tk1WNA?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYTA1bzhGbnpRamFLeDdWeFh3SWNlajA1RklpWFlNeTdKOU5BaGJmekZ1eEVUOGIxeG9waVhwbDNTaU0zNndQRDZhNWRQdXZ1LVNLSVpBR2tQd0w1S3Jyb2NGeWFiUQ?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xME0xRl9nRXRTU3I2SHZHdmRlNUVnOGF2Y3cxSVV0Y1pwVEpTLUloc21RR3U5N0oxWnZzNldPOGxnVEhOTWJIbXR1N2EzQ3VjNTQ0RERJNVRSbHpDNml3bXhTaEx2QQ?oc=5"
-        },
-        {
-          "outlet": "Soompi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkV0cXlXaVJVT0djUjc4SVlOb05wdmVvWXBNVzFmb1RSRjZnWEJab2Z4ZldoSV9jaGlEVHVGVmwtWWlMZGZ5TUNIOUZmOUpVZ0FUR25lM2FDaUw4dGxFV3piVUs3NmRJR2RqTTROdTBEWk1JUkN0NUVPdlFWZ3NJRUtTWXI3c2RUM2tRSkZJR3ZGN1dQU3BEZVdSWk9UREE?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11U29mYThMRENZMy0wd3RLdHZpQndpSGlBVjBhajhfbEtSRWJDVjliekFhZW96YXJHakQyakpSRFpjVFZsRlV6R3dsZDNpeFlLcG9vdw?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "24 Dec 2026, 03:56 PM IST",
-      "brief": "ENHYPEN Poses on '2026 SBS Gayo Daejeon 30th' Red Carpet: 'We Are Santa in the Hearts of ENGENE' - news.sbs.co.kr. Covered by 5 outlets, including 스포츠조선 and 매일경제.",
-      "image": "images/enhypen-poses-on-2026-sbs-gayo-daejeon-30th-red-carpet-we-ar.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
     },
     {
       "id": "why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove",
