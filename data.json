@@ -1,18 +1,16 @@
 {
-  "generated_at": "2026-12-25 16:24 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Red Carpet"
-  ],
+  "generated_at": "2026-12-25 16:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "25 Dec 2026, 09:02 PM IST",
+      "newest_age_hours": 1.4,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -20,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:02 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 98,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -38,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:42 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -46,8 +44,8 @@
       "ok": true,
       "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:32 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 10:10 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:32 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "25 Dec 2026, 10:10 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:50 PM IST",
+      "newest_ist": "25 Dec 2026, 10:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -73,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:52 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "25 Dec 2026, 10:10 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 19.5,
+      "newest_age_hours": 20.0,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 06:47 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 42.1,
+      "newest_age_hours": 42.6,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 09:04 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "25 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -127,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 08:10 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "25 Dec 2026, 08:46 PM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 21,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 9.4,
+      "newest_age_hours": 9.9,
       "error": null
     },
     {
@@ -146,20 +144,20 @@
       "items": 13,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 05:24 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 09:54 PM IST",
+  "generated_at_ist": "25 Dec 2026, 10:24 PM IST",
   "story_count": 11,
   "us_count": 6,
-  "uk_count": 2,
-  "us_uk_count": 3,
+  "uk_count": 1,
+  "us_uk_count": 4,
   "category_counts": {
     "beauty": 2,
-    "red-carpet": 4,
+    "red-carpet": 3,
     "editorial": 2,
-    "celebrity-style": 3
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -206,16 +204,16 @@
       "genuineness_label": "Verified",
       "published_at_ist": "25 Dec 2026, 09:32 PM IST",
       "brief": "Kate Middleton Chooses 'Nostalgic' Side-Swept Hairstyle For Christmas, Reminiscent Of Early Days As Royal. Covered by 4 outlets, including ELLE and Vogue.",
-      "image_credit": "Vogue",
       "image": "images/kate-middleton-chooses-nostalgic-side-swept-hairstyle-for-ch.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da",
       "headline": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr",
       "summary": "",
       "date": "2026-12-25",
-      "region": "UK",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -230,7 +228,12 @@
         {
           "outlet": "news.sbs.co.kr",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ma3NWeTQ5NVV3aC10TVpzVFhFYV82b3JxYXk2aHFlb1dDYTVXcm1CM2lod2JtdkFpQk1hUkZhUF9qUGFvenR3Y2R0UDk0c1c1RnR6X2ltY1Vqb1FCb2lVMnhlcGFRanBFeFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzU1N5YUgtVmt0RUdvd3BoOXpyMDdXUUI4R0Y3ZWxZaXNta0Q1WDdxSk1oM1ZVOWYxcWRoVHNMblBtdWNBSXR5VklXa3hzZGlDT3ROdXdpX3Q2bVVWS3R0OU9Ub1dWQQ?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tTmdjaF9lbXYwMDl1VVVTZG9uQVlNc2VlME1FdElvUG5IQWFDR0xGVVhOUElyNDliclRmbDFFSkdmUGtDV196LUJ6QUltMExDbk1PSllrNEpSM3hDNFQzLWJyalRQUQ?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -258,24 +261,14 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2pZUmdSMkptTU82ZVRkZGE5bHVaT0ZQbjFrSmYxdm11V2JpbDE0MmRzR1FBaUdtYWZkanN3bkVBdzNKRGVNN3oyamQwTVRXMFkxTnZUQ1o0N0VObEh6YnRxQ2F4Zk5kZkxaTFVRMmxNbGc4emprS2Zyekt0MVg0aGhtQQ?oc=5"
         },
         {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0hIVVRfTXZBVklyUER1R2VwRTEwMGZiMU1fazNQU2NfS0lFRW1DLWtCUXZRNEVkTU9UaHptdUJaQXpSOG14aXFFQ1R6eWxudzZ0bk9yZEpJSXI2Q1dQUGdUNGNJTkVJY0dKb3Rmd05SRENpdDdLXzA1UEJkVV9la0hlb9IBlwFBVV95cUxOSU90VEhBNllLYktmSUZwRHUtd2pwckhmME5xVjN1OF9EcVVmY0tzTXlFWVlyaUU1WElZeVZHNzFfUDQ4emtJMUIzUS0tcGlDSXRpNjQ0VzZvbzdMYm5MbHJiLWZQVEl1amtiNEV1OHctTmtjcU9FeUZRZTBldVM4NFc1MDRDWmVweGN1V3dDZEJwb3pMTW1v?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
         },
         {
-          "outlet": "스타뉴스",
+          "outlet": "Chosunbiz",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTlBVGJkcGxtWWc5dTh6b0t0X3EtektDRk91cHc1V2U4SnEwb01GR0hqQnd4eVFMbk9sNDlqQjJqeUs3bnZqVXBockhVMGgzUTZfZWJKZkZHdlZobFBya1JqQnJCaGFGZHhiOWx2MENRWmY5OVROejJNbDFtejVrSg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQek9pT3NpVEpFV09ZUHVlN3pkaW5rQ3RMZnZ3TjNfMzFPM1NqblFkQ1hDZXk0dEdZaEl6LWRleEp1cU5pWVRPMjRHSnlMaGVyM1ZtV0tubmJTd29zZngzUTNOZER4VWRUVHVuc1plaVlVNC1YQlJxeFBXS00xX092bg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHdORGJndVpmekhyTWNtR2tTV1ZxS1NBWTVVS1ppMWdnaFh3VWhtNnpUdmJXZnltRWV4Qm93dHQydElicC1HYXA4SGNGaTVJcktQTzdZSkZlOS1ObTVTUVJ1a2dZOVBCdG9EVlNMTnhzYnNadVVrdWpMWFNGTnFoRkhLMNIBlwFBVV95cUxOS3U3Nkpudk9jZjdsR3NCSEtndFhRQWYtSEhhbmRtQ0dNeWRRYzNPUmVtd3dlUGlDR29WRkZKelM5ZktvMkJTLW9objdZb1ctTHA5LTFSSHhvWXAxdlhkRjN3VWt1T1dZUVVoT2NTY29IbzN6WGhMWGVYLUROZ3BCQzFHT1RDQ3Fmd1RaSUNHTlZhbGZpYjdn?oc=5"
         },
         {
           "outlet": "The Korea Herald",
@@ -328,6 +321,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUndtdFdlR0RLRGZleEREakYzNFVMZHNEZ2k3QXp4M0h3UHFjTzN0YVZ0b1lVLUdvUnJYWm5fbVM5bTVkNkNsWUhQWUc3MmJHWFota3hUUnhRVTg5UDhOallIVHZBb0JwOU9zTWx4Sk85U0ZBWkQwRG1jYXNiVmVsd184WQ?oc=5"
         },
         {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpYzFyV2xIanRqd09kaGdEal9MRndMNW14NWx1T1BZbDQtZndlSXAzT0V0Z05QdFg5Rm9MOXN5X3hySlB0ekVQamlJSXZWbWcx?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb3F0dkpMeWdpaHIyUEdYYkpUWVhHMUZoa3hvVHpKclptaXRqWXl3TzdnWjlLeGpzN0dTRFk1X1V1Q2FjMlJESER2cHFkREt3aHpHY25ycVlhU3hIYXh6ajJfRTJoQlY3WTNfVzM2NnZZUnQ2Mko1SEg2S3c0NkhGYXdvZw?oc=5"
@@ -341,6 +339,11 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdi1WYUhaQU5uU3VZSGh3N0VTUnYtekQtal9ZWWlqQ1lxRVBrVGFlOEpJeFE1N25wUUZ3WHBlSVZScjNGX3BUMnYtZWZVOFg4TmZSbWpzWHhIck5sbi1pQm9SbGJTUlh2eWZmU1JMOHJVNC1lcEVBdGN0cWttb3UxWUFDbw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQek9pT3NpVEpFV09ZUHVlN3pkaW5rQ3RMZnZ3TjNfMzFPM1NqblFkQ1hDZXk0dEdZaEl6LWRleEp1cU5pWVRPMjRHSnlMaGVyM1ZtV0tubmJTd29zZngzUTNOZER4VWRUVHVuc1plaVlVNC1YQlJxeFBXS00xX092bg?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -363,6 +366,11 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbmR2SmhtVXRuWlQxeUZwUDQwN3hJcDNmSzFHMjEyZll3X0k0UHVUZ2R3WG16VFNOcmdkOG9nbGYtWUNrZVRGZWYxUU8yeWxXdnNvWQ?oc=5"
         },
         {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUFlBaUJJVnpoMXFyUDJTZndPLVp0VjdHcnFEQk9ybUg1aVU5X3ZKc0x5ZHU4Sm0zUmlNOW9GajdQdUlWaXFGck1QRnBqV3ZhTmhjUFpHUGNvSnZsYjZTRUNkTF8xdFlyV09KdVJsNnkxUE01WGJsSnEzdjNDSUx0ajRnaw?oc=5"
+        },
+        {
           "outlet": "news.sbs.co.kr",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqay0xMjB5WXhXdWQ2VHJFZHRKSjg2VEViQXZ6OG53TG9tRjBiSXBVVHVpbmQ4Y0R3WlVHcmJHbXU3bDJORmQ1dEVHNVhIVXdLQlRubDlTVi1nbVhSVFhnS3RKaGdSZ3V6U2c?oc=5"
@@ -379,7 +387,8 @@
       "published_at_ist": "25 Dec 2026, 05:28 PM IST",
       "brief": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr. Covered by 8 outlets, including news.sbs.co.kr and Chosunbiz.",
       "image": "images/shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
@@ -442,21 +451,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueXN4LTI1RFRnVGdKclFSY3JNZ2ZoYXlabWpFd3NBSkpudmUzaVZrTWxkYmxKcnN5ODhBZi0yaGZlbzZQRkhEWEVROTNLYUpzRlFBWEUtckQ2bGRXVVE?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QU1sU2N0TG9BWkVXbGRJaTlJT3VGXzdSTV9NMXQ1TXBubXVqcGNIbnV0TnFEYlVQMGtuNkt4TmQ0X1VMTWR3VlZnbXA4NmpWSVJlRWVueklmbVFkcU42eTVsOWY5YTNNcUtsZHJkNkdyS3F5Q3RGbA?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74753323/2027-accessories-trends/"
         },
         {
           "outlet": "Elle",
@@ -523,7 +517,7 @@
       "headline": "The best red carpet looks of 2026 - Los Angeles Times",
       "summary": "",
       "date": "2026-12-25",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -555,7 +549,7 @@
       "headline": "Gold, Glitz, and Family Glamour: Khloé Kardashian Steals the Show at Christmas Party - NEWS.am Style",
       "summary": "",
       "date": "2026-12-25",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -563,14 +557,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "NEWS.am Style",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wU1hzald1dFdnZktWQUExRDVjRTlkNjhoQTVnckkwMjZXeEphMGVEdjEwWEQtSVA1OGgzNFRtY19WZWM2dmw2SjZWMHo?oc=5"
-        },
-        {
           "outlet": "KarloBag.eu",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTNnODRqTk85TzJNS3ZyRmJsZDhpMGdSX2FJR0pBeDdGYXV1RFZoUUhlaUp4SHAtd0hhdHM5TURBYkU2UjlHUDdwZ2lwN01DUDhVR3d5UERsN0RLd2tobDN6MXl5aGJVQ1hUQzhXZy1hTUdWZGhZSWZkYVQxSHl2VmxhUUlwNlhpMTBaZDFKZUp1MVgtWExUODRiaHI2a2xWd0JPdVRwUEZ3MDlpZ1NqN251c2xpZ3ZZXzRheDgwMzVkQQ?oc=5"
+        },
+        {
+          "outlet": "NEWS.am Style",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wU1hzald1dFdnZktWQUExRDVjRTlkNjhoQTVnckkwMjZXeEphMGVEdjEwWEQtSVA1OGgzNFRtY19WZWM2dmw2SjZWMHo?oc=5"
         },
         {
           "outlet": "Page Six",
@@ -582,41 +576,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "25 Dec 2026, 02:46 PM IST",
-      "brief": "Gold, Glitz, and Family Glamour: Khloé Kardashian Steals the Show at Christmas Party. Covered by 3 outlets, including NEWS.am Style and KarloBag.eu.",
+      "brief": "Gold, Glitz, and Family Glamour: Khloé Kardashian Steals the Show at Christmas Party. Covered by 3 outlets, including KarloBag.eu and NEWS.am Style.",
       "image": "images/gold-glitz-and-family-glamour-khlo-kardashian-steals-the-sho.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "candice-swanepoel-sizzles-in-barely-there-lingerie-looks-for",
-      "headline": "Candice Swanepoel Sizzles in Barely-There Lingerie Looks for Victoria’s Secret Christmas Campaign - Us Weekly",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Us Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0piMk1yeG9KR0FJbnNoVXlLV1FDdUhvRTZPLTQwX004d19TZ1hROTVGZExNZy1feVFKclZTMGNmUmc0QUpYd0I3YkJFZmQ2bERvYVpYT2dKZ3hWVV9ZRlRqQ1YydjFNcVUxZmUxc3o3SmVnOVZ4QVRZRF94TVFlNjZqb1JfbE5ZNjdlakJ0OUlpZW5nSVU3ckJJREVDSmM0?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEdqRUZKT0NNS0RJN1R0S2QwT1NEUzM2MTZ3RzE3ajZvNG5HY2FNbEdzcVl6XzctQjBYLVdtYk9jSUtITy11SC14ak91REo1bGtKcVpobUM4aF81QzdOdGt6R3V3TUZhOWhzZXJpMFJKRXdjcnRac1piNFVYbXEtcE5IbG5iLVFaQzE4RnIxaXNwSDR5SVBjZnBFWlI2aUI0WEh2T2N6b0d4eE9UOWltQlROZXNZck9PLXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 05:03 AM IST",
-      "brief": "Candice Swanepoel Sizzles in Barely-There Lingerie Looks for Victoria’s Secret Christmas Campaign. Covered by Us Weekly and Page Six.",
-      "image": "images/candice-swanepoel-sizzles-in-barely-there-lingerie-looks-for.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "bianca-censori-s-wedding-corset-draws-comparisons-to-kim-kar",
@@ -733,6 +696,37 @@
       "image": "images/the-top-10-beauty-products-harper-s-bazaar-readers-loved-in-.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "the-8-biggest-accessory-trends-defining-2027",
+      "headline": "The 8 Biggest Accessory Trends Defining 2027",
+      "summary": "",
+      "date": "2026-12-24",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74753323/2027-accessories-trends/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "24 Dec 2026, 04:30 PM IST",
+      "brief": "The 8 Biggest Accessory Trends Defining 2027. Covered by Vogue and Elle.",
+      "image": "images/the-8-biggest-accessory-trends-defining-2027.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove",
