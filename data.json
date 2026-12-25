@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 00:54 UTC",
+  "generated_at": "2026-12-25 01:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 05:50 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 05:50 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 75,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:01 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_ist": "24 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 79,
+      "items": 31,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 01:01 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_ist": "24 Dec 2026, 11:42 PM IST",
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 56,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 06:21 AM IST",
+      "newest_ist": "25 Dec 2026, 06:50 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 12:30 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "25 Dec 2026, 06:46 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:07 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 26.6,
+      "newest_age_hours": 27.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 04:17 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:45 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 29,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:56 PM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 10:35 PM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 06:24 AM IST",
+  "generated_at_ist": "25 Dec 2026, 06:54 AM IST",
   "story_count": 11,
-  "us_count": 8,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "red-carpet": 5,
     "celebrity-style": 5,
@@ -261,13 +261,23 @@
       "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
       "summary": "",
       "date": "2026-12-24",
-      "region": "US",
+      "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fdTJVMk8xY29IZWZtVFZpQlJvT0FPTTdReUFfdGJSeklQOU1wUnZYUEJIYmFHbWZYbWpnYVdkSVJwdHFsSl9DaUlpRkxNYnJtNXh4Wi11N29BUFJ6bjY4MzFSQlBxemF1c1FJcGJFZHZCQzBObk5namZR?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -282,18 +292,13 @@
           "outlet": "Fashionista",
           "type": "news",
           "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including Elle and Harper's Bazaar.",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 4 outlets, including ELLE and Elle.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -418,11 +423,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QNUJDOGN1NThPN1diRTE1RTBITkc0MXdnLTBQZXhod1B4dVhDUS00ZURmTmQ5akR6QTY4Tkhmb2ZZOUlXMFJrMTEtMXFraWUxQXdneVh6cVdUYnM3TGJPQWE2SWlUTzFiRzZJa2czdWY2bFlyUkVv?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         },
         {
@@ -543,6 +543,16 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZGRwMlVSdGJhM1EteTF6MFBKQ3AyS09KQkljeS1hNXFpcUs5aVRIMXNKUm9fN3gtaDJob3owRjZxUmtKeV94MGdRQWFWZmJRM2NUSlprM3REelhlYl93RG1EcGRzQzhHNkNkdE42bWk0UFgwTGU1UEI2Ukhpd2V6Q0VPVQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RQmRlbXpzTDh4ODNLMnhLcjdOUll0NWh1czFYd0RzV1RoQ2VPY3pLY3J6Zl8tSDVrZTBBb0Rsakl4Q1RqQ2lCTkstUGk3TXFn?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNDJyVzV6MWhRcThnR2JjWE94VXpRWHczTTNTcFRXaUdCeExScU1uYm9KR3JrVmxLSXVocVVyLVpfejdnSTh3M0FQdGJTeHVPNldFSTl5cDZvTG9JN0ZKbENPbFM4V0lxdFUzRXpKVWJsX2lKSFZ6dDlIOXhaZjRqTWpjQQ?oc=5"
         },
         {
           "outlet": "스포츠조선",
