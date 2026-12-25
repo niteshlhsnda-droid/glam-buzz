@@ -1,19 +1,16 @@
 {
-  "generated_at": "2026-12-25 10:24 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Google News — US Red Carpet",
-    "Elle UK"
-  ],
+  "generated_at": "2026-12-25 10:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "25 Dec 2026, 03:00 PM IST",
+      "newest_age_hours": 1.4,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -21,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 03:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 90,
+      "items": 93,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "25 Dec 2026, 04:18 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -38,8 +35,8 @@
       "ok": true,
       "items": 97,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "25 Dec 2026, 04:18 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -47,17 +44,17 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 02:47 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "25 Dec 2026, 04:03 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 02:47 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "25 Dec 2026, 04:03 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -65,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "25 Dec 2026, 03:51 PM IST",
+      "newest_ist": "25 Dec 2026, 04:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -75,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -93,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 36.1,
+      "newest_age_hours": 36.6,
       "error": null
     },
     {
@@ -111,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 01:26 AM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -120,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 07:15 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
@@ -129,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -138,38 +135,185 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 16,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "25 Dec 2026, 09:09 AM IST",
+      "newest_age_hours": 7.3,
+      "error": null
     }
   ],
-  "generated_at_ist": "25 Dec 2026, 03:54 PM IST",
+  "generated_at_ist": "25 Dec 2026, 04:24 PM IST",
   "story_count": 8,
   "us_count": 5,
-  "uk_count": 1,
-  "us_uk_count": 2,
+  "uk_count": 0,
+  "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 4,
     "editorial": 1,
+    "red-carpet": 4,
     "beauty": 1,
     "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
+      "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
+      "headline": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine - British Vogue",
+      "summary": "",
+      "date": "2026-12-25",
+      "region": "US+UK",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW1GRER0WU1ETHBwMldBZUJ2bEZ5MV9qelEzSUhhVGZCU0RiUVg3bDlLWGdGc0JiVU9ENGJXaUxOaTZRMnR6eVFxNEVaQ0MwQ281LWJ2bjVnRE5oaXpSall5Y3ZDSjBJbkJ2RXNFWDRnb29WcDk2a0ZXeTFGUE9VNjNHc3FuSlU5U1RxRUd2Xy1mOWFDTV9R?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-meaning-behind-meghan-markles-great-british-wardrobe-reset"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QTWQydXNTTi1QVDRHUFZJNzZGMGNSeks0eldoaVFUTmVLQ2JmX2o1Z1IzVVFtRnlYM3d0bWVKaXprSHZEbndrOHE1Mk83QTNVMWhIdmVoa0JsLU9PS3RUMFBPZTZDU0w1d2xELVJ5WlJXSjg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsaGx6XzBZdTQtY0dlSkU3TlZRQk82US1jM0NIbGY1T0JBbUVJUzluYk9MLXdRU0w0WFd5UlU2eGRYdHR0UGl0NXo2dEtwOVhKZkQ5bndIclZXZ2R4ZUE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueXN4LTI1RFRnVGdKclFSY3JNZ2ZoYXlabWpFd3NBSkpudmUzaVZrTWxkYmxKcnN5ODhBZi0yaGZlbzZQRkhEWEVROTNLYUpzRlFBWEUtckQ2bGRXVVE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SkFaVHBuWkN4c1NzdmxrcXZwQjlxamVBRzY5N051TE1tRUVQdXNDcU5wT2dkNTlUNy0za2FPLWpLbUtCRkY1OENxMmNEcktyOXNnMHJHdWpUaFdjNFA0bVJVRXBFcmUxamRKbkVlTEtzT2tncVE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QU1sU2N0TG9BWkVXbGRJaTlJT3VGXzdSTV9NMXQ1TXBubXVqcGNIbnV0TnFEYlVQMGtuNkt4TmQ0X1VMTWR3VlZnbXA4NmpWSVJlRWVueklmbVFkcU42eTVsOWY5YTNNcUtsZHJkNkdyS3F5Q3RGbA?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74753323/2027-accessories-trends/"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "25 Dec 2026, 04:03 PM IST",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 6 outlets, including Vogue and British Vogue.",
+      "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as",
       "headline": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE",
       "summary": "",
       "date": "2026-12-25",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -194,12 +338,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQzdKNzFHd05OMXUxUW1wR20zSERqY3B4djJ3VkdKZ2k2UmlSQlp6OFVabW1DWTQ5ZUNjd00wX3dDME1HNVdKUHFzMzY3c0hIVEktU2stLWFwOEh3eFgxT09TRUhzR3plSkFybXAtYlpxaGNmby1fbUh0X0R4akJXdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjlNdkItR2RpbUw3M2R1TEZhbkpTRS1mT1pZWGNUU0VoMmIyUWxsM0R1dTVyQ1QtdTBqc0xDSUxfMjZNUWR3R1lGRzhmZ3VGWjRBeHBBM0hfMkhUbWMzSWtWSGtsd3dXNzFBT2VYVlJVMEREc01rR1pvMDNPMHJfcA?oc=5"
         },
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjlNdkItR2RpbUw3M2R1TEZhbkpTRS1mT1pZWGNUU0VoMmIyUWxsM0R1dTVyQ1QtdTBqc0xDSUxfMjZNUWR3R1lGRzhmZ3VGWjRBeHBBM0hfMkhUbWMzSWtWSGtsd3dXNzFBT2VYVlJVMEREc01rR1pvMDNPMHJfcA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObW4wSzJBNTZpaFVxcXloQmplaUhzMVBqdnNTbEhuaVZvZnhURTNvWU8tQ0wweU9BTXRDT2s1TXBuNUZXYVVOUzA5WGRTX1VNdGREOFNNYmpNWFhyVG1ERmtRZ2VjQy1fMmRJalJiczA1dVhJRU82b1RsZFRWQmZucw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUlyOVBEUnJFN0F0MjFsLXdNRjVtSk94b3JSelhfdmRFT2lDWDJxX1REb1J1VERUQ1EzWW9BdW01YnJpdEVoNGtUUHZJOUtkZ1BaRWxYT1JYY2IzalJiMUF1M3U4TG1fai1lZTktLThKMkFJWkRkdlBFcjJjcUxWTQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -214,17 +363,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2VLUV8yeXJRMXo2TWNfSk9xLUs4WVNRSUZZUlhBcVowNEV2R3lXN2ZLZnlNTFRQLWFCRWJOV25BbTZ3bk1xSzdQTjJJa1F1WW03VEE5WHZHckJjc1M0Uno5WW5oTmw1WmM2aURFVmlMVlhqSW4xZTFOOE0wR1FwTg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTU5kc0RITk1mNl9aRFpxNWFJQUphUWtUcXktQkQ5b2FxODV3RWhPandZMVctMTcxV3ktSHFnajYyU1RxS0xnN194aFZzRUpoajZ6cU1SSTRhU3luODA4WlNNdG5ObnY3MWtoVjVOYlJOWmREeGtzc1U1MXE4NFFORA?oc=5"
         },
         {
           "outlet": "The Korea Herald",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ0ZpMG4zQlRmQ0lwcE9tMmJ3SzFFaWpNY1k4VTNuTjBheHIwTXdteXJIb0pMVEstZGUtbmZaYmx0dkFBejFON25FTERUQ2tQMXZycVV1RXQwTUNaNUo2eWd0LURPZVktRFpiTDUwWUJqdl9RbWp0bkZGa0tkOGcyQg?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -265,6 +414,11 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmJleTNfSEJ5OVBLLWlOVUZMLTYxX2JzTWg2OTl5U0pWVEpoZk9RSU5QUVNzQ2MxSXoxWDNYZG5hQ3JYLWJSektBUFh1bUg0ekhxV2RmalpFanBUVHBOclhrNHo3SDdQZWZaMWRuNlp6WXBsMXg3aGZ2cEk0UU16TA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXlzXzVQMElJQTJ5MFhjMnF2TWZiVEduUGxJbVZKc0ZwY185V3QwSEdVdHpMdFdKYlRVMkNVQ2dLRk1UanR1Ym4tWWl2bkNnckZ3MlNWeWZGM1JybG1hOExmRXNhTHVCMl9kNkRVYVEwNVJkcDc3RnUzQ1Etdkc4Nw?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -359,138 +513,6 @@
       "brief": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE. Covered by 7 outlets, including t2ONLINE and Chosunbiz.",
       "image": "images/jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
-      "headline": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine - British Vogue",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEppdmlxZ3RoVTRVRC1ydGhxd095aWwxbXlBOVBVc3l0VUhyNW5ZU21ORVBQV0JhLWlFclJlNThLc3VEeHQxVjI3cXM4Y190MkhDeG90TDM0S0YydlEwVi0wYXl0OHNjX01oenpUZGFrcjV5R1J0NXU0TndhT2ZHZHo4M2NTT3VZdFRr?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsaGx6XzBZdTQtY0dlSkU3TlZRQk82US1jM0NIbGY1T0JBbUVJUzluYk9MLXdRU0w0WFd5UlU2eGRYdHR0UGl0NXo2dEtwOVhKZkQ5bndIclZXZ2R4ZUE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb0xpLXJWYnZMQXI3eFVtaVJ1WjBGSTNBNGdjMzFFMTBsbUhiWjNQWGdkaks3VFNONnZlWHBLLXVvTGpBdnBodkNIa1h2NVdkQkFNOFVvRG9LMWdaRkJCMTc3ZEsyQU5Ib3RmZDgzaERPUTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzNRSktQcUd2R0VubjFONkt6S0dIRXNQOFo4aENaYkpJRGxlS2w5UF9idmVjMlNpUUl0RXFqODdLYkxLNERaUzNWSFA1dHRfcDhhdWN1TTJ2SFJoSGJfdTBkNklneHg1eVYyUDdWM2dqaFNaenNNejVNcTBrT2hDTzBZYw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ueXN4LTI1RFRnVGdKclFSY3JNZ2ZoYXlabWpFd3NBSkpudmUzaVZrTWxkYmxKcnN5ODhBZi0yaGZlbzZQRkhEWEVROTNLYUpzRlFBWEUtckQ2bGRXVVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QTWQydXNTTi1QVDRHUFZJNzZGMGNSeks0eldoaVFUTmVLQ2JmX2o1Z1IzVVFtRnlYM3d0bWVKaXprSHZEbndrOHE1Mk83QTNVMWhIdmVoa0JsLU9PS3RUMFBPZTZDU0w1d2xELVJ5WlJXSjg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XbkxpRnZCREdRcEY2LVBhNE92NUJLQWRNVWlCa3hxNzQyWXAxdUItcE1LZ3VBSGVPdlRBdXlyQWlBSV9wNzYxM0hNaUVab2lIanN5WmVGTndhUUNnUHJHWnA2eFBBaFhnM0IweWk3TQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13ZXBzVURRa3hXR0t6XzVBUTJsakhCRDBZYU1VNmJNekZRanluNkxJa3ZOZkNJbVNFdW9OT2R1Qjh6QVY2YmE5MnpSNUNMWVg0SENpZm44Vl9NUGt6eVVuVktuVTBQcUZDZVpEQVJONXgxVGZTeHJZ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZeFhNb1VHR2tLcDc1aEk2RVR6ZHlKb1ozdjgzVW1BeUNnRGVXaFFHOXFsbXVuOVA2ZHVZMlVpdlZydFlNcC1LTTlGblNqUDVMTEJodm5hX1NNN1VLckt6S2NyUWwwVWVab01lczNPSQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQllxS2w4dWhJSDU2amtqQmpTYkdYdHVYRTBsbEhhcjk5bHhfV3I5SWpiWWVLYUgxcHJZbm8yU05Kbk5MVVRRcFlrOEV5UGJYUEtHZkpSdE5QQXozTVI2OEFwbEo5azZPUUthTnFlOWlaUQ?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SkFaVHBuWkN4c1NzdmxrcXZwQjlxamVBRzY5N051TE1tRUVQdXNDcU5wT2dkNTlUNy0za2FPLWpLbUtCRkY1OENxMmNEcktyOXNnMHJHdWpUaFdjNFA0bVJVRXBFcmUxamRKbkVlTEtzT2tncVE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 12:30 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 5 outlets, including Vogue and British Vogue.",
-      "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -637,38 +659,6 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "the-8-biggest-accessory-trends-defining-2027",
-      "headline": "The 8 Biggest Accessory Trends Defining 2027",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74753323/2027-accessories-trends/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 04:30 PM IST",
-      "brief": "The 8 Biggest Accessory Trends Defining 2027. Covered by Vogue and Elle.",
-      "image": "images/the-8-biggest-accessory-trends-defining-2027.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove",
       "headline": "Why Emily in Paris Season 6’s Fashion Is the Show’s Most Over-the-Top Yet",
       "summary": "",
@@ -699,6 +689,37 @@
       "image": "images/why-emily-in-paris-season-6-s-fashion-is-the-show-s-most-ove.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
+    },
+    {
+      "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
+      "headline": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It",
+      "summary": "",
+      "date": "2026-12-23",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/hair/a74784397/victoria-beckham-wraparound-bun/"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSERoTVZpZWttY2N2YS0tdVdYVGc1STVHVENaQzVONXJDQkxuRWQ0THRBYTdUdVdiT1pzTW1VU1d3S1ktenp5bHFEWW5TWU92LUJTaThrdzNxdklIWDF6bkZ6RkE4djJCRG43NUhWUzd6Nm4zRmhJLXIxSVBDYXF0NXEyQ1M4QlM3WEJUd0hnZk56Z1FFdHg5N1BIRi0?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "24 Dec 2026, 01:17 AM IST",
+      "brief": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It. Covered by Harper's Bazaar and ELLE.",
+      "image": "images/victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-.jpg",
+      "image_kind": "photo"
     }
   ]
 }
