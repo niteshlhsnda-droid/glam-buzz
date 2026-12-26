@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 08:24 UTC",
+  "generated_at": "2026-12-26 08:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "26 Dec 2026, 01:11 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "26 Dec 2026, 01:11 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 25,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:33 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_ist": "26 Dec 2026, 01:20 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -35,8 +35,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:33 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_ist": "26 Dec 2026, 01:20 PM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 65,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 01:54 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "26 Dec 2026, 02:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 35.5,
+      "newest_age_hours": 36.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 58.1,
+      "newest_age_hours": 58.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 22,
+      "items": 24,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 01:54 PM IST",
+  "generated_at_ist": "26 Dec 2026, 02:24 PM IST",
   "story_count": 9,
   "us_count": 5,
   "uk_count": 1,
   "us_uk_count": 3,
   "category_counts": {
     "editorial": 2,
-    "celebrity-style": 4,
-    "red-carpet": 3
+    "celebrity-style": 5,
+    "red-carpet": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -211,6 +211,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -291,11 +296,6 @@
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcERzUzh1NTdTTUlsTDdLX2REWkd6R01uRDFiRkVMNVo5Umd5Vks4QjNGOEVlSFVwU0hHaU1zOUNTbE1BS1FHdXhqaUhCZ3ZhdmtIaFQzRzJWQktraWN0WjcxNGtTSXR0cVJ6a3F3RHZEc29Hd21DSEhFNFd3YUs1SlBoYVZPWEw5RVRZNXk4MktlSVN6Z2hmc1hsdUhhLXdmVk5HdmhOMTI?oc=5"
         }
       ],
       "source_count": 7,
@@ -365,14 +365,14 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da",
-      "headline": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr",
+      "id": "stars-celebrate-christmas-in-style-as-princess-and-junior-pa",
+      "headline": "Stars celebrate Christmas in style as Princess and Junior party and Piers Morgan cooks for 24! - The Mirror",
       "summary": "",
       "date": "2026-12-25",
       "region": "US+UK",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -380,21 +380,6 @@
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzNBM3NjWHhjZ1JPcHlqTUVhOUotZUNvTHJpMU1jXzhkMVBMcUo4dFZDRDZyUGpCZ1ZnSUI2Q080d1ppZ016Yng3dEtOS01NWE40WEprUWsySWFZQjhFdU1IR0gxQm5SOG9LZzZ4ZWNOem1jUmY3NUlOUGNFUEp0ZHFoNkF3LVpO0gGcAUFVX3lxTFBtN3NsVkZqS2FUZjRWYzlWYVlzZEFhdjJzRngtTHpXeHozdTBjNng4UzNXeVRxOWQtMmNwRTZoZGtKWUFVRk9Nc0JXVWZlRDFzVS13VThST3NvYkFzZVBvQ2s5WFNOU3ZGa1VCeUJ2cDAzQjRNRHpKSjBBR2NfSjlwUnBsRlkxNjZWZldjcXpJS1JaVDZGSUdNV05nSA?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0hIVVRfTXZBVklyUER1R2VwRTEwMGZiMU1fazNQU2NfS0lFRW1DLWtCUXZRNEVkTU9UaHptdUJaQXpSOG14aXFFQ1R6eWxudzZ0bk9yZEpJSXI2Q1dQUGdUNGNJTkVJY0dKb3Rmd05SRENpdDdLXzA1UEJkVV9la0hlb9IBlwFBVV95cUxOSU90VEhBNllLYktmSUZwRHUtd2pwckhmME5xVjN1OF9EcVVmY0tzTXlFWVlyaUU1WElZeVZHNzFfUDQ4emtJMUIzUS0tcGlDSXRpNjQ0VzZvbzdMYm5MbHJiLWZQVEl1amtiNEV1OHctTmtjcU9FeUZRZTBldVM4NFc1MDRDWmVweGN1V3dDZEJwb3pMTW1v?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
-        },
-        {
-          "outlet": "The Korea Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -462,6 +447,11 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U1BCc1FyOENUTTRFa29YWnFvTmU1SEVvZnh2NE5jSndrcFNNaDJTa09Jdy1pdG45ekotdWRuLXlDeHk2RWFPZlJFX2IzOXJsU1dSMQ?oc=5"
         },
         {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10R1RnczZzeGMzdWhoNlU4QTg4YkpHRkloSklJS29obnVpZ1VYdnVZSEhKemFIWWt2ZXl3SXRRV0lEd2dRZjhMd3NnTmxCRWk4RDdsZg?oc=5"
+        },
+        {
           "outlet": "news.sbs.co.kr",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yOXRXQzZKM0NSM3lQQWIzU1Q0T0VOVWoxVnE4TXh2SEZjTkRwZDdaR2VPOGxDXzlTdUVyaGpHaUhyYXhoWHdWeGJkX0thMlZua1F1YWNCaFZxRTlTdnVEWGpZbWRpVHlpckE?oc=5"
@@ -500,16 +490,35 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb013bWFvalphWE5TbTA5Z092ei10b2w4ZTIxMzFldUkzUlhONTZnZ2pjWlg2cEJzdm85ekZ1MjkxTmtRc3hEdGJocnM1emNhQTktb09QY1pLVk5WMHVxWXVnQjNlREJEbFlCMUpCQjNQR1FQVVFIWHB0Zjd3MVZZN05oNA?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
+        },
+        {
+          "outlet": "The Korea Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkVXhCcHpORDBsRE5YOE9XZ2U5MG95cWtTVGdBRjd5d1Bab3EyVUJKaE9FOElVZjZZZmVkWkMwTklwanBCWS02NXppbDg4ck9zejR3OF9ySnh0RWNpaWdYekp3Q0FjWHFHLUE4d3lQejdrdnVudGtfN3lnMA?oc=5"
+        },
+        {
+          "outlet": "The Mirror",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGdkNjhFVldtcU55UW1EWS1vYVZaYTJCd1pNZjVoNGlEOHhsaGNSOTlrWGlZRGxjZ1lrTVlZeWx1MHB4TkRJWWRXQW1mVUxlZWZxenRwczQ0NXZ6b19tMk5EcHNBVG4tLVVwcy00ZEZyMnFuS0JXX25RTTZSdVpNVlFLS0FmSGVOUmxGZG9QZFVpUkswZnRiTdIBngFBVV95cUxPaWtXVTJoVW1mTmZ4ejNVX1FleVlTVUp0enMxQ1d6NjVGOUZzamQ3LTl6b0diZnpKOUdOU29WSkd0U3FyX3dqcVR1UmFyc3pGeEVSZzNrYnpXWmhaMWxOYVRvTDQyLXFuY25QX1RleUFTRDdaVzAyTVlrNW4wcll1NEVzNTNkRVhydzZqdXpVb0tiV2lJVjljYnB6MGZXdw?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 04:12 AM IST",
-      "brief": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr. Covered by 7 outlets, including Chosunbiz and 스포츠조선.",
-      "image": "images/shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Stars celebrate Christmas in style as Princess and Junior party and Piers Morgan cooks for 24! Covered by 9 outlets, including Chosunbiz and 매일경제.",
+      "image": "images/stars-celebrate-christmas-in-style-as-princess-and-junior-pa.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "emma-stone-zoe-salda-a-and-more-of-mara-roszak-s-celebrity-c",
