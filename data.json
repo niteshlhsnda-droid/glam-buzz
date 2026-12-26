@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 10:24 UTC",
+  "generated_at": "2026-12-26 10:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 03:10 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "26 Dec 2026, 04:16 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 03:10 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "26 Dec 2026, 04:16 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 44,
+      "items": 98,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "26 Dec 2026, 01:20 PM IST",
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 03:52 PM IST",
+      "newest_ist": "26 Dec 2026, 04:23 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 37.5,
+      "newest_age_hours": 38.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 60.1,
+      "newest_age_hours": 60.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_age_hours": 19.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -144,26 +144,25 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 03:54 PM IST",
-  "story_count": 12,
-  "us_count": 8,
+  "generated_at_ist": "26 Dec 2026, 04:24 PM IST",
+  "story_count": 10,
+  "us_count": 6,
   "uk_count": 1,
   "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 4,
     "editorial": 2,
-    "celebrity-style": 5,
-    "designer": 1
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "this-is-what-the-golden-globes-red-carpet-looked-like-in-200",
-      "headline": "This Is What the Golden Globes Red Carpet Looked Like in 2007 - Who What Wear",
+      "id": "photo-bang-jeemin-shows-goddess-like-beauty-on-kbs-awards-re",
+      "headline": "[Photo] Bang Jeemin Shows Goddess-Like Beauty on KBS Awards Red Carpet - 매일경제",
       "summary": "",
       "date": "2026-12-26",
       "region": "US",
@@ -174,24 +173,38 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Who What Wear",
+          "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFFJVHdNaHp4ci1JME4wUFpsQjJlQ0ZOUGJOcnlDY2ZlRXVEXzNfRU1ZNGFCQ0owTnVXSVpqdUZqQU5nQ1kxRUsweHAzVUtYTHFEXzM5bmJOSmdiSnltVDNNSl9VSlpnX2xQT2JjZFNMWDhLMTgyRXh0Yk44MVdaYVdpWU9ocVFUMHg4U1hSUkY0TUt3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XM1lRV1pRSzRuT3NQb25FNHN5Q016ZkZ2WTNaUXJPTWpmUTl6cWFfM2lwODVCLVA2ZHpuSVg1Z0g2ZE9lZV9BM1g0bkRqT0tp?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jcHM3YUxDZk9vclVpZ0U1dXBPc1VILUdFSDFkNTlyUUFzMV9KNDU2QzR4dDBBLTNxcnZNS1M2RmlQLW1jbnZmb2EyMUxiQkVtWkRLSURubUpWWmxRdDNYZEdwRG0?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaFVkcERqdDA0ZHM4UnhvN0ZpRHd3THV3ZWlzSmlLeFJYenJvcWN3YWxKbjhYSjlXTFFCRUpIR1BpME9SVGtTMFdZLUx0elZDaTNvWWNMdmNRLW5lMlNaaEstSnp5U1ZjRHRFVDVVZHhXczZyN2J6RUNqVmg2V2RhMw?oc=5"
         },
         {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWnItSEpQXzhUdC11N2xfVmJzczNEd2FIQXV6RlA2QXpNWmpvWVJVTExuRkFxRFRENmRsczlNYWx6a3VoOGV1ZFQ3dHhINFR4WmtVMGFpWVJTUmtTWnRoWGo0aEM2ZFk3WlBmS3JZRnZab0xaTl9hMXNB?oc=5"
+        },
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFFJVHdNaHp4ci1JME4wUFpsQjJlQ0ZOUGJOcnlDY2ZlRXVEXzNfRU1ZNGFCQ0owTnVXSVpqdUZqQU5nQ1kxRUsweHAzVUtYTHFEXzM5bmJOSmdiSnltVDNNSl9VSlpnX2xQT2JjZFNMWDhLMTgyRXh0Yk44MVdaYVdpWU9ocVFUMHg4U1hSUkY0TUt3?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 03:10 PM IST",
-      "brief": "This Is What the Golden Globes Red Carpet Looked Like in 2007. Covered by Who What Wear and IMDb.",
-      "image": "images/this-is-what-the-golden-globes-red-carpet-looked-like-in-200.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "26 Dec 2026, 04:16 PM IST",
+      "brief": "[Photo] Bang Jeemin Shows Goddess-Like Beauty on KBS Awards Red Carpet - 매일경제. Covered by 3 outlets, including 매일경제 and IMDb.",
+      "image": "images/photo-bang-jeemin-shows-goddess-like-beauty-on-kbs-awards-re.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
@@ -288,12 +301,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -321,36 +334,16 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
         },
         {
-          "outlet": "TheGrio",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlhKaVRZSGhPZDduV1A0Z3ZrTWtFaUdDaGFBYmFXYVRYcmlfd2J0Q2swcmNFS1llbmtHS1JPR3pQS3J0emFXeGZ3QXhlbF9PdGI2NjcxemJielFjbkpMcDU2TU1JSlBQYzhNVmZqRE4xN2JJQXhzQmZwMzY5dnI3ZHRaa0cyb3pyc1RVeFRBZTIyUFdyLV92SWRnWXcxYTg?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74781930/miami-fashion-aesthetic-trend-explained-2026/"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcERzUzh1NTdTTUlsTDdLX2REWkd6R01uRDFiRkVMNVo5Umd5Vks4QjNGOEVlSFVwU0hHaU1zOUNTbE1BS1FHdXhqaUhCZ3ZhdmtIaFQzRzJWQktraWN0WjcxNGtTSXR0cVJ6a3F3RHZEc29Hd21DSEhFNFd3YUs1SlBoYVZPWEw5RVRZNXk4MktlSVN6Z2hmc1hsdUhhLXdmVk5HdmhOMTI?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 12:30 PM IST",
-      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 8 outlets, including Prestige Online Singapore and Vogue.",
+      "brief": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine. Covered by 7 outlets, including Prestige Online Singapore and Vogue.",
       "image": "images/tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -413,40 +406,8 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si",
-      "headline": "How Fashion Looked to Its Own Archives in 2026 - Yahoo News Singapore",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wSnVScVJJYkg2SjBrQVE0WDlxd0sycmFGdWk2bjFMR3MzYUZnQWxLdy1GVXdBN3RDaktWUmRnb1hpemhnRGJDSEhCd1lEUUo5TVFGbGRzV1FXMXEtWXFUY0VTQkFnSndiYTRWUDFERE5qZFFCTzc4MkFnUkR3QQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:31 AM IST",
-      "brief": "How Fashion Looked to Its Own Archives in 2026. Covered by Yahoo News Singapore and WWD.",
-      "image_credit": "WWD",
-      "image": "images/how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da",
-      "headline": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr",
+      "id": "jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as",
+      "headline": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE",
       "summary": "",
       "date": "2026-12-25",
       "region": "US+UK",
@@ -460,21 +421,6 @@
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzNBM3NjWHhjZ1JPcHlqTUVhOUotZUNvTHJpMU1jXzhkMVBMcUo4dFZDRDZyUGpCZ1ZnSUI2Q080d1ppZ016Yng3dEtOS01NWE40WEprUWsySWFZQjhFdU1IR0gxQm5SOG9LZzZ4ZWNOem1jUmY3NUlOUGNFUEp0ZHFoNkF3LVpO0gGcAUFVX3lxTFBtN3NsVkZqS2FUZjRWYzlWYVlzZEFhdjJzRngtTHpXeHozdTBjNng4UzNXeVRxOWQtMmNwRTZoZGtKWUFVRk9Nc0JXVWZlRDFzVS13VThST3NvYkFzZVBvQ2s5WFNOU3ZGa1VCeUJ2cDAzQjRNRHpKSjBBR2NfSjlwUnBsRlkxNjZWZldjcXpJS1JaVDZGSUdNV05nSA?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM0hIVVRfTXZBVklyUER1R2VwRTEwMGZiMU1fazNQU2NfS0lFRW1DLWtCUXZRNEVkTU9UaHptdUJaQXpSOG14aXFFQ1R6eWxudzZ0bk9yZEpJSXI2Q1dQUGdUNGNJTkVJY0dKb3Rmd05SRENpdDdLXzA1UEJkVV9la0hlb9IBlwFBVV95cUxOSU90VEhBNllLYktmSUZwRHUtd2pwckhmME5xVjN1OF9EcVVmY0tzTXlFWVlyaUU1WElZeVZHNzFfUDQ4emtJMUIzUS0tcGlDSXRpNjQ0VzZvbzdMYm5MbHJiLWZQVEl1amtiNEV1OHctTmtjcU9FeUZRZTBldVM4NFc1MDRDWmVweGN1V3dDZEJwb3pMTW1v?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
-        },
-        {
-          "outlet": "The Korea Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -542,16 +488,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U1BCc1FyOENUTTRFa29YWnFvTmU1SEVvZnh2NE5jSndrcFNNaDJTa09Jdy1pdG45ekotdWRuLXlDeHk2RWFPZlJFX2IzOXJsU1dSMQ?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10R1RnczZzeGMzdWhoNlU4QTg4YkpHRkloSklJS29obnVpZ1VYdnVZSEhKemFIWWt2ZXl3SXRRV0lEd2dRZjhMd3NnTmxCRWk4RDdsZg?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yOXRXQzZKM0NSM3lQQWIzU1Q0T0VOVWoxVnE4TXh2SEZjTkRwZDdaR2VPOGxDXzlTdUVyaGpHaUhyYXhoWHdWeGJkX0thMlZua1F1YWNCaFZxRTlTdnVEWGpZbWRpVHlpckE?oc=5"
-        },
-        {
           "outlet": "news.sbs.co.kr",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzU1N5YUgtVmt0RUdvd3BoOXpyMDdXUUI4R0Y3ZWxZaXNta0Q1WDdxSk1oM1ZVOWYxcWRoVHNMblBtdWNBSXR5VklXa3hzZGlDT3ROdXdpX3Q2bVVWS3R0OU9Ub1dWQQ?oc=5"
@@ -585,14 +521,24 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb013bWFvalphWE5TbTA5Z092ei10b2w4ZTIxMzFldUkzUlhONTZnZ2pjWlg2cEJzdm85ekZ1MjkxTmtRc3hEdGJocnM1emNhQTktb09QY1pLVk5WMHVxWXVnQjNlREJEbFlCMUpCQjNQR1FQVVFIWHB0Zjd3MVZZN05oNA?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYndLTkV1a3ZGMFlLY01XdFBlTG8tSlNHdnBhU3h5ay1GSVc0QWQxNVRuUXVqZlYwZlY1d19Ra2hTX0kzZy02bklIVzBfQjhQazdpdjdlWXhSNVVjUkVUZVVlZ01FVFVod2pSRW95dGFRQV81TEktajBDVUktLUVJQ2d1WQ?oc=5"
+        },
+        {
+          "outlet": "The Korea Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13T1hYbmkzekZXSzNjUEdQbFZGa0w2X0gyNkp1c21iYXE0Mk5FYTFNZXpFamY5bmpCaUo2OXdxRzVHV1Y1RUpOVFlHYUNrU2gySUZmMWZpVQ?oc=5"
         }
       ],
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 04:12 AM IST",
-      "brief": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr. Covered by 7 outlets, including Chosunbiz and 스포츠조선.",
-      "image": "images/shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da.jpg",
+      "brief": "Jisoo walks Gayo Daejeon red carpet as host, reprising SBS assignment after nine years - t2ONLINE. Covered by 7 outlets, including Chosunbiz and 매일경제.",
+      "image": "images/jisoo-walks-gayo-daejeon-red-carpet-as-host-reprising-sbs-as.jpg",
       "image_kind": "photo"
     },
     {
@@ -784,38 +730,6 @@
       "image": "images/the-8-biggest-accessory-trends-defining-2027.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "we-had-to-go-crazy-emily-in-paris-s-costume-designer-on-the-",
-      "headline": "“We Had to Go Crazy”: ‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale - Vogue",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QdWpwTm0xRXlmZVdpRkVUNC1QU09pOVNBb3JaOEdIZXE0QkN5S3JCSV9BR3JheWRzeWNoZGxvWk1HUGY5c25aVHlZVkJIUFVKVGxtQzRsUXo3YmhjN1FhU1R2eEFLOW9jTE1vaV9XUHVQdw?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74763867/emily-in-paris-season-6-best-outfits/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 12:16 PM IST",
-      "brief": "“We Had to Go Crazy”: ‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale. Covered by Vogue and Elle.",
-      "image_credit": "Elle",
-      "image": "images/we-had-to-go-crazy-emily-in-paris-s-costume-designer-on-the-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
