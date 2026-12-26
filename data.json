@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 13:54 UTC",
+  "generated_at": "2026-12-26 14:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:19 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "26 Dec 2026, 07:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:19 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "26 Dec 2026, 07:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 99,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 42,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 03:59 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "26 Dec 2026, 01:20 PM IST",
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 06:31 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "26 Dec 2026, 07:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 06:31 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "26 Dec 2026, 07:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:23 PM IST",
+      "newest_ist": "26 Dec 2026, 07:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "26 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 41.0,
+      "newest_age_hours": 41.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 63.6,
+      "newest_age_hours": 64.1,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "26 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:45 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "26 Dec 2026, 06:00 PM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:13 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:04 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 07:24 PM IST",
-  "story_count": 8,
+  "generated_at_ist": "26 Dec 2026, 07:54 PM IST",
+  "story_count": 7,
   "us_count": 3,
   "uk_count": 0,
-  "us_uk_count": 5,
+  "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 2,
+    "red-carpet": 1,
     "editorial": 1,
     "celebrity-style": 4,
     "beauty": 1
@@ -166,7 +166,7 @@
       "headline": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -174,9 +174,24 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Chosunbiz",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxeGtveUpXWEdoRTd2SWVpRTRxXzNSY0t6b0JOeHVuX251c3FTdDlTQnlleWp0WFJvZC0tWmpqNGo5NGd2RjUwTWF2ak9XbHE1WXl1N05mU252ZV80bDNZbTM4dVZxOFJGbWEwanRSQXh0SFp0R2Zz?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLd0NVajdWcWJDOVpUeUxIX2JiNWYxNncwYmwxb0EwZHB4Mlg1NXpmdTJqa0xBVm9rMmFWUGhyMnJKc2xBX0pMV0thbWZWcktKS0ZDUnVDcUUxeVotNE5ZYVB0bmpxblN3YzZCdXhUYndLYUVJdk1z?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -249,11 +264,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EZXFqcS1obUxGb3hoNzlHc3B3ZlRoT21nMmFEMmUybU9GUy1BXzZvUWhVTEtaVGtVWUY1VWIyRlFySU42LXJabUVDVnNWYkVOX0poRklwOEdGS1g3bmdKTklKRUoycmVaZlVSR0tLS05FNFgybmRBRg?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc2l1MjlHYTZ0bjEwZGpKSC1XWHBVZXRORlhILVhrNU1QQjhKUDJ2WmNwcUs4NjQ4VGdEWlM3TlVxRWlaSEpMOEdGbjRLU2tXRU1BQQ?oc=5"
-        },
-        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95ZlZGWmdLVWc1VHZ0cjZXeXdvNUUtWS1nLTBfVnU4bWNMY05CMXE2NDFYM2FLMTFVakNRR0JBY3FRX1BOeHhYYzJqbHU1MGRCd0hXVWpSeWhXM0t2bjRGOThXV0JVRzVxbUhORDNZU2dTOGh0QnRQUg?oc=5"
@@ -264,11 +274,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiN2R3eVRaaUEzZm13alRSai0zaVdhNkxERFlkcExIdy1QSTJyQzRpY0RKbjFjeFVkOTVLSG11c1FRLXNGdDNHYzN3RmQ5eDBGVThSMnpPazZYSlFmR0pOa282ZFJUcG0ycXRGLXZncFN5bjhzMFdXZg?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zWFp3alZnYlNWdFcyYnlyNkFNNUhSTjZuZWxpNV9aNUUzMFBhemg5RUJFQUwyb284dWJQUERyVE5laE5TMTNpdVJoc3JncGhHY3RaRVBpUmNWVGxIUWM2X0NfbFpnT3lFWXBwQVRza0ZRODBHVmIzRw?oc=5"
-        },
-        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnF6alplNzBVQldZbkgwTVUzQ1JOSUU1UTd3ekNFczVacUJ1eExoWWZNQi1Oem51Z0xjV1dSRkl6LWZ2UHZKMkdSbjZib3B1dFZ5TDNjZWNSRTlFN1FIWW5XSlBGTnNFeV84RnQ2ZWttQzdaWnhSWEZMRDY2ckFoT3ZDMNIBlwFBVV95cUxNNUNyMThZd0J1aG9xWnJFbEdHdVRVV1UwdU5pOVBMOUJnZ1ZVZi1nZDRNUHVlUW05N1BUY1BhWnZQYnRrd0JKX3ZZcnhsMjNfV3d5RGVuRWhhWVZWQlBQUUttaXRNUEkyXzBkUHZoV2hxNGZ4WEQ1NElBVmJhM0dzN1JkS2NRNjEyaHVsdDJDTFIwczREWG5n?oc=5"
@@ -276,12 +281,12 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eG55dVVMeDl1ZmdxTnJfWE45TUcxSGtaRnEyaFpiVjFRRlQ2ZkUzM0p3Y1pLWkNXMWlYZW80MUNtLU5OeDBTelhXcl91UTBzaVlsa2FtbTh0NEc5WWZPb3dkb3dqZFdBdkFlS2ZIZW5wRmNBbUEyRA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0p4TWxGRHl2S05BTzF4eEMtMnpibnFfazFRczBnaGhpQWE4WUc2WVF2UG1HUDloN19rcUZ5WC1WWDZ6OG1DbHMwMFdBUGhoUGlhUkl2d3ZVM3d0MmZlUWtwV2lBT25sbV8tSDN6R2hrSTRxcFlucQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuMldGeFdCQ3VuYVR1cGdHeFg1V1NCWklmbkI2aXpaSXBtZXJrOFZ5RVUyTXk3MUlMZ1Fod2FyZzRVMmtwRnR4MGkxakRyOHp0YmdEYXJkVG1pdHJJSmQ0c3lHWldIV0VfNzlsWmFtc19DOWlXYXhHdQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eG55dVVMeDl1ZmdxTnJfWE45TUcxSGtaRnEyaFpiVjFRRlQ2ZkUzM0p3Y1pLWkNXMWlYZW80MUNtLU5OeDBTelhXcl91UTBzaVlsa2FtbTh0NEc5WWZPb3dkb3dqZFdBdkFlS2ZIZW5wRmNBbUEyRA?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -299,41 +304,26 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
-          "outlet": "매일경제",
+          "outlet": "Chosunbiz",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRGRQTThBczNBRk53c1Z5WmJSYnVfdElWU3NvN0xBOTV0YUVZRDVKcjJCUFlWUEZaLU8zdDVUZzNFOG9BaHpIOWdNVmc0TjJ3?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxeGtveUpXWEdoRTd2SWVpRTRxXzNSY0t6b0JOeHVuX251c3FTdDlTQnlleWp0WFJvZC0tWmpqNGo5NGd2RjUwTWF2ak9XbHE1WXl1N05mU252ZV80bDNZbTM4dVZxOFJGbWEwanRSQXh0SFp0R2Zz?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLd0NVajdWcWJDOVpUeUxIX2JiNWYxNncwYmwxb0EwZHB4Mlg1NXpmdTJqa0xBVm9rMmFWUGhyMnJKc2xBX0pMV0thbWZWcktKS0ZDUnVDcUUxeVotNE5ZYVB0bmpxblN3YzZCdXhUYndLYUVJdk1z?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
         },
         {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45bVp0T1k2MERfRHRkYkdBTWJhSElNYWxtUUlmcGdwOVRWNjZmWEdNaHFuTUlzMUpIZUtqV29sdHd0cUhQVDRZa0pJMmxyN05ObU5sY1Z2cy1lSndMRGRCWVNJU3ZEWWRmTEtiZE5tNFdWV0JsdnlR?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 07:19 PM IST",
-      "brief": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 3 outlets, including Chosunbiz and 매일경제.",
+      "published_at_ist": "26 Dec 2026, 07:41 PM IST",
+      "brief": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 3 outlets, including 스타뉴스 and Chosunbiz.",
       "image": "images/kim-jae-joong-shiho-yano-attend-2026-kbs-entertainment-award.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -351,19 +341,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Metro.Style",
+          "outlet": "USA Today",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHkyWEpPU1NTcExVTm0tMXJJLVJVeXRpT2I3REFPb0gzRERjaEsyV1YtMFRrZk16bkdrS1FELUVybHh2V0xHcHdnRWxMNGhpR0tLbHRqUFN0RHh1Z2sxNzBaVGNUTVZvbjJnMGpCT0Jab3U1Tm9EZzlwMHQ4S0duSnZsSXRveC1vLWc0VDZaWENjQXlrQlA5Y0t0NmZpYXNSOUV4Ng?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1AtVjNQOTdtakFvdGFuZjRCQkd4bW9jNjloNU5UVE5xU000WlhaTGJDVWNZY1dhZ2c5U2xsZnI0eVhqdHRoTkNpeVowZE44MDlScVZSbU5yRkZOYkNKVC1SQ3cxSXVRLVBzeV9OZlBval9IUmtsQzFUNVFja1pCSUEtdmlNQWdxbVpzQ3UyNDcwZHQ3VDJ2NWlhdXBJb0YtVlkwaVNOX0FxRS1pMnVUR3c1VE5rOU9BYUlPQ055QmpWZkRfcGlYSkRrVQ?oc=5"
         },
         {
-          "outlet": "RTE.ie",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTRUSFlWZzVwcXBkQXlsMkRkckJBSWFmbmUtdnQxZ29Xb29ST0pQdVRrZHctMTZCdk1fSGF6VU5meTdBWjk3WjJMQUVPZ1NBVDF1Y0FiWHExWDJmd18weTVQTnhmUXcxLWZWb1YwWXVxLXhCaHJhbzU2LVFNTXE2OWRFQnJ1M2N4azA2QlA4UlhtcVF5V1NzbTFtd1RPckFaRFBzX1piNnJDT1Y0TjRVRTBfWkFVOWVw?oc=5"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01eXFQV214c1M5dENERnVRSmphS0FDczBaa0VIek5TODdwYk5lRXZaZ0YxV0NKQWxIcW91WDdqY1pKOFRUVW1FUE5pdDMzMjdpYTVpblMtNFBTTUkxbEtNcklxanpvcjNKb1F6cmlMLU1ZVGpPdFZaM2Z3?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -396,24 +381,9 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSeUNORUVGQ1lZMzhmbzJmWUxsb01JMkV2VWdlTWQ3Z24tSzFFSGM0akpFUUFQbThrUEpTYnlsT0VXOUgyRFpIVGtOc3d2LXhnUXJlWGhvOGY2enJuZVZIdjdHVnpkVmZTM0pvTTZmS2g?oc=5"
         },
         {
-          "outlet": "ELLE",
+          "outlet": "Prestige Online Singapore",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        },
-        {
-          "outlet": "TheGrio",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01eXFQV214c1M5dENERnVRSmphS0FDczBaa0VIek5TODdwYk5lRXZaZ0YxV0NKQWxIcW91WDdqY1pKOFRUVW1FUE5pdDMzMjdpYTVpblMtNFBTTUkxbEtNcklxanpvcjNKb1F6cmlMLU1ZVGpPdFZaM2Z3?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNDajdudDZVbkJoUmRVZnlNc2tDV3NGQ0VJSnhNaE9iWDlnU2tlNFlOUHc4Rkh3ZjJ3ZjFFb3o2bVpuUzc0Mno0ZHlnRGItUG9HTTVTWjRDTC1DYWRRRWIyQkVrYWYzdUY2RTRHdmxybWhtWVpoRmZ4SURqMmhVLVByQkNFTncyRnRwUDhQWWtVVTRNV3loNlJ30gGfAUFVX3lxTE1tb05Gb0pzQ1diMEtfNXFia1pZZVBaemRvaG5Id3hiQ3VoTmZGRmx1WjFfc1dPMl9DOTd2TWV2WTl3bS03QUREdk1XUkZZcFhDMF93N2JKQXdkd0ptWXpIeERkZXlXazZ3NDQ4V0Fpc29sOU5GeG84MnR4UHVKYjNWM2c2d0NrRDc2bHFGeTN1Qm9tQlVZZFM3bkdiR0pvVQ?oc=5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -451,16 +421,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         },
         {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1AtVjNQOTdtakFvdGFuZjRCQkd4bW9jNjloNU5UVE5xU000WlhaTGJDVWNZY1dhZ2c5U2xsZnI0eVhqdHRoTkNpeVowZE44MDlScVZSbU5yRkZOYkNKVC1SQ3cxSXVRLVBzeV9OZlBval9IUmtsQzFUNVFja1pCSUEtdmlNQWdxbVpzQ3UyNDcwZHQ3VDJ2NWlhdXBJb0YtVlkwaVNOX0FxRS1pMnVUR3c1VE5rOU9BYUlPQ055QmpWZkRfcGlYSkRrVQ?oc=5"
-        },
-        {
-          "outlet": "Prestige Online Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWNDajdudDZVbkJoUmRVZnlNc2tDV3NGQ0VJSnhNaE9iWDlnU2tlNFlOUHc4Rkh3ZjJ3ZjFFb3o2bVpuUzc0Mno0ZHlnRGItUG9HTTVTWjRDTC1DYWRRRWIyQkVrYWYzdUY2RTRHdmxybWhtWVpoRmZ4SURqMmhVLVByQkNFTncyRnRwUDhQWWtVVTRNV3loNlJ30gGfAUFVX3lxTE1tb05Gb0pzQ1diMEtfNXFia1pZZVBaemRvaG5Id3hiQ3VoTmZGRmx1WjFfc1dPMl9DOTd2TWV2WTl3bS03QUREdk1XUkZZcFhDMF93N2JKQXdkd0ptWXpIeERkZXlXazZ3NDQ4V0Fpc29sOU5GeG84MnR4UHVKYjNWM2c2d0NrRDc2bHFGeTN1Qm9tQlVZZFM3bkdiR0pvVQ?oc=5"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
@@ -469,18 +429,13 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcERzUzh1NTdTTUlsTDdLX2REWkd6R01uRDFiRkVMNVo5Umd5Vks4QjNGOEVlSFVwU0hHaU1zOUNTbE1BS1FHdXhqaUhCZ3ZhdmtIaFQzRzJWQktraWN0WjcxNGtTSXR0cVJ6a3F3RHZEc29Hd21DSEhFNFd3YUs1SlBoYVZPWEw5RVRZNXk4MktlSVN6Z2hmc1hsdUhhLXdmVk5HdmhOMTI?oc=5"
         }
       ],
-      "source_count": 10,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 06:31 PM IST",
-      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 11 outlets, including Metro.Style and RTE.ie.",
+      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 6 outlets, including USA Today and Vogue.",
       "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
@@ -536,69 +491,6 @@
       "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si",
-      "headline": "How Fashion Looked to Its Own Archives in 2026 - Yahoo News Singapore",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wSnVScVJJYkg2SjBrQVE0WDlxd0sycmFGdWk2bjFMR3MzYUZnQWxLdy1GVXdBN3RDaktWUmRnb1hpemhnRGJDSEhCd1lEUUo5TVFGbGRzV1FXMXEtWXFUY0VTQkFnSndiYTRWUDFERE5qZFFCTzc4MkFnUkR3QQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 10:31 AM IST",
-      "brief": "How Fashion Looked to Its Own Archives in 2026. Covered by Yahoo News Singapore and WWD.",
-      "image": "images/how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "emma-stone-zoe-salda-a-and-more-of-mara-roszak-s-celebrity-c",
-      "headline": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet - Yahoo News Singapore",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWYzNGNtdFFIbWpXSFl6OHJhOXFvdUZrQ0RzUmFueTAzYUVVMXVCcFc3LVg5R3NuVlNra3p3NUlkWUtKT2tlLU5WLTYwQV9NQnFqaGdKS0I3LU5MbXhITW9XSzVQSGpLZmVFcmxCaHo5eklhd2IzbUNqTUhKb2FKb1lSbk5VN3ZKQXF1Q0RWdmdlajR3Q0VMMFRQTjl0QU1MemZacUZkWjV1TTB0bnBNdXBYQVZHNXk3dGhURQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo News Singapore",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXVVpKWVpmR3d2Sjdfc0J6VWs5MUh6M0F2QVBTX2NxSXd3RHVoV09rOVhrWVVkdS1Ea1JVek5ZT2lwUHJuZEVVR1M1elJXQlJ3dV9jdFhROFgzUDZjbTNKbU5xQTlVM3FVVkRBTFYyZWlBeWhf?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 11:18 PM IST",
-      "brief": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet. Covered by WWD and Yahoo News Singapore.",
-      "image": "images/emma-stone-zoe-salda-a-and-more-of-mara-roszak-s-celebrity-c.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "kate-middleton-arrives-in-style-for-christmas-morning-servic",
@@ -688,6 +580,37 @@
       "image": "images/purple-lips-and-fake-piercings-all-the-beauty-secrets-behind.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
+      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
+      "summary": "",
+      "date": "2026-12-24",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "24 Dec 2026, 10:35 PM IST",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
+      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
