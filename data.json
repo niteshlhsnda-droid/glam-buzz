@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 09:24 UTC",
+  "generated_at": "2026-12-26 09:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 02:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "26 Dec 2026, 03:10 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 02:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "26 Dec 2026, 03:10 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 99,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "26 Dec 2026, 07:33 AM IST",
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -35,26 +35,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "26 Dec 2026, 07:33 AM IST",
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 02:50 PM IST",
+      "newest_ist": "26 Dec 2026, 03:20 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 36.5,
+      "newest_age_hours": 37.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 59.1,
+      "newest_age_hours": 59.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -144,22 +144,53 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 02:54 PM IST",
-  "story_count": 9,
-  "us_count": 5,
+  "generated_at_ist": "26 Dec 2026, 03:24 PM IST",
+  "story_count": 10,
+  "us_count": 4,
   "uk_count": 1,
-  "us_uk_count": 3,
+  "us_uk_count": 5,
   "category_counts": {
+    "red-carpet": 3,
     "editorial": 2,
-    "celebrity-style": 4,
-    "red-carpet": 3
+    "celebrity-style": 5
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "this-is-what-the-golden-globes-red-carpet-looked-like-in-200",
+      "headline": "This Is What the Golden Globes Red Carpet Looked Like in 2007 - Who What Wear",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Who What Wear",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFFJVHdNaHp4ci1JME4wUFpsQjJlQ0ZOUGJOcnlDY2ZlRXVEXzNfRU1ZNGFCQ0owTnVXSVpqdUZqQU5nQ1kxRUsweHAzVUtYTHFEXzM5bmJOSmdiSnltVDNNSl9VSlpnX2xQT2JjZFNMWDhLMTgyRXh0Yk44MVdaYVdpWU9ocVFUMHg4U1hSUkY0TUt3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWnItSEpQXzhUdC11N2xfVmJzczNEd2FIQXV6RlA2QXpNWmpvWVJVTExuRkFxRFRENmRsczlNYWx6a3VoOGV1ZFQ3dHhINFR4WmtVMGFpWVJTUmtTWnRoWGo0aEM2ZFk3WlBmS3JZRnZab0xaTl9hMXNB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 03:10 PM IST",
+      "brief": "This Is What the Golden Globes Red Carpet Looked Like in 2007. Covered by Who What Wear and IMDb.",
+      "image": "images/this-is-what-the-golden-globes-red-carpet-looked-like-in-200.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "tired-but-wired-here-s-why-l-theanine-might-be-worth-adding-",
       "headline": "Tired But Wired? Here’s Why L-Theanine Might Be Worth Adding To Your Supplement Routine - British Vogue",
@@ -360,14 +391,14 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da",
-      "headline": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr",
+      "id": "stars-celebrate-christmas-in-style-as-princess-and-junior-pa",
+      "headline": "Stars celebrate Christmas in style as Princess and Junior party and Piers Morgan cooks for 24! - The Mirror",
       "summary": "",
       "date": "2026-12-25",
       "region": "US+UK",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -454,12 +485,12 @@
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10R1RnczZzeGMzdWhoNlU4QTg4YkpHRkloSklJS29obnVpZ1VYdnVZSEhKemFIWWt2ZXl3SXRRV0lEd2dRZjhMd3NnTmxCRWk4RDdsZg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16U1BCc1FyOENUTTRFa29YWnFvTmU1SEVvZnh2NE5jSndrcFNNaDJTa09Jdy1pdG45ekotdWRuLXlDeHk2RWFPZlJFX2IzOXJsU1dSMQ?oc=5"
         },
         {
-          "outlet": "스포츠조선",
+          "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlRLNV9UWHFCTkxIT0p6VTU3UFJaWUZ5QnB3MDhsdkVSN0xxWmVpYnQ2LUQtQ3gtVmZ2NnMxSXVwazZrcHpSOW9lbE5ldlk3WUNWaWV3dGNzWDJDTUdSZTU2YTd0bzZ0Zi1jWkc5T0djTFJ2M3BKaTRJb0M2RmpITTVlQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10R1RnczZzeGMzdWhoNlU4QTg4YkpHRkloSklJS29obnVpZ1VYdnVZSEhKemFIWWt2ZXl3SXRRV0lEd2dRZjhMd3NnTmxCRWk4RDdsZg?oc=5"
         },
         {
           "outlet": "news.sbs.co.kr",
@@ -500,14 +531,24 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb013bWFvalphWE5TbTA5Z092ei10b2w4ZTIxMzFldUkzUlhONTZnZ2pjWlg2cEJzdm85ekZ1MjkxTmtRc3hEdGJocnM1emNhQTktb09QY1pLVk5WMHVxWXVnQjNlREJEbFlCMUpCQjNQR1FQVVFIWHB0Zjd3MVZZN05oNA?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkVXhCcHpORDBsRE5YOE9XZ2U5MG95cWtTVGdBRjd5d1Bab3EyVUJKaE9FOElVZjZZZmVkWkMwTklwanBCWS02NXppbDg4ck9zejR3OF9ySnh0RWNpaWdYekp3Q0FjWHFHLUE4d3lQejdrdnVudGtfN3lnMA?oc=5"
+        },
+        {
+          "outlet": "The Mirror",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGdkNjhFVldtcU55UW1EWS1vYVZaYTJCd1pNZjVoNGlEOHhsaGNSOTlrWGlZRGxjZ1lrTVlZeWx1MHB4TkRJWWRXQW1mVUxlZWZxenRwczQ0NXZ6b19tMk5EcHNBVG4tLVVwcy00ZEZyMnFuS0JXX25RTTZSdVpNVlFLS0FmSGVOUmxGZG9QZFVpUkswZnRiTdIBngFBVV95cUxPaWtXVTJoVW1mTmZ4ejNVX1FleVlTVUp0enMxQ1d6NjVGOUZzamQ3LTl6b0diZnpKOUdOU29WSkd0U3FyX3dqcVR1UmFyc3pGeEVSZzNrYnpXWmhaMWxOYVRvTDQyLXFuY25QX1RleUFTRDdaVzAyTVlrNW4wcll1NEVzNTNkRVhydzZqdXpVb0tiV2lJVjljYnB6MGZXdw?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 04:12 AM IST",
-      "brief": "SHINee Flaunts 'Still Shining Visuals' on the '2026 SBS Gayo Daejeon' Red Carpet - news.sbs.co.kr. Covered by 7 outlets, including Chosunbiz and 스포츠조선.",
-      "image": "images/shinee-flaunts-still-shining-visuals-on-the-2026-sbs-gayo-da.jpg",
+      "brief": "Stars celebrate Christmas in style as Princess and Junior party and Piers Morgan cooks for 24! Covered by 9 outlets, including Chosunbiz and 스포츠조선.",
+      "image": "images/stars-celebrate-christmas-in-style-as-princess-and-junior-pa.jpg",
       "image_kind": "photo"
     },
     {
@@ -515,7 +556,7 @@
       "headline": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet - Yahoo News Singapore",
       "summary": "",
       "date": "2026-12-25",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
