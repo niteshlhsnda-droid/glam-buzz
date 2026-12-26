@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 14:24 UTC",
+  "generated_at": "2026-12-26 14:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "26 Dec 2026, 08:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "26 Dec 2026, 08:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 99,
+      "items": 97,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 6.6,
+      "newest_ist": "26 Dec 2026, 08:02 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -35,17 +35,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 6.6,
+      "newest_ist": "26 Dec 2026, 08:02 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 07:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "26 Dec 2026, 08:21 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 41.5,
+      "newest_age_hours": 42.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 64.1,
+      "newest_age_hours": 64.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 06:00 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:13 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_ist": "26 Dec 2026, 07:59 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -135,20 +135,20 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:04 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 07:54 PM IST",
+  "generated_at_ist": "26 Dec 2026, 08:24 PM IST",
   "story_count": 7,
   "us_count": 3,
   "uk_count": 0,
@@ -246,6 +246,11 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wbGpjemoteGZQS2ZqNnU4SEE1X185djA5QXpCQk9MMEVvVjl4WXF5SktEczBPTDVISGluVm91R1FKbjlxZGM0NkRhd0t4bHR2VjgwdUg0dGgxVDJSVWg3LXg0WEhOZnBMWmJEMDhmNEtSZktzUWFweg?oc=5"
         },
         {
@@ -261,7 +266,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hYzNld0JfSXV5eWY2dnRrdVJwS3NpUF9TRXZ5ZC15blZLbjNab19oUzlCcUZWOWVXaEdzN2FzV0hzMWtwNmN1LTY1ckk0YVI1R0xiNms1UE9hZGdYVElPTFpBaW11M1F0aDlkOU9kMTBMOVJ0Ty15QQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EZXFqcS1obUxGb3hoNzlHc3B3ZlRoT21nMmFEMmUybU9GUy1BXzZvUWhVTEtaVGtVWUY1VWIyRlFySU42LXJabUVDVnNWYkVOX0poRklwOEdGS1g3bmdKTklKRUoycmVaZlVSR0tLS05FNFgybmRBRg?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc2l1MjlHYTZ0bjEwZGpKSC1XWHBVZXRORlhILVhrNU1QQjhKUDJ2WmNwcUs4NjQ4VGdEWlM3TlVxRWlaSEpMOEdGbjRLU2tXRU1BQQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -297,11 +312,6 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -610,7 +620,8 @@
       "published_at_ist": "24 Dec 2026, 10:35 PM IST",
       "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
