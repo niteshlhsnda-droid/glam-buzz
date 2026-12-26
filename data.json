@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 12:24 UTC",
+  "generated_at": "2026-12-26 12:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "26 Dec 2026, 06:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "26 Dec 2026, 06:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 01:20 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:31 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:31 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "26 Dec 2026, 06:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 02:27 AM IST",
-      "newest_age_hours": 39.5,
+      "newest_age_hours": 40.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 62.1,
+      "newest_age_hours": 62.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "25 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 20.9,
+      "newest_age_hours": 21.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "26 Dec 2026, 05:45 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 6.2,
+      "newest_ist": "26 Dec 2026, 05:13 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:04 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     }
   ],
-  "generated_at_ist": "26 Dec 2026, 05:54 PM IST",
+  "generated_at_ist": "26 Dec 2026, 06:24 PM IST",
   "story_count": 9,
-  "us_count": 5,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 5,
   "category_counts": {
-    "red-carpet": 3,
+    "red-carpet": 2,
     "editorial": 1,
-    "celebrity-style": 4,
+    "celebrity-style": 5,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -166,7 +166,7 @@
       "headline": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -176,12 +176,37 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNcW1TVnJrTk1aUWhlMU01R0ZwcGEzSDU1dDY2TEJUZ0xuS01oNXQyb1JNdDh2clhaZmZFSExFOG1pN09MbENld1dreUU0Y2hXWHAzeWhrYjVjTWtVekVRYUFJdFdFc1JUSHJjVE5xTzhhbTFUbmttUA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuR2JMdFFKTXI0bk8xVFFfSjYwOWs1MVNkdWRUemFKWDJfUlVSWmo2Ym94QVZSTXpoYlpOLVB6UHpIaUdkU0hyeW10cDlCdWQ3bjE0SFZQell4eXNCLUd4ZXVXRWF2THB5VWpCSmRaYTZrNWdEVnhHVg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45SXlyNVJuQ3Flbng5US1YU0JtaXJLVlNOTThqTElaeVJ6ZlhmZ0REWmpZOVZjOXd4U0xIVndMd2w4WWlCSHJhR3Rrc2pnTWJwSzJORlVYVkhZOVZNTHU2bjY1YnVESG5oTTc5OHhOdVZTQ0hYVG5FUg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
         },
         {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Pc2s5c0xVRDlHREtFRld4VEx6ekg4OXJpekxEU1huYXp4THFnTUdvOHNZY204Z0UzeENrMTZ3QllxMDhnX3hwZzA3TDVIdGRoTmxvWHY1UFZha21iMzVnZ1U3MnJPX2pzQVFoY3pvc2VlOUpYMi1xdg?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUENjVjRNemQ1S0txUXlOZEd2bXBOOVNhUi0zQXJrS1BBNm13dHlWUEZkU1BxVFJPT3JDYnhIam9Dal9Td3FGdExrN1EwMDhwNXZwaQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -221,12 +246,7 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GT0p4TWxGRHl2S05BTzF4eEMtMnpibnFfazFRczBnaGhpQWE4WUc2WVF2UG1HUDloN19rcUZ5WC1WWDZ6OG1DbHMwMFdBUGhoUGlhUkl2d3ZVM3d0MmZlUWtwV2lBT25sbV8tSDN6R2hrSTRxcFlucQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIeFlFNDVpSTl5Tlc1V3Y5YWYxRVNGZWhWX0NabGN4MS1VeXc3cEtHTTJqY1NUWnhkdnZyMXc2QWlyQU5SZURqU1QwOW1LZ0M3U1dsb3VQX3VLRHBwb0ZrbHFjNHNFM3dMRWZVVy1YSV9aU3B0d2swQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zWFp3alZnYlNWdFcyYnlyNkFNNUhSTjZuZWxpNV9aNUUzMFBhemg5RUJFQUwyb284dWJQUERyVE5laE5TMTNpdVJoc3JncGhHY3RaRVBpUmNWVGxIUWM2X0NfbFpnT3lFWXBwQVRza0ZRODBHVmIzRw?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -236,7 +256,7 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HZjUxejIyZ0hsZFFuRzRNM2NYb1h1QlZqWlMyT1ZBeDJlTUNuaW9NbzFZZ3JPeUd5RUR2U3dMVkRnTzJ6aTdYdmNFMlhnZzBZR1RQdkNkazlCd1VYcFd2WDVreFlrcVF6TTVUS09kZHFHcHdqQnl0WA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuMldGeFdCQ3VuYVR1cGdHeFg1V1NCWklmbkI2aXpaSXBtZXJrOFZ5RVUyTXk3MUlMZ1Fod2FyZzRVMmtwRnR4MGkxakRyOHp0YmdEYXJkVG1pdHJJSmQ0c3lHWldIV0VfNzlsWmFtc19DOWlXYXhHdQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -256,7 +276,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnLVZNWjlOUnJocFNzcUw1cGZ1Z1d4bjcydGRsQm5VYmlFVjdlS1NnbXA0NWNOOWY1QjJKdFpSelI0Vm1TT1hpQnFfYnVxblNMaTdWU1RoTTVqVHpnNmJ5akxTczZQQ2dxZDFWbDZtY1luUFVwWTdZUw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -272,15 +302,21 @@
           "outlet": "Who What Wear",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFFJVHdNaHp4ci1JME4wUFpsQjJlQ0ZOUGJOcnlDY2ZlRXVEXzNfRU1ZNGFCQ0owTnVXSVpqdUZqQU5nQ1kxRUsweHAzVUtYTHFEXzM5bmJOSmdiSnltVDNNSl9VSlpnX2xQT2JjZFNMWDhLMTgyRXh0Yk44MVdaYVdpWU9ocVFUMHg4U1hSUkY0TUt3?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFc4eTNwaHhPSDZhbDZDWENRNlFaT1hvR3JOT3FVdlVHLUdSMVFaR2U5M2N3QkFqS1NpakRrNXNwNHBzdUJ4ZUpjRGNlejQ5UnFfOXFIbUdubm8zMi1yQkNFci1iTTN1TlFYOUdZbV9oSHZVYlRFVE1rLVBud3lTVVVIQ2lxZUFxVDVhUC1ZQ0x1WmM2MlRyOVRRMG9EWFZ0Uk8xeXJULTZrZkwwcWc?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 05:49 PM IST",
-      "brief": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 4 outlets, including 스타뉴스 and 매일경제.",
+      "published_at_ist": "26 Dec 2026, 06:06 PM IST",
+      "brief": "Kim Jae-joong, Shiho Yano Attend 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 5 outlets, including 스타뉴스 and 매일경제.",
       "image": "images/kim-jae-joong-shiho-yano-attend-2026-kbs-entertainment-award.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
@@ -303,6 +339,11 @@
           "outlet": "Prestige Online Singapore",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxNR3VWc3BieDVIR0NvWF92aHdRR0Q3M3pvNV9QSHF6TkExNnBmV1ZoU3hqRFgwdWlYQUhGQXZmcmxiQzRUWm8ySERqUDhuMkFPS0lOS2VhVzdTandEam4tSWRQSU1fYy1POXlWM1VsZ0dYZ1lXcHc3amFmd1U1SDRlcThSWVpfQnc3M1A2YWsxc3F3NjJHbdIBngFBVV95cUxOVlRzeWk5cnhUd2xra0QyR2RpWl9vc1pabURVZVkxS25VcnoteG95VnJUSXVwRE1VcEZSMGJKTlBEdXAwS0xBdmY1QWhfZGtQYk14SHR4MlVNU2NBYkxkd0NNQVUtLUl0ZXFEOGdZejZkMjlGaGVQYlZRX3haNEE2aWdkSzNIX2k1WTdFM2lBS0d1REVpaFpFZXlTYVhTZw?oc=5"
+        },
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTRUSFlWZzVwcXBkQXlsMkRkckJBSWFmbmUtdnQxZ29Xb29ST0pQdVRrZHctMTZCdk1fSGF6VU5meTdBWjk3WjJMQUVPZ1NBVDF1Y0FiWHExWDJmd18weTVQTnhmUXcxLWZWb1YwWXVxLXhCaHJhbzU2LVFNTXE2OWRFQnJ1M2N4azA2QlA4UlhtcVF5V1NzbTFtd1RPckFaRFBzX1piNnJDT1Y0TjRVRTBfWkFVOWVw?oc=5"
         },
         {
           "outlet": "Prestige Online Singapore",
@@ -420,14 +461,14 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
         }
       ],
-      "source_count": 8,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 05:31 PM IST",
-      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 9 outlets, including Metro.Style and Prestige Online Singapore.",
-      "image_credit": "Elle",
+      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 10 outlets, including Metro.Style and Prestige Online Singapore.",
       "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "the-best-movies-of-2026-according-to-very-opinionated-glamou",
@@ -566,46 +607,35 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "treasure-fills-the-red-carpet-with-waves-at-2026-sbs-gayo-da",
-      "headline": "TREASURE Fills the Red Carpet with Waves at '2026 SBS Gayo Daejeon 30th' - news.sbs.co.kr",
+      "id": "these-8-celebs-were-our-style-stars-of-2026-and-are-expected",
+      "headline": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027 - Coveteur",
       "summary": "",
       "date": "2026-12-25",
       "region": "US+UK",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "news.sbs.co.kr",
+          "outlet": "Coveteur",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tTmdjaF9lbXYwMDl1VVVTZG9uQVlNc2VlME1FdElvUG5IQWFDR0xGVVhOUElyNDliclRmbDFFSkdmUGtDV196LUJ6QUltMExDbk1PSllrNEpSM3hDNFQzLWJyalRQUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14YlZjbUdyc21aZFduWFpxUHdxT1J1aEs4NllsTy1iZ1ZSZV9FanhTTS1GTW1sdWRxQUJfM2luVVg5bVhaWTd3TGR5NE9EeGhBdmFHVWZZV18?oc=5"
         },
         {
-          "outlet": "Soompi",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTVyTG1rZFp0X3RBUE5QRjVJUFZ5eGg3TW9RazZ1THNISGxLTTVmcWg2QUJJRVljYVl6N2IzYUF2Rzh3bF9hSmxZMmsxY0txNTVDV09zRmtycXJqczhvSjNHLUR0WVBHSWZMcmZPQjBoSkRwZ3VpRkxybHlmd2d3WjBnSm8xUXRxRFB6ZjExaGpwaGRqd1ZXWlpQeW44UUdnemduWFpxb1Y3LW8taC1aRzh3NVVvT3M?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2pZUmdSMkptTU82ZVRkZGE5bHVaT0ZQbjFrSmYxdm11V2JpbDE0MmRzR1FBaUdtYWZkanN3bkVBdzNKRGVNN3oyamQwTVRXMFkxTnZUQ1o0N0VObEh6YnRxQ2F4Zk5kZkxaTFVRMmxNbGc4emprS2Zyekt0MVg0aGhtQQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb013bWFvalphWE5TbTA5Z092ei10b2w4ZTIxMzFldUkzUlhONTZnZ2pjWlg2cEJzdm85ekZ1MjkxTmtRc3hEdGJocnM1emNhQTktb09QY1pLVk5WMHVxWXVnQjNlREJEbFlCMUpCQjNQR1FQVVFIWHB0Zjd3MVZZN05oNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnI3LThFMlNnRTJvVV82Y2l5ZC1Kbms4emtoM1hOTFRPQjBMb3Q0RUt2WUgwWWdMS3NoX2hEYWJrQ3kweXdWWjktVVJiX2JzRWg2S1VGdUNWOXpTTVF0cjVfbDVrVmZ5OF9Tbl9aS3NhbkY2TWZFVElpemVISWR5QnZjSW5GWVNYbkk5azljNFItUUo4WFQ4RHVhX1VGdzBTazQ4Mnd3?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 05:20 PM IST",
-      "brief": "TREASURE Fills the Red Carpet with Waves at '2026 SBS Gayo Daejeon 30th' - news.sbs.co.kr. Covered by 3 outlets, including news.sbs.co.kr and Soompi.",
-      "image": "images/treasure-fills-the-red-carpet-with-waves-at-2026-sbs-gayo-da.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "25 Dec 2026, 07:30 PM IST",
+      "brief": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027. Covered by Coveteur and Yahoo.",
+      "image": "images/these-8-celebs-were-our-style-stars-of-2026-and-are-expected.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "purple-lips-and-fake-piercings-all-the-beauty-secrets-behind",
@@ -641,7 +671,8 @@
       "published_at_ist": "24 Dec 2026, 11:45 PM IST",
       "brief": "Purple Lips And Fake Piercings: All The Beauty Secrets Behind Emily In Paris’s Big Send-Off. Covered by Vogue and British Vogue.",
       "image": "images/purple-lips-and-fake-piercings-all-the-beauty-secrets-behind.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-8-biggest-accessory-trends-defining-2027",
@@ -672,7 +703,8 @@
       "published_at_ist": "24 Dec 2026, 04:30 PM IST",
       "brief": "The 8 Biggest Accessory Trends Defining 2027. Covered by Vogue and Elle.",
       "image": "images/the-8-biggest-accessory-trends-defining-2027.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "victoria-beckham-s-wraparound-gym-bun-doubles-as-an-elegant-",
