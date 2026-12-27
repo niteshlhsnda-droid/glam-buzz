@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 11:54 UTC",
+  "generated_at": "2026-12-27 12:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 96,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 42,
+      "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "27 Dec 2026, 05:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "27 Dec 2026, 05:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:20 PM IST",
+      "newest_ist": "27 Dec 2026, 05:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 18.3,
+      "newest_age_hours": 18.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 85.6,
+      "newest_age_hours": 86.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 19.9,
+      "newest_age_hours": 20.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:05 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "27 Dec 2026, 05:00 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 16,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 4.8,
+      "newest_age_hours": 5.3,
       "error": null
     },
     {
@@ -144,91 +144,25 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 05:24 PM IST",
-  "story_count": 8,
+  "generated_at_ist": "27 Dec 2026, 05:54 PM IST",
+  "story_count": 6,
   "us_count": 3,
-  "uk_count": 1,
-  "us_uk_count": 4,
+  "uk_count": 0,
+  "us_uk_count": 3,
   "category_counts": {
-    "celebrity-style": 3,
-    "editorial": 2,
-    "red-carpet": 3
+    "editorial": 1,
+    "red-carpet": 3,
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "the-best-movies-of-2026-according-to-very-opinionated-glamou",
-      "headline": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/best-movies-of-2026"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 12:36 PM IST",
-      "brief": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors. Covered by 5 outlets, including Vogue and Harper's Bazaar.",
-      "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "kickstart-the-new-year-at-these-5-vogue-approved-wellness-re",
-      "headline": "Kickstart The New Year At These 5 Vogue -Approved Wellness Retreats - British Vogue",
+      "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
+      "headline": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day - British Vogue",
       "summary": "",
       "date": "2026-12-27",
       "region": "US+UK",
@@ -267,16 +201,101 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/best-movies-of-2026"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 12:30 PM IST",
-      "brief": "Kickstart The New Year At These 5 Vogue -Approved Wellness Retreats. Covered by 3 outlets, including Metro.Style and British Vogue.",
-      "image_credit": "Harper's Bazaar",
-      "image": "images/kickstart-the-new-year-at-these-5-vogue-approved-wellness-re.jpg",
-      "image_kind": "photo"
+      "published_at_ist": "27 Dec 2026, 12:36 PM IST",
+      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 7 outlets, including Metro.Style and British Vogue.",
+      "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
@@ -358,11 +377,6 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
         },
         {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmNJclBWbzBNYjA3LUxLSE9lRUtBUkdvX2RKejZtMlU1X1A5X0VJUFFhOWdfMEh4YU1UazVVQW5qci1yNm1KS0Q5WU4wdEdtNUw2X3ROTEJlcnhNTElLSDFKV2F3eWhpWmFpVmk1NndkUFdONkhBbzFfT0JMVDNLcm1uQdIBlwFBVV95cUxQcGpKUVBuc0FuVmpzOXdJOFpXa3dkSUhyVTFfNHpZNmVlTFJ5Z2Z0Mnh4b2dUMTVrTXBhemhWX0dENldmNFRqeFhzbTUxdWt1VlpMWkU3UDhwMjB3NkMyd0xWcUl2RGRXMDRrYkFkSFA0dkhNRHNTMzZ3OGctT3AyMkNXVkFWSGstXzhoSmFwQ0lEb2wteVVZ?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
@@ -413,11 +427,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
         },
         {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFdkUjEzc1lnZnpKUlozc2M5VlZOWFh4X1VyTEV4VlZhVG9OQzdoOWJnSHhTaVJsNC0tdWdXN1BManRRZWc0eWp4TkNmZ2JlejBxMmc4QjdpaDhMbVg4elluaVVxSzZLaDRycThBWC1PWVp2Z3FCNFpjekZKbk1jRWtuUdIBlwFBVV95cUxPUlFNWkZDMUVTQVdHQllBSmNTbV9fWFM3TEJONlN5VmI2S21icVhfWE1JYUluTW5WN0oxeFRPWVJMYnd0Q2VpdnV0Ty1yV2ppUlAzZE1WNUpjeDIwc2FSWUtzbXJOVmVjRzdpMUw4bmpIbHN3Z0c1V2RxRVV3bVZ6dTNqZ2hwN3FWaTJ3bFMwM0dEbkZXUjlj?oc=5"
-        },
-        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
@@ -426,11 +435,6 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
         }
       ],
       "source_count": 3,
@@ -507,10 +511,10 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "from-gta-6-to-miu-miu-fashion-is-suddenly-on-miami-time-elle",
-      "headline": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time - ELLE",
+      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
+      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
       "summary": "",
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "region": "US+UK",
       "category": "celebrity-style",
       "topics": [
@@ -518,16 +522,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "TheGrio",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
-        },
         {
           "outlet": "Fashionista",
           "type": "news",
@@ -537,68 +531,15 @@
           "outlet": "ELLE",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlhKaVRZSGhPZDduV1A0Z3ZrTWtFaUdDaGFBYmFXYVRYcmlfd2J0Q2swcmNFS1llbmtHS1JPR3pQS3J0emFXeGZ3QXhlbF9PdGI2NjcxemJielFjbkpMcDU2TU1JSlBQYzhNVmZqRE4xN2JJQXhzQmZwMzY5dnI3ZHRaa0cyb3pyc1RVeFRBZTIyUFdyLV92SWRnWXcxYTg?oc=5"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74781930/miami-fashion-aesthetic-trend-explained-2026/"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 06:52 PM IST",
-      "brief": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time. Covered by 5 outlets, including TheGrio and Harper's Bazaar.",
-      "image_credit": "Harper's Bazaar",
-      "image": "images/from-gta-6-to-miu-miu-fashion-is-suddenly-on-miami-time-elle.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
-      "headline": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day - British Vogue",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "25 Dec 2026, 05:03 PM IST",
-      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by Elle and British Vogue.",
-      "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
+      "published_at_ist": "24 Dec 2026, 10:35 PM IST",
+      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
+      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
+      "image_kind": "photo"
     }
   ]
 }
