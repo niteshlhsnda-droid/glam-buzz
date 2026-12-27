@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 09:54 UTC",
+  "generated_at": "2026-12-27 10:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 99,
+      "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 54,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 03:23 PM IST",
+      "newest_ist": "27 Dec 2026, 03:54 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 16.3,
+      "newest_age_hours": 16.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 83.6,
+      "newest_age_hours": 84.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 03:24 PM IST",
-  "story_count": 7,
-  "us_count": 3,
+  "generated_at_ist": "27 Dec 2026, 03:54 PM IST",
+  "story_count": 8,
+  "us_count": 4,
   "uk_count": 0,
   "us_uk_count": 4,
   "category_counts": {
-    "editorial": 2,
+    "editorial": 1,
     "red-carpet": 3,
-    "celebrity-style": 2
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -175,11 +175,6 @@
         {
           "outlet": "Metro.Style",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHkyWEpPU1NTcExVTm0tMXJJLVJVeXRpT2I3REFPb0gzRERjaEsyV1YtMFRrZk16bkdrS1FELUVybHh2V0xHcHdnRWxMNGhpR0tLbHRqUFN0RHh1Z2sxNzBaVGNUTVZvbjJnMGpCT0Jab3U1Tm9EZzlwMHQ4S0duSnZsSXRveC1vLWc0VDZaWENjQXlrQlA5Y0t0NmZpYXNSOUV4Ng?oc=5"
-        },
-        {
-          "outlet": "Metro.Style",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2MxWVREUXFPeHVKUjF3X0hCVlE2MzlWUEFiUURfM2xDcHRUNFVURGlQeGh3Qk5Dd3I3VmFtY19RSTRPeGthYzVhTExvRDBNOENzcHBsRnpTZmZqUFNVT3NvTW9iWTFBVDZITlpPbXh2cTNWQTk4Z3RlLUIxTEN2b0NLaHRHSUwxNXVvVjJWYlBIazFzektvcFBVZmlmNDNvclE?oc=5"
         },
         {
@@ -191,6 +186,11 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -330,113 +330,6 @@
       "image_credit": ""
     },
     {
-      "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
-      "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yM1BqbFc5eVRsNlVPSDczRjZqSk5WcUFmaVc4bkpobm9XSnZJa1ZZYnFsMGFraFoyVktVQVdMR2tyaUdmZVQ1d3g0WXoxOVEySXdUUy1zRy1aVzgzdGNzZlFpekZEMXdzbVNxWHc1TUFiWEVILWI4?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxeGtveUpXWEdoRTd2SWVpRTRxXzNSY0t6b0JOeHVuX251c3FTdDlTQnlleWp0WFJvZC0tWmpqNGo5NGd2RjUwTWF2ak9XbHE1WXl1N05mU252ZV80bDNZbTM4dVZxOFJGbWEwanRSQXh0SFp0R2Zz?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLd0NVajdWcWJDOVpUeUxIX2JiNWYxNncwYmwxb0EwZHB4Mlg1NXpmdTJqa0xBVm9rMmFWUGhyMnJKc2xBX0pMV0thbWZWcktKS0ZDUnVDcUUxeVotNE5ZYVB0bmpxblN3YzZCdXhUYndLYUVJdk1z?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUENjVjRNemQ1S0txUXlOZEd2bXBOOVNhUi0zQXJrS1BBNm13dHlWUEZkU1BxVFJPT3JDYnhIam9Dal9Td3FGdExrN1EwMDhwNXZwaQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc2l1MjlHYTZ0bjEwZGpKSC1XWHBVZXRORlhILVhrNU1QQjhKUDJ2WmNwcUs4NjQ4VGdEWlM3TlVxRWlaSEpMOEdGbjRLU2tXRU1BQQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdTB3cXp5eFpnbTl5bXVEOVV6cmdqUFdkWFQ3MlRnYk9rSTZuMmZXc0xMT1ctWmZpeTl1R2dod3FyY3dGRkZZbkV1ZExVMWhD?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWhJYllnUUUwVmVURV8zOUl3MGloUHBoSGRlZUo2akpqSlVENmRlNjFPVmZBS1BaMl9oQ0xHc2ZweWNYTzdxRDFubTVFRmdyQVgtM3JSSkN0WjAwSW9YNVhvOEQ1U3AtTEFRTmUwSEt5WFplMDgxckNNUFZIYUZZdnlSNHU2TVNIZV84Sg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
-      "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including IMDb and 스타뉴스.",
-      "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
       "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
       "summary": "",
@@ -469,6 +362,180 @@
       "image_credit": ""
     },
     {
+      "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
+      "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yM1BqbFc5eVRsNlVPSDczRjZqSk5WcUFmaVc4bkpobm9XSnZJa1ZZYnFsMGFraFoyVktVQVdMR2tyaUdmZVQ1d3g0WXoxOVEySXdUUy1zRy1aVzgzdGNzZlFpekZEMXdzbVNxWHc1TUFiWEVILWI4?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxeGtveUpXWEdoRTd2SWVpRTRxXzNSY0t6b0JOeHVuX251c3FTdDlTQnlleWp0WFJvZC0tWmpqNGo5NGd2RjUwTWF2ak9XbHE1WXl1N05mU252ZV80bDNZbTM4dVZxOFJGbWEwanRSQXh0SFp0R2Zz?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLd0NVajdWcWJDOVpUeUxIX2JiNWYxNncwYmwxb0EwZHB4Mlg1NXpmdTJqa0xBVm9rMmFWUGhyMnJKc2xBX0pMV0thbWZWcktKS0ZDUnVDcUUxeVotNE5ZYVB0bmpxblN3YzZCdXhUYndLYUVJdk1z?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmNJclBWbzBNYjA3LUxLSE9lRUtBUkdvX2RKejZtMlU1X1A5X0VJUFFhOWdfMEh4YU1UazVVQW5qci1yNm1KS0Q5WU4wdEdtNUw2X3ROTEJlcnhNTElLSDFKV2F3eWhpWmFpVmk1NndkUFdONkhBbzFfT0JMVDNLcm1uQdIBlwFBVV95cUxQcGpKUVBuc0FuVmpzOXdJOFpXa3dkSUhyVTFfNHpZNmVlTFJ5Z2Z0Mnh4b2dUMTVrTXBhemhWX0dENldmNFRqeFhzbTUxdWt1VlpMWkU3UDhwMjB3NkMyd0xWcUl2RGRXMDRrYkFkSFA0dkhNRHNTMzZ3OGctT3AyMkNXVkFWSGstXzhoSmFwQ0lEb2wteVVZ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUENjVjRNemQ1S0txUXlOZEd2bXBOOVNhUi0zQXJrS1BBNm13dHlWUEZkU1BxVFJPT3JDYnhIam9Dal9Td3FGdExrN1EwMDhwNXZwaQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc2l1MjlHYTZ0bjEwZGpKSC1XWHBVZXRORlhILVhrNU1QQjhKUDJ2WmNwcUs4NjQ4VGdEWlM3TlVxRWlaSEpMOEdGbjRLU2tXRU1BQQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdTB3cXp5eFpnbTl5bXVEOVV6cmdqUFdkWFQ3MlRnYk9rSTZuMmZXc0xMT1ctWmZpeTl1R2dod3FyY3dGRkZZbkV1ZExVMWhD?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFdkUjEzc1lnZnpKUlozc2M5VlZOWFh4X1VyTEV4VlZhVG9OQzdoOWJnSHhTaVJsNC0tdWdXN1BManRRZWc0eWp4TkNmZ2JlejBxMmc4QjdpaDhMbVg4elluaVVxSzZLaDRycThBWC1PWVp2Z3FCNFpjekZKbk1jRWtuUdIBlwFBVV95cUxPUlFNWkZDMUVTQVdHQllBSmNTbV9fWFM3TEJONlN5VmI2S21icVhfWE1JYUluTW5WN0oxeFRPWVJMYnd0Q2VpdnV0Ty1yV2ppUlAzZE1WNUpjeDIwc2FSWUtzbXJOVmVjRzdpMUw4bmpIbHN3Z0c1V2RxRVV3bVZ6dTNqZ2hwN3FWaTJ3bFMwM0dEbkZXUjlj?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 07:41 PM IST",
+      "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 3 outlets, including 스타뉴스 and Chosunbiz.",
+      "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
+      "headline": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons - The Telegraph",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Telegraph",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdG11bHFGb3ZIM2lqM05hQlBaSlo1Y05TRnBYeDYtWVhIUzhYcFR3Y21WdkxKclhHaWVlQS1aSHUycmZnbGtjUklKTGxyNEFkeWg0TE1XQ2Y1TGQxbTVwVWo1cUtyN2VCc2ZYQ0NKcmh5OWRBOGFTbkExQlN3dTEtek1YYw?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamttaDJ1X0dXS3lrTjlJcUxIYnBGNjNJMTBiSEZoWEdrUV9SUkpPdGtFZ3RwSFZwYUFjOGpvVzE3MjdaOXdoSThJR1kyY19rcW50cUl1WFQtQ1pjNW5TRGVMb2J4YVMzdkVTUWJtaGxGMVNuNjRuWEtSMWFRdTdna25YZWI?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 07:30 PM IST",
+      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by The Telegraph and AOL.co.uk.",
+      "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "best-celebrity-wedding-dresses-this-year-from-dua-lipa-to-mi",
+      "headline": "Best celebrity wedding dresses this year, from Dua Lipa to Miley Cyrus - Yahoo News New Zealand",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1AtVjNQOTdtakFvdGFuZjRCQkd4bW9jNjloNU5UVE5xU000WlhaTGJDVWNZY1dhZ2c5U2xsZnI0eVhqdHRoTkNpeVowZE44MDlScVZSbU5yRkZOYkNKVC1SQ3cxSXVRLVBzeV9OZlBval9IUmtsQzFUNVFja1pCSUEtdmlNQWdxbVpzQ3UyNDcwZHQ3VDJ2NWlhdXBJb0YtVlkwaVNOX0FxRS1pMnVUR3c1VE5rOU9BYUlPQ055QmpWZkRfcGlYSkRrVQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo News New Zealand",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2c0cTZRRFp5d2N1Yl8yZ0ZVanpiOEdfRlZ1Wl92X0JPVFdVZ0J1RTQ1ZzlDU3VvMFUtS3NyWkREa3o5SmtDenFycndmMU0xX1E0eXo0aHdESDVKMGRrX3ZuQkpGbE5Ubm1qcHVlLWFOTjZJQWVkVlMwYW9mVGg4aQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 06:31 PM IST",
+      "brief": "Best celebrity wedding dresses this year, from Dua Lipa to Miley Cyrus. Covered by USA Today and Yahoo News New Zealand.",
+      "image": "images/best-celebrity-wedding-dresses-this-year-from-dua-lipa-to-mi.jpg",
+      "image_kind": "placeholder"
+    },
+    {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
       "headline": "Kate Middleton’s 2026 Royal Family Christmas Service Outfit Included 2 Familiar Pieces",
       "summary": "",
@@ -497,38 +564,6 @@
       "published_at_ist": "25 Dec 2026, 09:32 PM IST",
       "brief": "Kate Middleton’s 2026 Royal Family Christmas Service Outfit Included 2 Familiar Pieces. Covered by Vogue and Elle.",
       "image": "images/kate-middleton-s-2026-royal-family-christmas-service-outfit-.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "the-story-behind-lily-collins-s-showstopping-final-look-on-e",
-      "headline": "The Story Behind Lily Collins’s Showstopping Final Look On ‘Emily In Paris’ - British Vogue",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nTjhtVXVOMVBJd1U1M0duTE40UTZPRXlCUWpucURQYlNxa05TSVJyajIyWUpjNEJ1RXZRTndMVEU0NUxVMkRpVGwzbU9QSzZxREFEY2JpRGFHcUY4RS1COERqZE1obGVq?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 11:45 PM IST",
-      "brief": "The Story Behind Lily Collins’s Showstopping Final Look On ‘Emily In Paris’. Covered by Vogue and British Vogue.",
-      "image": "images/the-story-behind-lily-collins-s-showstopping-final-look-on-e.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
     },
