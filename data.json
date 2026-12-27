@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 15:25 UTC",
+  "generated_at": "2026-12-27 15:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "27 Dec 2026, 09:23 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "27 Dec 2026, 09:23 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "items": 98,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:50 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:50 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:49 PM IST",
+      "newest_ist": "27 Dec 2026, 09:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 21.8,
+      "newest_ist": "27 Dec 2026, 09:03 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 89.1,
+      "newest_age_hours": 89.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 06:32 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "27 Dec 2026, 08:56 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:25 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "27 Dec 2026, 09:07 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -135,31 +135,63 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 15,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:25 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 08:55 PM IST",
-  "story_count": 6,
-  "us_count": 3,
+  "generated_at_ist": "27 Dec 2026, 09:24 PM IST",
+  "story_count": 8,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
+    "celebrity-style": 4,
     "editorial": 1,
-    "red-carpet": 3,
-    "celebrity-style": 2
+    "red-carpet": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
+      "headline": "Kendall Jenner Wore a Blue Velvet Schiaparelli Jacket to the Kardashian-Jenner Christmas Eve Party",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74798186/everything-we-know-kardashian-jenner-2026-christmas-party-photos/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 09:03 PM IST",
+      "brief": "Kendall Jenner Wore a Blue Velvet Schiaparelli Jacket to the Kardashian-Jenner Christmas Eve Party. Covered by Elle and Harper's Bazaar.",
+      "image_credit": "Elle",
+      "image": "images/kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
       "headline": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day - British Vogue",
@@ -434,11 +466,6 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
@@ -497,6 +524,37 @@
       "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
+      "headline": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons - The Telegraph",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFSczhkWHBjS3lhNVVrTTJNZEtoZWF2ZE56Rm9RWDlFSTd1ZVZMQnpfMWtjd29BeWdvVlhFaTJUMzMzSmprVTA3ZlZXc3lJaHRkbTQ4NG9JN3pVaE05X0ZseDNzVVo5VkJjR1U5SEhvNnBQUHJEMDU4ejNoN2l6MjZ1SlJwLTBXdEtSUWdtc2NBNDQ4NEFrMjZHLVpNb1VmUG5iUnFocjdlOFlCcUU4?oc=5"
+        },
+        {
+          "outlet": "The Telegraph",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdG11bHFGb3ZIM2lqM05hQlBaSlo1Y05TRnBYeDYtWVhIUzhYcFR3Y21WdkxKclhHaWVlQS1aSHUycmZnbGtjUklKTGxyNEFkeWg0TE1XQ2Y1TGQxbTVwVWo1cUtyN2VCc2ZYQ0NKcmh5OWRBOGFTbkExQlN3dTEtek1YYw?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 07:30 PM IST",
+      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by Yahoo and The Telegraph.",
+      "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
