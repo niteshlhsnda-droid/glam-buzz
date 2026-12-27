@@ -1,33 +1,35 @@
 {
-  "generated_at": "2026-12-27 07:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-27 07:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — UK Red Carpet"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 10:35 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_ist": "27 Dec 2026, 01:05 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 10:35 AM IST",
-      "newest_age_hours": 2.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 97,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:01 AM IST",
-      "newest_age_hours": 5.9,
+      "newest_ist": "27 Dec 2026, 06:52 AM IST",
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -35,8 +37,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 06:46 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_ist": "27 Dec 2026, 07:07 AM IST",
+      "newest_age_hours": 6.3,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 12:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "27 Dec 2026, 01:23 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 13.8,
+      "newest_age_hours": 14.3,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "27 Dec 2026, 01:00 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 81.1,
+      "newest_age_hours": 81.6,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 15.4,
+      "newest_age_hours": 15.9,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -144,15 +146,15 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:36 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 12:54 PM IST",
+  "generated_at_ist": "27 Dec 2026, 01:24 PM IST",
   "story_count": 7,
-  "us_count": 3,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
     "editorial": 1,
     "red-carpet": 3,
@@ -173,6 +175,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Metro.Style",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHkyWEpPU1NTcExVTm0tMXJJLVJVeXRpT2I3REFPb0gzRERjaEsyV1YtMFRrZk16bkdrS1FELUVybHh2V0xHcHdnRWxMNGhpR0tLbHRqUFN0RHh1Z2sxNzBaVGNUTVZvbjJnMGpCT0Jab3U1Tm9EZzlwMHQ4S0duSnZsSXRveC1vLWc0VDZaWENjQXlrQlA5Y0t0NmZpYXNSOUV4Ng?oc=5"
+        },
         {
           "outlet": "Metro.Style",
           "type": "news",
@@ -331,11 +338,11 @@
       "image_credit": ""
     },
     {
-      "id": "the-return-of-superman-cast-hits-2026-kbs-entertainment-awar",
-      "headline": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스",
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -343,14 +350,41 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "IMDb",
+          "outlet": "Nacionale",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
+      "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -383,19 +417,9 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUENjVjRNemQ1S0txUXlOZEd2bXBOOVNhUi0zQXJrS1BBNm13dHlWUEZkU1BxVFJPT3JDYnhIam9Dal9Td3FGdExrN1EwMDhwNXZwaQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwa1NheU54SDZEdERYVHhpYmhmYzd2X1Q0RTFjZllIZjZxV3Y4bXM3cEY3M1ZHUGVVSDItMnBxajU4Tjc4TGxQeUVQTVBZVW1oZGJSVzNORXFXTFp1aUNOTXBxY09Zak5tUmRtV2l6THZjaHpIREgzVA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -413,11 +437,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTnF6alplNzBVQldZbkgwTVUzQ1JOSUU1UTd3ekNFczVacUJ1eExoWWZNQi1Oem51Z0xjV1dSRkl6LWZ2UHZKMkdSbjZib3B1dFZ5TDNjZWNSRTlFN1FIWW5XSlBGTnNFeV84RnQ2ZWttQzdaWnhSWEZMRDY2ckFoT3ZDMNIBlwFBVV95cUxNNUNyMThZd0J1aG9xWnJFbEdHdVRVV1UwdU5pOVBMOUJnZ1ZVZi1nZDRNUHVlUW05N1BUY1BhWnZQYnRrd0JKX3ZZcnhsMjNfV3d5RGVuRWhhWVZWQlBQUUttaXRNUEkyXzBkUHZoV2hxNGZ4WEQ1NElBVmJhM0dzN1JkS2NRNjEyaHVsdDJDTFIwczREWG5n?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRnl2RlZOQ1d0YVlQNV9FZkRuNUhJT29VNGlKNWdiZTAwd3I4MFZrX1E1c1oyVC1mam5TQy1nTDZNVjFqeXJXTE5uTUhFN0kyZklFTEZqVG1vdEJsR1dVSkhRdER2bnR2bHNJZXZWSS1uczRfTmd0SQ?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdTB3cXp5eFpnbTl5bXVEOVV6cmdqUFdkWFQ3MlRnYk9rSTZuMmZXc0xMT1ctWmZpeTl1R2dod3FyY3dGRkZZbkV1ZExVMWhD?oc=5"
@@ -428,24 +447,14 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXpPbWdZY1luYnJsMnQzQmZWNFA3OHB0S0VpWklpU0xVcTBva1lJa1R0N1RDSF9sWTE0Z21SNlV3U1hiQUdXY0I2X1FteUlzSFRZemFRNDdMV1NWUlFjcTFDUE5ERFdoTDFBRnpfLUVaNXk3RXdSVm5SM3U0N2hmSU9aRdIBlwFBVV95cUxOSTgxX05wRHBKaGlscTllWGUzczZiNWVCczhzUXZEMS10ZjJ6OE9iYjdtVzRpY3IzamtOTnA2cGZfZlBqdG0xUlFGOExNNWIyaHRKYWhjYTJlTDVWV0pockRISC1LUTJNd2dMNExkSUYwRHNHMWJwejQwQVUwcnd6dFRxZ01aczNxaWZCZkI1R3lCSm9Tcm4w?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
-        },
-        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -466,43 +475,10 @@
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
-      "brief": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 4 outlets, including IMDb and 스타뉴스.",
-      "image": "images/the-return-of-superman-cast-hits-2026-kbs-entertainment-awar.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
-      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
-      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
-      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "26 Dec 2026, 07:41 PM IST",
+      "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including 스타뉴스 and Chosunbiz.",
+      "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
