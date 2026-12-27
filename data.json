@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-27 12:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-27 12:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "People Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -18,7 +20,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -27,7 +29,7 @@
       "items": 96,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -36,7 +38,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -45,7 +47,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 60,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:50 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:51 PM IST",
+      "newest_ist": "27 Dec 2026, 06:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 18.8,
+      "newest_age_hours": 19.3,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 86.1,
+      "newest_age_hours": 86.6,
       "error": null
     },
     {
@@ -108,17 +110,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 20.4,
+      "newest_age_hours": 20.9,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:00 PM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Page Six Style",
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     },
     {
@@ -143,12 +145,12 @@
       "ok": true,
       "items": 14,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:45 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_ist": "27 Dec 2026, 02:40 PM IST",
+      "newest_age_hours": 3.7,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 05:54 PM IST",
+  "generated_at_ist": "27 Dec 2026, 06:24 PM IST",
   "story_count": 6,
   "us_count": 3,
   "uk_count": 0,
@@ -539,7 +541,8 @@
       "published_at_ist": "24 Dec 2026, 10:35 PM IST",
       "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
       "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
