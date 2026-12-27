@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27 12:54 UTC",
+  "generated_at": "2026-12-27 13:24 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "People Style"
+    "Google News — US Celebrity Style"
   ],
   "feed_health": [
     {
@@ -10,8 +10,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "27 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -19,17 +19,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "27 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 96,
+      "items": 99,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -38,83 +38,11 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 61,
-      "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:50 PM IST",
-      "newest_age_hours": 0.6,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 60,
-      "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:50 PM IST",
-      "newest_age_hours": 0.6,
-      "error": null
-    },
-    {
-      "feed": "Vogue",
-      "ok": true,
-      "items": 30,
-      "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 06:21 PM IST",
-      "newest_age_hours": 0.1,
-      "error": null
-    },
-    {
-      "feed": "Elle",
-      "ok": true,
-      "items": 50,
-      "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.9,
-      "error": null
-    },
-    {
-      "feed": "Harper's Bazaar",
-      "ok": true,
-      "items": 50,
-      "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 19.3,
-      "error": null
-    },
-    {
-      "feed": "WWD",
-      "ok": true,
-      "items": 10,
-      "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 5.4,
-      "error": null
-    },
-    {
-      "feed": "Fashionista",
-      "ok": true,
-      "items": 50,
-      "undated_dropped": 0,
-      "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 86.6,
-      "error": null
-    },
-    {
-      "feed": "Glamour",
-      "ok": true,
-      "items": 30,
-      "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 20.9,
-      "error": null
-    },
-    {
-      "feed": "People Style",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -123,21 +51,93 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "feed": "Google News — UK Celebrity Style",
+      "ok": true,
+      "items": 59,
+      "undated_dropped": 0,
+      "newest_ist": "27 Dec 2026, 06:06 PM IST",
+      "newest_age_hours": 0.8,
+      "error": null
+    },
+    {
+      "feed": "Vogue",
+      "ok": true,
+      "items": 30,
+      "undated_dropped": 0,
+      "newest_ist": "27 Dec 2026, 06:50 PM IST",
+      "newest_age_hours": 0.1,
+      "error": null
+    },
+    {
+      "feed": "Elle",
+      "ok": true,
+      "items": 50,
+      "undated_dropped": 0,
+      "newest_ist": "27 Dec 2026, 06:30 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
+    },
+    {
+      "feed": "Harper's Bazaar",
+      "ok": true,
+      "items": 50,
+      "undated_dropped": 0,
+      "newest_ist": "26 Dec 2026, 11:05 PM IST",
+      "newest_age_hours": 19.8,
+      "error": null
+    },
+    {
+      "feed": "WWD",
+      "ok": true,
+      "items": 10,
+      "undated_dropped": 0,
+      "newest_ist": "27 Dec 2026, 01:00 PM IST",
+      "newest_age_hours": 5.9,
+      "error": null
+    },
+    {
+      "feed": "Fashionista",
+      "ok": true,
+      "items": 50,
+      "undated_dropped": 0,
+      "newest_ist": "24 Dec 2026, 03:46 AM IST",
+      "newest_age_hours": 87.1,
+      "error": null
+    },
+    {
+      "feed": "Glamour",
+      "ok": true,
+      "items": 30,
+      "undated_dropped": 0,
+      "newest_ist": "26 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 21.4,
+      "error": null
+    },
+    {
+      "feed": "People Style",
+      "ok": true,
+      "items": 100,
+      "undated_dropped": 0,
+      "newest_ist": "27 Dec 2026, 06:00 PM IST",
+      "newest_age_hours": 0.9,
+      "error": null
+    },
+    {
       "feed": "Page Six Style",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 8.0,
+      "newest_age_hours": 8.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 18,
+      "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 5.8,
+      "newest_age_hours": 6.3,
       "error": null
     },
     {
@@ -145,12 +145,12 @@
       "ok": true,
       "items": 14,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:40 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_ist": "27 Dec 2026, 02:45 PM IST",
+      "newest_age_hours": 4.2,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 06:24 PM IST",
+  "generated_at_ist": "27 Dec 2026, 06:54 PM IST",
   "story_count": 6,
   "us_count": 3,
   "uk_count": 0,
@@ -202,7 +202,27 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtV1laeHVXSERXeGhZTFUwal81UmV5emE1R2NRQkxhbDBDTGZGR2MyM1c5eFZzb1dtZXFmMmFYQXlvMXBnSVEwSExPYk9hU3VOaWdoU0tBSHZXV1hCUDZQdXpn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -220,19 +240,29 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
         },
         {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
+        },
+        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
         },
         {
-          "outlet": "British Vogue",
+          "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/best-movies-of-2026"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -248,21 +278,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/best-movies-of-2026"
         },
         {
           "outlet": "ELLE",
@@ -356,6 +371,11 @@
         {
           "outlet": "IMDb",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fT1hXMXBWM2NhZEotWFdqYkJuUm5OcC05RFRhV3ZPbC1hUDlDbUtUejlYbXhxQl9xcWZLUGVxek0yYXcxaUg2T1FrZktfY0lXWnREcnZVem1yX2hTZl9HVlZMZllRbzVyVzg2d1FKeVBDcVZBbEJmeGVtZ1RXZw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
         },
         {
@@ -377,11 +397,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
         },
         {
           "outlet": "IMDb",
