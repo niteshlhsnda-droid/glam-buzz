@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-26 23:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-27 00:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Page Six Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:14 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -18,7 +20,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:38 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -26,8 +28,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 01:47 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_ist": "27 Dec 2026, 04:48 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -36,7 +38,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:47 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -44,8 +46,8 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "27 Dec 2026, 03:29 AM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -53,8 +55,8 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "27 Dec 2026, 03:29 AM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 05:50 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 6.3,
+      "newest_age_hours": 6.8,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:22 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_ist": "27 Dec 2026, 05:34 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 73.6,
+      "newest_age_hours": 74.1,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -116,26 +118,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "27 Dec 2026, 04:49 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 1.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -144,15 +146,15 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:05 PM IST",
-      "newest_age_hours": 12.3,
+      "newest_age_hours": 12.8,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 05:24 AM IST",
+  "generated_at_ist": "27 Dec 2026, 05:54 AM IST",
   "story_count": 7,
-  "us_count": 4,
+  "us_count": 3,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "celebrity-style": 2,
     "red-carpet": 2,
@@ -250,7 +252,7 @@
       "headline": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -315,6 +317,11 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKcGtManpNRlp2cnJETXlLYXh2dmtveVppSzVmaHNGczFKWlN1NXRqbklnUURHaFNmTU9NX0JaalRFYnlMb01rdWRVTzBpbEpfVm1YRWVWaFoxanVKV2VHZ2RiVno1V2VaNWphVHlCYXI5dnYybGF3RQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45SXlyNVJuQ3Flbng5US1YU0JtaXJLVlNOTThqTElaeVJ6ZlhmZ0REWmpZOVZjOXd4U0xIVndMd2w4WWlCSHJhR3Rrc2pnTWJwSzJORlVYVkhZOVZNTHU2bjY1YnVESG5oTTc5OHhOdVZTQ0hYVG5FUg?oc=5"
         },
         {
@@ -348,11 +355,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwa1NheU54SDZEdERYVHhpYmhmYzd2X1Q0RTFjZllIZjZxV3Y4bXM3cEY3M1ZHUGVVSDItMnBxajU4Tjc4TGxQeUVQTVBZVW1oZGJSVzNORXFXTFp1aUNOTXBxY09Zak5tUmRtV2l6THZjaHpIREgzVA?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
-        },
-        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXpPbWdZY1luYnJsMnQzQmZWNFA3OHB0S0VpWklpU0xVcTBva1lJa1R0N1RDSF9sWTE0Z21SNlV3U1hiQUdXY0I2X1FteUlzSFRZemFRNDdMV1NWUlFjcTFDUE5ERFdoTDFBRnpfLUVaNXk3RXdSVm5SM3U0N2hmSU9aRdIBlwFBVV95cUxOSTgxX05wRHBKaGlscTllWGUzczZiNWVCczhzUXZEMS10ZjJ6OE9iYjdtVzRpY3IzamtOTnA2cGZfZlBqdG0xUlFGOExNNWIyaHRKYWhjYTJlTDVWV0pockRISC1LUTJNd2dMNExkSUYwRHNHMWJwejQwQVUwcnd6dFRxZ01aczNxaWZCZkI1R3lCSm9Tcm4w?oc=5"
@@ -380,11 +382,6 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eG55dVVMeDl1ZmdxTnJfWE45TUcxSGtaRnEyaFpiVjFRRlQ2ZkUzM0p3Y1pLWkNXMWlYZW80MUNtLU5OeDBTelhXcl91UTBzaVlsa2FtbTh0NEc5WWZPb3dkb3dqZFdBdkFlS2ZIZW5wRmNBbUEyRA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRnl2RlZOQ1d0YVlQNV9FZkRuNUhJT29VNGlKNWdiZTAwd3I4MFZrX1E1c1oyVC1mam5TQy1nTDZNVjFqeXJXTE5uTUhFN0kyZklFTEZqVG1vdEJsR1dVSkhRdER2bnR2bHNJZXZWSS1uczRfTmd0SQ?oc=5"
         },
         {
@@ -396,6 +393,21 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04eG55dVVMeDl1ZmdxTnJfWE45TUcxSGtaRnEyaFpiVjFRRlQ2ZkUzM0p3Y1pLWkNXMWlYZW80MUNtLU5OeDBTelhXcl91UTBzaVlsa2FtbTh0NEc5WWZPb3dkb3dqZFdBdkFlS2ZIZW5wRmNBbUEyRA?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -413,11 +425,11 @@
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "26 Dec 2026, 07:41 PM IST",
-      "brief": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 3 outlets, including 스타뉴스 and Chosunbiz.",
+      "brief": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 4 outlets, including 스타뉴스 and Chosunbiz.",
       "image": "images/the-return-of-superman-cast-hits-2026-kbs-entertainment-awar.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
