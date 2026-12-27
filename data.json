@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 23:24 UTC",
+  "generated_at": "2026-12-27 23:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 73,
+      "items": 68,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_ist": "27 Dec 2026, 02:01 PM IST",
+      "newest_age_hours": 15.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 04:51 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 05:20 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:34 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:47 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 97.1,
+      "newest_age_hours": 97.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -116,17 +116,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "28 Dec 2026, 04:06 AM IST",
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 95,
+      "items": 94,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:31 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 16.3,
+      "newest_age_hours": 16.8,
       "error": null
     },
     {
@@ -144,22 +144,69 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 04:54 AM IST",
-  "story_count": 8,
-  "us_count": 5,
+  "generated_at_ist": "28 Dec 2026, 05:24 AM IST",
+  "story_count": 7,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 1,
   "category_counts": {
+    "celebrity-style": 3,
     "editorial": 1,
-    "celebrity-style": 4,
     "red-carpet": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
+      "headline": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons - The Telegraph",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazZ4WXlXbUNyMHRiUmZZZEVTazBhS2EzazhZZXlwX1QwMFZqMGFtOVhWcVY2TVlCRHUya05RblJ0RTRMZlBoYUI0TG5QLTY2MTF1eFFLM1ZKVGZGTmZKV1J4RVdzMFI3aXRtNkFqbU0zSjZ2c3VGVmNQVGUxd0NiS01iVVpRbXFGYVFfaV8tNk9wMU1aQ0lWVWlCa0lCREpGM3dsU09OVHRzTTU5QUdhQw?oc=5"
+        },
+        {
+          "outlet": "Geo News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFSczhkWHBjS3lhNVVrTTJNZEtoZWF2ZE56Rm9RWDlFSTd1ZVZMQnpfMWtjd29BeWdvVlhFaTJUMzMzSmprVTA3ZlZXc3lJaHRkbTQ4NG9JN3pVaE05X0ZseDNzVVo5VkJjR1U5SEhvNnBQUHJEMDU4ejNoN2l6MjZ1SlJwLTBXdEtSUWdtc2NBNDQ4NEFrMjZHLVpNb1VmUG5iUnFocjdlOFlCcUU4?oc=5"
+        },
+        {
+          "outlet": "The Telegraph",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdG11bHFGb3ZIM2lqM05hQlBaSlo1Y05TRnBYeDYtWVhIUzhYcFR3Y21WdkxKclhHaWVlQS1aSHUycmZnbGtjUklKTGxyNEFkeWg0TE1XQ2Y1TGQxbTVwVWo1cUtyN2VCc2ZYQ0NKcmh5OWRBOGFTbkExQlN3dTEtek1YYw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 10:44 PM IST",
+      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by 3 outlets, including Yahoo and Geo News.",
+      "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex",
       "headline": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation - British Vogue",
@@ -340,42 +387,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-",
-      "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.ca",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.ca",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        },
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 04:59 PM IST",
-      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by 3 outlets, including AOL.ca and Yahoo.",
-      "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
-      "image_kind": "photo"
-    },
-    {
       "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
       "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
       "summary": "",
@@ -445,41 +456,35 @@
       "image_credit": ""
     },
     {
-      "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
-      "headline": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons - The Telegraph",
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US+UK",
-      "category": "celebrity-style",
+      "region": "US",
+      "category": "red-carpet",
       "topics": [
-        "celebrity-style"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+        },
+        {
           "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFSczhkWHBjS3lhNVVrTTJNZEtoZWF2ZE56Rm9RWDlFSTd1ZVZMQnpfMWtjd29BeWdvVlhFaTJUMzMzSmprVTA3ZlZXc3lJaHRkbTQ4NG9JN3pVaE05X0ZseDNzVVo5VkJjR1U5SEhvNnBQUHJEMDU4ejNoN2l6MjZ1SlJwLTBXdEtSUWdtc2NBNDQ4NEFrMjZHLVpNb1VmUG5iUnFocjdlOFlCcUU4?oc=5"
-        },
-        {
-          "outlet": "The Telegraph",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdG11bHFGb3ZIM2lqM05hQlBaSlo1Y05TRnBYeDYtWVhIUzhYcFR3Y21WdkxKclhHaWVlQS1aSHUycmZnbGtjUklKTGxyNEFkeWg0TE1XQ2Y1TGQxbTVwVWo1cUtyN2VCc2ZYQ0NKcmh5OWRBOGFTbkExQlN3dTEtek1YYw?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdEt4S0NKd3QwbUduOVQwQmVsdHBhVGFJX3dieWZUT2ZGRWJ2N2V5SnhGUy15dHgwMWVpOWd1c3ZPVlgyZ1dORFFIZzdDTHpLUE16NnZ1aEY1anZYWWR0YXItbkZRSkpodjhlV3N6akFvdTRfUDE4ZUtsNDlDd3pPSmZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 07:30 PM IST",
-      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by 3 outlets, including Yahoo and The Telegraph.",
-      "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
@@ -512,42 +517,6 @@
       "image": "images/kate-middleton-s-2026-royal-family-christmas-service-outfit-.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
-      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
-      "summary": "",
-      "date": "2026-12-25",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "TheGrio",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "25 Dec 2026, 06:52 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by 3 outlets, including TheGrio and Harper's Bazaar.",
-      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
-      "image_kind": "photo"
     }
   ]
 }
