@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27 13:54 UTC",
+  "generated_at": "2026-12-27 14:24 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "Vogue UK"
+    "Google News — US Fashion Week"
   ],
   "feed_health": [
     {
@@ -10,8 +10,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "27 Dec 2026, 07:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -19,18 +19,18 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "27 Dec 2026, 07:34 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 99,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 5.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Fashion Week",
@@ -38,25 +38,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:06 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 58,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:06 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:19 PM IST",
+      "newest_ist": "27 Dec 2026, 07:50 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 20.3,
+      "newest_age_hours": 20.8,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 87.6,
+      "newest_age_hours": 88.1,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 21.9,
+      "newest_age_hours": 22.4,
       "error": null
     },
     {
@@ -118,7 +118,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 06:00 PM IST",
+      "newest_ist": "27 Dec 2026, 06:32 PM IST",
       "newest_age_hours": 1.4,
       "error": null
     },
@@ -128,17 +128,17 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:49 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 19,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "27 Dec 2026, 12:34 PM IST",
+      "newest_age_hours": 7.3,
+      "error": null
     },
     {
       "feed": "Elle UK",
@@ -146,47 +146,133 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 PM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 07:24 PM IST",
+  "generated_at_ist": "27 Dec 2026, 07:54 PM IST",
   "story_count": 6,
-  "us_count": 4,
+  "us_count": 3,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 3,
   "category_counts": {
-    "celebrity-style": 3,
-    "red-carpet": 3
+    "editorial": 1,
+    "red-carpet": 3,
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "the-best-movies-of-2026-according-to-very-opinionated-glamou",
-      "headline": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors",
+      "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
+      "headline": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day - British Vogue",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity-style",
+      "region": "US+UK",
+      "category": "editorial",
       "topics": [
-        "celebrity-style"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Vogue",
+          "outlet": "Metro.Style",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2MxWVREUXFPeHVKUjF3X0hCVlE2MzlWUEFiUURfM2xDcHRUNFVURGlQeGh3Qk5Dd3I3VmFtY19RSTRPeGthYzVhTExvRDBNOENzcHBsRnpTZmZqUFNVT3NvTW9iWTFBVDZITlpPbXh2cTNWQTk4Z3RlLUIxTEN2b0NLaHRHSUwxNXVvVjJWYlBIazFzektvcFBVZmlmNDNvclE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtV1laeHVXSERXeGhZTFUwal81UmV5emE1R2NRQkxhbDBDTGZGR2MyM1c5eFZzb1dtZXFmMmFYQXlvMXBnSVEwSExPYk9hU3VOaWdoU0tBSHZXV1hCUDZQdXpn?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
+          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
         },
         {
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/best-movies-of-2026"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
         },
         {
           "outlet": "ELLE",
@@ -196,7 +282,7 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -209,17 +295,17 @@
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/"
         },
         {
-          "outlet": "Glamour",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.glamour.com/story/best-movies-of-2026"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 12:36 PM IST",
-      "brief": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors. Covered by 4 outlets, including Vogue and Harper's Bazaar.",
-      "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
+      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 7 outlets, including Metro.Style and British Vogue.",
+      "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
       "image_kind": "photo"
     },
     {
@@ -260,6 +346,38 @@
       "image_credit": ""
     },
     {
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
       "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
       "summary": "",
@@ -274,17 +392,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWXlyTm1wX2FZLUw2aHM5LUdyX0JrT0N1UFpXanBXV0ZDLUtXYWdEMi1ycHVHY2g0Nml6YkxmT042UEw3YmZ6akNyazBJaXM5VWI4cnVBd1JIMW94RWF5ZE9ncDJ3YWJQNHlRM0pRSDNGMXdjT3VKZHFkRFFyZ09Gb1dqQ0FJMFRYVTNveA?oc=5"
         },
         {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fT1hXMXBWM2NhZEotWFdqYkJuUm5OcC05RFRhV3ZPbC1hUDlDbUtUejlYbXhxQl9xcWZLUGVxek0yYXcxaUg2T1FrZktfY0lXWnREcnZVem1yX2hTZl9HVlZMZllRbzVyVzg2d1FKeVBDcVZBbEJmeGVtZ1RXZw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -337,9 +450,14 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKcGtManpNRlp2cnJETXlLYXh2dmtveVppSzVmaHNGczFKWlN1NXRqbklnUURHaFNmTU9NX0JaalRFYnlMb01rdWRVTzBpbEpfVm1YRWVWaFoxanVKV2VHZ2RiVno1V2VaNWphVHlCYXI5dnYybGF3RQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -362,6 +480,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
         },
         {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
+        },
+        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
@@ -370,42 +493,10 @@
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
+      "published_at_ist": "27 Dec 2026, 01:42 AM IST",
       "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including IMDb and 스타뉴스.",
       "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
-      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
-      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
-      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
