@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 14:54 UTC",
+  "generated_at": "2026-12-27 15:25 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 88,
+      "items": 98,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:50 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:50 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 08:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 21.3,
+      "newest_age_hours": 21.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 88.6,
+      "newest_age_hours": 89.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:32 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:36 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "27 Dec 2026, 08:25 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -143,19 +143,19 @@
       "ok": true,
       "items": 15,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 03:40 PM IST",
-      "newest_age_hours": 4.7,
+      "newest_ist": "27 Dec 2026, 08:25 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 08:24 PM IST",
-  "story_count": 7,
-  "us_count": 4,
+  "generated_at_ist": "27 Dec 2026, 08:55 PM IST",
+  "story_count": 6,
+  "us_count": 3,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
     "editorial": 1,
-    "red-carpet": 4,
+    "red-carpet": 3,
     "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -172,11 +172,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Metro.Style",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHkyWEpPU1NTcExVTm0tMXJJLVJVeXRpT2I3REFPb0gzRERjaEsyV1YtMFRrZk16bkdrS1FELUVybHh2V0xHcHdnRWxMNGhpR0tLbHRqUFN0RHh1Z2sxNzBaVGNUTVZvbjJnMGpCT0Jab3U1Tm9EZzlwMHQ4S0duSnZsSXRveC1vLWc0VDZaWENjQXlrQlA5Y0t0NmZpYXNSOUV4Ng?oc=5"
-        },
         {
           "outlet": "Metro.Style",
           "type": "news",
@@ -313,10 +308,47 @@
       "image_credit": ""
     },
     {
+      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
+      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 07:55 AM IST",
+      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
+      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
       "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
       "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
       "summary": "",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "region": "US+UK",
       "category": "red-carpet",
       "topics": [
@@ -327,7 +359,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmxsX0lzZXVhZU5WWWgzcEp3VTZZbkt2bFJRNU1hQkhfUjdjeXR6V0d4dGJsa1ZobTJhNnpScWduNDlZY1ljNlkxbElDZkdrQ1U3U1NHbWtvWGRDblpEOWxFNFNaanpxZE1OSEczNk00ZGdXa1ZCdk52eDRvbzgtYW1uU08wV2x6ckpER3JDYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fT1hXMXBWM2NhZEotWFdqYkJuUm5OcC05RFRhV3ZPbC1hUDlDbUtUejlYbXhxQl9xcWZLUGVxek0yYXcxaUg2T1FrZktfY0lXWnREcnZVem1yX2hTZl9HVlZMZllRbzVyVzg2d1FKeVBDcVZBbEJmeGVtZ1RXZw?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -353,6 +390,11 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RZnZVZWI4QUQ4RkEyNkRHdTZkT2JIalA4QVEzZnlkcWNnMG1ZcUszaUN6dkFIUV9iLWdzVWZsdWpkR0ZDMlFRNXVGMThVRHFJVzM1R2pwZzNfNTE5eDVHNzF6TmZSMWloY1pmTzM5cFNnWnZ0bzBr?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -387,12 +429,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKcGtManpNRlp2cnJETXlLYXh2dmtveVppSzVmaHNGczFKWlN1NXRqbklnUURHaFNmTU9NX0JaalRFYnlMb01rdWRVTzBpbEpfVm1YRWVWaFoxanVKV2VHZ2RiVno1V2VaNWphVHlCYXI5dnYybGF3RQ?oc=5"
         },
         {
-          "outlet": "IMDb",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -413,77 +460,9 @@
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 09:10 AM IST",
+      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
       "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including IMDb and 스타뉴스.",
       "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
-      "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUoyY0Q4YUtaT2VPMG5vUnJqRGVQa1ZCWUdxbTdRTFBDRWowb0pSMGRVVm9xVjVsUXdxZk9nZDZPSV8taVRKSUd1b0otN2lvanBoLVZPTEpYQ0xMUWRvZndROUx5MDlIZDVOc0p1MEloVVhybXd2QWF2djJaOGlTVFNhTUJteGM?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1hVdFBuZlpnVE5oNUJTV1BZOF95RDYzMndKTXVKNHNLOEZxTjE4NU42eFRVakpKak5TSDZPcmpudzhGWEZJdTJGS3o2UnhQTUNlWTJ0TlVQZTBiWVpFWkkxWXB1amxXTGJvYXJCR1RTMWZHbHpPTmk0UmZoTzhETnMwbkM3bnBkc3c?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 09:05 AM IST",
-      "brief": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment. Covered by AOL.com and AOL.co.uk.",
-      "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
-      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 07:55 AM IST",
-      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
-      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
