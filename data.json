@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 10:24 UTC",
+  "generated_at": "2026-12-27 10:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 93,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "27 Dec 2026, 04:23 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 54,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "27 Dec 2026, 04:23 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 03:54 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 04:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 16.8,
+      "newest_age_hours": 17.3,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 84.1,
+      "newest_age_hours": 84.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 18.4,
+      "newest_age_hours": 18.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 7.4,
+      "newest_ist": "27 Dec 2026, 02:00 PM IST",
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -135,28 +135,28 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 15,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 03:54 PM IST",
-  "story_count": 8,
+  "generated_at_ist": "27 Dec 2026, 04:24 PM IST",
+  "story_count": 7,
   "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
     "editorial": 1,
     "red-carpet": 3,
-    "celebrity-style": 4
+    "celebrity-style": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -330,38 +330,6 @@
       "image_credit": ""
     },
     {
-      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
-      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
-      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
-      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar",
       "headline": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제",
       "summary": "",
@@ -374,9 +342,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "스타뉴스",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -409,9 +382,19 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWhJYllnUUUwVmVURV8zOUl3MGloUHBoSGRlZUo2akpqSlVENmRlNjFPVmZBS1BaMl9oQ0xHc2ZweWNYTzdxRDFubTVFRmdyQVgtM3JSSkN0WjAwSW9YNVhvOEQ1U3AtTEFRTmUwSEt5WFplMDgxckNNUFZIYUZZdnlSNHU2TVNIZV84Sg?oc=5"
+        },
+        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUENjVjRNemQ1S0txUXlOZEd2bXBOOVNhUi0zQXJrS1BBNm13dHlWUEZkU1BxVFJPT3JDYnhIam9Dal9Td3FGdExrN1EwMDhwNXZwaQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -431,12 +414,17 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
         },
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -457,20 +445,47 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eUx2UDdXajFFcWxjRDVSelJEZjFaZXdwempadWF5SGpDaVRteVJMYjZEMFhVSDg3NEVyZG1XWmFrak9HLUVNa0xpbFVRRjVTTFFZNg?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
+      "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including IMDb and 스타뉴스.",
+      "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
         },
         {
-          "outlet": "스타뉴스",
+          "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 07:41 PM IST",
-      "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 3 outlets, including 스타뉴스 and Chosunbiz.",
-      "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
-      "image_kind": "placeholder",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -502,11 +517,12 @@
       "published_at_ist": "26 Dec 2026, 07:30 PM IST",
       "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by The Telegraph and AOL.co.uk.",
       "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
-      "id": "best-celebrity-wedding-dresses-this-year-from-dua-lipa-to-mi",
-      "headline": "Best celebrity wedding dresses this year, from Dua Lipa to Miley Cyrus - Yahoo News New Zealand",
+      "id": "fashion-s-most-talked-about-moments-of-2026-fashionunited-uk",
+      "headline": "Fashion's most talked-about moments of 2026 - FashionUnited UK",
       "summary": "",
       "date": "2026-12-26",
       "region": "US+UK",
@@ -517,23 +533,39 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "USA Today",
+          "outlet": "FashionUnited UK",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1AtVjNQOTdtakFvdGFuZjRCQkd4bW9jNjloNU5UVE5xU000WlhaTGJDVWNZY1dhZ2c5U2xsZnI0eVhqdHRoTkNpeVowZE44MDlScVZSbU5yRkZOYkNKVC1SQ3cxSXVRLVBzeV9OZlBval9IUmtsQzFUNVFja1pCSUEtdmlNQWdxbVpzQ3UyNDcwZHQ3VDJ2NWlhdXBJb0YtVlkwaVNOX0FxRS1pMnVUR3c1VE5rOU9BYUlPQ055QmpWZkRfcGlYSkRrVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0lWekVRb0dwMzA0Vmt4NEZpNm84QmxGdmFvdmJhcHZrRDhTeHRrUVJNcV9GaUl1ZGhCdXRtTDZfbnA3SEpyQ182WWRRY0hPUkRXcUI4dkQwU2ZVemthM25acC1RejUxTVcyRDlIVnd4RE8ydWJpVEgtZGRxT0FLTFk5aHktMUZ1ajlXR1B2Zk1laVBIVmhaZkln?oc=5"
         },
         {
-          "outlet": "Yahoo News New Zealand",
+          "outlet": "ELLE",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2c0cTZRRFp5d2N1Yl8yZ0ZVanpiOEdfRlZ1Wl92X0JPVFdVZ0J1RTQ1ZzlDU3VvMFUtS3NyWkREa3o5SmtDenFycndmMU0xX1E0eXo0aHdESDVKMGRrX3ZuQkpGbE5Ubm1qcHVlLWFOTjZJQWVkVlMwYW9mVGg4aQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
+        {
+          "outlet": "TheGrio",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "26 Dec 2026, 06:31 PM IST",
-      "brief": "Best celebrity wedding dresses this year, from Dua Lipa to Miley Cyrus. Covered by USA Today and Yahoo News New Zealand.",
-      "image": "images/best-celebrity-wedding-dresses-this-year-from-dua-lipa-to-mi.jpg",
-      "image_kind": "placeholder"
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "26 Dec 2026, 10:30 AM IST",
+      "brief": "Fashion's most talked-about moments of 2026. Covered by 5 outlets, including FashionUnited UK and ELLE.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/fashion-s-most-talked-about-moments-of-2026-fashionunited-uk.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
@@ -566,38 +598,6 @@
       "image": "images/kate-middleton-s-2026-royal-family-christmas-service-outfit-.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
-      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
-      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     }
   ]
 }
