@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 22:24 UTC",
+  "generated_at": "2026-12-27 22:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 90,
+      "items": 86,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 13.9,
+      "newest_ist": "28 Dec 2026, 12:23 AM IST",
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 94,
+      "items": 91,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 13.9,
+      "newest_ist": "27 Dec 2026, 08:05 PM IST",
+      "newest_age_hours": 8.3,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 57,
+      "items": 52,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:51 AM IST",
+      "newest_ist": "28 Dec 2026, 04:21 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:54 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 96.1,
+      "newest_age_hours": 96.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:59 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "28 Dec 2026, 03:16 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 95,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:45 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 15.3,
+      "newest_age_hours": 15.8,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 03:54 AM IST",
-  "story_count": 8,
-  "us_count": 6,
+  "generated_at_ist": "28 Dec 2026, 04:24 AM IST",
+  "story_count": 7,
+  "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "editorial": 1,
     "celebrity-style": 3,
-    "red-carpet": 4
+    "red-carpet": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -343,58 +343,6 @@
       "image": "images/kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "kbs-entertainment-awards-marks-40th-anniversary-with-star-st",
-      "headline": "KBS Entertainment Awards Marks 40th Anniversary With Star-Studded Red Carpet [Video] - 스타뉴스",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmxsX0lzZXVhZU5WWWgzcEp3VTZZbkt2bFJRNU1hQkhfUjdjeXR6V0d4dGJsa1ZobTJhNnpScWduNDlZY1ljNlkxbElDZkdrQ1U3U1NHbWtvWGRDblpEOWxFNFNaanpxZE1OSEczNk00ZGdXa1ZCdk52eDRvbzgtYW1uU08wV2x6ckpER3JDYw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fT1hXMXBWM2NhZEotWFdqYkJuUm5OcC05RFRhV3ZPbC1hUDlDbUtUejlYbXhxQl9xcWZLUGVxek0yYXcxaUg2T1FrZktfY0lXWnREcnZVem1yX2hTZl9HVlZMZllRbzVyVzg2d1FKeVBDcVZBbEJmeGVtZ1RXZw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yM1BqbFc5eVRsNlVPSDczRjZqSk5WcUFmaVc4bkpobm9XSnZJa1ZZYnFsMGFraFoyVktVQVdMR2tyaUdmZVQ1d3g0WXoxOVEySXdUUy1zRy1aVzgzdGNzZlFpekZEMXdzbVNxWHc1TUFiWEVILWI4?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 09:10 AM IST",
-      "brief": "KBS Entertainment Awards Marks 40th Anniversary With Star-Studded Red Carpet [Video] - 스타뉴스. Covered by IMDb and 스타뉴스.",
-      "image": "images/kbs-entertainment-awards-marks-40th-anniversary-with-star-st.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
