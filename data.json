@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 01:54 UTC",
+  "generated_at": "2026-12-27 02:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:16 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:16 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "27 Dec 2026, 07:28 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:48 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:48 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:03 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 05:03 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "27 Dec 2026, 07:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 8.3,
+      "newest_age_hours": 8.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:22 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 75.6,
+      "newest_age_hours": 76.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 9.9,
+      "newest_age_hours": 10.4,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 06:30 AM IST",
+      "newest_ist": "27 Dec 2026, 07:00 AM IST",
       "newest_age_hours": 0.9,
       "error": null
     },
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:27 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_age_hours": 19.4,
       "error": null
     },
     {
@@ -144,23 +144,54 @@
       "items": 14,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 05:05 PM IST",
-      "newest_age_hours": 14.3,
+      "newest_age_hours": 14.8,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 07:24 AM IST",
-  "story_count": 7,
-  "us_count": 3,
+  "generated_at_ist": "27 Dec 2026, 07:54 AM IST",
+  "story_count": 8,
+  "us_count": 4,
   "uk_count": 0,
   "us_uk_count": 4,
   "category_counts": {
+    "red-carpet": 3,
     "celebrity-style": 2,
-    "red-carpet": 2,
     "editorial": 1,
     "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
+      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 07:16 AM IST",
+      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
+      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "the-best-movies-of-2026-according-to-very-opinionated-glamou",
       "headline": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors",
@@ -217,38 +248,6 @@
       "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
-      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
-      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
-      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "the-return-of-superman-cast-hits-2026-kbs-entertainment-awar",
@@ -311,11 +310,6 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8ybU0zMW8yVlBWTnZscGtPZDZJV1hWQXBEMG8wclRTWEZuNElYSzA2UldUZUZib3dyZVNpYmt4amZ4WEhPMkJSWjlMcFhxQUZO?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnLVZNWjlOUnJocFNzcUw1cGZ1Z1d4bjcydGRsQm5VYmlFVjdlS1NnbXA0NWNOOWY1QjJKdFpSelI0Vm1TT1hpQnFfYnVxblNMaTdWU1RoTTVqVHpnNmJ5akxTczZQQ2dxZDFWbDZtY1luUFVwWTdZUw?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -388,11 +382,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95ZlZGWmdLVWc1VHZ0cjZXeXdvNUUtWS1nLTBfVnU4bWNMY05CMXE2NDFYM2FLMTFVakNRR0JBY3FRX1BOeHhYYzJqbHU1MGRCd0hXVWpSeWhXM0t2bjRGOThXV0JVRzVxbUhORDNZU2dTOGh0QnRQUg?oc=5"
-        },
-        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
@@ -411,15 +400,52 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 07:41 PM IST",
+      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
       "brief": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스. Covered by 4 outlets, including 스타뉴스 and Chosunbiz.",
       "image": "images/the-return-of-superman-cast-hits-2026-kbs-entertainment-awar.jpg",
       "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo",
       "image_credit": ""
     },
     {
