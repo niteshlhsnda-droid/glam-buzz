@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 21:24 UTC",
+  "generated_at": "2026-12-27 21:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -18,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 86,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 12.9,
+      "newest_age_hours": 13.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 94,
+      "items": 95,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 12.9,
+      "newest_age_hours": 13.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:46 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "28 Dec 2026, 03:13 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:46 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "28 Dec 2026, 03:13 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:53 AM IST",
+      "newest_ist": "28 Dec 2026, 03:24 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:35 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:47 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "28 Dec 2026, 03:13 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:54 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 95.1,
+      "newest_age_hours": 95.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -117,16 +117,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 01:29 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 96,
+      "items": 94,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "28 Dec 2026, 03:09 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 14.3,
+      "newest_age_hours": 14.8,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:40 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 02:54 AM IST",
+  "generated_at_ist": "28 Dec 2026, 03:24 AM IST",
   "story_count": 8,
   "us_count": 6,
   "uk_count": 0,
@@ -161,8 +161,8 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "the-princess-of-wales-kate-middleton-revisits-a-royal-fashio",
-      "headline": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day - British Vogue",
+      "id": "are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex",
+      "headline": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation - British Vogue",
       "summary": "",
       "date": "2026-12-27",
       "region": "US+UK",
@@ -190,12 +190,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -221,6 +221,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SkFaVHBuWkN4c1NzdmxrcXZwQjlxamVBRzY5N051TE1tRUVQdXNDcU5wT2dkNTlUNy0za2FPLWpLbUtCRkY1OENxMmNEcktyOXNnMHJHdWpUaFdjNFA0bVJVRXBFcmUxamRKbkVlTEtzT2tncVE?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -273,11 +278,6 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
-        },
-        {
           "outlet": "ELLE",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
@@ -307,10 +307,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 09:15 PM IST",
-      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 6 outlets, including Metro.Style and British Vogue.",
-      "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation. Covered by 6 outlets, including Metro.Style and British Vogue.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
@@ -375,11 +375,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yM1BqbFc5eVRsNlVPSDczRjZqSk5WcUFmaVc4bkpobm9XSnZJa1ZZYnFsMGFraFoyVktVQVdMR2tyaUdmZVQ1d3g0WXoxOVEySXdUUy1zRy1aVzgzdGNzZlFpekZEMXdzbVNxWHc1TUFiWEVILWI4?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxeGtveUpXWEdoRTd2SWVpRTRxXzNSY0t6b0JOeHVuX251c3FTdDlTQnlleWp0WFJvZC0tWmpqNGo5NGd2RjUwTWF2ak9XbHE1WXl1N05mU252ZV80bDNZbTM4dVZxOFJGbWEwanRSQXh0SFp0R2Zz?oc=5"
         },
         {
           "outlet": "IMDb",
