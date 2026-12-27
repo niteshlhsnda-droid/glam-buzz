@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27 07:54 UTC",
+  "generated_at": "2026-12-27 08:24 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "Google News — UK Red Carpet"
+    "Page Six Style"
   ],
   "feed_health": [
     {
@@ -10,26 +10,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 01:05 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "27 Dec 2026, 01:45 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "27 Dec 2026, 01:45 PM IST",
+      "newest_age_hours": 0.2,
+      "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 97,
+      "items": 98,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:52 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -37,8 +37,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 07:07 AM IST",
-      "newest_age_hours": 6.3,
+      "newest_ist": "27 Dec 2026, 06:35 AM IST",
+      "newest_age_hours": 7.3,
       "error": null
     },
     {
@@ -47,16 +47,16 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 01:23 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 01:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 14.3,
+      "newest_age_hours": 14.8,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 81.6,
+      "newest_age_hours": 82.1,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 15.9,
+      "newest_age_hours": 16.4,
       "error": null
     },
     {
@@ -119,47 +119,46 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:30 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 10:26 AM IST",
-      "newest_age_hours": 3.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 16,
+      "items": 15,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:36 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 01:24 PM IST",
+  "generated_at_ist": "27 Dec 2026, 01:54 PM IST",
   "story_count": 7,
   "us_count": 4,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
-    "editorial": 1,
+    "editorial": 2,
     "red-carpet": 3,
-    "celebrity-style": 2,
-    "beauty": 1
+    "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -447,6 +446,11 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
         },
         {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
+        },
+        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
@@ -478,7 +482,8 @@
       "published_at_ist": "26 Dec 2026, 07:41 PM IST",
       "brief": "Lalal, Han Da-gam and KwakTube Pose on KBS Entertainment Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including 스타뉴스 and Chosunbiz.",
       "image": "images/lalal-han-da-gam-and-kwaktube-pose-on-kbs-entertainment-awar.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
@@ -513,14 +518,14 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "purple-lips-and-fake-piercings-all-the-beauty-secrets-behind",
-      "headline": "Purple Lips And Fake Piercings: All The Beauty Secrets Behind Emily In Paris’s Big Send-Off - British Vogue",
+      "id": "the-story-behind-lily-collins-s-showstopping-final-look-on-e",
+      "headline": "The Story Behind Lily Collins’s Showstopping Final Look On ‘Emily In Paris’ - British Vogue",
       "summary": "",
       "date": "2026-12-24",
       "region": "US+UK",
-      "category": "beauty",
+      "category": "editorial",
       "topics": [
-        "beauty"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -533,21 +538,16 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nTjhtVXVOMVBJd1U1M0duTE40UTZPRXlCUWpucURQYlNxa05TSVJyajIyWUpjNEJ1RXZRTndMVEU0NUxVMkRpVGwzbU9QSzZxREFEY2JpRGFHcUY4RS1COERqZE1obGVq?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Rb0xMWFBBTnNSOFprXzJzRmpkdnpGRU0zQTFaa2VwZF9UYWQ1TklXdDRZdVZadHo3ZkRPU0dENlZFRVJHLTIwdnd5aEhHeHczMXR1RWIxbm5vVWlDQ3MyRW5iems?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "24 Dec 2026, 11:45 PM IST",
-      "brief": "Purple Lips And Fake Piercings: All The Beauty Secrets Behind Emily In Paris’s Big Send-Off. Covered by Vogue and British Vogue.",
-      "image": "images/purple-lips-and-fake-piercings-all-the-beauty-secrets-behind.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "The Story Behind Lily Collins’s Showstopping Final Look On ‘Emily In Paris’. Covered by Vogue and British Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/the-story-behind-lily-collins-s-showstopping-final-look-on-e.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
