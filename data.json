@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 16:24 UTC",
+  "generated_at": "2026-12-27 16:54 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:25 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:25 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "items": 97,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -36,16 +36,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:01 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 09:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "27 Dec 2026, 09:54 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 09:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "27 Dec 2026, 09:54 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 09:52 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "27 Dec 2026, 10:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:03 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 01:00 PM IST",
-      "newest_age_hours": 8.9,
+      "newest_age_hours": 9.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 90.1,
+      "newest_age_hours": 90.6,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:56 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "27 Dec 2026, 09:31 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:25 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 09:54 PM IST",
+  "generated_at_ist": "27 Dec 2026, 10:24 PM IST",
   "story_count": 9,
   "us_count": 5,
   "uk_count": 0,
@@ -225,12 +225,22 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNSGxyckx6SGlNeEN2aTJLZHYydU1oZlF3NzlhMW95ZHFIUGR3MWpMUDJfc3NlVzIzREpWR3hLUnBGRTJtWDl5TmdPU0FlRUl6ZHdiNEVKRG1YN1FMcmlrZjBR?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwZHV0aHlDRU0tWWdJOXMwSVlVTFcwVklHc2dQdm1tQnEwTXRzSTB0cFAzVXY2Z3RGdF9YbHhNWGwxV0JmRmNKTXd5aW9KenE2Y2ZVS1dhYnNiSUE?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -340,114 +350,10 @@
       "image_credit": "Elle"
     },
     {
-      "id": "justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-",
-      "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.com",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczFFU0IwYTRxdUhLdGtjbU90YTUtYU1Uc2RWMUx2WVN6QkF0aFkwR1RUbnJtcjJxQ3h4QWxRVUZZampzVHRwRXFJZE5EME0xaDlxWmRlOHNZckpGUEdyczc1Wl92MmFPMWEwM25OSjI2RzBGc0VoNWtZd1BYV2szR0FhYm1EeFM5MGc0bDA2ejlTQQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
-        },
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 04:59 PM IST",
-      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by 3 outlets, including AOL.com and Yahoo.",
-      "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
-      "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUoyY0Q4YUtaT2VPMG5vUnJqRGVQa1ZCWUdxbTdRTFBDRWowb0pSMGRVVm9xVjVsUXdxZk9nZDZPSV8taVRKSUd1b0otN2lvanBoLVZPTEpYQ0xMUWRvZndROUx5MDlIZDVOc0p1MEloVVhybXd2QWF2djJaOGlTVFNhTUJteGM?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1hVdFBuZlpnVE5oNUJTV1BZOF95RDYzMndKTXVKNHNLOEZxTjE4NU42eFRVakpKak5TSDZPcmpudzhGWEZJdTJGS3o2UnhQTUNlWTJ0TlVQZTBiWVpFWkkxWXB1amxXTGJvYXJCR1RTMWZHbHpPTmk0UmZoTzhETnMwbkM3bnBkc3c?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 09:05 AM IST",
-      "brief": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment. Covered by AOL.com and AOL.co.uk.",
-      "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
-      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 07:55 AM IST",
-      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
-      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "kbs-entertainment-awards-marks-40th-anniversary-with-star-st",
       "headline": "KBS Entertainment Awards Marks 40th Anniversary With Star-Studded Red Carpet [Video] - 스타뉴스",
       "summary": "",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "region": "US+UK",
       "category": "red-carpet",
       "topics": [
@@ -458,7 +364,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmxsX0lzZXVhZU5WWWgzcEp3VTZZbkt2bFJRNU1hQkhfUjdjeXR6V0d4dGJsa1ZobTJhNnpScWduNDlZY1ljNlkxbElDZkdrQ1U3U1NHbWtvWGRDblpEOWxFNFNaanpxZE1OSEczNk00ZGdXa1ZCdk52eDRvbzgtYW1uU08wV2x6ckpER3JDYw?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -506,6 +412,11 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc2l1MjlHYTZ0bjEwZGpKSC1XWHBVZXRORlhILVhrNU1QQjhKUDJ2WmNwcUs4NjQ4VGdEWlM3TlVxRWlaSEpMOEdGbjRLU2tXRU1BQQ?oc=5"
         },
         {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdTB3cXp5eFpnbTl5bXVEOVV6cmdqUFdkWFQ3MlRnYk9rSTZuMmZXc0xMT1ctWmZpeTl1R2dod3FyY3dGRkZZbkV1ZExVMWhD?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
@@ -516,18 +427,129 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YenlsMnNObm4zUUlnaVYyNjI4eHBwZk9FTENIX2l6TWJMTDlNY3kyZFc2Q2JvLTN4aHBWQnZRemdhZ25ITXVNbEtIX19rdTJtb3pBd01VdHQtZFpHQ0tRc3RvcUliZC1JWlduZWJpVWlkUmJRNFdPaUd3?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82VjhDdE9Ld0M3SE1TVVlKTTR3R0ZpSVhackhtSnZfVE9UQnBkWW1hREljNzM4ZnRGZjc1M2xqRFpoTktPZXc3M0VHWlAtYWdxZ0VLYUlHTUdxRS1FTE1mS1ROY2lsLS1LRjFzT3VkVU5lY0U2aVo0?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 09:10 AM IST",
+      "brief": "KBS Entertainment Awards Marks 40th Anniversary With Star-Studded Red Carpet [Video] - 스타뉴스. Covered by 4 outlets, including IMDb and 스타뉴스.",
+      "image": "images/kbs-entertainment-awards-marks-40th-anniversary-with-star-st.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
+      "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUoyY0Q4YUtaT2VPMG5vUnJqRGVQa1ZCWUdxbTdRTFBDRWowb0pSMGRVVm9xVjVsUXdxZk9nZDZPSV8taVRKSUd1b0otN2lvanBoLVZPTEpYQ0xMUWRvZndROUx5MDlIZDVOc0p1MEloVVhybXd2QWF2djJaOGlTVFNhTUJteGM?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1hVdFBuZlpnVE5oNUJTV1BZOF95RDYzMndKTXVKNHNLOEZxTjE4NU42eFRVakpKak5TSDZPcmpudzhGWEZJdTJGS3o2UnhQTUNlWTJ0TlVQZTBiWVpFWkkxWXB1amxXTGJvYXJCR1RTMWZHbHpPTmk0UmZoTzhETnMwbkM3bnBkc3c?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:25 AM IST",
-      "brief": "KBS Entertainment Awards Marks 40th Anniversary With Star-Studded Red Carpet [Video] - 스타뉴스. Covered by 3 outlets, including IMDb and 스타뉴스.",
-      "image": "images/kbs-entertainment-awards-marks-40th-anniversary-with-star-st.jpg",
-      "image_kind": "placeholder"
+      "published_at_ist": "27 Dec 2026, 09:05 AM IST",
+      "brief": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment. Covered by AOL.com and AOL.co.uk.",
+      "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
+      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 07:55 AM IST",
+      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
+      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
+      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Yahoo",
+      "summary": "",
+      "date": "2026-12-26",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
+      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Yahoo.",
+      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
