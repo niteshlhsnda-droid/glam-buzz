@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 02:54 UTC",
+  "generated_at": "2026-12-27 03:24 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -27,16 +27,16 @@
       "items": 99,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 04:48 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 39,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 04:48 AM IST",
-      "newest_age_hours": 3.6,
+      "newest_ist": "27 Dec 2026, 06:49 AM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:03 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "27 Dec 2026, 08:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 05:03 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "27 Dec 2026, 08:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:23 AM IST",
+      "newest_ist": "27 Dec 2026, 08:54 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 02:45 AM IST",
-      "newest_age_hours": 5.7,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 11:05 PM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 08:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 76.6,
+      "newest_age_hours": 77.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 10.9,
+      "newest_age_hours": 11.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 07:00 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 06:27 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -135,29 +135,29 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "26 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 19.9,
+      "newest_age_hours": 20.4,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 14,
+      "items": 15,
       "undated_dropped": 0,
-      "newest_ist": "26 Dec 2026, 05:05 PM IST",
-      "newest_age_hours": 15.3,
+      "newest_ist": "27 Dec 2026, 08:47 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     }
   ],
-  "generated_at_ist": "27 Dec 2026, 08:24 AM IST",
+  "generated_at_ist": "27 Dec 2026, 08:54 AM IST",
   "story_count": 8,
-  "us_count": 5,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
     "red-carpet": 3,
-    "celebrity-style": 2,
+    "celebrity-style": 3,
     "editorial": 1,
-    "beauty": 2
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -292,7 +292,7 @@
       "headline": "\"The Return of Superman\" Cast Hits 2026 KBS Entertainment Awards Red Carpet [Star Photo] - 스타뉴스",
       "summary": "",
       "date": "2026-12-26",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -362,11 +362,6 @@
         {
           "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91QlpHb1FOdS1XdzdrWW1vcHh2Nlg1OHBvVFFORE55eXZkZWNRUkt4eWEzcHdlRGxBZkN3RWEtdms2NjIxWUVIV1cyWkkwZUtqTGRJNVp5RDcxakw3aS1UbTVFX2hCN1dJRVR2X0xCNmZaaFBTRmxPdw?oc=5"
         },
         {
@@ -415,6 +410,16 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vY2tVd3BoeGVCcjBrYVJHX1RKX0RFVHcxSE14bXdDNFNjM0VDby1USlhTTl9HbXdHZFZZaUYwTFBqVk4yTUpQaVFQaEtQa2w3YkdJeg?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CMVo3S3RISGZWVWZ4NXJXSERzaERobENfSmdud0djZGM2LXpad3ZnT0thUnBzVnpBVUpFc2piVEdvbVNnbzlaNnhxRGFNSzhROTVBRjZKTTQwOEdFZjE3cnlKYzBZd2tiNzM0ZS1PcW92UG1YQ3hfSQ?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjR1BtMEFyMU16Mlg5VERkS0ZlOGkyZjRrX3RpbDJWOHpNOVliaXZJeTNNeFgxb1lpd2ppdVFRSWlPYVZKWWJIMzVvTHBYcjdJUEsycEVwcmJMakZqVnhZY3VPbHM2bGQ3MTd0TkdLWExMMExPQTFVUQ?oc=5"
@@ -425,11 +430,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVHYwQ3VrbDFCaDktOFpfX3dZdUpmX1NkU29HR2t5aHNPa29UVVdCdVVqeDF6VE41anJtaV9SUGtaanBBNmt0dHRmOWhBQVVpVHpkNWJkZGRpbzJlc3NNZHJ6aDVaSU1ETXRManBHMVlONkVlS0VhMl9ic1daS0ZXZDAxNERZTmJrQWJBUG9TNA?oc=5"
-        },
-        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFdkUjEzc1lnZnpKUlozc2M5VlZOWFh4X1VyTEV4VlZhVG9OQzdoOWJnSHhTaVJsNC0tdWdXN1BManRRZWc0eWp4TkNmZ2JlejBxMmc4QjdpaDhMbVg4elluaVVxSzZLaDRycThBWC1PWVp2Z3FCNFpjekZKbk1jRWtuUdIBlwFBVV95cUxPUlFNWkZDMUVTQVdHQllBSmNTbV9fWFM3TEJONlN5VmI2S21icVhfWE1JYUluTW5WN0oxeFRPWVJMYnd0Q2VpdnV0Ty1yV2ppUlAzZE1WNUpjeDIwc2FSWUtzbXJOVmVjRzdpMUw4bmpIbHN3Z0c1V2RxRVV3bVZ6dTNqZ2hwN3FWaTJ3bFMwM0dEbkZXUjlj?oc=5"
@@ -438,6 +438,11 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZ3JNMGVpdExQTUlhMWYwS1VSVFp2RE83UjJNNXV4eGtSbGoxRlFOcENZRC1GZlhkRTg3azRMNWptaXlJWmhaUEhmSmM0MWJEMXRrNHhqT3p2MUk3R1Z3YW82WUtPcFFFSGRYYzNHYkREelRlTklz?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWhJYllnUUUwVmVURV8zOUl3MGloUHBoSGRlZUo2akpqSlVENmRlNjFPVmZBS1BaMl9oQ0xHc2ZweWNYTzdxRDFubTVFRmdyQVgtM3JSSkN0WjAwSW9YNVhvOEQ1U3AtTEFRTmUwSEt5WFplMDgxckNNUFZIYUZZdnlSNHU2TVNIZV84Sg?oc=5"
         }
       ],
       "source_count": 3,
@@ -462,19 +467,24 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Elle",
+          "outlet": "Metro.Style",
           "type": "news",
-          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHkyWEpPU1NTcExVTm0tMXJJLVJVeXRpT2I3REFPb0gzRERjaEsyV1YtMFRrZk16bkdrS1FELUVybHh2V0xHcHdnRWxMNGhpR0tLbHRqUFN0RHh1Z2sxNzBaVGNUTVZvbjJnMGpCT0Jab3U1Tm9EZzlwMHQ4S0duSnZsSXRveC1vLWc0VDZaWENjQXlrQlA5Y0t0NmZpYXNSOUV4Ng?oc=5"
+        },
+        {
+          "outlet": "RTE.ie",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTRUSFlWZzVwcXBkQXlsMkRkckJBSWFmbmUtdnQxZ29Xb29ST0pQdVRrZHctMTZCdk1fSGF6VU5meTdBWjk3WjJMQUVPZ1NBVDF1Y0FiWHExWDJmd18weTVQTnhmUXcxLWZWb1YwWXVxLXhCaHJhbzU2LVFNTXE2OWRFQnJ1M2N4azA2QlA4UlhtcVF5V1NzbTFtd1RPckFaRFBzX1piNnJDT1Y0TjRVRTBfWkFVOWVw?oc=5"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -490,6 +500,26 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdEFxeGV4TFAzVFVlQmJNOXdlVklWUmQzckxKbzdKWlpFdWFBV3I5VnlLZDR2QkJGdE8wVjRIcTREdi05TWFDck5MTnJLU1dJS0YzdFZSQWpyUzhaR1ZrcXo2dUV6Y2hHRUFGTnBsUTlxYTdFVDJEY3h5WFU?oc=5"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
+        },
+        {
+          "outlet": "TheGrio",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUlOd3ItdzVtTUR4YVFOdC0xR0VwU2tTTnNGUm91X1NvUHBRSzl4RGpxajFFdEZLRDVqRFpHWGc5OFJlTDhQTTcyWEpvUzZneEJQaS02elZIVzdtY2lNM09fRUROckNGaWwyV19mSnBBY2VXVGNkRVNnVDREeFZqag?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
         },
         {
           "outlet": "British Vogue",
@@ -509,17 +539,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SkFaVHBuWkN4c1NzdmxrcXZwQjlxamVBRzY5N051TE1tRUVQdXNDcU5wT2dkNTlUNy0za2FPLWpLbUtCRkY1OENxMmNEcktyOXNnMHJHdWpUaFdjNFA0bVJVRXBFcmUxamRKbkVlTEtzT2tncVE?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tVko5emJTX21mMjlDTUtJaDVPYU9GYms5T1FzdTNURHZmZUlUWVJCamlDeWxoTDlCX3pWZ1BiTl9OM0cxcng0S3A5V3NGS2Y2d1gyQUk1bGp5elZJMEtxV2tNTVNpQXB4M3NiSEJpck9CWjA1SE0tRQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0Rlb2E1b0ZCSmlvdTdoYnAzZlU4ZDg2ZW93NUZZU3NCVmtmczFjRU1FS0xxNXhWeVc2aGdiT2h3UENLN0xZZEJDNUFMcHlfSjRrenU2VnhUYXVHSVdONjVxakpYUGRJODVBdXJuX25INFJZaVBPakdlUjlFRGZkdnM3dw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWGRBUUhERkMtR1U4QzROUllybjg2bmJDZXl3YmJiWUV5V3FpZkNpMHQzamJ0Mm1VSzhYUjEzZ0ZDc3UzcFFMMFVBSk1LNE9ac1lvOU1HbU5nRkI4aXhHNDBMX3VJZ0pQZnNMbER2WXlfMnB2Z2RLRGM0UQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -527,37 +557,68 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsZFZ3TWVxNkd4NmVPUS04N1ZPZVRGcFVVS2pqV3hiZGRCU0JxcXZlYXpCWjFVUUZDckpuSDNiVXJSaTFLaWNyR2VIc19CV0pIa25aNkwyUXZLMFNJMURhdHVCdEFmZkdUd0Nj?oc=5"
         },
         {
-          "outlet": "Harper's Bazaar",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://www.harpersbazaar.com/fashion/a74773240/2026-defining-controversial-fashion-moments/"
+          "url": "https://www.elle.com/fashion/trend-reports/a74783033/samantha-parkington-fancy-girl-christmas-trend-2026/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENk8yRVlfVzhaa3ZmU0tzb1RzOHdYN05jZlBSOG42Zkt5Q0RiRUdWYTAzbXBCLVVnZmdSbldKTlRCNWxxYW96LUgxQmtYZFFZUzJuWmRBNVltNGZpQTNSUW41UWVabWwzX2c2RGtuOTVpU0d5bTdN?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "26 Dec 2026, 12:30 PM IST",
-      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 3 outlets, including Elle and British Vogue.",
+      "published_at_ist": "26 Dec 2026, 02:15 PM IST",
+      "brief": "The Princess Of Wales, Kate Middleton, Revisits A Royal Fashion Favourite On Christmas Day. Covered by 8 outlets, including Metro.Style and RTE.ie.",
       "image": "images/the-princess-of-wales-kate-middleton-revisits-a-royal-fashio.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
     },
     {
-      "id": "kate-middleton-chooses-nostalgic-side-swept-hairstyle-for-ch",
-      "headline": "Kate Middleton Chooses 'Nostalgic' Side-Swept Hairstyle For Christmas, Reminiscent Of Early Days As Royal - ELLE",
+      "id": "how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si",
+      "headline": "How Fashion Looked to Its Own Archives in 2026 - Yahoo News Singapore",
       "summary": "",
-      "date": "2026-12-25",
-      "region": "US",
-      "category": "beauty",
+      "date": "2026-12-26",
+      "region": "US+UK",
+      "category": "celebrity-style",
       "topics": [
-        "beauty"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "ELLE",
+          "outlet": "Yahoo News Singapore",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeGJZdDNXcmZRVVpDanE0QXZWTktVdEV6WWNaYjBFRDZ0UjI3LXgxZ25lYUltaElQdW1oOEtCWHlsM0l1QWpCOWlMNVNXQV9OcERpV2lVWlNWZWJfNS16TlpvVHJxUUF2NW1NbUhGOVpIcGZvdldtWmtHYU5tNVRDXzlIVE5acTZVdnc4NUZZUy1TWVRSSmZzTEdIeTFXTGp3YjRqbDBfQ2l0Y1c3elZGLU1tTkNNYmpVeHdUSkJPc3V3cVE0bGxMVnNZNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wSnVScVJJYkg2SjBrQVE0WDlxd0sycmFGdWk2bjFMR3MzYUZnQWxLdy1GVXdBN3RDaktWUmRnb1hpemhnRGJDSEhCd1lEUUo5TVFGbGRzV1FXMXEtWXFUY0VTQkFnSndiYTRWUDFERE5qZFFCTzc4MkFnUkR3QQ?oc=5"
         },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "26 Dec 2026, 10:31 AM IST",
+      "brief": "How Fashion Looked to Its Own Archives in 2026. Covered by Yahoo News Singapore and WWD.",
+      "image": "images/how-fashion-looked-to-its-own-archives-in-2026-yahoo-news-si.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
+      "headline": "Kate Middleton’s 2026 Royal Family Christmas Service Outfit Included 2 Familiar Pieces",
+      "summary": "",
+      "date": "2026-12-25",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
           "outlet": "Vogue",
           "type": "news",
@@ -567,21 +628,16 @@
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/culture/celebrities/a74655212/kate-middleton-outfit-photos-rewear-details-royal-family-christmas-service-2026/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWFxSkpPaHlJNHNqR2wtNF9TbWh0V1AxSFIyNk1TVkhzSE0zMlJiT3JOSEhjRXdDb0dqZExrck43MkYwNElzV2swODJobnFwOHktendlQ1ktcFlrS0ZWSkhRLVFvdjRCdmhiMWFiNk5mM1FnT19LWVpMZW1kdFdRR2E4c2RFdXM?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "25 Dec 2026, 09:32 PM IST",
-      "brief": "Kate Middleton Chooses 'Nostalgic' Side-Swept Hairstyle For Christmas, Reminiscent Of Early Days As Royal. Covered by 3 outlets, including ELLE and Vogue.",
-      "image": "images/kate-middleton-chooses-nostalgic-side-swept-hairstyle-for-ch.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Kate Middleton’s 2026 Royal Family Christmas Service Outfit Included 2 Familiar Pieces. Covered by Vogue and Elle.",
+      "image_credit": "Vogue",
+      "image": "images/kate-middleton-s-2026-royal-family-christmas-service-outfit-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "purple-lips-and-fake-piercings-all-the-beauty-secrets-behind",
@@ -617,38 +673,6 @@
       "published_at_ist": "24 Dec 2026, 11:45 PM IST",
       "brief": "Purple Lips And Fake Piercings: All The Beauty Secrets Behind Emily In Paris’s Big Send-Off. Covered by Vogue and British Vogue.",
       "image": "images/purple-lips-and-fake-piercings-all-the-beauty-secrets-behind.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "we-re-still-not-over-these-2026-press-tour-fashion-moments",
-      "headline": "We're Still Not Over These 2026 Press Tour Fashion Moments",
-      "summary": "",
-      "date": "2026-12-24",
-      "region": "US+UK",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0a2VUZUNaLTZqNVIwb3BEa1RCaEt5WkYxMHUtWE43UjlkVmZydzJtc2FmdmFCT1RZNnh6bDNxcTZuT1BHSHhnX3BaNVVrZ1h3dkxfZHYtUVZjVW94bHBhcktyMnVGaGUzX3N6WTdSSWhhSnVsRWhF?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "24 Dec 2026, 10:35 PM IST",
-      "brief": "We're Still Not Over These 2026 Press Tour Fashion Moments. Covered by Fashionista and ELLE.",
-      "image": "images/we-re-still-not-over-these-2026-press-tour-fashion-moments.jpg",
       "image_kind": "photo",
       "image_credit": ""
     }
