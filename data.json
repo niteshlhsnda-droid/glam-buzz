@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 09:54 UTC",
+  "generated_at": "2026-12-28 10:24 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -66,14 +66,14 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:22 PM IST",
+      "newest_ist": "28 Dec 2026, 03:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 12.2,
+      "newest_age_hours": 12.7,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:57 AM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 107.6,
+      "newest_age_hours": 108.1,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 03:24 PM IST",
+  "generated_at_ist": "28 Dec 2026, 03:54 PM IST",
   "story_count": 3,
   "us_count": 3,
   "uk_count": 0,
@@ -219,7 +219,8 @@
       "published_at_ist": "28 Dec 2026, 10:36 AM IST",
       "brief": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
       "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
