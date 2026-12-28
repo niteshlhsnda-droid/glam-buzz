@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 22:54 UTC",
+  "generated_at": "2026-12-28 23:24 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,8 +73,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "29 Dec 2026, 04:53 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:32 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 04:24 AM IST",
+  "generated_at_ist": "29 Dec 2026, 04:54 AM IST",
   "story_count": 7,
   "us_count": 7,
   "uk_count": 0,
@@ -204,9 +204,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 03:32 AM IST",
       "brief": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years. Covered by Vogue and WWD.",
-      "image_credit": "Vogue",
       "image": "images/happy-birthday-sienna-miller-see-her-best-beauty-looks-throu.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
@@ -242,7 +242,8 @@
       "published_at_ist": "29 Dec 2026, 01:02 AM IST",
       "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Vogue and Elle.",
       "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-2027-makeup-trends-that-makeup-artists-are-already-excit",
@@ -283,7 +284,8 @@
       "published_at_ist": "28 Dec 2026, 09:30 PM IST",
       "brief": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About. Covered by Vogue and Glamour.",
       "image": "images/the-2027-makeup-trends-that-makeup-artists-are-already-excit.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
@@ -346,7 +348,8 @@
       "published_at_ist": "28 Dec 2026, 06:30 PM IST",
       "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
       "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "how-to-style-a-puffer-jacket-this-winter-8-outfit-ideas-to-r",
