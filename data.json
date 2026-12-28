@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-28 20:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 21:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — US Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -18,35 +20,35 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 27,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 41,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 64,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:17 AM IST",
-      "newest_age_hours": 0.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
@@ -54,7 +56,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:17 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:20 AM IST",
+      "newest_ist": "29 Dec 2026, 02:49 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:38 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:14 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "29 Dec 2026, 02:52 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 5.9,
+      "newest_age_hours": 6.4,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:25 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:20 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -126,16 +128,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:16 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 13.8,
+      "newest_age_hours": 14.3,
       "error": null
     },
     {
@@ -144,18 +146,18 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 6.8,
+      "newest_age_hours": 7.3,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 02:24 AM IST",
+  "generated_at_ist": "29 Dec 2026, 02:54 AM IST",
   "story_count": 10,
-  "us_count": 7,
+  "us_count": 5,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 5,
   "category_counts": {
-    "red-carpet": 3,
-    "editorial": 2,
+    "red-carpet": 4,
+    "editorial": 1,
     "celebrity-style": 3,
     "beauty": 1,
     "designer": 1
@@ -167,7 +169,7 @@
       "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -294,7 +296,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05UUzUwSFRZVzRtN2NaX0g0WjZkNGh0ZVR4OEpXemZVeUU5QURHMERHRnhoZmZfNU1RODNOQUR0eF90bkp1NXJfVW5RUGNzMjV3ajM0eTgtWnV4RjJvbXpWcGd4c2d1aFZ1b0x5eHFlclpRRWJLdTZJaWp4VWdVTzNzdTM4dzkwSmtOeUNWY0M4VWwx?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -305,6 +317,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -324,12 +341,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOb0hRTTFTT19aSmh0TF9Qb1piYkVKdXVxaFh5LXkxd2ppYkZrSjRXYjhTbUEtQmRHbEdXblh5T3ZHY1EtWmZXd2o1ck9KbkczWDZycTFlSW5fZl9Ia2xqNHZLcGM4UUV0cDJBa19ZMjYwWEZpVmRsdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -365,21 +387,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         }
       ],
       "source_count": 5,
@@ -388,38 +395,8 @@
       "published_at_ist": "29 Dec 2026, 01:02 AM IST",
       "brief": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation. Covered by 5 outlets, including USA Today and Vogue.",
       "image": "images/are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "top-black-fashion-moments-of-2026-zendaya-to-blue-ivy-ebony-",
-      "headline": "Top Black Fashion Moments of 2026: Zendaya to Blue Ivy - EBONY Magazine",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "EBONY Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFBmUUp2OHBodzZfOFFDOXlJcWNoLXpIVXRSM3JZdlFRRWhsOTVBX1hOSXJrcUNPaFlkTi1Fc2cwNmFEVHJuaUtQVjBXajdUYW1uMzZXZG9QWEt6Zlcza1l6eFVYdkdWckxZdnZaVVV4UHZrOHgxZXNhbDkxR01NRkFnWTNyZmxLbGNpbGg3RHFWUGc4MU5RSjdSeHI0ZDZKUXNvMk5tbncyTjZWUXlTTmRLXzMtelNrcExJ?oc=5"
-        },
-        {
-          "outlet": "W Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uUDdfU1M2ZTBQUzBvb3QyQmctR0pINEVhVmd5NEFoVmRVS1hMdTh3cERkdFdTQjhxT2dDX2JwcTFXd3gtc0taVi10MlE4SHJsd0Q1ck9BMHI1U2IwZ2x3M3drNXhPRVZ6Y0hVcFNuaTVLZzNMZ1E?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:34 PM IST",
-      "brief": "Top Black Fashion Moments of 2026: Zendaya to Blue Ivy. Covered by EBONY Magazine and W Magazine.",
-      "image": "images/top-black-fashion-moments-of-2026-zendaya-to-blue-ivy-ebony-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop",
@@ -479,11 +456,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SWZvNVJycmpJYnNWSnBoR0gxdlc0UnNsRWtjVTdrYUZITkRTejlWZHJHdkFvdFFpOWdaeWpfRlZvMUY4M1E0TTJydk4tYy1lTDZYbw?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUDY4WVB5N2YzaTZWNUhPY2NUUUlDU1ZMSXdjTWZYOFVjbTFEM3d3ZlBUWmxCX1lnTlRlc2VtZkFkOWdPbEZLbml3WVl3RllDOW9JUw?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
@@ -523,7 +495,7 @@
       "headline": "ELLE List: The Best Dressed Celebrities Of 2026 - ELLE India",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -536,11 +508,6 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDZEc0djMHpxMHB0WkhiX0UwaG9TbUVsWTJialZPM3h3MG9HOEtMQnJCTjRXMjhnUlhCWmVQNG5PNHNtVzdLa2xfWFN4Tlg3Q2YzMS1femhLLV92SVN4elpiakxCSFdkUTh4LXp1TjdmYUY3ZlozUjFSbzNVR1lraWVNOFpUTUVxajhVajdmTm1rODhHblFKeFdXRHlzbEdnRktNbA?oc=5"
         },
         {
-          "outlet": "Daily Mail",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTjdzN3V0TnBTb0ZVSkZYZHVxYng3MXJ6T1pibVBnb1dQMi1sRWJHMy1DX1R0Z3VkYTZUWlowaUFWWlNKVU00ajdpdnlRLUxELXpfbjA0ejVCSUYxVDRvbDJxVlBQemV0NXpOQUF4MUk2eG5mRFR2ajJoZWFuSlQ5ZURSYTdhb3BrTHk4MGJPM3RDN1p1SlRyV25lck1KNWZqQ0F4aTFMdTNzeU9sNmExSUsyVTVkV3o5ZDY5RDVoZzYwOXFOeTdsdTB0amtXMFFaS19NT0gtVnhOWWQ5WEtCblBBOHVjRnNXc2luRHBQeTRpRGs?oc=5"
-        },
-        {
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
@@ -551,14 +518,45 @@
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xKckpmQ3M1OVBOZ2J3eTBPN1JicG5nNHF6RHg0STBqRlQ5anAxWDFYZ0tOMlAzR0VRQmtnLXBJb1lnNXdmSlNsY21URFhKbnVPUkpneUMxaDN6X1lLSVp5b0lzT2M3UDl2cFhnQ3VadG16dUFvT3hpbkVoVktmNzE3V2Nldw?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 09:29 PM IST",
-      "brief": "ELLE List: The Best Dressed Celebrities Of 2026. Covered by 3 outlets, including Yahoo and Daily Mail.",
+      "brief": "ELLE List: The Best Dressed Celebrities Of 2026. Covered by Yahoo and ELLE India.",
       "image": "images/elle-list-the-best-dressed-celebrities-of-2026-elle-india.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
+    },
+    {
+      "id": "anya-taylor-joy-florence-pugh-karen-gillan-and-more-the-best",
+      "headline": "Anya Taylor-Joy, Florence Pugh, Karen Gillan and More: The Best Dressed Stars of the Holiday Season - AOL.co.uk",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lSmVaOWZ5RnNCVGhVdUlBQmJJQTlKMW1LVXl2QkVuRXhRS0tJQndoNTJkUU9BLWhIU0pjS01rbm0yNlBoanZTdWxNSi13YXNsdGo4ekRzZ3Y1TjBCVm1acHhuRmpiNHZBVnRVLXVWUUNfZXFEcWRXRlpweEtpQQ?oc=5"
+        },
+        {
+          "outlet": "AOL.co.uk",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE1VQU5DTmJWZVlVOExjZGlVaDNEMDNuUm83UVdoSDZDZFVtN2ViWUM1aG8xZTBMVEhmdV9uc25sdUNMMGt3dEtpZXBCZUNua2lFTDlrRGs5d3dWWWUtOGZoR0JEODJkaFBqeTN3MExkWUQ3ZXkxYkNsckZCYWxRLQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 08:30 PM IST",
+      "brief": "Anya Taylor-Joy, Florence Pugh, Karen Gillan and More: The Best Dressed Stars of the Holiday Season. Covered by AOL.com and AOL.co.uk.",
+      "image": "images/anya-taylor-joy-florence-pugh-karen-gillan-and-more-the-best.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
@@ -597,7 +595,7 @@
       "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "beauty",
       "topics": [
         "beauty"
@@ -625,9 +623,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "28 Dec 2026, 06:35 PM IST",
       "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
-      "image_credit": "Elle",
       "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "how-to-style-a-puffer-jacket-this-winter-8-outfit-ideas-to-r",
