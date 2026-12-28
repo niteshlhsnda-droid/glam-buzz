@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-28 00:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 00:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — US Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_ist": "28 Dec 2026, 06:08 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,44 +19,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:55 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_ist": "28 Dec 2026, 06:08 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:23 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_ist": "27 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 9.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 70,
+      "items": 68,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 9.4,
+      "newest_ist": "28 Dec 2026, 12:23 AM IST",
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 59,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 0.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:51 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 06:22 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:34 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:47 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 98.1,
+      "newest_age_hours": 98.6,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 8.4,
+      "newest_age_hours": 8.9,
       "error": null
     },
     {
@@ -116,26 +118,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 04:06 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "28 Dec 2026, 04:30 AM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 95,
+      "items": 94,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 05:36 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:34 PM IST",
-      "newest_age_hours": 17.3,
+      "newest_age_hours": 17.8,
       "error": null
     },
     {
@@ -144,28 +146,69 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 05:54 AM IST",
+  "generated_at_ist": "28 Dec 2026, 06:24 AM IST",
   "story_count": 7,
   "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
+    "red-carpet": 3,
     "celebrity-style": 3,
-    "editorial": 1,
-    "red-carpet": 3
+    "editorial": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "kwaktube-explains-9-month-old-son-s-shorts-at-12-c-red-carpe",
+      "headline": "KwakTube Explains 9-Month-Old Son's Shorts at -12°C: Red Carpet Was Indoors - 파이낸셜뉴스",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50MmJ5aXNjZXdsLXBSM3N3TTZPYlRWbkRldk13UHhwRnpnU0g0cDVjOEhXOEpCei1sTUNET1ducTFBWnIwbVFueVI3MGY3aW1HdG5ZUDdSOTM?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "28 Dec 2026, 06:08 AM IST",
+      "brief": "KwakTube Explains 9-Month-Old Son's Shorts at -12°C: Red Carpet Was Indoors - 파이낸셜뉴스. Covered by 3 outlets, including 파이낸셜뉴스 and 조선일보.",
+      "image": "images/kwaktube-explains-9-month-old-son-s-shorts-at-12-c-red-carpe.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic",
       "headline": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons - The Telegraph",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US+UK",
+      "region": "US",
       "category": "celebrity-style",
       "topics": [
         "celebrity-style"
@@ -196,18 +239,13 @@
           "outlet": "The Telegraph",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdG11bHFGb3ZIM2lqM05hQlBaSlo1Y05TRnBYeDYtWVhIUzhYcFR3Y21WdkxKclhHaWVlQS1aSHUycmZnbGtjUklKTGxyNEFkeWg0TE1XQ2Y1TGQxbTVwVWo1cUtyN2VCc2ZYQ0NKcmh5OWRBOGFTbkExQlN3dTEtek1YYw?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdEt4S0NKd3QwbUduOVQwQmVsdHBhVGFJX3dieWZUT2ZGRWJ2N2V5SnhGUy15dHgwMWVpOWd1c3ZPVlgyZ1dORFFIZzdDTHpLUE16NnZ1aEY1anZYWWR0YXItbkZRSkpodjhlV3N6akFvdTRfUDE4ZUtsNDlDd3pPSmZ3?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 10:44 PM IST",
-      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by 4 outlets, including Yahoo and Geo News.",
+      "brief": "The Telegraph’s best-dressed list 2026: Britain’s 30 style icons. Covered by 3 outlets, including Yahoo and Geo News.",
       "image": "images/the-telegraph-s-best-dressed-list-2026-britain-s-30-style-ic.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -277,6 +315,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN3N6QkhfWEhwZlUxRVJ2cUFsR2taRWtvc1NZMXJxOGw3dmhqUXRHRnBtNk5zYkhOYldRYlRsajdJM2F2RlQzMTF6d3lRS00zMml4RngtYWYzVHBCMnJqWg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1SkFaVHBuWkN4c1NzdmxrcXZwQjlxamVBRzY5N051TE1tRUVQdXNDcU5wT2dkNTlUNy0za2FPLWpLbUtCRkY1OENxMmNEcktyOXNnMHJHdWpUaFdjNFA0bVJVRXBFcmUxamRKbkVlTEtzT2tncVE?oc=5"
         },
         {
@@ -303,6 +346,11 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/first-look-bridgerton-season-5"
         },
         {
           "outlet": "Harper's Bazaar",
@@ -396,7 +444,7 @@
       "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.ca",
       "summary": "",
       "date": "2026-12-27",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -404,9 +452,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "AOL.ca",
+          "outlet": "Nacionale",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
         },
         {
           "outlet": "Yahoo",
@@ -414,18 +462,19 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
         },
         {
-          "outlet": "Nacionale",
+          "outlet": "AOL.ca",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "27 Dec 2026, 04:59 PM IST",
-      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by 3 outlets, including AOL.ca and Yahoo.",
+      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by 3 outlets, including Nacionale and Yahoo.",
       "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
@@ -456,43 +505,6 @@
       "published_at_ist": "27 Dec 2026, 09:05 AM IST",
       "brief": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment. Covered by AOL.com and AOL.co.uk.",
       "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold",
-      "headline": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2Jac2hSbnlza3FLc1d4cnM4WkZ0WW9XdHpBeElKLUloUEFfVWE2MTlIQW0yVU1qZ2RsR1NaMG5vLVhBWWNmY2RzQ0EtS3FuNmJzOWw1aEFNNnRqWF9EejB4M1dRSm1fY3lFeHFCZlY2dHptV2VMOVNjeVFoXzNkZ3IyRjhEWVRnc1VQYVlR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJ0M3h3ZWRQMG5CVi1CU29Hb3E5eWJCbGNTN3JRSllqZGVWOGY5ZTdfV2I5X1lQc0tmMUk3VnBSa3Q4SUQ3LXh6NXh1elI2akR1WmN2bGJzTEVZeVRNcWlWYXlaZ3hTZVVMQTJaektJbUp3M1JfUlBiMy1RaWdPdXktcXhucmtfYkFRc3VB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNBdW1ZMHo4RHJGVXBRZzlDSG1VVk9ZY2JvTHU1d3ZJeE1sNllzcHAwbElORlp1TGMwUlpZaHhyX1IwU1FLaDBBQ1B1TjNPVW84NDROUEVMVXlxZHFkSGRVSXpMVk1PbFdSb3lXanl4V1p2Z3RtUzBNb3QxWGI2a3RDNjFKNUty0gGcAUFVX3lxTE5VZWloQm5qeDVnWm5kNmRrN1hLSDF2bXh2TXkzZGlTbGNkNG9wLUVqcV9fSjhuOHNtaEtPb3VIcUtfUnFtVFhKSHZqVkdJdFp1UFlHZ05BZUwyLUNwQUdsb1R3R2JwaFNoQWc4THExTmNWc0EyV3ZKb2szWGZxVmdzbElrVDRtdHpkM0tsR2pyc19jNHpRRThDU2Iydg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 07:55 AM IST",
-      "brief": "KwakTube Defends Son's Shorts at Indoor Red Carpet Amid Cold Wave Concerns - 조선일보. Covered by 조선일보 and Chosunbiz.",
-      "image": "images/kwaktube-defends-son-s-shorts-at-indoor-red-carpet-amid-cold.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
