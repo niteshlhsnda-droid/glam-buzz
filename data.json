@@ -1,10 +1,7 @@
 {
-  "generated_at": "2026-12-28 13:54 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Google News — US Celebrity Style",
-    "Page Six Style"
-  ],
+  "generated_at": "2026-12-28 14:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -12,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 06:15 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -21,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 06:15 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 31,
+      "items": 34,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 04:33 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "28 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 30,
+      "items": 33,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 04:33 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "28 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 06:44 PM IST",
+      "newest_age_hours": 1.2,
+      "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 06:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -65,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:24 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 07:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -74,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 06:43 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "28 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -83,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "28 Dec 2026, 07:52 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -92,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "28 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 111.6,
+      "newest_age_hours": 112.1,
       "error": null
     },
     {
@@ -110,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 21.9,
+      "newest_ist": "28 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -120,17 +117,17 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 86,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 07:33 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
     },
     {
       "feed": "Vogue UK",
@@ -138,26 +135,26 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 6.8,
+      "newest_age_hours": 7.3,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 20,
+      "items": 21,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:56 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_ist": "28 Dec 2026, 07:32 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 07:24 PM IST",
-  "story_count": 6,
-  "us_count": 5,
+  "generated_at_ist": "28 Dec 2026, 07:54 PM IST",
+  "story_count": 7,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 3,
+    "red-carpet": 4,
     "celebrity-style": 2,
     "designer": 1
   },
@@ -296,6 +293,11 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
         },
         {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
+        },
+        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/beauty/makeup-skin-care/a74679921/best-beauty-products-2026-editor-picks/"
@@ -354,12 +356,22 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/2027-haircut-trends"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/lipstick-trends-2027"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/2027-makeup-trends"
         }
       ],
       "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 06:30 PM IST",
+      "published_at_ist": "28 Dec 2026, 07:30 PM IST",
       "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 11 outlets, including WWD and Harper's BAZAAR.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
       "image_kind": "photo",
@@ -502,16 +514,52 @@
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb25iaXFialpITVVfeUZVRElhUlNKR0hGSzJoN0lqUWJqUnpVYjlRd1B1ZkV2LTNTZHFqRVVPb2FVaDhBVl9BV1ctaGkxcWExR3BzQWsyUGhqbVVjRElXZmJhaENYbVRNWkt4eDFLSXplMFAzdjl2WVdydFdDdVlvX3NVY1l0Z1V1R1FCOA?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 11:58 AM IST",
+      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by 3 outlets, including Chosunbiz and 조선일보.",
+      "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-",
+      "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.ca",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXc2Q0pJZkNSc0JZbHJ0M21jbTFkT1RHMUZYMERvSGEyc3MtcGxvTXFWeVdJdXMzbF9sOWgwRWhNYy02alZ2MjZJdS0xY2F2VUZQUERVVnJDdWdkNjFUYjNZQzhwQXRvRWhreHZGcHBJWVF0VW02bDZQc0Z4SVJiemdqal9pcnJHdkRjaFg4ZXVjdnY3ZEV2U3BSeGxKcDVBV3JvcGxEN1J2UUFLWGpHRA?oc=5"
+        },
+        {
+          "outlet": "AOL.ca",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:58 AM IST",
-      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by Chosunbiz and 조선일보.",
-      "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "28 Dec 2026, 05:45 AM IST",
+      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by Yahoo and AOL.ca.",
+      "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
