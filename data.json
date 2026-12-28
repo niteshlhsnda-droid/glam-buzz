@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-28 04:24 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — UK Fashion Week"
-  ],
+  "generated_at": "2026-12-28 04:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:52 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 10:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -19,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:52 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 10:00 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -29,17 +27,17 @@
       "items": 57,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 08:46 AM IST",
+      "newest_age_hours": 1.6,
+      "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
@@ -47,7 +45,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -56,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:30 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:51 AM IST",
+      "newest_ist": "28 Dec 2026, 10:19 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:34 AM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 6.7,
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:10 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 102.1,
+      "newest_age_hours": 102.6,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 12.4,
+      "newest_age_hours": 12.9,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 08:37 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 09:00 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -128,7 +126,7 @@
       "items": 89,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:05 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -137,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 21.3,
+      "newest_age_hours": 21.8,
       "error": null
     },
     {
@@ -146,11 +144,11 @@
       "items": 16,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:52 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 09:54 AM IST",
+  "generated_at_ist": "28 Dec 2026, 10:24 AM IST",
   "story_count": 7,
   "us_count": 5,
   "uk_count": 0,
@@ -177,12 +175,12 @@
         {
           "outlet": "조선일보",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
         },
         {
           "outlet": "조선일보",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -193,10 +191,11 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 09:52 AM IST",
+      "published_at_ist": "28 Dec 2026, 10:00 AM IST",
       "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by 조선일보 and Chosunbiz.",
       "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "kwaktube-explains-9-month-old-son-s-shorts-at-12-c-red-carpe",
