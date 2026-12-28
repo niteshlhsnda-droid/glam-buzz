@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-28 06:24 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "People Style",
-    "Page Six Style"
-  ],
+  "generated_at": "2026-12-28 06:54 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:36 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "28 Dec 2026, 11:50 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -20,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:36 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "28 Dec 2026, 11:50 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 57,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 60,
+      "items": 56,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -48,7 +45,7 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -57,7 +54,7 @@
       "items": 58,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -65,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 11:53 AM IST",
+      "newest_ist": "28 Dec 2026, 12:23 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -75,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:34 AM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
@@ -93,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 104.1,
+      "newest_age_hours": 104.6,
       "error": null
     },
     {
@@ -111,26 +108,26 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 14.4,
+      "newest_age_hours": 14.9,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 08:37 AM IST",
+      "newest_age_hours": 3.8,
+      "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 88,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 10:54 AM IST",
+      "newest_age_hours": 1.5,
+      "error": null
     },
     {
       "feed": "Vogue UK",
@@ -138,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -147,11 +144,11 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:42 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 11:54 AM IST",
+  "generated_at_ist": "28 Dec 2026, 12:24 PM IST",
   "story_count": 6,
   "us_count": 4,
   "uk_count": 0,
@@ -183,27 +180,12 @@
         {
           "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
         },
         {
           "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
-        },
-        {
-          "outlet": "K-VIBE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CS20wYW9DMDRic2JwMlNEUTd2LVNKb2dETjRtdU1WejhnQzVBN1RGWnJSYUJzV1c1OTJOUXFsb2xJZXRGelFaQUd4OVhBNUdNczVDU2JVTl9zT0Mw0gFXQVVfeXFMTlUxRnpOTlRSX0d2YWtnV2t6dDRTQ1FSc2t2WG1vbWE3b0NLWDc1VGFYNlI5ODhGa01SNVBZbHlCV3pvY2lJQktya3dreFBKMU1mZjlyS2dZ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eVhSM3o5TkNpNXBzYTloOURyX3NtN0xSM0NFem9zUXJJY0pUV0RKZ1Q4MXNSMjI3NGFCaWpQUGtwZWFIUzBMUHlrTENoZWxGYmhsQw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUDY4WVB5N2YzaTZWNUhPY2NUUUlDU1ZMSXdjTWZYOFVjbTFEM3d3ZlBUWmxCX1lnTlRlc2VtZkFkOWdPbEZLbml3WVl3RllDOW9JUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
         },
         {
           "outlet": "WWD",
@@ -249,6 +231,11 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0dWWnVyREJUeHJpaVZTZmNpVm0tM3JuNWFJdURvc1NUWFJ0dkx6NlRQck5nS0syaFdxQ3VjUUc2djh5UUNGb3VuX0Q3MFFXQlZNR252UTUwNE02TVlfZXVwaUkwc3NUZmF6WkhGbUF3VVBldW1tSXhXRzFaTC1sVldpdkdhSlBDc05BSlFaVHg5dWFsSW16OF9zTTh3MW1ULVREUW1jZUo4ajVSMmdrclJ3?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnRsUkVJSGdab0E5MmtrRUtXWHdxUThEOVVNMGhKbkFIVXFMSU5UaEpNTUZkYlFWMGdCa0VLbl9IeU9DaTZlZEdmaEdySHloN0RwM29HMjBBZ3VGVlJmX01xQkRLM0M5dmxUWGJhMTBrNlJ6R1VoWnk4N21fb19XUnRfYllRc0N3Z05CZFdqVUUwaGlDQTVfSTd3RFBLelNoLTRuOXNn?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -371,11 +358,11 @@
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         }
       ],
-      "source_count": 11,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 11:36 AM IST",
-      "brief": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation. Covered by 11 outlets, including WWD and K-VIBE.",
+      "brief": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation. Covered by 10 outlets, including WWD and HELLO!.",
       "image": "images/are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
@@ -423,8 +410,8 @@
       "image_credit": ""
     },
     {
-      "id": "is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro",
-      "headline": "Is Harriet Sperling taking the crown for the best dressed royal? - Yahoo",
+      "id": "jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo",
+      "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
       "summary": "",
       "date": "2026-12-27",
       "region": "US",
@@ -440,11 +427,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
         },
         {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazZ4WXlXbUNyMHRiUmZZZEVTazBhS2EzazhZZXlwX1QwMFZqMGFtOVhWcVY2TVlCRHUya05RblJ0RTRMZlBoYUI0TG5QLTY2MTF1eFFLM1ZKVGZGTmZKV1J4RVdzMFI3aXRtNkFqbU0zSjZ2c3VGVmNQVGUxd0NiS01iVVpRbXFGYVFfaV8tNk9wMU1aQ0lWVWlCa0lCREpGM3dsU09OVHRzTTU5QUdhQw?oc=5"
-        },
-        {
           "outlet": "Geo News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
@@ -454,10 +436,9 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "27 Dec 2026, 10:44 PM IST",
-      "brief": "Is Harriet Sperling taking the crown for the best dressed royal? Covered by Yahoo and Geo News.",
-      "image": "images/is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "brief": "Jacob Elordi rise as one of Hollywood's best dressed men. Covered by Yahoo and Geo News.",
+      "image": "images/jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
