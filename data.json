@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-28 03:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 03:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — US Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -17,17 +19,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "28 Dec 2026, 06:29 AM IST",
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 58,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -36,25 +38,25 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:46 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 59,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 3.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 58,
+      "items": 57,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:23 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_ist": "28 Dec 2026, 07:30 AM IST",
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 08:53 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 09:21 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 04:34 AM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 5.7,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:25 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "28 Dec 2026, 09:10 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 101.1,
+      "newest_age_hours": 101.6,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 11.4,
+      "newest_age_hours": 11.9,
       "error": null
     },
     {
@@ -116,26 +118,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 05:30 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_ist": "28 Dec 2026, 08:37 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 91,
+      "items": 90,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:05 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "27 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 20.3,
+      "newest_ist": "28 Dec 2026, 05:48 AM IST",
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -143,18 +145,18 @@
       "ok": true,
       "items": 16,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 03:37 AM IST",
-      "newest_age_hours": 5.3,
+      "newest_ist": "28 Dec 2026, 08:52 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 08:54 AM IST",
-  "story_count": 8,
-  "us_count": 6,
+  "generated_at_ist": "28 Dec 2026, 09:24 AM IST",
+  "story_count": 7,
+  "us_count": 5,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 4,
     "editorial": 1,
     "celebrity-style": 2
   },
@@ -203,83 +205,10 @@
       "image_credit": ""
     },
     {
-      "id": "alpha-drive-one-walks-the-red-carpet-at-2026-sbs-gayo-daejeo",
-      "headline": "Alpha Drive One Walks the Red Carpet at 2026 SBS Gayo Daejeon [MK Photo] - 매일경제",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eVhSM3o5TkNpNXBzYTloOURyX3NtN0xSM0NFem9zUXJJY0pUV0RKZ1Q4MXNSMjI3NGFCaWpQUGtwZWFIUzBMUHlrTENoZWxGYmhsQw?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHBuQ1R3QVNfZ0FiZWZieTIxd1dWSGJzM1VhdGdkM2E1RFBvTW1taWlPc3pmelRJTVZDWE1oNTAwOV95Q2dXTTR2VndpNmRPbGFxMENLWk5OaEw3dlowTWI5Z1R4V3BlbW1EbnM2RWNBSDdJUGVXb09NRHVFLUJlNkxqQdIBlwFBVV95cUxOY0JLVWswdXFSaWFyZ09LakFPN2YwM19YLUh2bnpIZ2pRMDNVSm96dDJvMllWNnhxVzdoaWJjN1VCc25JSnFLbHNUSjlLLUpwQmJXWFFSN0l6SkEwS0IyckJFUzFNcWhUVXRZdVc2T0M0Smh6dzJGUnpHUXBNYmxzMEJnb0VNOXc5M2FyXy1LZWFQRjRSYlhB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 06:07 AM IST",
-      "brief": "Alpha Drive One Walks the Red Carpet at 2026 SBS Gayo Daejeon [MK Photo] - 매일경제. Covered by 매일경제 and Chosunbiz.",
-      "image": "images/alpha-drive-one-walks-the-red-carpet-at-2026-sbs-gayo-daejeo.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro",
-      "headline": "Is Harriet Sperling taking the crown for the best dressed royal? - Yahoo",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazZ4WXlXbUNyMHRiUmZZZEVTazBhS2EzazhZZXlwX1QwMFZqMGFtOVhWcVY2TVlCRHUya05RblJ0RTRMZlBoYUI0TG5QLTY2MTF1eFFLM1ZKVGZGTmZKV1J4RVdzMFI3aXRtNkFqbU0zSjZ2c3VGVmNQVGUxd0NiS01iVVpRbXFGYVFfaV8tNk9wMU1aQ0lWVWlCa0lCREpGM3dsU09OVHRzTTU5QUdhQw?oc=5"
-        },
-        {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFSczhkWHBjS3lhNVVrTTJNZEtoZWF2ZE56Rm9RWDlFSTd1ZVZMQnpfMWtjd29BeWdvVlhFaTJUMzMzSmprVTA3ZlZXc3lJaHRkbTQ4NG9JN3pVaE05X0ZseDNzVVo5VkJjR1U5SEhvNnBQUHJEMDU4ejNoN2l6MjZ1SlJwLTBXdEtSUWdtc2NBNDQ4NEFrMjZHLVpNb1VmUG5iUnFocjdlOFlCcUU4?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 10:44 PM IST",
-      "brief": "Is Harriet Sperling taking the crown for the best dressed royal? Covered by Yahoo and Geo News.",
-      "image": "images/is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex",
       "headline": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation - British Vogue",
       "summary": "",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "region": "US+UK",
       "category": "editorial",
       "topics": [
@@ -305,6 +234,16 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05UUzUwSFRZVzRtN2NaX0g0WjZkNGh0ZVR4OEpXemZVeUU5QURHMERHRnhoZmZfNU1RODNOQUR0eF90bkp1NXJfVW5RUGNzMjV3ajM0eTgtWnV4RjJvbXpWcGd4c2d1aFZ1b0x5eHFlclpRRWJLdTZJaWp4VWdVTzNzdTM4dzkwSmtOeUNWY0M4VWwx?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
         },
         {
@@ -325,17 +264,22 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtV1laeHVXSERXeGhZTFUwal81UmV5emE1R2NRQkxhbDBDTGZGR2MyM1c5eFZzb1dtZXFmMmFYQXlvMXBnSVEwSExPYk9hU3VOaWdoU0tBSHZXV1hCUDZQdXpn?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -388,21 +332,6 @@
           "url": "https://www.glamour.com/story/best-movies-of-2026"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
-        },
-        {
           "outlet": "ELLE",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
@@ -426,11 +355,53 @@
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "27 Dec 2026, 09:15 PM IST",
+      "published_at_ist": "28 Dec 2026, 05:48 AM IST",
       "brief": "Are You Using A Lip Scrub Correctly? Experts Reveal How To Exfoliate Without Irritation. Covered by 6 outlets, including Metro.Style and British Vogue.",
       "image": "images/are-you-using-a-lip-scrub-correctly-experts-reveal-how-to-ex.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
+    },
+    {
+      "id": "is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro",
+      "headline": "Is Harriet Sperling taking the crown for the best dressed royal? - Yahoo",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazZ4WXlXbUNyMHRiUmZZZEVTazBhS2EzazhZZXlwX1QwMFZqMGFtOVhWcVY2TVlCRHUya05RblJ0RTRMZlBoYUI0TG5QLTY2MTF1eFFLM1ZKVGZGTmZKV1J4RVdzMFI3aXRtNkFqbU0zSjZ2c3VGVmNQVGUxd0NiS01iVVpRbXFGYVFfaV8tNk9wMU1aQ0lWVWlCa0lCREpGM3dsU09OVHRzTTU5QUdhQw?oc=5"
+        },
+        {
+          "outlet": "Geo News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkFSczhkWHBjS3lhNVVrTTJNZEtoZWF2ZE56Rm9RWDlFSTd1ZVZMQnpfMWtjd29BeWdvVlhFaTJUMzMzSmprVTA3ZlZXc3lJaHRkbTQ4NG9JN3pVaE05X0ZseDNzVVo5VkJjR1U5SEhvNnBQUHJEMDU4ejNoN2l6MjZ1SlJwLTBXdEtSUWdtc2NBNDQ4NEFrMjZHLVpNb1VmUG5iUnFocjdlOFlCcUU4?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "27 Dec 2026, 10:44 PM IST",
+      "brief": "Is Harriet Sperling taking the crown for the best dressed royal? Covered by Yahoo and Geo News.",
+      "image": "images/is-harriet-sperling-taking-the-crown-for-the-best-dressed-ro.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
@@ -465,6 +436,47 @@
       "image_credit": "Elle"
     },
     {
+      "id": "justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-",
+      "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.ca",
+      "summary": "",
+      "date": "2026-12-27",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "AOL.ca",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZXRkdG1URTg3UDlKVF92dkh5SFR2RnE1THo3UmRkdVdTTW83c0VTZlVhN1RjOThEUld4TS1VY05MTXE2Y2Z0aHdSS3ZWOE9vRUV0dUt6NkRfN1g5S1dLSTU0N3JsV1RteEVQWGlsUm9CTUJuUnVoXzR3MzlEb19qMm9hRWh1YVlPbVJwSDNFekJJdk5LN3ZYOExtWXR3T0RIRkZEaVlLdHlNSjkwajkwalFnSGR4VnlDV1oxZzVrNA?oc=5"
+        },
+        {
+          "outlet": "Entertainment Weekly",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEI4WHI0WWJ4dEV2ajdiMkNvY2JWUkcwWVpyRi1xdEZZUzhnRGktZzJYZFdsd2JDcFlZYmpBU3dfTk5ocjVUSDFUZ3JKMmxtNEJ2T3pWZlJsNVdOUHNEOFI4ajZBOHFaLUIxbmtlMEVCZHhaazJNeDNYRHZ0U3JOLXd2RkhpNjlMQmk4bw?oc=5"
+        },
+        {
+          "outlet": "Nacionale",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "27 Dec 2026, 04:59 PM IST",
+      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by 4 outlets, including AOL.ca and Yahoo.",
+      "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
       "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
       "summary": "",
@@ -495,37 +507,6 @@
       "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "justin-timberlake-says-his-kids-get-uncomfortable-when-jessi",
-      "headline": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet - Entertainment Weekly",
-      "summary": "",
-      "date": "2026-12-26",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Nacionale",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2oycW12bW1qTlZCS185NXZDMUs1bmtCU0N5QUtsM09uTXN2WFRlS1ZVcktzc0VTanFCRmVYWjJHUjJZN1VzS1Y4Y2pnNjVxSzRWNnhCRVhBZkxXOFpqTzNuajF5WGNLNy0wTkRpQTdtSWN6cVBrSE1xbG1hN0E0OFpKb1BoLU1kZV8tRkpUM1RRbVI4Z052SGRxOGVLYWY0dkdpbDU0N0ZoUHJVaVJZc1pCVGZGdw?oc=5"
-        },
-        {
-          "outlet": "Entertainment Weekly",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEI4WHI0WWJ4dEV2ajdiMkNvY2JWUkcwWVpyRi1xdEZZUzhnRGktZzJYZFdsd2JDcFlZYmpBU3dfTk5ocjVUSDFUZ3JKMmxtNEJ2T3pWZlJsNVdOUHNEOFI4ajZBOHFaLUIxbmtlMEVCZHhaazJNeDNYRHZ0U3JOLXd2RkhpNjlMQmk4bw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 02:14 AM IST",
-      "brief": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet. Covered by Nacionale and Entertainment Weekly.",
-      "image": "images/justin-timberlake-says-his-kids-get-uncomfortable-when-jessi.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
