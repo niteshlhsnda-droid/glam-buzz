@@ -1,40 +1,13 @@
 {
-  "generated_at": "2026-12-28 16:24 UTC",
+  "generated_at": "2026-12-28 16:54 UTC",
   "feeds_ok": 14,
   "feeds_failed": [
-    "Google News — UK Fashion Week",
-    "People Style"
+    "Google News — US Red Carpet",
+    "Google News — UK Celebrity Style"
   ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 08:50 PM IST",
-      "newest_age_hours": 1.1,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 08:50 PM IST",
-      "newest_age_hours": 1.1,
-      "error": null
-    },
-    {
-      "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 31,
-      "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 2.2,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Fashion Week",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -43,29 +16,56 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "feed": "Google News — UK Red Carpet",
+      "ok": true,
+      "items": 100,
+      "undated_dropped": 0,
+      "newest_ist": "28 Dec 2026, 09:29 PM IST",
+      "newest_age_hours": 0.9,
+      "error": null
+    },
+    {
+      "feed": "Google News — US Fashion Week",
+      "ok": true,
+      "items": 30,
+      "undated_dropped": 0,
+      "newest_ist": "28 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 2.7,
+      "error": null
+    },
+    {
+      "feed": "Google News — UK Fashion Week",
+      "ok": true,
+      "items": 28,
+      "undated_dropped": 0,
+      "newest_ist": "28 Dec 2026, 07:40 PM IST",
+      "newest_age_hours": 2.7,
+      "error": null
+    },
+    {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:35 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 59,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:35 PM IST",
-      "newest_age_hours": 0.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:51 PM IST",
+      "newest_ist": "28 Dec 2026, 10:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +74,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:30 PM IST",
+      "newest_ist": "28 Dec 2026, 10:02 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -84,7 +84,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:32 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:39 PM IST",
+      "newest_ist": "28 Dec 2026, 10:07 PM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
@@ -102,7 +102,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -111,34 +111,34 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "28 Dec 2026, 09:44 PM IST",
+      "newest_age_hours": 0.7,
+      "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 91,
+      "items": 92,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:23 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "28 Dec 2026, 10:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -147,17 +147,17 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 09:54 PM IST",
-  "story_count": 8,
-  "us_count": 7,
-  "uk_count": 0,
+  "generated_at_ist": "28 Dec 2026, 10:24 PM IST",
+  "story_count": 7,
+  "us_count": 4,
+  "uk_count": 2,
   "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 4,
+    "red-carpet": 3,
     "celebrity-style": 3,
     "designer": 1
   },
@@ -218,6 +218,11 @@
         {
           "outlet": "매일경제",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SWZvNVJycmpJYnNWSnBoR0gxdlc0UnNsRWtjVTdrYUZITkRTejlWZHJHdkFvdFFpOWdaeWpfRlZvMUY4M1E0TTJydk4tYy1lTDZYbw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUDY4WVB5N2YzaTZWNUhPY2NUUUlDU1ZMSXdjTWZYOFVjbTFEM3d3ZlBUWmxCX1lnTlRlc2VtZkFkOWdPbEZLbml3WVl3RllDOW9JUw?oc=5"
         },
         {
@@ -229,11 +234,6 @@
           "outlet": "Harper's Bazaar",
           "type": "news",
           "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/warren-alfie-baker-top-ten-red-carpet-menswear-looks-2026-1239511014/"
         },
         {
           "outlet": "ELLE",
@@ -273,6 +273,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05UUzUwSFRZVzRtN2NaX0g0WjZkNGh0ZVR4OEpXemZVeUU5QURHMERHRnhoZmZfNU1RODNOQUR0eF90bkp1NXJfVW5RUGNzMjV3ajM0eTgtWnV4RjJvbXpWcGd4c2d1aFZ1b0x5eHFlclpRRWJLdTZJaWp4VWdVTzNzdTM4dzkwSmtOeUNWY0M4VWwx?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
         },
         {
@@ -283,7 +288,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -303,12 +318,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
         },
         {
           "outlet": "ELLE",
@@ -356,21 +371,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
-        },
-        {
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
@@ -382,6 +382,48 @@
       "published_at_ist": "28 Dec 2026, 09:30 PM IST",
       "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 12 outlets, including WWD and Harper's BAZAAR.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo",
+      "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDZEc0djMHpxMHB0WkhiX0UwaG9TbUVsWTJialZPM3h3MG9HOEtMQnJCTjRXMjhnUlhCWmVQNG5PNHNtVzdLa2xfWFN4Tlg3Q2YzMS1femhLLV92SVN4elpiakxCSFdkUTh4LXp1TjdmYUY3ZlozUjFSbzNVR1lraWVNOFpUTUVxajhVajdmTm1rODhHblFKeFdXRHlzbEdnRktNbA?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
+        },
+        {
+          "outlet": "Geo News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
+        },
+        {
+          "outlet": "ELLE India",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xKckpmQ3M1OVBOZ2J3eTBPN1JicG5nNHF6RHg0STBqRlQ5anAxWDFYZ0tOMlAzR0VRQmtnLXBJb1lnNXdmSlNsY21URFhKbnVPUkpneUMxaDN6X1lLSVp5b0lzT2M3UDl2cFhnQ3VadG16dUFvT3hpbkVoVktmNzE3V2Nldw?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "28 Dec 2026, 09:29 PM IST",
+      "brief": "Jacob Elordi rise as one of Hollywood's best dressed men. Covered by 3 outlets, including Yahoo and Geo News.",
+      "image": "images/jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -450,43 +492,6 @@
       "image_credit": "Vogue"
     },
     {
-      "id": "jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo",
-      "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "ELLE India",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xKckpmQ3M1OVBOZ2J3eTBPN1JicG5nNHF6RHg0STBqRlQ5anAxWDFYZ0tOMlAzR0VRQmtnLXBJb1lnNXdmSlNsY21URFhKbnVPUkpneUMxaDN6X1lLSVp5b0lzT2M3UDl2cFhnQ3VadG16dUFvT3hpbkVoVktmNzE3V2Nldw?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
-        },
-        {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 04:00 PM IST",
-      "brief": "Jacob Elordi rise as one of Hollywood's best dressed men. Covered by 3 outlets, including ELLE India and Yahoo.",
-      "image": "images/jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "estonian-fashion-designer-and-painter-collaborate-on-collect",
       "headline": "Estonian fashion designer and painter collaborate on collection - Euronews.com",
       "summary": "",
@@ -523,7 +528,7 @@
       "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -562,38 +567,6 @@
       "published_at_ist": "28 Dec 2026, 11:58 AM IST",
       "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by Chosunbiz and 조선일보.",
       "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-",
-      "headline": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet — and Admits His 11-Year-Old's Brutally Honest Verdict Can Sink His New Songs - AOL.ca",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXc2Q0pJZkNSc0JZbHJ0M21jbTFkT1RHMUZYMERvSGEyc3MtcGxvTXFWeVdJdXMzbF9sOWgwRWhNYy02alZ2MjZJdS0xY2F2VUZQUERVVnJDdWdkNjFUYjNZQzhwQXRvRWhreHZGcHBJWVF0VW02bDZQc0Z4SVJiemdqal9pcnJHdkRjaFg4ZXVjdnY3ZEV2U3BSeGxKcDVBV3JvcGxEN1J2UUFLWGpHRA?oc=5"
-        },
-        {
-          "outlet": "AOL.ca",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUk9wYUN6UHdqQUNQQ2RTb0U2MTd3djh3Yi02TEVkUzVYMXZaNFBtd1N1THlaMEZqbnBYbUdWOFUtWndtTGhCSnd5T3NlTXZvYnVJX3lFYk9TTFg1NE5Ba0pSRmg2RU5lRVJQZ1NJcUdGS0R1dlNxVmg0aFp5N2hlLVJ6bmQxazh1TTJySGVPWGQ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 05:45 AM IST",
-      "brief": "Justin Timberlake Reveals His Sons Get 'Uncomfortable' Seeing Jessica Biel Dressed Up for The Red Carpet. Covered by Yahoo and AOL.ca.",
-      "image": "images/justin-timberlake-reveals-his-sons-get-uncomfortable-seeing-.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
