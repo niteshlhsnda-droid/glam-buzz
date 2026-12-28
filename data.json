@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-28 08:24 UTC",
-  "feeds_ok": 15,
+  "generated_at": "2026-12-28 09:24 UTC",
+  "feeds_ok": 14,
   "feeds_failed": [
-    "Google News — UK Celebrity Style"
+    "Google News — UK Celebrity Style",
+    "Elle UK"
   ],
   "feed_health": [
     {
@@ -10,8 +11,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 01:33 PM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -19,35 +20,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 01:33 PM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 44,
+      "items": 43,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "28 Dec 2026, 01:12 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 47,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "28 Dec 2026, 01:12 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 58,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:15 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "28 Dec 2026, 02:02 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -64,7 +65,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:49 PM IST",
+      "newest_ist": "28 Dec 2026, 02:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +75,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -83,7 +84,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 10.7,
+      "newest_age_hours": 11.7,
       "error": null
     },
     {
@@ -92,7 +93,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:57 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -101,7 +102,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 106.1,
+      "newest_age_hours": 107.1,
       "error": null
     },
     {
@@ -110,7 +111,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 16.4,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -119,7 +120,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -128,7 +129,7 @@
       "items": 89,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:54 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -137,20 +138,20 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 18,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 1.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 01:54 PM IST",
+  "generated_at_ist": "28 Dec 2026, 02:54 PM IST",
   "story_count": 5,
   "us_count": 4,
   "uk_count": 0,
@@ -217,6 +218,11 @@
         {
           "outlet": "Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
           "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
         },
         {
@@ -228,11 +234,6 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://wwd.com/pop-culture/celebrity-news/warren-alfie-baker-top-ten-red-carpet-menswear-looks-2026-1239511014/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
         },
         {
           "outlet": "WWD",
@@ -395,11 +396,11 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
         }
       ],
-      "source_count": 12,
+      "source_count": 11,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 12:37 PM IST",
-      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 14 outlets, including Harper's BAZAAR and WWD.",
+      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 13 outlets, including Harper's BAZAAR and WWD.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
