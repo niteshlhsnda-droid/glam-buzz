@@ -1,27 +1,24 @@
 {
-  "generated_at": "2026-12-28 16:54 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Google News — US Red Carpet",
-    "Google News — UK Celebrity Style"
-  ],
+  "generated_at": "2026-12-28 17:24 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "28 Dec 2026, 10:27 PM IST",
+      "newest_age_hours": 0.5,
+      "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:29 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "28 Dec 2026, 10:27 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -30,16 +27,16 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 28,
+      "items": 29,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 2.7,
+      "newest_age_hours": 3.2,
       "error": null
     },
     {
@@ -48,24 +45,24 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:35 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 59,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "28 Dec 2026, 09:35 PM IST",
+      "newest_age_hours": 1.3,
+      "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:21 PM IST",
+      "newest_ist": "28 Dec 2026, 10:49 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +71,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:02 PM IST",
+      "newest_ist": "28 Dec 2026, 10:30 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:32 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -92,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:07 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "28 Dec 2026, 10:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -111,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -119,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:44 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "28 Dec 2026, 10:03 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -128,8 +125,8 @@
       "ok": true,
       "items": 92,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:06 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "28 Dec 2026, 10:50 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -138,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 9.8,
+      "newest_age_hours": 10.3,
       "error": null
     },
     {
@@ -147,14 +144,14 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 10:24 PM IST",
+  "generated_at_ist": "28 Dec 2026, 10:54 PM IST",
   "story_count": 7,
-  "us_count": 4,
-  "uk_count": 2,
+  "us_count": 6,
+  "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 3,
@@ -175,6 +172,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
+        },
         {
           "outlet": "WWD",
           "type": "news",
@@ -199,11 +201,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnRsUkVJSGdab0E5MmtrRUtXWHdxUThEOVVNMGhKbkFIVXFMSU5UaEpNTUZkYlFWMGdCa0VLbl9IeU9DaTZlZEdmaEdySHloN0RwM29HMjBBZ3VGVlJmX01xQkRLM0M5dmxUWGJhMTBrNlJ6R1VoWnk4N21fb19XUnRfYllRc0N3Z05CZFdqVUUwaGlDQTVfSTd3RFBLelNoLTRuOXNn?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
         },
         {
           "outlet": "K-VIBE",
@@ -243,6 +240,11 @@
         {
           "outlet": "Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xTVhkTDJ6clRKcTdZbmMyVWVPQ0VXNnlkb0tNcUs0R1YzVXF1NGZmbGZzWWVnMDlaNHZRUzd2TS0xRmZoOFUyMTF6WGFVQmxvM1FJc3RaMUg1Z2U0Y1pjVEp1enRkN3VrU3Y2emc5S1o?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
           "url": "https://www.vogue.com/slideshow/sienna-miller-best-beauty-looks"
         },
         {
@@ -268,22 +270,12 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05UUzUwSFRZVzRtN2NaX0g0WjZkNGh0ZVR4OEpXemZVeUU5QURHMERHRnhoZmZfNU1RODNOQUR0eF90bkp1NXJfVW5RUGNzMjV3ajM0eTgtWnV4RjJvbXpWcGd4c2d1aFZ1b0x5eHFlclpRRWJLdTZJaWp4VWdVTzNzdTM4dzkwSmtOeUNWY0M4VWwx?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -331,14 +323,39 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
         },
         {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/2027-haircut-trends"
-        },
-        {
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/beauty/makeup-skin-care/a74679921/best-beauty-products-2026-editor-picks/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/2027-haircut-trends"
         },
         {
           "outlet": "Glamour",
@@ -356,21 +373,6 @@
           "url": "https://www.glamour.com/gallery/2027-makeup-trends"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
-        },
-        {
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
@@ -379,7 +381,7 @@
       "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 09:30 PM IST",
+      "published_at_ist": "28 Dec 2026, 10:27 PM IST",
       "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 12 outlets, including WWD and Harper's BAZAAR.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
       "image_kind": "photo",
@@ -390,7 +392,7 @@
       "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
       "summary": "",
       "date": "2026-12-28",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -528,7 +530,7 @@
       "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
       "summary": "",
       "date": "2026-12-28",
-      "region": "UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -559,13 +561,18 @@
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb25iaXFialpITVVfeUZVRElhUlNKR0hGSzJoN0lqUWJqUnpVYjlRd1B1ZkV2LTNTZHFqRVVPb2FVaDhBVl9BV1ctaGkxcWExR3BzQWsyUGhqbVVjRElXZmJhaENYbVRNWkt4eDFLSXplMFAzdjl2WVdydFdDdVlvX3NVY1l0Z1V1R1FCOA?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 11:58 AM IST",
-      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by Chosunbiz and 조선일보.",
+      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by 3 outlets, including Chosunbiz and 조선일보.",
       "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
       "image_kind": "photo",
       "image_credit": ""
