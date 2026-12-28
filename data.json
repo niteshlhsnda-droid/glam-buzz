@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-28 07:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 08:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — UK Celebrity Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -18,25 +20,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 54,
+      "items": 49,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:46 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -45,25 +47,25 @@
       "items": 59,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 01:15 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 58,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:15 PM IST",
-      "newest_age_hours": 0.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:24 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "28 Dec 2026, 01:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 10.2,
+      "newest_age_hours": 10.7,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:57 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 105.6,
+      "newest_age_hours": 106.1,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 15.9,
+      "newest_age_hours": 16.4,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -126,7 +128,7 @@
       "items": 89,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:54 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -144,17 +146,17 @@
       "items": 18,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 01:24 PM IST",
-  "story_count": 7,
-  "us_count": 5,
+  "generated_at_ist": "28 Dec 2026, 01:54 PM IST",
+  "story_count": 5,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 4,
+    "red-carpet": 2,
     "designer": 1,
     "celebrity-style": 2
   },
@@ -215,11 +217,6 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
           "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
         },
         {
@@ -256,6 +253,11 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb25iaXFialpITVVfeUZVRElhUlNKR0hGSzJoN0lqUWJqUnpVYjlRd1B1ZkV2LTNTZHFqRVVPb2FVaDhBVl9BV1ctaGkxcWExR3BzQWsyUGhqbVVjRElXZmJhaENYbVRNWkt4eDFLSXplMFAzdjl2WVdydFdDdVlvX3NVY1l0Z1V1R1FCOA?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -313,6 +315,26 @@
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN3N6QkhfWEhwZlUxRVJ2cUFsR2taRWtvc1NZMXJxOGw3dmhqUXRHRnBtNk5zYkhOYldRYlRsajdJM2F2RlQzMTF6d3lRS00zMml4RngtYWYzVHBCMnJqWg?oc=5"
         },
         {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXZkTE1SMEVKSXY3N1Nzd1BnSXBrVHpXY05XM21HaGs5aFZZVjllRUVoNGY4eTJWdG16NEJmbWJoaU81TDdrTnBvN194TndZTFFsbXhtSzhDeHM4bkVkTERuSzdZM2pFZHVmOHZpQzJpTnRTdFBqTy00Si1MMG1XcVF4U0pZeFJy0gGcAUFVX3lxTE5RRHBXclhET3JadVZBNkJPczNNRk9PSGVKVTRMQ1doWHM2RldTVldCWkplbllHY1kwMUxNOENBR2RGNXRIZENBUG1LYW9fdlJYSUhqbkxmWXc0OVYza1pHb0pEcGdBeUxfY3RUU0JRdEsxY1g0bUNPWXI3ekpVY041WmFrdkVTSmRDS2lmbUtZbjBoT3NDR3dzSHdqbw?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/first-look-bridgerton-season-5"
@@ -366,13 +388,18 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
         }
       ],
-      "source_count": 11,
+      "source_count": 12,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "28 Dec 2026, 12:37 PM IST",
-      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 12 outlets, including Harper's BAZAAR and WWD.",
+      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 14 outlets, including Harper's BAZAAR and WWD.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -406,53 +433,6 @@
       "published_at_ist": "28 Dec 2026, 12:30 PM IST",
       "brief": "Estonian fashion designer and painter collaborate on collection. Covered by The Fermanagh Herald and Euronews.com.",
       "image": "images/estonian-fashion-designer-and-painter-collaborate-on-collect.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k",
-      "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXZkTE1SMEVKSXY3N1Nzd1BnSXBrVHpXY05XM21HaGs5aFZZVjllRUVoNGY4eTJWdG16NEJmbWJoaU81TDdrTnBvN194TndZTFFsbXhtSzhDeHM4bkVkTERuSzdZM2pFZHVmOHZpQzJpTnRTdFBqTy00Si1MMG1XcVF4U0pZeFJy0gGcAUFVX3lxTE5RRHBXclhET3JadVZBNkJPczNNRk9PSGVKVTRMQ1doWHM2RldTVldCWkplbllHY1kwMUxNOENBR2RGNXRIZENBUG1LYW9fdlJYSUhqbkxmWXc0OVYza1pHb0pEcGdBeUxfY3RUU0JRdEsxY1g0bUNPWXI3ekpVY041WmFrdkVTSmRDS2lmbUtZbjBoT3NDR3dzSHdqbw?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:58 AM IST",
-      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by Chosunbiz and 조선일보.",
-      "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
     },
@@ -519,38 +499,6 @@
       "image": "images/kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red",
-      "headline": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUoyY0Q4YUtaT2VPMG5vUnJqRGVQa1ZCWUdxbTdRTFBDRWowb0pSMGRVVm9xVjVsUXdxZk9nZDZPSV8taVRKSUd1b0otN2lvanBoLVZPTEpYQ0xMUWRvZndROUx5MDlIZDVOc0p1MEloVVhybXd2QWF2djJaOGlTVFNhTUJteGM?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ1hVdFBuZlpnVE5oNUJTV1BZOF95RDYzMndKTXVKNHNLOEZxTjE4NU42eFRVakpKak5TSDZPcmpudzhGWEZJdTJGS3o2UnhQTUNlWTJ0TlVQZTBiWVpFWkkxWXB1amxXTGJvYXJCR1RTMWZHbHpPTmk0UmZoTzhETnMwbkM3bnBkc3c?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 09:05 AM IST",
-      "brief": "Robert Pattinson Laughs Off 'Stealing Jobs' Jokes in Viral Red Carpet Moment. Covered by AOL.com and AOL.co.uk.",
-      "image": "images/robert-pattinson-laughs-off-stealing-jobs-jokes-in-viral-red.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "kate-middleton-s-2026-royal-family-christmas-service-outfit-",
