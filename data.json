@@ -1,16 +1,18 @@
 {
-  "generated_at": "2026-12-28 17:24 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 17:54 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — US Red Carpet"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:27 PM IST",
-      "newest_age_hours": 0.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -18,43 +20,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:27 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 30,
+      "items": 27,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 29,
+      "items": 26,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:35 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 10:53 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 59,
+      "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:35 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "28 Dec 2026, 10:53 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -62,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 11:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:32 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -89,8 +91,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "28 Dec 2026, 11:02 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -116,16 +118,16 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:03 PM IST",
+      "newest_ist": "28 Dec 2026, 10:30 PM IST",
       "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Page Six Style",
       "ok": true,
-      "items": 92,
+      "items": 93,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:50 PM IST",
+      "newest_ist": "28 Dec 2026, 11:19 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -135,7 +137,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 10.3,
+      "newest_age_hours": 10.8,
       "error": null
     },
     {
@@ -144,14 +146,14 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 10:54 PM IST",
+  "generated_at_ist": "28 Dec 2026, 11:24 PM IST",
   "story_count": 7,
-  "us_count": 6,
-  "uk_count": 0,
+  "us_count": 4,
+  "uk_count": 2,
   "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 3,
@@ -318,9 +320,9 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
         },
         {
-          "outlet": "ELLE",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2QzQlVaTDZYNDN3TTdrd1EtQVZvSVBUYU9uaElfcjhuX1lBZVNqOVhqcUxvWFJpSEg1OW44cW02UENudkh5UkcwZm1vNC1IX3dvR1FfR0xrQVE5ZnhIMlNNYWxfMWlqODdqYVFIYlF6Z3Y0LV9SSDlQdUdsWENIR3JHQlRsNkVaX2hqUXAwWnk3QU5TSUNndVVMdVF0Qk1iUDlVZXlTbTRia1pDNHdDSi1FMnVKMVU?oc=5"
         },
         {
           "outlet": "Elle",
@@ -392,7 +394,7 @@
       "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -530,7 +532,7 @@
       "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
