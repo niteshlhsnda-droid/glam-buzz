@@ -1,55 +1,63 @@
 {
-  "generated_at": "2026-12-28 09:24 UTC",
-  "feeds_ok": 14,
+  "generated_at": "2026-12-28 09:54 UTC",
+  "feeds_ok": 6,
   "feeds_failed": [
+    "Google News — US Red Carpet",
+    "Google News — UK Red Carpet",
+    "Google News — US Fashion Week",
+    "Google News — UK Fashion Week",
+    "Google News — US Celebrity Style",
     "Google News — UK Celebrity Style",
+    "People Style",
+    "Page Six Style",
+    "Vogue UK",
     "Elle UK"
   ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:33 PM IST",
-      "newest_age_hours": 1.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:33 PM IST",
-      "newest_age_hours": 1.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 43,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:12 PM IST",
-      "newest_age_hours": 1.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 47,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 01:12 PM IST",
-      "newest_age_hours": 1.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 58,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:02 PM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Celebrity Style",
@@ -65,8 +73,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 02:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "28 Dec 2026, 03:22 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -75,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -84,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 03:13 AM IST",
-      "newest_age_hours": 11.7,
+      "newest_age_hours": 12.2,
       "error": null
     },
     {
@@ -93,7 +101,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 10:57 AM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -102,7 +110,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "24 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 107.1,
+      "newest_age_hours": 107.6,
       "error": null
     },
     {
@@ -111,35 +119,35 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "27 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 17.4,
+      "newest_age_hours": 17.9,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:30 AM IST",
-      "newest_age_hours": 5.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 89,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 10:54 AM IST",
-      "newest_age_hours": 4.0,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue UK",
-      "ok": true,
-      "items": 21,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 2.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Elle UK",
@@ -148,118 +156,32 @@
       "undated_dropped": 0,
       "newest_ist": null,
       "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "28 Dec 2026, 02:54 PM IST",
-  "story_count": 5,
-  "us_count": 4,
+  "generated_at_ist": "28 Dec 2026, 03:24 PM IST",
+  "story_count": 3,
+  "us_count": 3,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 0,
   "category_counts": {
-    "red-carpet": 2,
-    "designer": 1,
+    "editorial": 1,
     "celebrity-style": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop",
-      "headline": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR",
+      "id": "the-best-movies-of-2026-according-to-very-opinionated-glamou",
+      "headline": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "red-carpet",
+      "region": "US",
+      "category": "editorial",
       "topics": [
-        "red-carpet"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc3pXMWZEbGxfMC1UWVZYZC1BQWdxU3BrcEFsaVFXLXhjM0t5STFicTBDcTlVdjlYbEpyRFRtc1p4cUF0UVdfbU83T21LY2ZaMHg0RDVpeUl3d3JyUHBpS1g4b3VOZC1ZaENFT2NtdXBkN212N3c1U3V6eHR2ZWcyZEhJYTdaOHdjODNaOFJEaUdudw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
-        },
-        {
-          "outlet": "K-VIBE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CS20wYW9DMDRic2JwMlNEUTd2LVNKb2dETjRtdU1WejhnQzVBN1RGWnJSYUJzV1c1OTJOUXFsb2xJZXRGelFaQUd4OVhBNUdNczVDU2JVTl9zT0Mw0gFXQVVfeXFMTlUxRnpOTlRSX0d2YWtnV2t6dDRTQ1FSc2t2WG1vbWE3b0NLWDc1VGFYNlI5ODhGa01SNVBZbHlCV3pvY2lJQktya3dreFBKMU1mZjlyS2dZ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52eVhSM3o5TkNpNXBzYTloOURyX3NtN0xSM0NFem9zUXJJY0pUV0RKZ1Q4MXNSMjI3NGFCaWpQUGtwZWFIUzBMUHlrTENoZWxGYmhsQw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zUDY4WVB5N2YzaTZWNUhPY2NUUUlDU1ZMSXdjTWZYOFVjbTFEM3d3ZlBUWmxCX1lnTlRlc2VtZkFkOWdPbEZLbml3WVl3RllDOW9JUw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHFkc2pBcTBFTVpmcUw3cUxPbVpyaUJlOEE2WXYtZkhsbWo3YUdhNmhyeWkxWUxnOXhVcHNRdEcxTTV6X2dUWDBXU2paQ2tIU2l3UEloQ3Fiam1CM2JJQUIycXYwT3VaZ05mSDBFLXFyaHY0Rzg3X0VFbDJTNXNIVjhtRlFGcGF6a2lEZ2RZU0FoNlUyZmtRdFNnbjc0dDZjUDc2LUlYYjY?oc=5"
-        },
-        {
-          "outlet": "HELLO!",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlk4RXFFTm14WGd0YVVFSF9TYVhDVkZnd2VfcjNHRzhSYVBJTnhvOFhSV1BnUERnZ2I1Qi12V201QW85YThqbXVKOHBmZ0xVTUJodDgtaEdPV3FvTUNqQnZLTlJBcV9VNjhQLTU5NHJ2Q3MycU9fUFJMSHQwbkV0SmZOcmZSZkRoREI2MHM1YlZDSDVjQXJEZFVKY3dvRVdfa0UyS2UyelYzcUVvUXF2cVhEamhmZ1ZMQldId0ZFUnZia1d4bW9WSg?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmxsX0lzZXVhZU5WWWgzcEp3VTZZbkt2bFJRNU1hQkhfUjdjeXR6V0d4dGJsa1ZobTJhNnpScWduNDlZY1ljNlkxbElDZkdrQ1U3U1NHbWtvWGRDblpEOWxFNFNaanpxZE1OSEczNk00ZGdXa1ZCdk52eDRvbzgtYW1uU08wV2x6ckpER3JDYw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oSXdtQ2tvM3gtX201a2NPeTNaZ1JrZXBQazJUVERXOXV0a3N6b29FME1zaGVvZmV3MzZZaTBJcTJkdzZxQ0FIdlhQdm1hNTZzOUlZOEpTNy15aEFvbE9mMk9zUnVQc21yOG5kckdFeFE4WDRMTEx2SmU3T0Q0dw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/warren-alfie-baker-top-ten-red-carpet-menswear-looks-2026-1239511014/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUhpYm91WE9zdzJZTzBWT1FSM0Jaa1VVYlpMQlJQQTRkOGhkWVF1ek9Nc3BtR0prY3p4Y20ycDdGeHhrYTdlN3VuWmJiNDRycmVpdnR3RVpRa3hCR2dVT2FON1NOUUlROFlkelNXZkdybTdiNWVEcm9FeWhXRFVVMGdaSUFROVBjWFkxTlo1M3V4dU5GZmFBTGd1NVNCdEYyTHlrX0pKM2NzZW5MMkxINg?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0dWWnVyREJUeHJpaVZTZmNpVm0tM3JuNWFJdURvc1NUWFJ0dkx6NlRQck5nS0syaFdxQ3VjUUc2djh5UUNGb3VuX0Q3MFFXQlZNR252UTUwNE02TVlfZXVwaUkwc3NUZmF6WkhGbUF3VVBldW1tSXhXRzFaTC1sVldpdkdhSlBDc05BSlFaVHg5dWFsSW16OF9zTTh3MW1ULVREUW1jZUo4ajVSMmdrclJ3?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnRsUkVJSGdab0E5MmtrRUtXWHdxUThEOVVNMGhKbkFIVXFMSU5UaEpNTUZkYlFWMGdCa0VLbl9IeU9DaTZlZEdmaEdySHloN0RwM29HMjBBZ3VGVlJmX01xQkRLM0M5dmxUWGJhMTBrNlJ6R1VoWnk4N21fb19XUnRfYllRc0N3Z05CZFdqVUUwaGlDQTVfSTd3RFBLelNoLTRuOXNn?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb25iaXFialpITVVfeUZVRElhUlNKR0hGSzJoN0lqUWJqUnpVYjlRd1B1ZkV2LTNTZHFqRVVPb2FVaDhBVl9BV1ctaGkxcWExR3BzQWsyUGhqbVVjRElXZmJhaENYbVRNWkt4eDFLSXplMFAzdjl2WVdydFdDdVlvX3NVY1l0Z1V1R1FCOA?oc=5"
-        },
         {
           "outlet": "Vogue",
           "type": "news",
@@ -273,7 +195,7 @@
         {
           "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
+          "url": "https://www.harpersbazaar.com/beauty/skin-care/a74770789/best-beauty-products-2026/"
         },
         {
           "outlet": "Glamour",
@@ -281,193 +203,23 @@
           "url": "https://www.glamour.com/story/best-movies-of-2026"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTVF2eDRvUW45TU8tSkVsbG5Vb3BPTEZ2M0QxbDNGQURYNmoxelBNT2UteXlNN3hwVDNmUjhxSEo5aWpMRWRkbmtDRTJzR0dCZUpNSzVya2xWY0Vwcldr?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtV1laeHVXSERXeGhZTFUwal81UmV5emE1R2NRQkxhbDBDTGZGR2MyM1c5eFZzb1dtZXFmMmFYQXlvMXBnSVEwSExPYk9hU3VOaWdoU0tBSHZXV1hCUDZQdXpn?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN3N6QkhfWEhwZlUxRVJ2cUFsR2taRWtvc1NZMXJxOGw3dmhqUXRHRnBtNk5zYkhOYldRYlRsajdJM2F2RlQzMTF6d3lRS00zMml4RngtYWYzVHBCMnJqWg?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXZkTE1SMEVKSXY3N1Nzd1BnSXBrVHpXY05XM21HaGs5aFZZVjllRUVoNGY4eTJWdG16NEJmbWJoaU81TDdrTnBvN194TndZTFFsbXhtSzhDeHM4bkVkTERuSzdZM2pFZHVmOHZpQzJpTnRTdFBqTy00Si1MMG1XcVF4U0pZeFJy0gGcAUFVX3lxTE5RRHBXclhET3JadVZBNkJPczNNRk9PSGVKVTRMQ1doWHM2RldTVldCWkplbllHY1kwMUxNOENBR2RGNXRIZENBUG1LYW9fdlJYSUhqbkxmWXc0OVYza1pHb0pEcGdBeUxfY3RUU0JRdEsxY1g0bUNPWXI3ekpVY041WmFrdkVTSmRDS2lmbUtZbjBoT3NDR3dzSHdqbw?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.vogue.com/article/first-look-bridgerton-season-5"
+          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
         },
         {
-          "outlet": "British Vogue",
+          "outlet": "Harper's Bazaar",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBad0hOc1Eyb1cyOVV2Z3JSSkg2bGxtMHl2dnhraEtRRnY1VE41U1JLdEtoRmpMcjhxcE44bjNuTWo5MHNMb1JDRnBRSUVCTFV5SmI0UXppLWhVbDIxMXdXZQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
+          "url": "https://www.harpersbazaar.com/beauty/a74790373/editors-favorite-beauty-products-december-2026/"
         }
       ],
-      "source_count": 11,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 12:37 PM IST",
-      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 13 outlets, including Harper's BAZAAR and WWD.",
-      "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "estonian-fashion-designer-and-painter-collaborate-on-collect",
-      "headline": "Estonian fashion designer and painter collaborate on collection - Euronews.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "The Fermanagh Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3lQUjhUVVU5N19qUkRXa2xHYkpTdzVJMnlFQTV3b1lodDV5Y25WcEtEYUNUeUJLclhqQzNxMTdfNldOcnBIa3p6Y051OUpiNXR4azVZSWxZZTJJdmo5aTBYdUI3R2pBbmVxRU1Ra1RPU2JOR2NGc3NyUlM5bXY1eml1RlBQYXVYeFV2REtmeWgzZw?oc=5"
-        },
-        {
-          "outlet": "Euronews.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2k5MUFsb01nYzd5c1ZpTmhmWHV5eUpndXpDVWpjQk1YMDlpLVpqbjhzTEM2bzZ6UkV0dDhDMzMxTjI4SVNzQjNNUHFEOUNXazh5bEtkUUJEWXFpcUFocUZLMTVFZ09qSDJycWdpZXNTWWNaQ280Q0x5VGxreVpkLXBtRVNWSHpJMmJEc3FlWkxrc1p6VkZoaHZnVkRoMllsam1XVzMxQWx1eFRPc1N5UFV6Z0FWYlMtYng5RE00cw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 12:30 PM IST",
-      "brief": "Estonian fashion designer and painter collaborate on collection. Covered by The Fermanagh Herald and Euronews.com.",
-      "image": "images/estonian-fashion-designer-and-painter-collaborate-on-collect.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo",
-      "headline": "Jacob Elordi rise as one of Hollywood's best dressed men - Geo News",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0ZFX2loQnlqZHJvU3Y5dmIzbFp1aVVBVWFOZ1NWQjB6ZHFQR0ZzTWdXWDd6NTR1ZUN4U05rcmRKWFdXZk9XQmZMQ1RFMmY2dWc3Z3FfaVZBbUpPcDRuU3RZZl91c1M5WnI2Tlhnd0xJamZLWVV5MjVjYkVxcm5QcjZrQnRyTjY5SGJNSlpveWM0d2w2bW5sa2QxU2U0ODFLWTBnZmhpd21YRjQ?oc=5"
-        },
-        {
-          "outlet": "Geo News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGhGejZoMmt0QTVwWlUzWjlFVjRNYmxYd0NzU1V4RHhub1ZDLTVZNFZDaC03aEVJUENuOVBEdXNDTUZxQjdCOFdzMENsMDIxdnBkSzdTXzBQcnpTb1BsN0NZdjFOeEtISEY3cFdwLUY3ODZ4aW5obHd6RUxsQW9lNlRiVU5hek4yV0FTX01VNGhmdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 10:44 PM IST",
-      "brief": "Jacob Elordi rise as one of Hollywood's best dressed men. Covered by Yahoo and Geo News.",
-      "image": "images/jacob-elordi-rise-as-one-of-hollywood-s-best-dressed-men-geo.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "published_at_ist": "28 Dec 2026, 10:36 AM IST",
+      "brief": "The Best Movies of 2026, According to Very Opinionated ‘Glamour’ Editors. Covered by 3 outlets, including Vogue and Harper's Bazaar.",
+      "image": "images/the-best-movies-of-2026-according-to-very-opinionated-glamou.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
