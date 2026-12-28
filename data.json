@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-28 19:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-28 20:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Page Six Style"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "29 Dec 2026, 01:21 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,35 +19,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:15 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "29 Dec 2026, 01:21 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 26,
+      "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 5.7,
+      "newest_ist": "29 Dec 2026, 01:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 29,
+      "items": 27,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 5.7,
+      "newest_ist": "29 Dec 2026, 01:30 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:21 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:22 AM IST",
+      "newest_ist": "29 Dec 2026, 01:54 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -71,7 +73,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:02 AM IST",
+      "newest_ist": "29 Dec 2026, 01:30 AM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 11:38 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:06 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -107,8 +109,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_ist": "29 Dec 2026, 01:25 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -116,26 +118,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:27 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "29 Dec 2026, 12:30 AM IST",
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 99,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:09 AM IST",
-      "newest_age_hours": 0.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 12:37 PM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     },
     {
@@ -144,15 +146,15 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 5.8,
+      "newest_age_hours": 6.3,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 01:24 AM IST",
+  "generated_at_ist": "29 Dec 2026, 01:54 AM IST",
   "story_count": 7,
-  "us_count": 5,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
     "red-carpet": 3,
     "celebrity-style": 3,
@@ -352,7 +354,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05UUzUwSFRZVzRtN2NaX0g0WjZkNGh0ZVR4OEpXemZVeUU5QURHMERHRnhoZmZfNU1RODNOQUR0eF90bkp1NXJfVW5RUGNzMjV3ajM0eTgtWnV4RjJvbXpWcGd4c2d1aFZ1b0x5eHFlclpRRWJLdTZJaWp4VWdVTzNzdTM4dzkwSmtOeUNWY0M4VWwx?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -363,6 +375,11 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -382,12 +399,17 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
         },
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTG10MVl2SGR5Q0VpTlJVUE1KX2FBZFFRUGhtUEI3Y0dhQ21wYWVWT1l6ZEFPMzBLTjJubzZjV1M2bDR3ekx6WU1lU28zZ1hCa2hab0xhT3FBYTRoYS0yM292TVc0NXYxTVV3VUhKQ05VQ1JkZDNRZmZnXzBodWlScHdHSEFSN1ZwNHpwMXBKYzJBc0k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOb0hRTTFTT19aSmh0TF9Qb1piYkVKdXVxaFh5LXkxd2ppYkZrSjRXYjhTbUEtQmRHbEdXblh5T3ZHY1EtWmZXd2o1ck9KbkczWDZycTFlSW5fZl9Ia2xqNHZLcGM4UUV0cDJBa19ZMjYwWEZpVmRsdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HcUV4aW1GVmtseG9WVnZFMmhCcTNlTnhPOWdmNHYxTzFFc0cyUE9OODNJN0ZUeTBPZm52NHZOYWR2SnMxZXpkTTAzM213MXIyN0ZSYkxLV0VNVWsxTzBlNU53?oc=5"
         },
         {
           "outlet": "WWD",
@@ -440,21 +462,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WR1M1WEZsS3YydHlyRExlRU9WSUtyNFBYNjh6SkdFUUdXei1uSEtHbU9ZclFibWxpdTlwRmc2X0VNYWVRUmdqWDR1RmpJZ0xFZEd0LTdqMFE?oc=5"
-        },
-        {
           "outlet": "USA Today",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
@@ -474,7 +481,7 @@
       "headline": "ELLE List: The Best Dressed Celebrities Of 2026 - ELLE India",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
