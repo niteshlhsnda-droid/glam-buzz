@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29 03:24 UTC",
+  "generated_at": "2026-12-29 03:54 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "Google News — UK Fashion Week"
+    "Google News — UK Red Carpet"
   ],
   "feed_health": [
     {
@@ -11,29 +11,11 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:59 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:59 AM IST",
-      "newest_age_hours": 0.9,
-      "error": null
-    },
-    {
-      "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 27,
-      "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:51 AM IST",
-      "newest_age_hours": 6.1,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Fashion Week",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -42,12 +24,30 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "feed": "Google News — US Fashion Week",
+      "ok": true,
+      "items": 27,
+      "undated_dropped": 0,
+      "newest_ist": "29 Dec 2026, 02:51 AM IST",
+      "newest_age_hours": 6.6,
+      "error": null
+    },
+    {
+      "feed": "Google News — UK Fashion Week",
+      "ok": true,
+      "items": 75,
+      "undated_dropped": 0,
+      "newest_ist": "29 Dec 2026, 02:51 AM IST",
+      "newest_age_hours": 6.6,
+      "error": null
+    },
+    {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -55,8 +55,8 @@
       "ok": true,
       "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 07:22 AM IST",
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:53 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "29 Dec 2026, 09:20 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:20 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:32 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 12.4,
+      "newest_age_hours": 12.9,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -119,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:30 AM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -128,16 +128,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:56 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 22,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 05:53 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -145,18 +145,18 @@
       "ok": true,
       "items": 20,
       "undated_dropped": 0,
-      "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 13.3,
+      "newest_ist": "29 Dec 2026, 08:50 AM IST",
+      "newest_age_hours": 0.6,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 08:54 AM IST",
-  "story_count": 11,
-  "us_count": 9,
+  "generated_at_ist": "29 Dec 2026, 09:24 AM IST",
+  "story_count": 10,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 3,
+    "red-carpet": 2,
     "editorial": 1,
     "celebrity-style": 4,
     "beauty": 2,
@@ -478,38 +478,6 @@
       "image_credit": ""
     },
     {
-      "id": "northern-exposure-beauty-janine-turner-is-a-platinum-blonde-",
-      "headline": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show - AOL.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai15Ny15WWxyM2hqUVJHWTZqckpyS0ZtbEtUNXh4NGFfVDhiMHdFNEtqa0Y4OXB5c1RBMnJmdDNfdjFvaDI0Ym5ONkI0ZkF0amtNXzMyTXpPNWZsV1AweWRGWWIzVEx1eHRfNFF3T3ZVazF5SzZjdTJUbUZta08xUkRNTW1rektIa0hETWk2UUlCTmxNUzZPQkJ0bG9nWmYzOHZrUnJJMFlYSmNRam8xa2dZeGhoRXc?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzNRRFdDSUh2NmE2UTJNbzl6WlpEUjEzOEhCMlhXRGo5RVBzcmdabnlRd0c5TFFmTzFyT1JhNWFQcUViMWlUSXZ4anpmeXFqbGViZjhVUGtRdXo2RzUwR05JMzJzODg2MndTSzVSOWstQlJ3dFhyekpiejdIU0p2NzZYUUROeVpWMVE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:15 PM IST",
-      "brief": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show. Covered by Yahoo and AOL.com.",
-      "image": "images/northern-exposure-beauty-janine-turner-is-a-platinum-blonde-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
       "headline": "The Graphic Tee Is Fashion’s Most Fun Staple Again",
       "summary": "",
@@ -546,7 +514,7 @@
       "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "beauty",
       "topics": [
         "beauty"
@@ -575,7 +543,8 @@
       "published_at_ist": "28 Dec 2026, 06:35 PM IST",
       "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
       "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "how-to-style-a-puffer-jacket-this-winter-8-outfit-ideas-to-r",
