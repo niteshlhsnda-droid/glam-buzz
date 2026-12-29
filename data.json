@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 23:25 UTC",
+  "generated_at": "2026-12-29 23:55 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "30 Dec 2026, 04:55 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:32 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "30 Dec 2026, 04:55 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 39,
+      "items": 45,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 03:05 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "30 Dec 2026, 05:02 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 39,
+      "items": 44,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 03:05 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "30 Dec 2026, 05:02 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:50 AM IST",
+      "newest_ist": "30 Dec 2026, 05:21 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:47 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:18 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 03:46 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "30 Dec 2026, 04:14 AM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:57 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 16.3,
+      "newest_age_hours": 16.8,
       "error": null
     },
     {
@@ -144,15 +144,15 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 10.8,
+      "newest_age_hours": 11.3,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 04:55 AM IST",
+  "generated_at_ist": "30 Dec 2026, 05:25 AM IST",
   "story_count": 8,
-  "us_count": 5,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 6,
     "fashion-week": 1,
@@ -161,8 +161,8 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "law-roach-reveals-why-he-stopped-charging-zendaya-for-red-ca",
-      "headline": "Law Roach Reveals Why He Stopped Charging Zendaya for Red Carpet Looks - TMZ",
+      "id": "how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th",
+      "headline": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News",
       "summary": "",
       "date": "2026-12-29",
       "region": "US",
@@ -172,6 +172,53 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "KarloBag.eu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZ4Ml85X0Izc2tQdVlzVWFJLTNLbTRRNU9pRFVHOWxJZUNzbFlSYm5IRnpCS1ROTF81Z3dZcURCWkkwV1ZpVEpxQnI0dzZvOC1fS0p3aGxrZHB3NW4yXzhxLVdQS3UxOHNpbDE1aU1DeDVrNEEwWHgwNEJ2bGtmQ3dTbi15bnhNRkJwRTA1dV9JSEtFMzgwUXZaVDRpdnVZWS1tZm9sMUdFdTFCYm1fLXo3R3hLVVJ5QmxrcmVfSldwQQ?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTRyN3Z5WDJ6S2ZSR1RQOVg1c280N2otb21LOS02WHNGZ0hkNUwxYmJUcDlVeVRXMkEyMmVVSXRkYWo4eHZKMlUwYnZiSmNqanVja3hfaUdab182TWRONnk2eTBVYXhRS25TTm1oSmtScVM0U0hUWFB3VVVSUGZvSkpWZVRkVjJYWTllbWY1d0VZQjdEVnlfc2w5eURmRFhsWlp3YmtBV1JQeHRBbjMxSQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "30 Dec 2026, 04:55 AM IST",
+      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by 3 outlets, including KarloBag.eu and E! News.",
+      "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for",
+      "headline": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0h3NzdfNXpjQlpWN0JJX0t2WGh3ell3Q1A5dzRYZmRsT3BkQ2ZBTElJVGt2dURpckVqdTZUY2xIYm5zMkJKa3liRGdZOXd3QmowdnZkaW5YOUxZOC1icTB0NFZHRkxxeEplTGZqSVk4RUVPNjR1RHVWdGc3UjZnTTlaa2h5eldJVGxTNE1UMktmaE5IbUhEZElQMjg5THRTZGNnOWpGenI5S29mVWc?oc=5"
+        },
         {
           "outlet": "TMZ",
           "type": "news",
@@ -193,51 +240,14 @@
           "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "30 Dec 2026, 04:15 AM IST",
-      "brief": "Law Roach Reveals Why He Stopped Charging Zendaya for Red Carpet Looks. Covered by 3 outlets, including TMZ and WWD.",
-      "image": "images/law-roach-reveals-why-he-stopped-charging-zendaya-for-red-ca.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th",
-      "headline": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
-        },
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTRyN3Z5WDJ6S2ZSR1RQOVg1c280N2otb21LOS02WHNGZ0hkNUwxYmJUcDlVeVRXMkEyMmVVSXRkYWo4eHZKMlUwYnZiSmNqanVja3hfaUdab182TWRONnk2eTBVYXhRS25TTm1oSmtScVM0U0hUWFB3VVVSUGZvSkpWZVRkVjJYWTllbWY1d0VZQjdEVnlfc2w5eURmRFhsWlp3YmtBV1JQeHRBbjMxSQ?oc=5"
-        },
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 10:37 PM IST",
-      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by AOL.com and E! News.",
-      "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "30 Dec 2026, 04:55 AM IST",
+      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 4 outlets, including E! News and TMZ.",
+      "image_credit": "Vogue",
+      "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
@@ -405,11 +415,6 @@
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zb3gzSU5QT1FkWWttdTdKWnBxVkNhNUtNOWpJa1k4VU1rWHNlaU82bFdKSWdoSUlUZ3ZBajBoWUlNeldHaGhXZzdGeEtWZUFK?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhOWZrV1ZJZVVNZm8xa1lYNl9JZFdzR2xiU01GbVdnSm9HbFNrcXo2SVVvNXZZckZXM3NNVFNlbEZvLU5FZEtfdmwxNXNiQnBkcDR1ZA?oc=5"
         },
         {
@@ -465,11 +470,6 @@
         {
           "outlet": "Chosunbiz",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUXRQazFrRk45TzVDRktiOVZrMHVmczNPMVJlWFJSQ2k0VklZOEhyanRmdlFwU2tiazh1azAwYWc2Qno5TjYxaUplV2V5Yi1jSFRIMnJwTVhsMTJjS0RwVTU0eXdxSEJ6SG5tdU02VzFQejBCb053ZVZVV3g1WXd0R2drONIBlwFBVV95cUxNS3FTZUxfV2Z4b0ZsNFZtQVNVX0tyVlVoSG41d1J5MXA4Yy1PYjlaaE1KNHg3V1A3cGt4aE40bDVnbGJLNGgwa1pJbnltQ0Jnd2hXQ1Q4MVVyZkN5Vk95WlF3d2p6NmJOd0JIS0NQejZOV2F2UXVnMU5sVWVNWkNsbDJYakQ5UUZOMllxNXNXNGFaMnVHbWhV?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlA1SWl3LUlJLVlhamlzNGR2bGZWWGZNR1VGWHdIbkpxejl6WkhvX0x1Y0dZTWxiQ3l0YXRJa2lBSmlZTmdaa1NRUnpQZ0NVRlV3RmFBeDE0alZvdUNzQjRUcEVEQVR6TEhRb0xfZzF4U1Z5VHdLcEJPWDV0V1FmNkRFb9IBlwFBVV95cUxQZFlVNGVYOXBzTENBbTdTYzl3amRFMUd5Z3pLZXlBZlRDb0p3Nkg4TFg2UXBLcGprRUJxV05MN3ZrRnFuODB1MGpkTk91Y2l6N2FpZ0p5QUFmR3d2Uldjb21IaTZrZlNBWlpDRERKWFFZS2h3WUZrb043VFJBSXd2cE1ZbG5NQ2phVW5SOXJ2cFFHSEhHZzNr?oc=5"
         },
         {
@@ -492,7 +492,7 @@
       "headline": "10 Times Celebrities Had Major Wardrobe Malfunctions on the Red Carpet - People.com",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -500,21 +500,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZDR5YUxENHJ6SHdlak04eS1OaXF2ZTRhX3ptenRycHRvTFF5VUlpeGtuWXV4SXRNNUd2SkNWaFNMdlhFS25vZU5FVFhuclMzamZYUXY1VG1paFZBWS1CVWQtQUlMOWVnUWk3ajJsZjFOTmJwQVRhVXJB?oc=5"
-        },
-        {
           "outlet": "AOL.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rLXkxQlJ2WjFEMUhTNm5OUmhHMF9CSDc1V3RBMU9ENFhyYW40YktuVjk1UkRuM1RTc05FYmpzZkJFSjFraFJVUnNvNW1xSmFNR2RSR1hwazFwRFJ2UFE5eC0zbWo5NUhIV1lvaThpajgyWkRUU0YxZkRvc2padk0?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZDR5YUxENHJ6SHdlak04eS1OaXF2ZTRhX3ptenRycHRvTFF5VUlpeGtuWXV4SXRNNUd2SkNWaFNMdlhFS25vZU5FVFhuclMzamZYUXY1VG1paFZBWS1CVWQtQUlMOWVnUWk3ajJsZjFOTmJwQVRhVXJB?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 03:40 PM IST",
-      "brief": "10 Times Celebrities Had Major Wardrobe Malfunctions on the Red Carpet. Covered by People.com and AOL.com.",
+      "brief": "10 Times Celebrities Had Major Wardrobe Malfunctions on the Red Carpet. Covered by AOL.com and People.com.",
       "image": "images/10-times-celebrities-had-major-wardrobe-malfunctions-on-the-.jpg",
       "image_kind": "photo",
       "image_credit": ""
