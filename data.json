@@ -1,17 +1,14 @@
 {
-  "generated_at": "2026-12-29 08:55 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Google News — UK Celebrity Style",
-    "Vogue UK"
-  ],
+  "generated_at": "2026-12-29 09:25 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:41 PM IST",
+      "newest_ist": "29 Dec 2026, 02:15 PM IST",
       "newest_age_hours": 0.7,
       "error": null
     },
@@ -20,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:41 PM IST",
+      "newest_ist": "29 Dec 2026, 02:15 PM IST",
       "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 29,
+      "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 33,
+      "items": 31,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -47,25 +44,25 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:15 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_ist": "29 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "29 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:20 PM IST",
+      "newest_ist": "29 Dec 2026, 02:52 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "29 Dec 2026, 02:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -93,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 17.9,
+      "newest_age_hours": 18.4,
       "error": null
     },
     {
@@ -111,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 11.0,
+      "newest_age_hours": 11.5,
       "error": null
     },
     {
@@ -120,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:13 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -129,50 +126,82 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:56 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "29 Dec 2026, 12:39 PM IST",
+      "newest_age_hours": 2.3,
+      "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 20,
+      "items": 21,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:03 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "29 Dec 2026, 02:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 02:25 PM IST",
-  "story_count": 13,
-  "us_count": 11,
+  "generated_at_ist": "29 Dec 2026, 02:55 PM IST",
+  "story_count": 11,
+  "us_count": 9,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
-    "designer": 1,
-    "celebrity-style": 4,
-    "beauty": 3
+    "designer": 2,
+    "beauty": 3,
+    "red-carpet": 2,
+    "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-",
-      "headline": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top - Yahoo",
+      "id": "louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-",
+      "headline": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection - ELLE",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
+      "region": "US+UK",
+      "category": "designer",
       "topics": [
-        "red-carpet"
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjZBRklfMEdINlM5bkJOek8xRVVST0lyZWZzUVJMZEtkbmJtN1BhYjZVMWJlSkVqV1dvT2xwM3gxdVRHYVdNajVBVFVFd0VXOEgxeXpFclpaSVc2M2EzLTZtSmI5blFWY3FUNXhqOFZDakktTEZHeUN6UXpjaGxWaEtQb1pjSDhlQnpRSVFLN1htMUU?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 02:33 PM IST",
+      "brief": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection. Covered by WWD and ELLE.",
+      "image_credit": "WWD",
+      "image": "images/louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
+      "headline": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027 - British Vogue",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US+UK",
+      "category": "beauty",
+      "topics": [
+        "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -192,9 +221,79 @@
           "url": "https://www.vogue.com/article/best-songs-of-2026"
         },
         {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlp1cjFqYXJBS1k4bFNSTkQ4eUE2ZG9hSEUxb1owV3ZnQk1KMHJ6US13bUZMNGE4N1dlN050TWsyLTlGNjc2eFlQbzlTQnV2ZG41UG1XWDJPYWp2ZHpYbzhqeXd3MmdNNjZEU0gzY0tRZGlkN3VWNXFnNlltaG5wM1czYm16eWxacFEyTWtiMDFJdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTVF2eDRvUW45TU8tSkVsbG5Vb3BPTEZ2M0QxbDNGQURYNmoxelBNT2UteXlNN3hwVDNmUjhxSEo5aWpMRWRkbmtDRTJzR0dCZUpNSzVya2xWY0Vwcldr?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+        },
+        {
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXQyQmtjcENTd3VMd1BpY1NHbFVXOGZVd1FXV0ZHQ3FvdFRsUUtINHVOZndRV3drR29XcExDckFnV2tNNklaRzFPVEVXN3FWZldaWkk3OHdxa0dGbXl4U21rTWVvUnVSNXUyLUVibl91RkVLYmhqbTA3dUdqMFRJMWZMQ2p3eVdMUWxVMjlDVlB0UEdWNlJvRUVvVEIxZXFRQmR3NGJHd2N5Sm9YanVR?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xX25MR1BkdHg4d1VwZjdoVThzb1BJeGMtVjRMc1B1OUlKcnNSeFgxRi1FQ3ZuMjVBZFFqYkdMOFQzbzRnY0Q5ZTI5ZkpORDhwV3BqZ3htanQxQVBxbWc?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/2027-haircut-trends"
         },
         {
           "outlet": "Vogue",
@@ -205,14 +304,49 @@
           "outlet": "Elle",
           "type": "news",
           "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/lipstick-trends-2027"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/2027-makeup-trends"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ubXRjbm9Ka0ZycGM3dWVtajNTZDZhNFg5QjJILUFkTXpsY0pTQ0s5SXEyb3luOVdvWDN5SC15NGxzQnNEVW8xaE5GX2xJUVhjS2VyU3o3Y25MN1JqM1FyUFJ0bm1lUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FYWlIN3cwci0xdVVZZk0zaUlBeFU0eFcydkVreGZOYVByZ1dRSGZ6Y1p4dHkwalRyTTgwOUhJendnVW43MVpkRkJ1M1hydHcwLWFkRHRJczJMbmJxR0xTcFlLeTFXNzgwMXo0TGxhaw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucGpVWGxXb0Nud2hCMGRXM1g5S1ZXcmV4Y3VNcE81UWxBT2JjZ245NnhRWFl5UWtWSkFrTk1nVzJ1bVJzWktGVHlDcEFFZ2t2Ukh6Wkl4MFRhcVZPV2tMQXRzalNseXJHaUE?oc=5"
+        },
+        {
+          "outlet": "USA Today",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 12:30 PM IST",
-      "brief": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top. Covered by 4 outlets, including British Vogue and Yahoo.",
-      "image": "images/mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-.jpg",
+      "published_at_ist": "29 Dec 2026, 12:39 PM IST",
+      "brief": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027. Covered by 6 outlets, including British Vogue and Yahoo.",
+      "image": "images/from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t.jpg",
       "image_kind": "photo"
     },
     {
@@ -300,11 +434,6 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMnRsUkVJSGdab0E5MmtrRUtXWHdxUThEOVVNMGhKbkFIVXFMSU5UaEpNTUZkYlFWMGdCa0VLbl9IeU9DaTZlZEdmaEdySHloN0RwM29HMjBBZ3VGVlJmX01xQkRLM0M5dmxUWGJhMTBrNlJ6R1VoWnk4N21fb19XUnRfYllRc0N3Z05CZFdqVUUwaGlDQTVfSTd3RFBLelNoLTRuOXNn?oc=5"
         },
         {
-          "outlet": "K-VIBE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wclREd1FtM0FwaExGOTNoaDhKeXZBeTU4cVM5U1dNOWViUmRPOGF5VFZSS2htNUs3cUtuZlRaUFlaeHpReW40bGtmMko5SGZCaHluMFdhbnUtcmFh0gFXQVVfeXFMTXdIVlpEYXVCdXpvVnNZOERrTjZva3hkZWZmc3F5UFo5MHUzWlBUcDFTMUJQNEFwLXFUMGFzOEVTSWE5UzlkOVhHeW9vQjZRODBJQUxYUFlj?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
@@ -330,11 +459,11 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2QzQlVaTDZYNDN3TTdrd1EtQVZvSVBUYU9uaElfcjhuX1lBZVNqOVhqcUxvWFJpSEg1OW44cW02UENudkh5UkcwZm1vNC1IX3dvR1FfR0xrQVE5ZnhIMlNNYWxfMWlqODdqYVFIYlF6Z3Y0LV9SSDlQdUdsWENIR3JHQlRsNkVaX2hqUXAwWnk3QU5TSUNndVVMdVF0Qk1iUDlVZXlTbTRia1pDNHdDSi1FMnVKMVU?oc=5"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "29 Dec 2026, 03:34 AM IST",
-      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 6 outlets, including WWD and Harper's BAZAAR.",
+      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 5 outlets, including WWD and Harper's BAZAAR.",
       "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -372,6 +501,47 @@
       "image_credit": ""
     },
     {
+      "id": "kim-jae-won-and-bang-ji-min-walk-red-carpet-at-2026-kbs-ente",
+      "headline": "Kim Jae-won and Bang Ji-min Walk Red Carpet at 2026 KBS Entertainment Awards - 조선일보",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "New Age BD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY0ZwcDNFVFZCRU9Icm93anVqX3gydVFLb0RjQnJKNkdiS1RrcnJ1NVVPeGxfUlZMN09MaUg1QTRmSzY3ekgybWxmc3BFeE1rZWFKa3JKRUZkN0FoeURNdlgzSG9LWDFtYU9BX1UzbHFNTzhubTZ2X2pBTVEyQlJrcnllUmdsWGc?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXZkTE1SMEVKSXY3N1Nzd1BnSXBrVHpXY05XM21HaGs5aFZZVjllRUVoNGY4eTJWdG16NEJmbWJoaU81TDdrTnBvN194TndZTFFsbXhtSzhDeHM4bkVkTERuSzdZM2pFZHVmOHZpQzJpTnRTdFBqTy00Si1MMG1XcVF4U0pZeFJy0gGcAUFVX3lxTE5RRHBXclhET3JadVZBNkJPczNNRk9PSGVKVTRMQ1doWHM2RldTVldCWkplbllHY1kwMUxNOENBR2RGNXRIZENBUG1LYW9fdlJYSUhqbkxmWXc0OVYza1pHb0pEcGdBeUxfY3RUU0JRdEsxY1g0bUNPWXI3ekpVY041WmFrdkVTSmRDS2lmbUtZbjBoT3NDR3dzSHdqbw?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "29 Dec 2026, 02:41 AM IST",
+      "brief": "Kim Jae-won and Bang Ji-min Walk Red Carpet at 2026 KBS Entertainment Awards - 조선일보. Covered by 3 outlets, including New Age BD and 조선일보.",
+      "image": "images/kim-jae-won-and-bang-ji-min-walk-red-carpet-at-2026-kbs-ente.jpg",
+      "image_kind": "placeholder"
+    },
+    {
       "id": "did-kate-middleton-break-royal-protocol-with-surprise-beauty",
       "headline": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas? - People.com",
       "summary": "",
@@ -402,119 +572,6 @@
       "image": "images/did-kate-middleton-break-royal-protocol-with-surprise-beauty.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "northern-exposure-beauty-janine-turner-is-a-platinum-blonde-",
-      "headline": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show - AOL.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzNRRFdDSUh2NmE2UTJNbzl6WlpEUjEzOEhCMlhXRGo5RVBzcmdabnlRd0c5TFFmTzFyT1JhNWFQcUViMWlUSXZ4anpmeXFqbGViZjhVUGtRdXo2RzUwR05JMzJzODg2MndTSzVSOWstQlJ3dFhyekpiejdIU0p2NzZYUUROeVpWMVE?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai15Ny15WWxyM2hqUVJHWTZqckpyS0ZtbEtUNXh4NGFfVDhiMHdFNEtqa0Y4OXB5c1RBMnJmdDNfdjFvaDI0Ym5ONkI0ZkF0amtNXzMyTXpPNWZsV1AweWRGWWIzVEx1eHRfNFF3T3ZVazF5SzZjdTJUbUZta08xUkRNTW1rektIa0hETWk2UUlCTmxNUzZPQkJ0bG9nWmYzOHZrUnJJMFlYSmNRam8xa2dZeGhoRXc?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:15 PM IST",
-      "brief": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show. Covered by AOL.com and Yahoo.",
-      "image": "images/northern-exposure-beauty-janine-turner-is-a-platinum-blonde-.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "the-2027-makeup-trends-that-makeup-artists-are-already-excit",
-      "headline": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xX25MR1BkdHg4d1VwZjdoVThzb1BJeGMtVjRMc1B1OUlKcnNSeFgxRi1FQ3ZuMjVBZFFqYkdMOFQzbzRnY0Q5ZTI5ZkpORDhwV3BqZ3htanQxQVBxbWc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/2027-haircut-trends"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/lipstick-trends-2027"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/2027-makeup-trends"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "28 Dec 2026, 09:30 PM IST",
-      "brief": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About. Covered by 3 outlets, including Vogue and Glamour.",
-      "image": "images/the-2027-makeup-trends-that-makeup-artists-are-already-excit.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "anya-taylor-joy-florence-pugh-karen-gillan-and-more-the-best",
-      "headline": "Anya Taylor-Joy, Florence Pugh, Karen Gillan and More: The Best Dressed Stars of the Holiday Season - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE1VQU5DTmJWZVlVOExjZGlVaDNEMDNuUm83UVdoSDZDZFVtN2ViWUM1aG8xZTBMVEhmdV9uc25sdUNMMGt3dEtpZXBCZUNua2lFTDlrRGs5d3dWWWUtOGZoR0JEODJkaFBqeTN3MExkWUQ3ZXkxYkNsckZCYWxRLQ?oc=5"
-        },
-        {
-          "outlet": "AOL.ca",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BNHpadkRPMURQTlFDUjdQNWg4RG9kM3A2YUpHaVFEUjV3aHhYUmNHREExaVJGcjNxcElRX0JkZTJnUVFRRnRnbVpieTk4THFVMWtaSWhUY3hVdlF0NVFhck9Id3dBcXNPVk9pSE5QQURYLUVocjd5SjA2ME0?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:30 PM IST",
-      "brief": "Anya Taylor-Joy, Florence Pugh, Karen Gillan and More: The Best Dressed Stars of the Holiday Season. Covered by AOL.co.uk and AOL.ca.",
-      "image": "images/anya-taylor-joy-florence-pugh-karen-gillan-and-more-the-best.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
@@ -611,53 +668,6 @@
       "image": "images/how-to-style-a-puffer-jacket-this-winter-8-outfit-ideas-to-r.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k",
-      "headline": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnZHdXVLWFduU0RPcF9IQTZFUmdDanZVSzVuTllXeG0wbTEwX3VyU01PX1ZpY0dTWWMyQlk0LUp3ZGFmaXVjZlJqdGpzaDJyYjVRSW01WUZRaHdlRXJDVjVaZ0dzcVVSOWhjYmNURGtsb01hakhWeGtGOXp3MWVDb2FLTk94S3NI0gGcAUFVX3lxTE8tMkZjMnQ4UWJ2ZHRtZzEweHFCazlJV0J4UW5TdGtEN2UzZHpnZDJCYzN0Q3pQNXNRdUdaalRQUjItSWdrVm5qV2hBdXg4V09WU1FneVhoYXAxUDA5UmpQaWY1MjBiRkVwZWsyeVk1VEtYZS00WGRWZFFERWhyMTctT3J6ejVoTzJiNFRVOUVLR1V4UDFkdS1TeVFkRQ?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFGVGsyNGREUHZoMVVDRlV3TV9EOGdMSE9SZDFKTVh0UUluOExFNEFXQzhjX3VERkZXMWRlSktjX2pxRGFVd2FSVFh2QnQyZDNuNjFmVVZGa3hsUjY2UUZ0T1hQZFk5SUhIUzBBeW45bHhFYTE5VUtMaFZmTTJhX3lWdWpmbHNsd1Y5dkJ3?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXZkTE1SMEVKSXY3N1Nzd1BnSXBrVHpXY05XM21HaGs5aFZZVjllRUVoNGY4eTJWdG16NEJmbWJoaU81TDdrTnBvN194TndZTFFsbXhtSzhDeHM4bkVkTERuSzdZM2pFZHVmOHZpQzJpTnRTdFBqTy00Si1MMG1XcVF4U0pZeFJy0gGcAUFVX3lxTE5RRHBXclhET3JadVZBNkJPczNNRk9PSGVKVTRMQ1doWHM2RldTVldCWkplbllHY1kwMUxNOENBR2RGNXRIZENBUG1LYW9fdlJYSUhqbkxmWXc0OVYza1pHb0pEcGdBeUxfY3RUU0JRdEsxY1g0bUNPWXI3ekpVY041WmFrdkVTSmRDS2lmbUtZbjBoT3NDR3dzSHdqbw?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOek02WUs2OTdpdFB3SnFrb2ZXSlhVWkZ5QjF0RGpjelVfNm5HR0lJLUNuRF9VY09ZSVdEUDBNWkFIS3JDc1ZTV0ZiQnNEdHdGakItcE1ZS3o2SVNXR1psWk5ZSnYtLV9QNi1GNDhZajQza3piZkxaR0QwNUZXOEFnV2tyaVhrRmZJYTVVWmdB?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFrNWdKM2l1SDFZa3NIN0ZIUGxEdHF3T2F3Q2ZyVW1VYzBKM3cxQm9tbTI0MEE1YmJaNGNDTktZLWJXSUJ1NGxUQ3JNbG1ndVMwS3dLaFNZT0d2WDBQSzNJekxyTnpsOHJ3TEI3LU5zbkVwbUNsYVozR0g1S012NVo3UUlfd0VN0gGcAUFVX3lxTE9lcnh2N0ozbW5qcnQ3Q3ZIcW9VMm1wY04xNzN1RnRSSm1RdEp5X09FV2tIb3NtMDRNaUtfQ0VKRHF3UUVDMXhITnRPSzM3TURyTzdXOUFBc2JPTWVpSWl1VUd2VmZGUnlaa0JSbUFsUGVLVWRxMU9uRFFEU1dIRkY5cG1uakZyWFp1T0E5NVViVG56dnhKdElTSzBnUg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:58 AM IST",
-      "brief": "Son Tae-jin, Shin Seung-tae, and Seong Ri Walk Red Carpet at KBS Entertainment Awards - 조선일보. Covered by Chosunbiz and 조선일보.",
-      "image": "images/son-tae-jin-shin-seung-tae-and-seong-ri-walk-red-carpet-at-k.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
