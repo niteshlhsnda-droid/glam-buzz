@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 14:25 UTC",
+  "generated_at": "2026-12-29 14:55 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:35 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:35 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 34,
+      "items": 33,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 36,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 3.9,
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:52 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "29 Dec 2026, 08:20 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 17.0,
+      "newest_ist": "29 Dec 2026, 08:01 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "29 Dec 2026, 08:25 PM IST",
+      "newest_age_hours": -0.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:28 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "29 Dec 2026, 07:29 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:14 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "29 Dec 2026, 08:16 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     },
     {
@@ -144,20 +144,20 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 07:55 PM IST",
-  "story_count": 9,
-  "us_count": 7,
+  "generated_at_ist": "29 Dec 2026, 08:25 PM IST",
+  "story_count": 8,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "celebrity-style": 3,
     "red-carpet": 2,
     "beauty": 2,
-    "designer": 2
+    "designer": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -199,8 +199,8 @@
       "image_credit": ""
     },
     {
-      "id": "koo-ja-wook-s-free-agent-jackpot-and-looks-shine-on-mbc-awar",
-      "headline": "Koo Ja-wook's Free-Agent Jackpot and Looks Shine on MBC Awards Red Carpet [MK Photo] - 매일경제",
+      "id": "photo-jung-jun-ha-walks-red-carpet-at-entertainment-awards-f",
+      "headline": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while - Chosunbiz",
       "summary": "",
       "date": "2026-12-29",
       "region": "US",
@@ -291,6 +291,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGVTOVByY3JkMkdtMHFnWGNWRVM5cWNySG1iSDFjdWxmc3FUbkh6ZTlkS0ZfR3pZc0JVVG5hR1BEenhHMWhQbE8wWDU0RkhNYTNWYnNRY3VucEc1dWRjTjRzWDRZSHRCUUZqTXprcXBqSkszd1U4dEJzYlctRkZCTlRpTdIBlwFBVV95cUxOeVZTLXZsRXhLd1RpaHhiRUJKbWJPdEFYaVhoWkNpQjJtNXllR3dWamNmRnFvNGlBUkZyNElNNVM1REN3NnBJeU9ENFUwRFBtaW9jRnhtNDFhOWtKQkh3clp5Ri1QLXMwS3lQZDQxZC1FSFAySl8tb1VXMVZqbTFGcGI4SlBUVGd5c2E0bi1JSWh4Q29lLURF?oc=5"
         },
         {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVG1tZ2J2N0xiWkVnZTZ0X2FLd1QwR0NUMUpvbWQxQm5ZcnlKRzh6NExSTUlTVXp5WHVPV1AwSjFNVUt4bjAwVlBZSEJLYWpJcFhyYVM2VFJuV1h5eWlLQ1V3WUl6Yjl0M0RCSF9zbm1IeFhGMVpIRnVOdF9pak5kTkpZWdIBlwFBVV95cUxPdWZ2Wl9ubjhFc0dqZkFrLWd4bVdLc09rc3VVYlFqeG9NbnFnNkVhMVlUNlN5UVpsdmlMYXVHWWFHODM2S3NhTFZydnZzMmJaZHUzOHZLNDNKUDhNTVNWSkNSck12RkxyejJUaThtM0w2RFhta0MzODdYdUFEMmx1VmVaNVQwaGVNczlFZWJGS1h0M3Z6ZlpB?oc=5"
+        },
+        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDWnNfYnQ0M1dSbWNTRk9EaERVeGRWQzEzNjlOdElQSlJCTkJtdjZTQTJ4WmFIN3g5YlpIU3lMQjI1Uk5CalpnbFlpS19fQk1yUEliYkVoUHJsaEtxOXFoaEJKUUttaEM5eGhyWWdESk9KMHloZW1zOA?oc=5"
@@ -315,10 +320,9 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 07:23 PM IST",
-      "brief": "Koo Ja-wook's Free-Agent Jackpot and Looks Shine on MBC Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including 매일경제 and 스타뉴스.",
-      "image": "images/koo-ja-wook-s-free-agent-jackpot-and-looks-shine-on-mbc-awar.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while. Covered by 4 outlets, including 매일경제 and 스타뉴스.",
+      "image": "images/photo-jung-jun-ha-walks-red-carpet-at-entertainment-awards-f.jpg",
+      "image_kind": "placeholder"
     },
     {
       "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
@@ -497,12 +501,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORGdkNFBmMEo4dldBSVRIemd3cHRVb2gzM1NPUkxpeUZTdjk0S3dwMjhqOExZaXdYOGxlRjdLcklIUFZzbTRXNkZiMlRYa1ZYeXp1dFJuZ1pldGRPR3RQSUt5OVBqV1dsMk9hWXVtWGZxQlYzaU5XaXlmaGZ3VHdmTUFR?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWXZ0RXJPa1hfQS1kWG5PYzN6ZXdEVU1Hcnd5ODlXN05qSjIwMEt6MmprVUVxckkwU2V2enUyZG5MWldjUGZZVWFpYmJXMl9fWnhHS1Nha1I0X3BPcTNDcEJqWlpYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWFlVVg3UDlBQmtBdkI1VmI0WWxlS2Jlc1hJYmtpb20zbkxleEczNmh1REhud3NjQVpDaHZBbEdETXNaQXE0WWFoS0doaC1LMVpUZW9ZcVhDTmVRb1VsNE9sUS1JOXJGMEJMQkNmX1FhelpGSTViZHpqa2VjcFJ1RnR3?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -518,38 +517,6 @@
       "image": "images/the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-.jpg",
       "image_kind": "photo",
       "image_credit": "WWD"
-    },
-    {
-      "id": "louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-",
-      "headline": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection - ELLE",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US+UK",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjZBRklfMEdINlM5bkJOek8xRVVST0lyZWZzUVJMZEtkbmJtN1BhYjZVMWJlSkVqV1dvT2xwM3gxdVRHYVdNajVBVFVFd0VXOEgxeXpFclpaSVc2M2EzLTZtSmI5blFWY3FUNXhqOFZDakktTEZHeUN6UXpjaGxWaEtQb1pjSDhlQnpRSVFLN1htMUU?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 02:35 PM IST",
-      "brief": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection. Covered by WWD and ELLE.",
-      "image": "images/louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "fund-me-kc-fashion-designer-pitches-her-emerging-collection-",
@@ -621,17 +588,22 @@
       "image_credit": "Elle"
     },
     {
-      "id": "the-14-beauty-products-our-editors-loved-in-december",
-      "headline": "The 14 Beauty Products Our Editors Loved in December",
+      "id": "the-beauty-products-elle-editors-kept-reaching-for-in-2026-e",
+      "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "beauty",
       "topics": [
         "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -646,11 +618,10 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 06:30 PM IST",
-      "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
-      "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "28 Dec 2026, 06:35 PM IST",
+      "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
+      "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
