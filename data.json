@@ -1,69 +1,80 @@
 {
-  "generated_at": "2026-12-29 14:55 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-29 15:25 UTC",
+  "feeds_ok": 6,
+  "feeds_failed": [
+    "Google News — US Red Carpet",
+    "Google News — UK Red Carpet",
+    "Google News — US Fashion Week",
+    "Google News — UK Fashion Week",
+    "Google News — US Celebrity Style",
+    "Google News — UK Celebrity Style",
+    "People Style",
+    "Page Six Style",
+    "Vogue UK",
+    "Elle UK"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:35 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:35 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 33,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 4.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 36,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 4.4,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 64,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 64,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:40 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:20 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "29 Dec 2026, 08:53 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -71,8 +82,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "29 Dec 2026, 08:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -80,7 +91,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:01 PM IST",
+      "newest_ist": "29 Dec 2026, 08:31 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -89,8 +100,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:25 PM IST",
-      "newest_age_hours": -0.0,
+      "newest_ist": "29 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -98,8 +109,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "29 Dec 2026, 08:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -108,228 +119,100 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:29 PM IST",
-      "newest_age_hours": 0.9,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Page Six Style",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:16 PM IST",
-      "newest_age_hours": 0.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Vogue UK",
-      "ok": true,
-      "items": 20,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 7.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "Elle UK",
-      "ok": true,
-      "items": 22,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 2.3,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 08:25 PM IST",
-  "story_count": 8,
-  "us_count": 6,
+  "generated_at_ist": "29 Dec 2026, 08:55 PM IST",
+  "story_count": 4,
+  "us_count": 4,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 0,
   "category_counts": {
-    "celebrity-style": 3,
-    "red-carpet": 2,
-    "beauty": 2,
-    "designer": 1
+    "fashion-week": 1,
+    "beauty": 3
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "an-a-z-of-celebrity-vintage-fashion-moments-from-amal-cloone",
-      "headline": "An A-Z of celebrity vintage fashion moments, from Amal Clooney to Zendaya - South China Morning Post",
+      "id": "is-the-future-of-fashion-weeks-sweat-best-of-2026",
+      "headline": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
       "summary": "",
       "date": "2026-12-29",
       "region": "US",
-      "category": "celebrity-style",
+      "category": "fashion-week",
       "topics": [
-        "celebrity-style"
+        "fashion-week"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "InStyle",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CZkM1LVBGX2JrRXAyZjVrNVlqRjFwajd0bFVVRFc2aVRmdkl6dWNPY2ZEUlNqR08xNDVoZUQ3Z1RNNjRwcmdNai01NF94N0NOT1lyeGlHakRXdzNiVmwxX1EzN1dXeHJtOFRySA?oc=5"
+          "url": "https://www.elle.com/fashion/shopping/a74796437/how-to-style-graphic-tees-outfits/"
         },
         {
-          "outlet": "W Magazine",
+          "outlet": "Fashionista",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uUDdfU1M2ZTBQUzBvb3QyQmctR0pINEVhVmd5NEFoVmRVS1hMdTh3cERkdFdTQjhxT2dDX2JwcTFXd3gtc0taVi10MlE4SHJsd0Q1ck9BMHI1U2IwZ2x3M3drNXhPRVZ6Y0hVcFNuaTVLZzNMZ1E?oc=5"
+          "url": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2"
         },
         {
-          "outlet": "South China Morning Post",
+          "outlet": "Fashionista",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOS1tbllrTzNvdHljenhEZXRYOWpMcE43YzlFbExldDkySkhMUDVJdnpkaWlsSWo3WGJGWmd3aWdzVjFKSzlPWUVKODZsQVh5QTFpWXVJM3o2eHZVYzltOWRDSjB1MkVGWnd1SXJOSW5fZVhJaTFQV1k4VDlsTmtpU0RIYUZZanZmMFk1bWJRSmpVVVZNM0pEX3hMRWNaNGFRa2liSjlUcEg1MERHQ1hNTE1JVlZxSzhtc3B6d1pOcURtd1NVbzZoTl94dlVEVkJUVlHSAdIBQVVfeXFMTmgxOEIwOWtMcksxTFVKdThjbXBwUWw5Mkhlei1mZFZ4U2NHTDRwQlViWG13Ym1waU9LU04tSGkxQUxmQnZyRnZVdzBTVE9KTW1CeVNuMVVKZUJoXzZlLVE4eGI4NmlsWVM3dnB2X3R5eUdxMkkxUWRfZDlWN3BTMlBVeHRRd2VuUXJacE9sQldPZDNuc0dBeWF1YU5tNEplRV9jN3B1UWpnZEhWWGZQd2ZubXAyS2VRVjRBbmNUU3cyR2l2YmgyT1pWVlVqOEhIRk5n?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 07:40 PM IST",
-      "brief": "An A-Z of celebrity vintage fashion moments, from Amal Clooney to Zendaya. Covered by 3 outlets, including InStyle and W Magazine.",
-      "image": "images/an-a-z-of-celebrity-vintage-fashion-moments-from-amal-cloone.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "photo-jung-jun-ha-walks-red-carpet-at-entertainment-awards-f",
-      "headline": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while - Chosunbiz",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tVFpSZ0NaTmJydGNfR3QteG8wbU1VdUN1TUgtQ1VmUUc4UHF0RUNheTRzdF9zd2E5QmlPMUxPQ3FUeUVHQXNlQ21jUUt0cWdHY0ZKUA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZGhSLS1CNVhyQVRpRXFGQk5MMHVGU1VORklScmxBc28wRUh0N2NiUEJFQVphbnhLRmx1em5mdzRjNkI0NnV6dmtJb2hydkt2M2haeA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UFdSVTJtUGJReE53elVPQ2g0Zl93V2lCaFN0djlrSkJsTlV3MHlBeXBVWHdYemNuZlJMQ3BjSVNpWDhDNHZyU1l4TTBqUmdM?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lRTN3S252VS01dkFqT3N0VmtacWlEOUR1azVJV0JpQVY0QXZ3dWl4cDBCM1RIc01KZzNnbWtrZTNhZlZSNVRBSlBqcUN2RzZjTFJraw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nenFIRlJsVlRGWUFMTkNRcnJXQUxQV1ZHV2F3RTl3LVVSNDRQNjdybUpzNDNvX3p5Wmthc0hoNVFjaUx4V0ZQeFBzRVdrZ2xTRXNEeUNQalVEcTBpZ3haZDJiZ0R2UTlGT2tUOUhSRGFQaFpybkxGeQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XOE9ZbkJfUUhFcGdRNW9XRTkzSDRkUDgtU29vVkJwUklPaC1yMVJpM2N6SHQ1cnY3Ql9NMGpTdTViUUoybUw3dFd1VUFaVTFVc3MyLWxWRXpCWXc5WWpWdmFud1owci1vY0RZbFhibV93RDYxNmZIdw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SdmY3X1hPbDBJTzN5SHQ2cHFZbWl3ZUlZZFFHNVppdkpCTm1reU40OVhwczNCbVV5Ri1NejhBaHVWUTlvWW5USlVXZXFBTXdR?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iZ29ieVIwUnZkV3BIYTZTa184Rm5OWlBOZy1jYWl4ZTIzUU1kY3RFdm4wZjd0anI3XzBXaENvMUV3anNuX2o3QlpzZk5aTjhqQmlfRQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zb3gzSU5QT1FkWWttdTdKWnBxVkNhNUtNOWpJa1k4VU1rWHNlaU82bFdKSWdoSUlUZ3ZBajBoWUlNeldHaGhXZzdGeEtWZUFK?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZWlJVVmRVTXZwTVJ4bEp6Z3dZXzR6bVpkNW9Oa2FlVW43RXVxRmdvU2EzU19iRkVHNG92dGw2d3kzcC1nSGFyR2lNSGlMYjhhWUNDajBJd29DSGFhR2d6LUM2VUpYWDVNQk5CUjFaY3NfUS1RLWw3ZA?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkFQTEJjbFNTaFQybEtoSkEydG9DeE1FQXZSSVZXTUN2QWNYd0ppQ3JudFhmS0Z6c1hIV09ldVhzUnFCbEd6UnFDckJaZG5iU2lsbGhJTjRyRWpvMEdPcXpQUUVTSnZFLUVlZm1qU0YwTjlmMjk5MHBSczk5UGRXcVE0SQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jd0VJTmdJMng5NUphY3E2NmpLcHJ4QjdJT0JURGJIdkM3bVBYdFZ3SERDR21vM2pMUkdvUzU2U3VZRE9kVG5qMXQ1NlJndjF3SjQ2Sjg1QjJFM0szR09CajhEY050V2xnRndHdHpybThBYU1Cbkc0OA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04dE10bTM3N05PU1h5QmFqcmVsR0ZoTHJRT1pIRXRFMFhsOXhPeDFUaTRBdWJsZGk3QTE4QnJwYUFIWkFxVkVFemFHY1Z1RmR1?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamN4SHFOaVpXblpxVVlpaklhc0tVbm9PLVQ0QkNqS2JwdTR0WGVQOGhCNTVRczhuX3Z2RXFIaGxjQ3Y4eVQyUmZ6MWZyME5yTXl4a2M3TkI1OHJLeDE0UXFqSDRkX2JkTlJHaW9KZXpidmRuLW9iZzJFaDNzWGZvd3VLUdIBlwFBVV95cUxQbUdqUjFpOVF5UE1zWHFCSko5LVUzX01xcjR3ejF0UXJUVnZ6ZWdOcG1PenFsZXMwUTlUb25tZ3RUb1RjTXVTdVN4THpWTjh1NDAyeEZNTHBkWjBDLURaYjJLZ0dJNlV4cXkxSHBVWGZTdWdtR0JpejFyenY1X3pvOGN4Q0dvTUxKcFVjMDJKZlY5ZTB4ZWhJ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LaHFtb1B0aC14M3hiMmNQU0RJQkVYME9nR3VzZThKYVJlQ29mX2JhX3NidnFId1RFU0hGNTRUWm5Hb2pYZ2RhM3ZzOUprbG50ajRFTg?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGVTOVByY3JkMkdtMHFnWGNWRVM5cWNySG1iSDFjdWxmc3FUbkh6ZTlkS0ZfR3pZc0JVVG5hR1BEenhHMWhQbE8wWDU0RkhNYTNWYnNRY3VucEc1dWRjTjRzWDRZSHRCUUZqTXprcXBqSkszd1U4dEJzYlctRkZCTlRpTdIBlwFBVV95cUxOeVZTLXZsRXhLd1RpaHhiRUJKbWJPdEFYaVhoWkNpQjJtNXllR3dWamNmRnFvNGlBUkZyNElNNVM1REN3NnBJeU9ENFUwRFBtaW9jRnhtNDFhOWtKQkh3clp5Ri1QLXMwS3lQZDQxZC1FSFAySl8tb1VXMVZqbTFGcGI4SlBUVGd5c2E0bi1JSWh4Q29lLURF?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVG1tZ2J2N0xiWkVnZTZ0X2FLd1QwR0NUMUpvbWQxQm5ZcnlKRzh6NExSTUlTVXp5WHVPV1AwSjFNVUt4bjAwVlBZSEJLYWpJcFhyYVM2VFJuV1h5eWlLQ1V3WUl6Yjl0M0RCSF9zbm1IeFhGMVpIRnVOdF9pak5kTkpZWdIBlwFBVV95cUxPdWZ2Wl9ubjhFc0dqZkFrLWd4bVdLc09rc3VVYlFqeG9NbnFnNkVhMVlUNlN5UVpsdmlMYXVHWWFHODM2S3NhTFZydnZzMmJaZHUzOHZLNDNKUDhNTVNWSkNSck12RkxyejJUaThtM0w2RFhta0MzODdYdUFEMmx1VmVaNVQwaGVNczlFZWJGS1h0M3Z6ZlpB?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDWnNfYnQ0M1dSbWNTRk9EaERVeGRWQzEzNjlOdElQSlJCTkJtdjZTQTJ4WmFIN3g5YlpIU3lMQjI1Uk5CalpnbFlpS19fQk1yUEliYkVoUHJsaEtxOXFoaEJKUUttaEM5eGhyWWdESk9KMHloZW1zOA?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xUjVJYXRZdlloR3ZBcVFHenFvanl6ME5HS3F4QXpwZXRGX2VfbFdnOERWWFRiSkNzTUZXY09wZlZ6MG9DQWxMa05OVnZLUU1jVDVxVXdvZGdxUTdhZUg5a2ZaYV9VczB5SDRkVjNaam1VLUxzSkpMZw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ybE9yMkRHMWd2VHpPWGpCaWlvR0tIMXFFdGNQemEwa0RaVkd0LUVCdEhaYTN0NmN2Y1ZXUmVyZmpQZ3Nuak1ScmZDbUFPYWRUNWJ3TU9jN3NNZVFCRDdNc2dEUFJadVFRY1ZGMTN1bnFCNlBVUkhlSA?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlA1SWl3LUlJLVlhamlzNGR2bGZWWGZNR1VGWHdIbkpxejl6WkhvX0x1Y0dZTWxiQ3l0YXRJa2lBSmlZTmdaa1NRUnpQZ0NVRlV3RmFBeDE0alZvdUNzQjRUcEVEQVR6TEhRb0xfZzF4U1Z5VHdLcEJPWDV0V1FmNkRFb9IBlwFBVV95cUxQZFlVNGVYOXBzTENBbTdTYzl3amRFMUd5Z3pLZXlBZlRDb0p3Nkg4TFg2UXBLcGprRUJxV05MN3ZrRnFuODB1MGpkTk91Y2l6N2FpZ0p5QUFmR3d2Uldjb21IaTZrZlNBWlpDRERKWFFZS2h3WUZrb043VFJBSXd2cE1ZbG5NQ2phVW5SOXJ2cFFHSEhHZzNr?oc=5"
+          "url": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 07:23 PM IST",
-      "brief": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while. Covered by 4 outlets, including 매일경제 and 스타뉴스.",
-      "image": "images/photo-jung-jun-ha-walks-red-carpet-at-entertainment-awards-f.jpg",
-      "image_kind": "placeholder"
+      "published_at_ist": "29 Dec 2026, 08:30 PM IST",
+      "brief": "Is The Future of Fashion Weeks… Sweat? (Best of 2026). Covered by Elle and Fashionista.",
+      "image_credit": "Elle",
+      "image": "images/is-the-future-of-fashion-weeks-sweat-best-of-2026.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
-      "headline": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027 - British Vogue",
+      "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
+      "headline": "The Best Hair Products for Women Over 50, According to Hair Experts",
       "summary": "",
-      "date": "2026-12-29",
-      "region": "US+UK",
+      "date": "2026-12-28",
+      "region": "US",
       "category": "beauty",
       "topics": [
         "beauty"
@@ -337,9 +220,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "British Vogue",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40ZWNRUlpSc0EwSlJFUXhZdXlWYUV2a0swaTBGRy1SMTdkcFRzR2ZxMHMzbnpUYnhMalpLaE1PMk5wcTNUVmRUMWw3VkJzdHByQXM1bUI0bjNKMG5iV3lIbXJYcXVmWUl6OXc?oc=5"
+          "url": "https://www.vogue.com/article/best-beauty-product"
         },
         {
           "outlet": "Vogue",
@@ -347,89 +230,35 @@
           "url": "https://www.vogue.com/article/best-songs-of-2026"
         },
         {
-          "outlet": "British Vogue",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlp1cjFqYXJBS1k4bFNSTkQ4eUE2ZG9hSEUxb1owV3ZnQk1KMHJ6US13bUZMNGE4N1dlN050TWsyLTlGNjc2eFlQbzlTQnV2ZG41UG1XWDJPYWp2ZHpYbzhqeXd3MmdNNjZEU0gzY0tRZGlkN3VWNXFnNlltaG5wM1czYm16eWxacFEyTWtiMDFJdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTVF2eDRvUW45TU8tSkVsbG5Vb3BPTEZ2M0QxbDNGQURYNmoxelBNT2UteXlNN3hwVDNmUjhxSEo5aWpMRWRkbmtDRTJzR0dCZUpNSzVya2xWY0Vwcldr?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xX25MR1BkdHg4d1VwZjdoVThzb1BJeGMtVjRMc1B1OUlKcnNSeFgxRi1FQ3ZuMjVBZFFqYkdMOFQzbzRnY0Q5ZTI5ZkpORDhwV3BqZ3htanQxQVBxbWc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026"
-        },
+          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 01:02 AM IST",
+      "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Vogue and Elle.",
+      "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "the-2027-makeup-trends-that-makeup-artists-are-already-excit",
+      "headline": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
         {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/2027-haircut-trends"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-beauty-product"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
         },
         {
           "outlet": "Glamour",
@@ -445,165 +274,28 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/gallery/2027-makeup-trends"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ubXRjbm9Ka0ZycGM3dWVtajNTZDZhNFg5QjJILUFkTXpsY0pTQ0s5SXEyb3luOVdvWDN5SC15NGxzQnNEVW8xaE5GX2xJUVhjS2VyU3o3Y25MN1JqM1FyUFJ0bm1lUQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FYWlIN3cwci0xdVVZZk0zaUlBeFU0eFcydkVreGZOYVByZ1dRSGZ6Y1p4dHkwalRyTTgwOUhJendnVW43MVpkRkJ1M1hydHcwLWFkRHRJczJMbmJxR0xTcFlLeTFXNzgwMXo0TGxhaw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucGpVWGxXb0Nud2hCMGRXM1g5S1ZXcmV4Y3VNcE81UWxBT2JjZ245NnhRWFl5UWtWSkFrTk1nVzJ1bVJzWktGVHlDcEFFZ2t2Ukh6Wkl4MFRhcVZPV2tMQXRzalNseXJHaUE?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YWFNHc2ZHQjl4bGZwQ1gyZTNsMGxPd1BtR3FtX3c5M3J2UG1jNktNUmtoNDB6TFQzUkFfQVRPSERhZ09rS0hKMEFDT3Q1b1BJMlE4MHFFVVc?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 04:30 PM IST",
-      "brief": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027. Covered by 5 outlets, including British Vogue and Vogue.",
-      "image": "images/from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-",
-      "headline": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly - Toronto Star",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Toronto Star",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcktDVGxZOFJ3NklZZXN0Mk5LczY5QjB6SV9qd2U3SnhGU3RweHcwRFYzeHhLQkhJNjFIeEM5M3NvWEN4SmtiOE9tbXlIMUh2aGZjSWdLVFFGdkdFZUVPUGRyUkcyNTVqWElmR2ZqUksxRDZtcVRzcFBNQUk0b09zTFFJaXFvUlR0YW81QW1KX2R4cGlMQWdRWExoMHVyY0dDX0VSNDZ3eG9neE5wSG1uZmpUcGFrQzdRUEJIc1BMb0JWTWRLaHoxNlVuWFRuWFdVb0JGTVFENjZSdnhZMm9wekdLZ1g2cE9TYlJSVDNRV2Z2QzI4UlhjeWFCLUgyZ1BPT1JEWFRQVWIzcDlNOXpmMXQ2TnBDcEY4MTVEUmVkRTBkV1VtQ1NjWjlR?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjdqSFJsT3R4RnpGMUdaZ1Vod3FZWUlhZTR1MG56bzhWYmZmbGRXck8xSHVrYVBMNlRvdXZrNGh3TGlKbEpkdmJtaW5qdGVoU21WdFVKMkJROURreElWN1U2U19MWUJJbzhKQUtCbVNhVkxfNm1YZTZFQzVGNWJncExKYkZuODJGR243ZlJndw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWFlVVg3UDlBQmtBdkI1VmI0WWxlS2Jlc1hJYmtpb20zbkxleEczNmh1REhud3NjQVpDaHZBbEdETXNaQXE0WWFoS0doaC1LMVpUZW9ZcVhDTmVRb1VsNE9sUS1JOXJGMEJMQkNmX1FhelpGSTViZHpqa2VjcFJ1RnR3?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/dresses"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 03:30 PM IST",
-      "brief": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly. Covered by 4 outlets, including Toronto Star and WWD.",
-      "image": "images/the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-.jpg",
-      "image_kind": "photo",
-      "image_credit": "WWD"
-    },
-    {
-      "id": "fund-me-kc-fashion-designer-pitches-her-emerging-collection-",
-      "headline": "Fund Me, KC: Fashion designer pitches her emerging collection for US production - Startland News",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "designer",
-      "topics": [
-        "designer"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Startland News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSU50MjYxVnNDS1FDSnBQZzBNQUNubUw4Y1BsaGREYnQxaVJ3b1BXSlVrRF9EYXJ3TWtKTll1ZUI1cVZ0Z0hudWhlMmRPS085RFNfWGJKbF94WjlvZkVTRlphZ0E4d0hL?oc=5"
-        },
-        {
-          "outlet": "The Fermanagh Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3lQUjhUVVU5N19qUkRXa2xHYkpTdzVJMnlFQTV3b1lodDV5Y25WcEtEYUNUeUJLclhqQzNxMTdfNldOcnBIa3p6Y051OUpiNXR4azVZSWxZZTJJdmo5aTBYdUI3R2pBbmVxRU1Ra1RPU2JOR2NGc3NyUlM5bXY1eml1RlBQYXVYeFV2REtmeWgzZw?oc=5"
-        },
-        {
-          "outlet": "Euronews.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2k5MUFsb01nYzd5c1ZpTmhmWHV5eUpndXpDVWpjQk1YMDlpLVpqbjhzTEM2bzZ6UkV0dDhDMzMxTjI4SVNzQjNNUHFEOUNXazh5bEtkUUJEWXFpcUFocUZLMTVFZ09qSDJycWdpZXNTWWNaQ280Q0x5VGxreVpkLXBtRVNWSHpJMmJEc3FlWkxrc1p6VkZoaHZnVkRoMllsam1XVzMxQWx1eFRPc1N5UFV6Z0FWYlMtYng5RE00cw?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 10:02 AM IST",
-      "brief": "Fund Me, KC: Fashion designer pitches her emerging collection for US production. Covered by 3 outlets, including Startland News and The Fermanagh Herald.",
-      "image": "images/fund-me-kc-fashion-designer-pitches-her-emerging-collection-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
-      "headline": "The Graphic Tee Is Fashion’s Most Fun Staple Again",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/fashion/shopping/a74796437/how-to-style-graphic-tees-outfits/"
-        },
-        {
-          "outlet": "Fashionista",
-          "type": "news",
-          "url": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 08:30 PM IST",
-      "brief": "The Graphic Tee Is Fashion’s Most Fun Staple Again. Covered by Elle and Fashionista.",
-      "image": "images/the-graphic-tee-is-fashion-s-most-fun-staple-again.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
+      "published_at_ist": "28 Dec 2026, 09:30 PM IST",
+      "brief": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About. Covered by Vogue and Glamour.",
+      "image": "images/the-2027-makeup-trends-that-makeup-artists-are-already-excit.jpg",
+      "image_kind": "photo"
     },
     {
-      "id": "the-beauty-products-elle-editors-kept-reaching-for-in-2026-e",
-      "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
+      "id": "the-14-beauty-products-our-editors-loved-in-december",
+      "headline": "The 14 Beauty Products Our Editors Loved in December",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US+UK",
+      "region": "US",
       "category": "beauty",
       "topics": [
         "beauty"
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
-        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -618,42 +310,10 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 06:35 PM IST",
-      "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
-      "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
+      "published_at_ist": "28 Dec 2026, 06:30 PM IST",
+      "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
+      "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
       "image_kind": "photo"
-    },
-    {
-      "id": "kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the",
-      "headline": "Kendall Jenner Wore a Blue Velvet Schiaparelli Jacket to the Kardashian-Jenner Christmas Eve Party",
-      "summary": "",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74798186/everything-we-know-kardashian-jenner-2026-christmas-party-photos/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "27 Dec 2026, 09:03 PM IST",
-      "brief": "Kendall Jenner Wore a Blue Velvet Schiaparelli Jacket to the Kardashian-Jenner Christmas Eve Party. Covered by Elle and Harper's Bazaar.",
-      "image": "images/kendall-jenner-wore-a-blue-velvet-schiaparelli-jacket-to-the.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
     }
   ]
 }
