@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-29 19:55 UTC",
-  "feeds_ok": 14,
-  "feeds_failed": [
-    "Google News — US Fashion Week",
-    "Vogue UK"
-  ],
+  "generated_at": "2026-12-29 20:25 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 11:04 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_ist": "29 Dec 2026, 11:18 PM IST",
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -21,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 11:18 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 37,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "29 Dec 2026, 10:20 PM IST",
+      "newest_age_hours": 3.6,
+      "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 40,
+      "items": 38,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 10:20 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 01:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 01:04 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -65,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:24 AM IST",
+      "newest_ist": "30 Dec 2026, 01:52 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -75,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:40 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -84,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -92,7 +89,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 12:32 AM IST",
+      "newest_ist": "30 Dec 2026, 01:00 AM IST",
       "newest_age_hours": 0.9,
       "error": null
     },
@@ -102,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -111,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 10:51 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -119,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 12:21 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "30 Dec 2026, 01:08 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -128,18 +125,18 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:11 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "30 Dec 2026, 12:24 AM IST",
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 20,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "29 Dec 2026, 12:39 PM IST",
+      "newest_age_hours": 13.3,
+      "error": null
     },
     {
       "feed": "Elle UK",
@@ -147,19 +144,19 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 7.3,
+      "newest_age_hours": 7.8,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 01:25 AM IST",
-  "story_count": 9,
-  "us_count": 9,
+  "generated_at_ist": "30 Dec 2026, 01:55 AM IST",
+  "story_count": 8,
+  "us_count": 6,
   "uk_count": 0,
-  "us_uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
     "red-carpet": 6,
     "fashion-week": 1,
-    "beauty": 2
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -200,7 +197,7 @@
       "headline": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly - Toronto Star",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -230,7 +227,12 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWFlVVg3UDlBQmtBdkI1VmI0WWxlS2Jlc1hJYmtpb20zbkxleEczNmh1REhud3NjQVpDaHZBbEdETXNaQXE0WWFoS0doaC1LMVpUZW9ZcVhDTmVRb1VsNE9sUS1JOXJGMEJMQkNmX1FhelpGSTViZHpqa2VjcFJ1RnR3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORGdkNFBmMEo4dldBSVRIemd3cHRVb2gzM1NPUkxpeUZTdjk0S3dwMjhqOExZaXdYOGxlRjdLcklIUFZzbTRXNkZiMlRYa1ZYeXp1dFJuZ1pldGRPR3RQSUt5OVBqV1dsMk9hWXVtWGZxQlYzaU5XaXlmaGZ3VHdmTUFR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWXZ0RXJPa1hfQS1kWG5PYzN6ZXdEVU1Hcnd5ODlXN05qSjIwMEt6MmprVUVxckkwU2V2enUyZG5MWldjUGZZVWFpYmJXMl9fWnhHS1Nha1I0X3BPcTNDcEJqWlpYdw?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -431,6 +433,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkFQTEJjbFNTaFQybEtoSkEydG9DeE1FQXZSSVZXTUN2QWNYd0ppQ3JudFhmS0Z6c1hIV09ldVhzUnFCbEd6UnFDckJaZG5iU2lsbGhJTjRyRWpvMEdPcXpQUUVTSnZFLUVlZm1qU0YwTjlmMjk5MHBSczk5UGRXcVE0SQ?oc=5"
         },
         {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jd0VJTmdJMng5NUphY3E2NmpLcHJ4QjdJT0JURGJIdkM3bVBYdFZ3SERDR21vM2pMUkdvUzU2U3VZRE9kVG5qMXQ1NlJndjF3SjQ2Sjg1QjJFM0szR09CajhEY050V2xnRndHdHpybThBYU1Cbkc0OA?oc=5"
+        },
+        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamN4SHFOaVpXblpxVVlpaklhc0tVbm9PLVQ0QkNqS2JwdTR0WGVQOGhCNTVRczhuX3Z2RXFIaGxjQ3Y4eVQyUmZ6MWZyME5yTXl4a2M3TkI1OHJLeDE0UXFqSDRkX2JkTlJHaW9KZXpidmRuLW9iZzJFaDNzWGZvd3VLUdIBlwFBVV95cUxQbUdqUjFpOVF5UE1zWHFCSko5LVUzX01xcjR3ejF0UXJUVnZ6ZWdOcG1PenFsZXMwUTlUb25tZ3RUb1RjTXVTdVN4THpWTjh1NDAyeEZNTHBkWjBDLURaYjJLZ0dJNlV4cXkxSHBVWGZTdWdtR0JpejFyenY1X3pvOGN4Q0dvTUxKcFVjMDJKZlY5ZTB4ZWhJ?oc=5"
@@ -523,47 +530,11 @@
       "image_credit": ""
     },
     {
-      "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
-      "headline": "The Best Hair Products for Women Over 50, According to Hair Experts",
+      "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
+      "headline": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027 - British Vogue",
       "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-beauty-product"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-songs-of-2026"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 01:02 AM IST",
-      "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Vogue and Elle.",
-      "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "the-2027-makeup-trends-that-makeup-artists-are-already-excit",
-      "headline": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
+      "date": "2026-12-29",
+      "region": "US+UK",
       "category": "beauty",
       "topics": [
         "beauty"
@@ -589,14 +560,109 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/gallery/2027-makeup-trends"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jak5EdFZ2RnFPLWFWMVdrWDlReXNDdnJuaGpGMFhtd0lmeGd5dzhSb1prWjh4eW5hVS1zNW9Ud1YtNzEydDBCallYTks5LUNkb3NyT091SjFidmNQYjRVbQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Hek52UktaQWhoeEN6RUJUUkhOX2UwUmNFSzZDVzREdlNfajF1ZEpIRHJtZXRnLW9WOWIwcEZ5Sld6OHRyVUdBVGFWQm1GRHBKWXVOTWp0WkFtVUZJUHJLaA?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aYlVDSXlISGNsVDZNR2l3X2dxX2htZ0ljX2FQdlJnaUNzdWhoUG05QURxam5XeVQ3aDNoSnpZZFg0eXBNSjNPby1zanZueUQ0NDNoMGxiQksxT2RT?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FdTltYklLTC1WVzdJUDJMWFp1Y041dXFGRGZwVXBLSm9Iejc5Z0NkUFFDSm1Sb3RSVUNkdFNlV2FjVmdJQ1Z3UG5feDlBV29TUWNHclRNZUJFaUY2UUhCb2NWaWtMdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-beauty-product"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-songs-of-2026"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40ZWNRUlpSc0EwSlJFUXhZdXlWYUV2a0swaTBGRy1SMTdkcFRzR2ZxMHMzbnpUYnhMalpLaE1PMk5wcTNUVmRUMWw3VkJzdHByQXM1bUI0bjNKMG5iV3lIbXJYcXVmWUl6OXc?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlp1cjFqYXJBS1k4bFNSTkQ4eUE2ZG9hSEUxb1owV3ZnQk1KMHJ6US13bUZMNGE4N1dlN050TWsyLTlGNjc2eFlQbzlTQnV2ZG41UG1XWDJPYWp2ZHpYbzhqeXd3MmdNNjZEU0gzY0tRZGlkN3VWNXFnNlltaG5wM1czYm16eWxacFEyTWtiMDFJdw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtOUtXOXRrQU0zOTlCQjh2UVR5VDZkYWZzWFNWUThCazNmbTFBNHppTWZ4MTRzcUVzc2R5U2JzQUlfb3RCdGJ6WENsY1RGbmpnRW9xR1J0anBSQTFBSEVUS2ZBOWl2NWFwSlE?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTVF2eDRvUW45TU8tSkVsbG5Vb3BPTEZ2M0QxbDNGQURYNmoxelBNT2UteXlNN3hwVDNmUjhxSEo5aWpMRWRkbmtDRTJzR0dCZUpNSzVya2xWY0Vwcldr?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZmxyMEtMMl93dHBjQTNGTEhxODNLU2M1TEpZb21ZMXRPSFduTDZxUVpBMEtfU21BTnVVWmFoZXJYS1RMMHl0VEZHQV9aNG1KaVlOWXQ1T2pfWkVCcXE3c1B5RkZyb21JQXNnWDc2TXg?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TN19WUVNFTTByd1dGZm1ESi0tcFAycl9sN1pWVlJFbnZKcjg3bTRFQVdVU0dRSTdxM1owVHNmYUV6UlZNekVIUjM4NlR4N20wUFo2UXN3WnZURFZUY0E?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ubXRjbm9Ka0ZycGM3dWVtajNTZDZhNFg5QjJILUFkTXpsY0pTQ0s5SXEyb3luOVdvWDN5SC15NGxzQnNEVW8xaE5GX2xJUVhjS2VyU3o3Y25MN1JqM1FyUFJ0bm1lUQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FYWlIN3cwci0xdVVZZk0zaUlBeFU0eFcydkVreGZOYVByZ1dRSGZ6Y1p4dHkwalRyTTgwOUhJendnVW43MVpkRkJ1M1hydHcwLWFkRHRJczJMbmJxR0xTcFlLeTFXNzgwMXo0TGxhaw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucGpVWGxXb0Nud2hCMGRXM1g5S1ZXcmV4Y3VNcE81UWxBT2JjZ245NnhRWFl5UWtWSkFrTk1nVzJ1bVJzWktGVHlDcEFFZ2t2Ukh6Wkl4MFRhcVZPV2tMQXRzalNseXJHaUE?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 09:30 PM IST",
-      "brief": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About. Covered by Vogue and Glamour.",
-      "image": "images/the-2027-makeup-trends-that-makeup-artists-are-already-excit.jpg",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "29 Dec 2026, 12:39 PM IST",
+      "brief": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027. Covered by 4 outlets, including Vogue and Glamour.",
+      "image": "images/from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t.jpg",
       "image_kind": "photo"
     }
   ]
