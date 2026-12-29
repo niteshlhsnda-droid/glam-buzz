@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 15:25 UTC",
+  "generated_at": "2026-12-29 15:55 UTC",
   "feeds_ok": 6,
   "feeds_failed": [
     "Google News — US Red Carpet",
@@ -73,8 +73,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:53 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "29 Dec 2026, 09:21 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -83,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:31 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:30 PM IST",
+      "newest_ist": "29 Dec 2026, 09:00 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -109,7 +109,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:30 PM IST",
+      "newest_ist": "29 Dec 2026, 09:00 PM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -119,7 +119,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 08:55 PM IST",
+  "generated_at_ist": "29 Dec 2026, 09:25 PM IST",
   "story_count": 4,
   "us_count": 4,
   "uk_count": 0,
@@ -203,9 +203,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 08:30 PM IST",
       "brief": "Is The Future of Fashion Weeks… Sweat? (Best of 2026). Covered by Elle and Fashionista.",
-      "image_credit": "Elle",
       "image": "images/is-the-future-of-fashion-weeks-sweat-best-of-2026.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
@@ -241,7 +241,8 @@
       "published_at_ist": "29 Dec 2026, 01:02 AM IST",
       "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Vogue and Elle.",
       "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-2027-makeup-trends-that-makeup-artists-are-already-excit",
@@ -282,7 +283,8 @@
       "published_at_ist": "28 Dec 2026, 09:30 PM IST",
       "brief": "The 2027 Makeup Trends That Makeup Artists Are Already Excited About. Covered by Vogue and Glamour.",
       "image": "images/the-2027-makeup-trends-that-makeup-artists-are-already-excit.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-14-beauty-products-our-editors-loved-in-december",
@@ -313,7 +315,8 @@
       "published_at_ist": "28 Dec 2026, 06:30 PM IST",
       "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
       "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
