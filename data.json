@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 07:55 UTC",
+  "generated_at": "2026-12-29 08:25 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "29 Dec 2026, 01:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "29 Dec 2026, 01:41 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 29,
+      "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:31 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 30,
+      "items": 32,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:31 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 11:45 AM IST",
+      "newest_ist": "29 Dec 2026, 12:15 PM IST",
       "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 11:35 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "29 Dec 2026, 12:15 PM IST",
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 01:20 PM IST",
+      "newest_ist": "29 Dec 2026, 01:51 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 10.5,
+      "newest_age_hours": 11.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 16.9,
+      "newest_age_hours": 17.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 11:40 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "29 Dec 2026, 11:39 AM IST",
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:56 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:03 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 01:25 PM IST",
-  "story_count": 11,
+  "generated_at_ist": "29 Dec 2026, 01:55 PM IST",
+  "story_count": 10,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 2,
+  "us_uk_count": 1,
   "category_counts": {
     "beauty": 3,
     "designer": 1,
-    "red-carpet": 3,
+    "red-carpet": 2,
     "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -503,38 +503,6 @@
       "published_at_ist": "29 Dec 2026, 12:33 AM IST",
       "brief": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas? Covered by Elle and People.com.",
       "image": "images/did-kate-middleton-break-royal-protocol-with-surprise-beauty.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "northern-exposure-beauty-janine-turner-is-a-platinum-blonde-",
-      "headline": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show - AOL.com",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai15Ny15WWxyM2hqUVJHWTZqckpyS0ZtbEtUNXh4NGFfVDhiMHdFNEtqa0Y4OXB5c1RBMnJmdDNfdjFvaDI0Ym5ONkI0ZkF0amtNXzMyTXpPNWZsV1AweWRGWWIzVEx1eHRfNFF3T3ZVazF5SzZjdTJUbUZta08xUkRNTW1rektIa0hETWk2UUlCTmxNUzZPQkJ0bG9nWmYzOHZrUnJJMFlYSmNRam8xa2dZeGhoRXc?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzNRRFdDSUh2NmE2UTJNbzl6WlpEUjEzOEhCMlhXRGo5RVBzcmdabnlRd0c5TFFmTzFyT1JhNWFQcUViMWlUSXZ4anpmeXFqbGViZjhVUGtRdXo2RzUwR05JMzJzODg2MndTSzVSOWstQlJ3dFhyekpiejdIU0p2NzZYUUROeVpWMVE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 11:15 PM IST",
-      "brief": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show. Covered by Yahoo and AOL.com.",
-      "image": "images/northern-exposure-beauty-janine-turner-is-a-platinum-blonde-.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
