@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 10:25 UTC",
+  "generated_at": "2026-12-29 10:55 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:40 PM IST",
+      "newest_ist": "29 Dec 2026, 04:05 PM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:40 PM IST",
+      "newest_ist": "29 Dec 2026, 04:05 PM IST",
       "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 31,
+      "items": 32,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "29 Dec 2026, 04:03 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 33,
+      "items": 35,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "29 Dec 2026, 04:03 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 65,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:53 PM IST",
+      "newest_ist": "29 Dec 2026, 04:23 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 13.0,
+      "newest_age_hours": 13.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:49 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 19.4,
+      "newest_age_hours": 19.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 01:39 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -135,20 +135,20 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 03:55 PM IST",
+  "generated_at_ist": "29 Dec 2026, 04:25 PM IST",
   "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
@@ -505,7 +505,8 @@
       "published_at_ist": "29 Dec 2026, 02:16 AM IST",
       "brief": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years. Covered by WWD and Vogue.",
       "image": "images/happy-birthday-sienna-miller-see-her-best-beauty-looks-throu.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "did-kate-middleton-break-royal-protocol-with-surprise-beauty",
