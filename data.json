@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 09:55 UTC",
+  "generated_at": "2026-12-29 10:25 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "29 Dec 2026, 03:40 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:19 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "29 Dec 2026, 03:40 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 30,
+      "items": 31,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 31,
+      "items": 33,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:13 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 65,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 03:25 PM IST",
+      "newest_ist": "29 Dec 2026, 03:53 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 12.5,
+      "newest_age_hours": 13.0,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.9,
+      "newest_ist": "29 Dec 2026, 03:49 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 18.9,
+      "newest_age_hours": 19.4,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 12.0,
+      "newest_age_hours": 12.5,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 11:39 AM IST",
-      "newest_age_hours": 3.8,
+      "newest_ist": "29 Dec 2026, 01:39 PM IST",
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -125,17 +125,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 07:56 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_ist": "29 Dec 2026, 03:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 19,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -143,24 +143,81 @@
       "ok": true,
       "items": 22,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:33 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "29 Dec 2026, 03:30 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 03:25 PM IST",
-  "story_count": 10,
-  "us_count": 8,
+  "generated_at_ist": "29 Dec 2026, 03:55 PM IST",
+  "story_count": 11,
+  "us_count": 9,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
+    "red-carpet": 2,
     "designer": 2,
     "beauty": 3,
-    "red-carpet": 1,
     "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop",
+      "headline": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Toronto Star",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcktDVGxZOFJ3NklZZXN0Mk5LczY5QjB6SV9qd2U3SnhGU3RweHcwRFYzeHhLQkhJNjFIeEM5M3NvWEN4SmtiOE9tbXlIMUh2aGZjSWdLVFFGdkdFZUVPUGRyUkcyNTVqWElmR2ZqUksxRDZtcVRzcFBNQUk0b09zTFFJaXFvUlR0YW81QW1KX2R4cGlMQWdRWExoMHVyY0dDX0VSNDZ3eG9neE5wSG1uZmpUcGFrQzdRUEJIc1BMb0JWTWRLaHoxNlVuWFRuWFdVb0JGTVFENjZSdnhZMm9wekdLZ1g2cE9TYlJSVDNRV2Z2QzI4UlhjeWFCLUgyZ1BPT1JEWFRQVWIzcDlNOXpmMXQ2TnBDcEY4MTVEUmVkRTBkV1VtQ1NjWjlR?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjdqSFJsT3R4RnpGMUdaZ1Vod3FZWUlhZTR1MG56bzhWYmZmbGRXck8xSHVrYVBMNlRvdXZrNGh3TGlKbEpkdmJtaW5qdGVoU21WdFVKMkJROURreElWN1U2U19MWUJJbzhKQUtCbVNhVkxfNm1YZTZFQzVGNWJncExKYkZuODJGR243ZlJndw?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
+        },
+        {
+          "outlet": "Harper's BAZAAR",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc3pXMWZEbGxfMC1UWVZYZC1BQWdxU3BrcEFsaVFXLXhjM0t5STFicTBDcTlVdjlYbEpyRFRtc1p4cUF0UVdfbU83T21LY2ZaMHg0RDVpeUl3d3JyUHBpS1g4b3VOZC1ZaENFT2NtdXBkN212N3c1U3V6eHR2ZWcyZEhJYTdaOHdjODNaOFJEaUdudw?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0dWWnVyREJUeHJpaVZTZmNpVm0tM3JuNWFJdURvc1NUWFJ0dkx6NlRQck5nS0syaFdxQ3VjUUc2djh5UUNGb3VuX0Q3MFFXQlZNR252UTUwNE02TVlfZXVwaUkwc3NUZmF6WkhGbUF3VVBldW1tSXhXRzFaTC1sVldpdkdhSlBDc05BSlFaVHg5dWFsSW16OF9zTTh3MW1ULVREUW1jZUo4ajVSMmdrclJ3?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/best-mens-red-carpet-looks-2026-1239514167/"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "29 Dec 2026, 03:30 PM IST",
+      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 3 outlets, including Toronto Star and WWD.",
+      "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-",
       "headline": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection - ELLE",
@@ -381,87 +438,10 @@
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 09:51 AM IST",
+      "published_at_ist": "29 Dec 2026, 10:02 AM IST",
       "brief": "Fund Me, KC: Fashion designer pitches her emerging collection for US production. Covered by 3 outlets, including Startland News and The Fermanagh Herald.",
       "image": "images/fund-me-kc-fashion-designer-pitches-her-emerging-collection-.jpg",
       "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop",
-      "headline": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR",
-      "summary": "",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjdqSFJsT3R4RnpGMUdaZ1Vod3FZWUlhZTR1MG56bzhWYmZmbGRXck8xSHVrYVBMNlRvdXZrNGh3TGlKbEpkdmJtaW5qdGVoU21WdFVKMkJROURreElWN1U2U19MWUJJbzhKQUtCbVNhVkxfNm1YZTZFQzVGNWJncExKYkZuODJGR243ZlJndw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
-        },
-        {
-          "outlet": "Harper's BAZAAR",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc3pXMWZEbGxfMC1UWVZYZC1BQWdxU3BrcEFsaVFXLXhjM0t5STFicTBDcTlVdjlYbEpyRFRtc1p4cUF0UVdfbU83T21LY2ZaMHg0RDVpeUl3d3JyUHBpS1g4b3VOZC1ZaENFT2NtdXBkN212N3c1U3V6eHR2ZWcyZEhJYTdaOHdjODNaOFJEaUdudw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUhpYm91WE9zdzJZTzBWT1FSM0Jaa1VVYlpMQlJQQTRkOGhkWVF1ek9Nc3BtR0prY3p4Y20ycDdGeHhrYTdlN3VuWmJiNDRycmVpdnR3RVpRa3hCR2dVT2FON1NOUUlROFlkelNXZkdybTdiNWVEcm9FeWhXRFVVMGdaSUFROVBjWFkxTlo1M3V4dU5GZmFBTGd1NVNCdEYyTHlrX0pKM2NzZW5MMkxINg?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0dWWnVyREJUeHJpaVZTZmNpVm0tM3JuNWFJdURvc1NUWFJ0dkx6NlRQck5nS0syaFdxQ3VjUUc2djh5UUNGb3VuX0Q3MFFXQlZNR252UTUwNE02TVlfZXVwaUkwc3NUZmF6WkhGbUF3VVBldW1tSXhXRzFaTC1sVldpdkdhSlBDc05BSlFaVHg5dWFsSW16OF9zTTh3MW1ULVREUW1jZUo4ajVSMmdrclJ3?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/best-mens-red-carpet-looks-2026-1239514167/"
-        },
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11TExCQnBpVmRFNDVNdnlqMTJZWnNNTVV0bS1qdjB0VFluLVhlSXllV0hNcEVDaFBOMGRoYkJEYUxTVGp5c1o2N1ozcEVsNURPZFFqYU1DVFhOTFZYZVhnVjZQamNNV3pMYnRZYWhpaUxyajBUUzFXRllleEZXekk?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/sienna-miller-best-beauty-looks"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2QzQlVaTDZYNDN3TTdrd1EtQVZvSVBUYU9uaElfcjhuX1lBZVNqOVhqcUxvWFJpSEg1OW44cW02UENudkh5UkcwZm1vNC1IX3dvR1FfR0xrQVE5ZnhIMlNNYWxfMWlqODdqYVFIYlF6Z3Y0LV9SSDlQdUdsWENIR3JHQlRsNkVaX2hqUXAwWnk3QU5TSUNndVVMdVF0Qk1iUDlVZXlTbTRia1pDNHdDSi1FMnVKMVU?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "29 Dec 2026, 03:34 AM IST",
-      "brief": "The 12 best red-carpet looks of 2026, from Zendaya's mic drop moment to Margot's fashion fairytale - Harper's BAZAAR. Covered by 4 outlets, including WWD and Harper's BAZAAR.",
-      "image": "images/the-12-best-red-carpet-looks-of-2026-from-zendaya-s-mic-drop.jpg",
-      "image_kind": "photo",
       "image_credit": ""
     },
     {
@@ -495,6 +475,37 @@
       "image": "images/an-a-z-of-celebrity-vintage-fashion-moments-from-amal-cloone.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "happy-birthday-sienna-miller-see-her-best-beauty-looks-throu",
+      "headline": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years",
+      "summary": "",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2QzQlVaTDZYNDN3TTdrd1EtQVZvSVBUYU9uaElfcjhuX1lBZVNqOVhqcUxvWFJpSEg1OW44cW02UENudkh5UkcwZm1vNC1IX3dvR1FfR0xrQVE5ZnhIMlNNYWxfMWlqODdqYVFIYlF6Z3Y0LV9SSDlQdUdsWENIR3JHQlRsNkVaX2hqUXAwWnk3QU5TSUNndVVMdVF0Qk1iUDlVZXlTbTRia1pDNHdDSi1FMnVKMVU?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/sienna-miller-best-beauty-looks"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 02:16 AM IST",
+      "brief": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years. Covered by WWD and Vogue.",
+      "image": "images/happy-birthday-sienna-miller-see-her-best-beauty-looks-throu.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "did-kate-middleton-break-royal-protocol-with-surprise-beauty",
