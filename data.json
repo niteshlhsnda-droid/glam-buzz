@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-29 12:25 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Elle UK"
-  ],
+  "generated_at": "2026-12-29 12:55 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 05:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 05:57 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -19,8 +17,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 05:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 05:57 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -29,7 +27,7 @@
       "items": 32,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -38,16 +36,16 @@
       "items": 35,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:16 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:13 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "29 Dec 2026, 04:16 PM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 05:50 PM IST",
+      "newest_ist": "29 Dec 2026, 06:19 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 15.0,
+      "newest_age_hours": 15.5,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:49 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 21.4,
+      "newest_age_hours": 21.9,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -119,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 05:12 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -128,44 +126,44 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 05:51 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 20,
+      "items": 19,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 5.3,
+      "newest_age_hours": 5.8,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 22,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "29 Dec 2026, 06:09 PM IST",
+      "newest_age_hours": 0.3,
+      "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 05:55 PM IST",
-  "story_count": 11,
-  "us_count": 10,
+  "generated_at_ist": "29 Dec 2026, 06:25 PM IST",
+  "story_count": 12,
+  "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 1,
+  "us_uk_count": 3,
   "category_counts": {
     "red-carpet": 3,
     "beauty": 3,
-    "designer": 1,
+    "designer": 2,
     "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "koo-ja-wook-s-free-agent-jackpot-and-looks-shine-on-mbc-awar",
-      "headline": "Koo Ja-wook's Free-Agent Jackpot and Looks Shine on MBC Awards Red Carpet [MK Photo] - 매일경제",
+      "id": "photo-heo-gan-min-kim-min-kyung-and-herkey-shibaseki-flash-v",
+      "headline": "[Photo] Heo Gan-min, Kim Min-kyung and Herkey Shibaseki flash V signs on red carpet - Chosunbiz",
       "summary": "",
       "date": "2026-12-29",
       "region": "US",
@@ -175,6 +173,16 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDWnNfYnQ0M1dSbWNTRk9EaERVeGRWQzEzNjlOdElQSlJCTkJtdjZTQTJ4WmFIN3g5YlpIU3lMQjI1Uk5CalpnbFlpS19fQk1yUEliYkVoUHJsaEtxOXFoaEJKUUttaEM5eGhyWWdESk9KMHloZW1zOA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xUjVJYXRZdlloR3ZBcVFHenFvanl6ME5HS3F4QXpwZXRGX2VfbFdnOERWWFRiSkNzTUZXY09wZlZ6MG9DQWxMa05OVnZLUU1jVDVxVXdvZGdxUTdhZUg5a2ZaYV9VczB5SDRkVjNaam1VLUxzSkpMZw?oc=5"
+        },
         {
           "outlet": "스타뉴스",
           "type": "news",
@@ -201,11 +209,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XOE9ZbkJfUUhFcGdRNW9XRTkzSDRkUDgtU29vVkJwUklPaC1yMVJpM2N6SHQ1cnY3Ql9NMGpTdTViUUoybUw3dFd1VUFaVTFVc3MyLWxWRXpCWXc5WWpWdmFud1owci1vY0RZbFhibV93RDYxNmZIdw?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zb3gzSU5QT1FkWWttdTdKWnBxVkNhNUtNOWpJa1k4VU1rWHNlaU82bFdKSWdoSUlUZ3ZBajBoWUlNeldHaGhXZzdGeEtWZUFK?oc=5"
-        },
-        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZWlJVVmRVTXZwTVJ4bEp6Z3dZXzR6bVpkNW9Oa2FlVW43RXVxRmdvU2EzU19iRkVHNG92dGw2d3kzcC1nSGFyR2lNSGlMYjhhWUNDajBJd29DSGFhR2d6LUM2VUpYWDVNQk5CUjFaY3NfUS1RLWw3ZA?oc=5"
@@ -226,6 +229,11 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04dE10bTM3N05PU1h5QmFqcmVsR0ZoTHJRT1pIRXRFMFhsOXhPeDFUaTRBdWJsZGk3QTE4QnJwYUFIWkFxVkVFemFHY1Z1RmR1?oc=5"
         },
         {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zb3gzSU5QT1FkWWttdTdKWnBxVkNhNUtNOWpJa1k4VU1rWHNlaU82bFdKSWdoSUlUZ3ZBajBoWUlNeldHaGhXZzdGeEtWZUFK?oc=5"
+        },
+        {
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlA1SWl3LUlJLVlhamlzNGR2bGZWWGZNR1VGWHdIbkpxejl6WkhvX0x1Y0dZTWxiQ3l0YXRJa2lBSmlZTmdaa1NRUnpQZ0NVRlV3RmFBeDE0alZvdUNzQjRUcEVEQVR6TEhRb0xfZzF4U1Z5VHdLcEJPWDV0V1FmNkRFb9IBlwFBVV95cUxQZFlVNGVYOXBzTENBbTdTYzl3amRFMUd5Z3pLZXlBZlRDb0p3Nkg4TFg2UXBLcGprRUJxV05MN3ZrRnFuODB1MGpkTk91Y2l6N2FpZ0p5QUFmR3d2Uldjb21IaTZrZlNBWlpDRERKWFFZS2h3WUZrb043VFJBSXd2cE1ZbG5NQ2phVW5SOXJ2cFFHSEhHZzNr?oc=5"
@@ -234,14 +242,19 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SdmY3X1hPbDBJTzN5SHQ2cHFZbWl3ZUlZZFFHNVppdkpCTm1reU40OVhwczNCbVV5Ri1NejhBaHVWUTlvWW5USlVXZXFBTXdR?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdlF1b242dUlNc1pnTXl2a1BCd2l2Zmxjb09jd0VpcTdMYnpBR3YxOURzaFBzODBjbm5LaXlqWWUzc093UHl2MkJROVN2VzBWbTUxUjU3S2M5OFo4Ym5YM3pTWkh4SW9VZEppR1FYTi0yN0ktMVhjamxjUEgySEpMTWs2VdIBlwFBVV95cUxNak1xZExqbjZKU0g0NTgzdzBoempZaHEtWTRpaTB3MmJXTzdIaW9SRkpEVlVwaUcybmEzdDJRU0RqSWE4bGMxZkV1MTd5eVNaclZONmhPSDRHUFpNNE5LUWE4aHZwb2pzenBseUN6aWFEUjlib050RlVPQW9sdWZQRU0zWllMU0NZQU5aelVPeVRhYVpyd2ZJ?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 05:06 PM IST",
-      "brief": "Koo Ja-wook's Free-Agent Jackpot and Looks Shine on MBC Awards Red Carpet [MK Photo] - 매일경제. Covered by 4 outlets, including 스타뉴스 and 매일경제.",
-      "image": "images/koo-ja-wook-s-free-agent-jackpot-and-looks-shine-on-mbc-awar.jpg",
+      "published_at_ist": "29 Dec 2026, 05:57 PM IST",
+      "brief": "[Photo] Heo Gan-min, Kim Min-kyung and Herkey Shibaseki flash V signs on red carpet. Covered by 4 outlets, including 스타뉴스 and 매일경제.",
+      "image": "images/photo-heo-gan-min-kim-min-kyung-and-herkey-shibaseki-flash-v.jpg",
       "image_kind": "placeholder"
     },
     {
@@ -437,16 +450,62 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://wwd.com/pop-culture/celebrity-news/best-mens-red-carpet-looks-2026-1239514167/"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORGdkNFBmMEo4dldBSVRIemd3cHRVb2gzM1NPUkxpeUZTdjk0S3dwMjhqOExZaXdYOGxlRjdLcklIUFZzbTRXNkZiMlRYa1ZYeXp1dFJuZ1pldGRPR3RQSUt5OVBqV1dsMk9hWXVtWGZxQlYzaU5XaXlmaGZ3VHdmTUFR?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWXZ0RXJPa1hfQS1kWG5PYzN6ZXdEVU1Hcnd5ODlXN05qSjIwMEt6MmprVUVxckkwU2V2enUyZG5MWldjUGZZVWFpYmJXMl9fWnhHS1Nha1I0X3BPcTNDcEJqWlpYdw?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/dresses"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "29 Dec 2026, 03:30 PM IST",
+      "brief": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly. Covered by 4 outlets, including Toronto Star and WWD.",
+      "image": "images/the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-.jpg",
+      "image_kind": "photo",
+      "image_credit": "WWD"
+    },
+    {
+      "id": "louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-",
+      "headline": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection - ELLE",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US+UK",
+      "category": "designer",
+      "topics": [
+        "designer"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/"
+        },
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNjZBRklfMEdINlM5bkJOek8xRVVST0lyZWZzUVJMZEtkbmJtN1BhYjZVMWJlSkVqV1dvT2xwM3gxdVRHYVdNajVBVFVFd0VXOEgxeXpFclpaSVc2M2EzLTZtSmI5blFWY3FUNXhqOFZDakktTEZHeUN6UXpjaGxWaEtQb1pjSDhlQnpRSVFLN1htMUU?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 03:30 PM IST",
-      "brief": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly. Covered by Toronto Star and WWD.",
-      "image": "images/the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-.jpg",
-      "image_kind": "photo",
-      "image_credit": "WWD"
+      "published_at_ist": "29 Dec 2026, 02:35 PM IST",
+      "brief": "Louis Vuitton Spotlights Its Iconic Epi Leather With Newest Collection. Covered by WWD and ELLE.",
+      "image": "images/louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "fund-me-kc-fashion-designer-pitches-her-emerging-collection-",
@@ -522,7 +581,7 @@
       "headline": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years",
       "summary": "",
       "date": "2026-12-28",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
