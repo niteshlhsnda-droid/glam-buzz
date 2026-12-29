@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-29 02:54 UTC",
-  "feeds_ok": 16,
-  "feeds_failed": [],
+  "generated_at": "2026-12-29 03:24 UTC",
+  "feeds_ok": 15,
+  "feeds_failed": [
+    "Google News — UK Fashion Week"
+  ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -9,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:59 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,26 +20,26 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:59 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 26,
+      "items": 27,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:51 AM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 28,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:51 AM IST",
-      "newest_age_hours": 5.6,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — US Celebrity Style",
@@ -45,7 +47,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -54,7 +56,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:06 AM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,7 +64,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 08:22 AM IST",
+      "newest_ist": "29 Dec 2026, 08:53 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 08:20 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -81,7 +83,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -90,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:32 AM IST",
-      "newest_age_hours": 4.9,
+      "newest_age_hours": 5.4,
       "error": null
     },
     {
@@ -99,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -108,7 +110,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -117,7 +119,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:30 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -126,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 07:56 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +137,7 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 05:53 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -144,11 +146,11 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 08:24 AM IST",
+  "generated_at_ist": "29 Dec 2026, 08:54 AM IST",
   "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
@@ -504,7 +506,8 @@
       "published_at_ist": "28 Dec 2026, 11:15 PM IST",
       "brief": "‘Northern Exposure’ Beauty Janine Turner Is a Platinum Blonde on the Red Carpet 31 Years After the Show. Covered by Yahoo and AOL.com.",
       "image": "images/northern-exposure-beauty-janine-turner-is-a-platinum-blonde-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-graphic-tee-is-fashion-s-most-fun-staple-again",
@@ -539,8 +542,8 @@
       "image_credit": "Elle"
     },
     {
-      "id": "the-14-beauty-products-our-editors-loved-in-december",
-      "headline": "The 14 Beauty Products Our Editors Loved in December",
+      "id": "the-beauty-products-elle-editors-kept-reaching-for-in-2026-e",
+      "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
       "summary": "",
       "date": "2026-12-28",
       "region": "US",
@@ -550,6 +553,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -564,11 +572,10 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 06:30 PM IST",
-      "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
-      "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "28 Dec 2026, 06:35 PM IST",
+      "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
+      "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "how-to-style-a-puffer-jacket-this-winter-8-outfit-ideas-to-r",
