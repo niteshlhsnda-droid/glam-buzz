@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 11:25 UTC",
+  "generated_at": "2026-12-29 11:55 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "29 Dec 2026, 05:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:41 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "29 Dec 2026, 05:06 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 67,
+      "items": 32,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 33,
+      "items": 35,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 04:03 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 65,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "29 Dec 2026, 04:13 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "29 Dec 2026, 04:13 PM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:51 PM IST",
+      "newest_ist": "29 Dec 2026, 05:21 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:30 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 02:56 AM IST",
-      "newest_age_hours": 14.0,
+      "newest_age_hours": 14.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:49 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "28 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 20.4,
+      "newest_age_hours": 20.9,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:24 AM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 04:06 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "29 Dec 2026, 04:30 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -135,32 +135,103 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 4.3,
+      "newest_age_hours": 4.8,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 03:30 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     }
   ],
-  "generated_at_ist": "29 Dec 2026, 04:55 PM IST",
-  "story_count": 11,
-  "us_count": 8,
+  "generated_at_ist": "29 Dec 2026, 05:25 PM IST",
+  "story_count": 12,
+  "us_count": 10,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
+    "red-carpet": 3,
     "beauty": 3,
-    "red-carpet": 2,
     "designer": 2,
     "celebrity-style": 4
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "photo-actress-bae-seul-gi-walks-red-carpet-at-chunsa-interna",
+      "headline": "[Photo] Actress Bae Seul-gi Walks Red Carpet at Chunsa International Film Festival - 매일경제",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ybE9yMkRHMWd2VHpPWGpCaWlvR0tIMXFFdGNQemEwa0RaVkd0LUVCdEhaYTN0NmN2Y1ZXUmVyZmpQZ3Nuak1ScmZDbUFPYWRUNWJ3TU9jN3NNZVFCRDdNc2dEUFJadVFRY1ZGMTN1bnFCNlBVUkhlSA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nenFIRlJsVlRGWUFMTkNRcnJXQUxQV1ZHV2F3RTl3LVVSNDRQNjdybUpzNDNvX3p5Wmthc0hoNVFjaUx4V0ZQeFBzRVdrZ2xTRXNEeUNQalVEcTBpZ3haZDJiZ0R2UTlGT2tUOUhSRGFQaFpybkxGeQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XOE9ZbkJfUUhFcGdRNW9XRTkzSDRkUDgtU29vVkJwUklPaC1yMVJpM2N6SHQ1cnY3Ql9NMGpTdTViUUoybUw3dFd1VUFaVTFVc3MyLWxWRXpCWXc5WWpWdmFud1owci1vY0RZbFhibV93RDYxNmZIdw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Zb3gzSU5QT1FkWWttdTdKWnBxVkNhNUtNOWpJa1k4VU1rWHNlaU82bFdKSWdoSUlUZ3ZBajBoWUlNeldHaGhXZzdGeEtWZUFK?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZWlJVVmRVTXZwTVJ4bEp6Z3dZXzR6bVpkNW9Oa2FlVW43RXVxRmdvU2EzU19iRkVHNG92dGw2d3kzcC1nSGFyR2lNSGlMYjhhWUNDajBJd29DSGFhR2d6LUM2VUpYWDVNQk5CUjFaY3NfUS1RLWw3ZA?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkFQTEJjbFNTaFQybEtoSkEydG9DeE1FQXZSSVZXTUN2QWNYd0ppQ3JudFhmS0Z6c1hIV09ldVhzUnFCbEd6UnFDckJaZG5iU2lsbGhJTjRyRWpvMEdPcXpQUUVTSnZFLUVlZm1qU0YwTjlmMjk5MHBSczk5UGRXcVE0SQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Td3VBVU5mWFpzOV92WmFIVlpHVVZWTE5Fa2cwaFhWU2hsUjJ2WkhDSnBKS3YyRUt6REZzSUY0b1liZExVazFLVXVRay1UZG5Rc2pjQWg5eVhUdnlMOXNhbEhPeDFSYnBfTG1Uc2NpX0VObEZoNWw3OA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04dE10bTM3N05PU1h5QmFqcmVsR0ZoTHJRT1pIRXRFMFhsOXhPeDFUaTRBdWJsZGk3QTE4QnJwYUFIWkFxVkVFemFHY1Z1RmR1?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlA1SWl3LUlJLVlhamlzNGR2bGZWWGZNR1VGWHdIbkpxejl6WkhvX0x1Y0dZTWxiQ3l0YXRJa2lBSmlZTmdaa1NRUnpQZ0NVRlV3RmFBeDE0alZvdUNzQjRUcEVEQVR6TEhRb0xfZzF4U1Z5VHdLcEJPWDV0V1FmNkRFb9IBlwFBVV95cUxQZFlVNGVYOXBzTENBbTdTYzl3amRFMUd5Z3pLZXlBZlRDb0p3Nkg4TFg2UXBLcGprRUJxV05MN3ZrRnFuODB1MGpkTk91Y2l6N2FpZ0p5QUFmR3d2Uldjb21IaTZrZlNBWlpDRERKWFFZS2h3WUZrb043VFJBSXd2cE1ZbG5NQ2phVW5SOXJ2cFFHSEhHZzNr?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SdmY3X1hPbDBJTzN5SHQ2cHFZbWl3ZUlZZFFHNVppdkpCTm1reU40OVhwczNCbVV5Ri1NejhBaHVWUTlvWW5USlVXZXFBTXdR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 05:06 PM IST",
+      "brief": "[Photo] Actress Bae Seul-gi Walks Red Carpet at Chunsa International Film Festival - 매일경제. Covered by 4 outlets, including 스타뉴스 and 매일경제.",
+      "image": "images/photo-actress-bae-seul-gi-walks-red-carpet-at-chunsa-interna.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
       "headline": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027 - British Vogue",
@@ -351,9 +422,14 @@
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2hXcElPOFRJc3NiNnBEZFl2UGlIck1yVEdpLWtDcG12Q1VMVUtvbUNSWmJyN3h6Rnl6eE1VeGJsa1UwUXFTUlB5ejNubnNEMGRiZTF1b2pnbS1ZbnFFdDd3OXpmOGM1RERseG1hZEgwMTRTTGgtYTZKS0tRT0Nja0NoVXFKQnZiWkp3UnJaWnloMnl5ZnhEamdUaHhQV1k4bzBSU3VMdTFhWDZSaXJCLVdySktuQ2xh?oc=5"
         },
         {
-          "outlet": "WWD",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNmRGJIR2VTVHEzanc3Vkw5T1FJRVd2QjlfLWF4ODVBWWxYV2xnVmNTNlhabzNiSGN5OE5CX3RMZjlncUItRy1BLUI2VWJrT3g3Ql9HZTJ4bEd1U1hTUmZyVFIwb2ZwTUZPaWZzSEdCUE40blRWMUNBdGdZRG5zZjBLZFFUVHVBVUFJNFhVWjlSZHpxcUdzMXBNbGhqRy1BcXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWFlVVg3UDlBQmtBdkI1VmI0WWxlS2Jlc1hJYmtpb20zbkxleEczNmh1REhud3NjQVpDaHZBbEdETXNaQXE0WWFoS0doaC1LMVpUZW9ZcVhDTmVRb1VsNE9sUS1JOXJGMEJMQkNmX1FhelpGSTViZHpqa2VjcFJ1RnR3?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/dresses"
         },
         {
           "outlet": "WWD",
@@ -361,14 +437,14 @@
           "url": "https://wwd.com/pop-culture/celebrity-news/best-mens-red-carpet-looks-2026-1239514167/"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
       "published_at_ist": "29 Dec 2026, 03:30 PM IST",
-      "brief": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly. Covered by Toronto Star and WWD.",
-      "image_credit": "WWD",
+      "brief": "The 15 best red carpet looks of 2026, from Zendaya’s angelic wings to Anne Hathaway’s bared belly. Covered by 4 outlets, including Toronto Star and WWD.",
       "image": "images/the-15-best-red-carpet-looks-of-2026-from-zendaya-s-angelic-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "WWD"
     },
     {
       "id": "louis-vuitton-spotlights-its-iconic-epi-leather-with-newest-",
@@ -407,7 +483,7 @@
       "headline": "Fund Me, KC: Fashion designer pitches her emerging collection for US production - Startland News",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US+UK",
+      "region": "US",
       "category": "designer",
       "topics": [
         "designer"
@@ -568,8 +644,8 @@
       "image_credit": "Elle"
     },
     {
-      "id": "the-beauty-products-elle-editors-kept-reaching-for-in-2026-e",
-      "headline": "The Beauty Products ELLE Editors Kept Reaching for in 2026 - ELLE",
+      "id": "the-14-beauty-products-our-editors-loved-in-december",
+      "headline": "The 14 Beauty Products Our Editors Loved in December",
       "summary": "",
       "date": "2026-12-28",
       "region": "US",
@@ -579,11 +655,6 @@
       ],
       "is_trailer_launch": false,
       "sources": [
-        {
-          "outlet": "ELLE",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBjT09NWDRWU0pMaS1lck96alF4ODJmZk9aVVAxVi0td1VnSXNlbndtR0NpdnROeWhxeWpDWmtuamNCSkZOdC0zMlJBR09IdDdIQ3IzMDliSXNrb1M4dHg0OUZzWUw3NDltYVdxZWNpeXE1S1BHSUNJeVV1Zi1xWU9XUy14a3hlaE9yN0RSTS13N1FoY0dGempn?oc=5"
-        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -598,9 +669,9 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "28 Dec 2026, 06:35 PM IST",
-      "brief": "The Beauty Products ELLE Editors Kept Reaching for in 2026. Covered by 3 outlets, including ELLE and Elle.",
-      "image": "images/the-beauty-products-elle-editors-kept-reaching-for-in-2026-e.jpg",
+      "published_at_ist": "28 Dec 2026, 06:30 PM IST",
+      "brief": "The 14 Beauty Products Our Editors Loved in December. Covered by Elle and Harper's Bazaar.",
+      "image": "images/the-14-beauty-products-our-editors-loved-in-december.jpg",
       "image_kind": "photo"
     },
     {
