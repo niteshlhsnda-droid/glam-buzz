@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 20:58 UTC",
+  "generated_at": "2026-12-30 21:28 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 02:19 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "31 Dec 2026, 02:32 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 02:19 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "31 Dec 2026, 02:32 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 63,
+      "items": 65,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:01 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_ist": "31 Dec 2026, 12:18 AM IST",
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 74,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:01 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:05 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 02:28 AM IST",
-      "newest_age_hours": -0.0,
+      "newest_ist": "31 Dec 2026, 02:55 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:49 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:55 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 01:42 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "31 Dec 2026, 02:55 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 6.9,
+      "newest_age_hours": 7.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:22 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 12:37 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "31 Dec 2026, 02:37 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 14.0,
+      "newest_age_hours": 14.5,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:36 PM IST",
-      "newest_age_hours": 8.9,
+      "newest_age_hours": 9.4,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 02:28 AM IST",
+  "generated_at_ist": "31 Dec 2026, 02:58 AM IST",
   "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
@@ -156,8 +156,8 @@
   "category_counts": {
     "red-carpet": 5,
     "celebrity-style": 2,
-    "editorial": 2,
     "fashion-week": 1,
+    "editorial": 2,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -299,22 +299,204 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaF9ZZUVlNDVHLXctWlc4Si10WlRuNTFjaWMtMHJjNFJ0ZTU3cXZmRkMtNlhnYVJsaUVXNkpLV1VVZUg0aUlReTBwdXlLSS10RVl2T0F5R19uYlltWXpKTFV4WDZ5bHhocUVpQWJXaGUwYkRJV3Mxcm8xenFDcVJKcVVJV3ZBU2VDU3VTMURfS1hBa0hDVEdQS0RJMXdUMlZlWjMxT1Zra1N3emhxczdkUXlkV0luenRVODc1N1lGOA?oc=5"
         },
         {
-          "outlet": "The Zoe Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16WjEyWHV3a0h0SGNHajdzQWt6MEcwdXdqSUgtQVdmMkN0TzNncTVGS3ZVUWJOMmhMNjBzSUkwSXNiVmJfU3FXdUI5SnhhUzBjOGdlcFZ3Q21aTW9TLTh1Q3lNbXpvMy1RckhtRllUUjlfUQ?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 12:18 AM IST",
-      "brief": "Breakout Star & Best Dressed During Awards Season Of 2026. Covered by 4 outlets, including Red Carpet Fashion Awards and WWD.",
+      "brief": "Breakout Star & Best Dressed During Awards Season Of 2026. Covered by 3 outlets, including Red Carpet Fashion Awards and WWD.",
       "image": "images/breakout-star-best-dressed-during-awards-season-of-2026-chas.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
+      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US+UK",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJdFE2NnpfdUJPQzR1WEZwWFhDR1VMdTl2TkRSNjVyeXNYLUlPSHVCamlJWDVkYS1ldEF0TTU2LWtXdnhMZ2JZblcyUk1Qd3paLUlBSVV5RkhfMXVSM1NONWg2RlJoOF9SOGhJaTZuVWNnRlZ3?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmhSRjM3YkJORGpDUzZEZnduYXZobWh2YlVrY3F6NF9NNDR4eG0xUl83T1lHWldmbkVZUFVPUFdUU003VkhQcDFldFNNb0hNSng1YVVFUzdCMzZxcWNRbXdtMXJSODB2cHRIbHFqUUQtdWxrWjhBUTVSNG5mNEFpZHJsc2QzUlE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FakhkZmU0ek1IcnJlV3JuNkMtaDJSYVl6RTlkM0xrWl9WLUpqTVJobWxNSV9uM2tyYXZ5V1FQMTBBVEhWMk5TSEpza1A1dGVsVjN0aVQxcUktZWhUWlVpc1lIX1VMNWowTUtnS2g3MFlYVHhKWTdr?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MY1VLNzJMbE9PaWpQS1VsU3kyTHV0b05MSjdhLTVwSlRoVDJLNTBxLW56aU1Qd3NkVFhNR1hqV01JVVA4bjBlV2V5YVRJb3BkZVdRZU9UaElVYlVYNl9QbG9INHR4bVJnSTFGX29yZW9ZQjJIOS1XY0htQWVlZms?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXZzJzeU5GaUo0S21FUlRtUzEyTWNobVJsSklQOWxHS1VfNnh1WmotZWRJSGdDQmNTV1k0ek1ORkQ5RW1jSWVDX2xPLUdSVHp6QUt2SGRSWFRheVpWQ3AwTGxmSF93cU5ETGdXT2lpZnBXM1k?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcG53cDlEZjkwckN4Nmp3M2hvdGI3RC1sRzM4YVZXTE1GWkhtZWI2Q0ViWUdYaXFYbjhxUDVCa3RON1ZITUhWNXAzeFRGTzhVZXF1ZHZQX2J5ZXRvaHdjSkNqVGIyb21DUlNWbzFqZDFRSFZkaWxXYjQ5dzRobFZ4YXBpbw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQXRrMHZMNWNNcnBkcENtNzBpSkIzZFBZSGoyTE8wMWFsYnlkTjc2NDA2eFFsV2tnZlo1Ulk0andjZGltSk0wSXpqOUF2X245akZlYUEyYWhldWFzcFpqSmFEVHBpNTlvRzVDSlc3Y281Tlpac0ZGTlFB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMlJGdWFPTndXMU5fNXBudGZlSXUxRUdsYkFsVGJ0X3hTcGJseGh4S21tT0tmUE05ZmxSRHh4MmF3azBVRnVtZlZhRGVwOWUxZ0t6d2FsWlZmdkp2SmoxN1dlam92aTVSb2JMSGxLM0NwbXRSZWZYRXZJM01uNzg?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOVlrVFl0YVBCLVNxU1JSNVJ3OHdhZ0tZdEhsdzRsUS0wLTBnc090ZHlDNW9DS3kycWppOF9La0VKanViUUZTcVBfVzl2SGdSczdvYkpNWUxOTm1OYzlaZkpENF8tVy0yOFBPT2lUa0FiREU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TWU3STFGWXV6RThuVU02VEEwMUhjaVloalBFOG9mWWJqZWg2T1g4OFl2dmlBOUtmNnhCSDlBRmVCTHJJblJ0bnhkajdLMFROb2dndTVCMlk4dGhjTUFjWGE0WE1tWHlRU1VWOTVlQldxU3M?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBuR2NKVDdhTzU5VWhCVjhLcjI2VGNqa1M4OXM1emxERllGQk1DOGFMMU5id1JHOHZna2l3Z3VKV3NLSDgzdzhPNWRQVGZwUjlVaW5oZVNycnQtOXpUTXRLcUtiQUNkS0dKS2VkWEVLMjdST0ZIdmpfTHRxcWhIZWxZQzU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMlNMdGIyTXlqMkxUX0lETzZKQUxXQjI2ckpaN0dOeGdhRXRlajdQX0xfMXZDd042Sy1pc1dPUjJvTTdVam0xeDF1bVdpZ2hFTmpYbVRfYjc5ZGM1MTl2ZVZuRzQwb0ZqMVJBc3R5T3VxcTNINUwzRA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92R3QxM1I1RTdsTnVxVjQteWFaTmRZa2RkVlVEcUdSUVBoRWFTSWwzYkNuSjVkZ29KMmx6Yks4SkJSQlM0c1Y5TmxMS05uRXgtYXpCRndsYWtudU12VDFBMmNHYzhtWmYxMkFwM3dDaWMwZkQ0bmRDbDB3?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NpUTlLY2xyLWFSOGRhbGQ3SkE2V0tFaEdNclVibDVfSGZVdHh0QjdqdnhrNUdhOXdwc2JMTnJmeHdSdVNkZ0o0ZzlYX1JhTHctVVI0RTBmZkZUZ01EZDVqcm9xOC15aG1DM1R6a1VyZU96MTNkTW8tUlVxX05sNy1haVpVOF95?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sWl94eXBlMXNYVTJUZFViTk5lay1abG1vZDRHdzdDZ3VpRXBpVUlhWV9yNy1OMXFXa0FoNkx0QW5OZXBoeXo4OHlwODZiU0Jfd1BoSkFVRk5ndmZJU2NOaDJzUHVOeFhzTUZVR01Ua1RUejk4UnRtNA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yaWZrQk1LNWVBaWQ5UTNzb1Z6MDk2ZDZNUjlzRFAxOUc0TW5PUXpoUUwyYmpTd29CYnJzaEhhdVBKc0FiRGQtaTdxWXlLRkpfUWd5UmV0c0FrWmRGLUQxQlVFamtMRUxPMkl6elZZdVItREp1VkE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mVFlVck4ybXNXS0VURGRtOXZ2dEZydmxFbVdzNlBhRkRub3BqM0hldDh4ZDBnZUNQeE9VYkYyODVvQ2N5X0ktYk02bUVBWHRNSXhhWW43R2c2RjYyRHZ0ZEtXOWZKY2RYdmlnZXZwNE9IdXNkX21IbDZR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SNU8yR0ROdmFIcXQyRWlYMS0tbHN4UXNuQm85cWlWaHUzVUdKUndfRGlyNnRaM1psUEllUXlpT2FvYmZBcFl4bEp6UVQ5M3d5R2haZnRBMnBuS0RVaWl1a1ZtWUE3TFVxZWFmb0NZRmFoMktzMnNSc1EyQmdETjA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YRk4zc1R4YzlXWDNZQXNqMU8xc3l4RlJsN21QOGhDdEZkWW9rbGlWSEtOczItMFNlampyaUJCZWF5eUFOSm1QbkZoWGdwSDBjR29DTWcwVzRCYXdFMS1BRmcweWJPZkM4NFVFQ0dYRnNVT1lEV1NUdA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83azE4Zm1VeHp2NkZfZ1Fjcmk1Mk1LRU5RLU1kcmhXM3dBdGprb3hzQWFaUDJDWEFuaGJWX1dENEU3TkoyRXJGbzUzSE1KNDBKalBoLTA1aTJBeWMyMXlJZG5UQ29CRjI0ZWdhSERTS3ZqZE1KbFJaalp5Tmo?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMndyV1A1b0tnOWN5YUszUHgzTHFNTGY4N2FqdUFHdllJQWk0d0JrVmV5SnNVSWJvTDVqZXRWTHB3UmpVZDRBbWNOS21nSGZrRDR5bnJUM2pFN3ZSVTJDU0s5elNJbmxzcHFrZmFUai1MM1hxUDMtV1lXT1hqb01PZ0wwNENQU3p6TTlN?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZZW1td0lacE14azFiZmxRZVVyLUZBUGxqQTVwMDJMeDdBMHpvS3ZkU01sbGV3b1czTnF2WjV0Uy01Zm1IUWp4M2ZNNWRQNjBxS08yUzY2TkhDazJ0aXE5Z1REMl8zUnJBRzVQdDVVdzhpRkpzTS1DcQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52bDh6VFZJSlVxR3RXRW90Y0ZzdlMxTjVISUpGei0zdXhoajZEWGJuLXhxTlBVX1FmN1FVbkRVUF9XcHA4R0tIeFBzWllkZlY1QkVISko5V3hlY0o5NGZSZUZjSGVsTDNBZVhEM19XUHhfcWJPRFE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLURlV205aWhVNjZHNFZsR29aYnQxT21YWWh1T25lZGRzQ281dy1ya2hEc1RNOGM0ZS1HSHlpZllGSkFjSGpDOHVjYjEwb2xLRkZYeDByVWpvbHF4amxMVjQyaHdsWFhFdm80ZkR3M25pVEc1WG9pcnpkdF9pazd5WXExTEM?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oY1VsX3JSOEhCam1Zby1aOVRCblp5NElqaUwwS3FWU19HdjI5VG92XzFrWW9nemZTSzlEZENndkNkeVZQYjBCeWo0UWRXZ3doU3FVdXEtSGFNSUdRMWR3SlNhcWNkYkY5MEdnWWtOeDROdkUyWXFkdQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FaEtoa2FHLTh3dGRZVHRyVkMwYjd2aWJYZ3BNQ211QnpoLUowRURESWJQUWVmdERvOUtUQl9aOXFTNXoyV3lNNVphRW41encyOXdZVDNmdEtZbS1FM1ZPV3B4SjY3dlR5R2pFc0ZLSVhobXFzV2Y1LWR1MW8?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mSlEzZE1pS2Y5RHNLSm55SmpKUFpBRzdYNjNod0RTTHFOYVNZbW5RLV9OSkxVX09mc1FtODlpWVhIYUxCNWZLeTR1U2FTbHBTU0pONEl5d3A3ckQ2VzFwVnRHUjFlRGhuQlBwT0d0cTl6Q1FOTlhJTEk5dw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BWHJ1Tjc3c0xRYWRxcFdHeGtIdmVjWlBEVmNWbWVkcFFNT0Jhb3h3VHE3NDFob193eHE2UGs4cjlyMHFqaDZRQWZCazZPb094dFR4b3A4YlpTYXFkQkg4Ynk5LTJDY2s3cFZWb2xYLWdzRWdwd1IyTmpCenI?oc=5"
+        },
+        {
+          "outlet": "The Lufkin Daily News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 12:18 AM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by FashionNetwork France and The Lufkin Daily News.",
+      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -561,192 +743,6 @@
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
-      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YRk4zc1R4YzlXWDNZQXNqMU8xc3l4RlJsN21QOGhDdEZkWW9rbGlWSEtOczItMFNlampyaUJCZWF5eUFOSm1QbkZoWGdwSDBjR29DTWcwVzRCYXdFMS1BRmcweWJPZkM4NFVFQ0dYRnNVT1lEV1NUdA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmhSRjM3YkJORGpDUzZEZnduYXZobWh2YlVrY3F6NF9NNDR4eG0xUl83T1lHWldmbkVZUFVPUFdUU003VkhQcDFldFNNb0hNSng1YVVFUzdCMzZxcWNRbXdtMXJSODB2cHRIbHFqUUQtdWxrWjhBUTVSNG5mNEFpZHJsc2QzUlE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FakhkZmU0ek1IcnJlV3JuNkMtaDJSYVl6RTlkM0xrWl9WLUpqTVJobWxNSV9uM2tyYXZ5V1FQMTBBVEhWMk5TSEpza1A1dGVsVjN0aVQxcUktZWhUWlVpc1lIX1VMNWowTUtnS2g3MFlYVHhKWTdr?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MY1VLNzJMbE9PaWpQS1VsU3kyTHV0b05MSjdhLTVwSlRoVDJLNTBxLW56aU1Qd3NkVFhNR1hqV01JVVA4bjBlV2V5YVRJb3BkZVdRZU9UaElVYlVYNl9QbG9INHR4bVJnSTFGX29yZW9ZQjJIOS1XY0htQWVlZms?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXZzJzeU5GaUo0S21FUlRtUzEyTWNobVJsSklQOWxHS1VfNnh1WmotZWRJSGdDQmNTV1k0ek1ORkQ5RW1jSWVDX2xPLUdSVHp6QUt2SGRSWFRheVpWQ3AwTGxmSF93cU5ETGdXT2lpZnBXM1k?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcG53cDlEZjkwckN4Nmp3M2hvdGI3RC1sRzM4YVZXTE1GWkhtZWI2Q0ViWUdYaXFYbjhxUDVCa3RON1ZITUhWNXAzeFRGTzhVZXF1ZHZQX2J5ZXRvaHdjSkNqVGIyb21DUlNWbzFqZDFRSFZkaWxXYjQ5dzRobFZ4YXBpbw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMlJGdWFPTndXMU5fNXBudGZlSXUxRUdsYkFsVGJ0X3hTcGJseGh4S21tT0tmUE05ZmxSRHh4MmF3azBVRnVtZlZhRGVwOWUxZ0t6d2FsWlZmdkp2SmoxN1dlam92aTVSb2JMSGxLM0NwbXRSZWZYRXZJM01uNzg?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOVlrVFl0YVBCLVNxU1JSNVJ3OHdhZ0tZdEhsdzRsUS0wLTBnc090ZHlDNW9DS3kycWppOF9La0VKanViUUZTcVBfVzl2SGdSczdvYkpNWUxOTm1OYzlaZkpENF8tVy0yOFBPT2lUa0FiREU?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TWU3STFGWXV6RThuVU02VEEwMUhjaVloalBFOG9mWWJqZWg2T1g4OFl2dmlBOUtmNnhCSDlBRmVCTHJJblJ0bnhkajdLMFROb2dndTVCMlk4dGhjTUFjWGE0WE1tWHlRU1VWOTVlQldxU3M?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBuR2NKVDdhTzU5VWhCVjhLcjI2VGNqa1M4OXM1emxERllGQk1DOGFMMU5id1JHOHZna2l3Z3VKV3NLSDgzdzhPNWRQVGZwUjlVaW5oZVNycnQtOXpUTXRLcUtiQUNkS0dKS2VkWEVLMjdST0ZIdmpfTHRxcWhIZWxZQzU?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMlNMdGIyTXlqMkxUX0lETzZKQUxXQjI2ckpaN0dOeGdhRXRlajdQX0xfMXZDd042Sy1pc1dPUjJvTTdVam0xeDF1bVdpZ2hFTmpYbVRfYjc5ZGM1MTl2ZVZuRzQwb0ZqMVJBc3R5T3VxcTNINUwzRA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92R3QxM1I1RTdsTnVxVjQteWFaTmRZa2RkVlVEcUdSUVBoRWFTSWwzYkNuSjVkZ29KMmx6Yks4SkJSQlM0c1Y5TmxMS05uRXgtYXpCRndsYWtudU12VDFBMmNHYzhtWmYxMkFwM3dDaWMwZkQ0bmRDbDB3?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NpUTlLY2xyLWFSOGRhbGQ3SkE2V0tFaEdNclVibDVfSGZVdHh0QjdqdnhrNUdhOXdwc2JMTnJmeHdSdVNkZ0o0ZzlYX1JhTHctVVI0RTBmZkZUZ01EZDVqcm9xOC15aG1DM1R6a1VyZU96MTNkTW8tUlVxX05sNy1haVpVOF95?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sWl94eXBlMXNYVTJUZFViTk5lay1abG1vZDRHdzdDZ3VpRXBpVUlhWV9yNy1OMXFXa0FoNkx0QW5OZXBoeXo4OHlwODZiU0Jfd1BoSkFVRk5ndmZJU2NOaDJzUHVOeFhzTUZVR01Ua1RUejk4UnRtNA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yaWZrQk1LNWVBaWQ5UTNzb1Z6MDk2ZDZNUjlzRFAxOUc0TW5PUXpoUUwyYmpTd29CYnJzaEhhdVBKc0FiRGQtaTdxWXlLRkpfUWd5UmV0c0FrWmRGLUQxQlVFamtMRUxPMkl6elZZdVItREp1VkE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mVFlVck4ybXNXS0VURGRtOXZ2dEZydmxFbVdzNlBhRkRub3BqM0hldDh4ZDBnZUNQeE9VYkYyODVvQ2N5X0ktYk02bUVBWHRNSXhhWW43R2c2RjYyRHZ0ZEtXOWZKY2RYdmlnZXZwNE9IdXNkX21IbDZR?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SNU8yR0ROdmFIcXQyRWlYMS0tbHN4UXNuQm85cWlWaHUzVUdKUndfRGlyNnRaM1psUEllUXlpT2FvYmZBcFl4bEp6UVQ5M3d5R2haZnRBMnBuS0RVaWl1a1ZtWUE3TFVxZWFmb0NZRmFoMktzMnNSc1EyQmdETjA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEc3UUpnUWFUVUxWZWFBaS1kYXA3QjhPV2Ryam5BNk5jREQwQmh6RllpT2IwQjFPOGdVQURuY2NLbVBqYUkyMGktLVpwZ2UyQko4Q1dRc0lkLVgyYjZobk1IZ3R3RkpWeXd1aFhMTW1qYmdqWXdkVThTdGZFV2NZbA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fQmpKZmJ2eTZQWmVTRU8tTjAzbXNPYkV2al83QW9tdTlWNmx5Tlhmdl9LX1BqaUdRbXZkUFFUZllDNU9vM004MXdXc0o4VnN6ZlhBaE1hM1Z5MnFXUFotZV9uMkJQV3I0OVgyWUdYTnlqTlJnTF91Qm1R?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83azE4Zm1VeHp2NkZfZ1Fjcmk1Mk1LRU5RLU1kcmhXM3dBdGprb3hzQWFaUDJDWEFuaGJWX1dENEU3TkoyRXJGbzUzSE1KNDBKalBoLTA1aTJBeWMyMXlJZG5UQ29CRjI0ZWdhSERTS3ZqZE1KbFJaalp5Tmo?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMndyV1A1b0tnOWN5YUszUHgzTHFNTGY4N2FqdUFHdllJQWk0d0JrVmV5SnNVSWJvTDVqZXRWTHB3UmpVZDRBbWNOS21nSGZrRDR5bnJUM2pFN3ZSVTJDU0s5elNJbmxzcHFrZmFUai1MM1hxUDMtV1lXT1hqb01PZ0wwNENQU3p6TTlN?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQXRrMHZMNWNNcnBkcENtNzBpSkIzZFBZSGoyTE8wMWFsYnlkTjc2NDA2eFFsV2tnZlo1Ulk0andjZGltSk0wSXpqOUF2X245akZlYUEyYWhldWFzcFpqSmFEVHBpNTlvRzVDSlc3Y281Tlpac0ZGTlFB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52bDh6VFZJSlVxR3RXRW90Y0ZzdlMxTjVISUpGei0zdXhoajZEWGJuLXhxTlBVX1FmN1FVbkRVUF9XcHA4R0tIeFBzWllkZlY1QkVISko5V3hlY0o5NGZSZUZjSGVsTDNBZVhEM19XUHhfcWJPRFE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLURlV205aWhVNjZHNFZsR29aYnQxT21YWWh1T25lZGRzQ281dy1ya2hEc1RNOGM0ZS1HSHlpZllGSkFjSGpDOHVjYjEwb2xLRkZYeDByVWpvbHF4amxMVjQyaHdsWFhFdm80ZkR3M25pVEc1WG9pcnpkdF9pazd5WXExTEM?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oY1VsX3JSOEhCam1Zby1aOVRCblp5NElqaUwwS3FWU19HdjI5VG92XzFrWW9nemZTSzlEZENndkNkeVZQYjBCeWo0UWRXZ3doU3FVdXEtSGFNSUdRMWR3SlNhcWNkYkY5MEdnWWtOeDROdkUyWXFkdQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FaEtoa2FHLTh3dGRZVHRyVkMwYjd2aWJYZ3BNQ211QnpoLUowRURESWJQUWVmdERvOUtUQl9aOXFTNXoyV3lNNVphRW41encyOXdZVDNmdEtZbS1FM1ZPV3B4SjY3dlR5R2pFc0ZLSVhobXFzV2Y1LWR1MW8?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mSlEzZE1pS2Y5RHNLSm55SmpKUFpBRzdYNjNod0RTTHFOYVNZbW5RLV9OSkxVX09mc1FtODlpWVhIYUxCNWZLeTR1U2FTbHBTU0pONEl5d3A3ckQ2VzFwVnRHUjFlRGhuQlBwT0d0cTl6Q1FOTlhJTEk5dw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BWHJ1Tjc3c0xRYWRxcFdHeGtIdmVjWlBEVmNWbWVkcFFNT0Jhb3h3VHE3NDFob193eHE2UGs4cjlyMHFqaDZRQWZCazZPb094dFR4b3A4YlpTYXFkQkg4Ynk5LTJDY2s3cFZWb2xYLWdzRWdwd1IyTmpCenI?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pXMHRpbjMtalFHcGdmOENNbXJ1V2JlbmVUd1dPNmhPS2pkUkFweG54QmRpeG51RVNDVHlhRFFlVVZaS1RnbnBFMm5KSXlDUmJ0bnJmODIydC1qZ0xNYVFPalZQbHJNYmNQUWRyQVp4alM3ZU96WVZMdFFpWEZXWkVVSQ?oc=5"
-        },
-        {
-          "outlet": "The Lufkin Daily News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 09:38 PM IST",
-      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by FashionNetwork France and The Lufkin Daily News.",
-      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-and-timoth-e-chalamet-style-two-of-winter-2026-",
