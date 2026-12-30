@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 08:58 UTC",
+  "generated_at": "2026-12-30 09:28 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "30 Dec 2026, 02:52 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,44 +17,44 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "30 Dec 2026, 02:52 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 56,
+      "items": 53,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:17 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "30 Dec 2026, 02:37 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 55,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:17 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "30 Dec 2026, 02:37 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 02:23 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "30 Dec 2026, 02:56 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 13.6,
+      "newest_age_hours": 14.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 17.5,
+      "newest_age_hours": 18.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 11.9,
+      "newest_age_hours": 12.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:17 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:55 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -135,28 +135,28 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:59 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 02:28 PM IST",
-  "story_count": 11,
-  "us_count": 9,
+  "generated_at_ist": "30 Dec 2026, 02:58 PM IST",
+  "story_count": 10,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "fashion-week": 2,
     "editorial": 1,
-    "red-carpet": 7,
+    "red-carpet": 6,
     "celebrity-style": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -166,7 +166,7 @@
       "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
       "summary": "",
       "date": "2026-12-30",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -181,16 +181,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
         }
       ],
@@ -200,11 +190,12 @@
       "published_at_ist": "30 Dec 2026, 01:07 PM IST",
       "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by The Lufkin Daily News and FashionNetwork France.",
       "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
-      "id": "the-perfect-dress-for-catching-a-crush-s-eye-on-new-year-s-e",
-      "headline": "The Perfect Dress For Catching A Crush’s Eye On New Year’s Eve - British Vogue",
+      "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
+      "headline": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production - British Vogue",
       "summary": "",
       "date": "2026-12-30",
       "region": "US+UK",
@@ -324,10 +315,10 @@
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 12:30 PM IST",
-      "brief": "The Perfect Dress For Catching A Crush’s Eye On New Year’s Eve. Covered by 4 outlets, including Vogue and Glamour.",
-      "image": "images/the-perfect-dress-for-catching-a-crush-s-eye-on-new-year-s-e.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 4 outlets, including Vogue and Glamour.",
+      "image_credit": "Vogue",
+      "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes",
@@ -394,9 +385,19 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZ4Ml85X0Izc2tQdVlzVWFJLTNLbTRRNU9pRFVHOWxJZUNzbFlSYm5IRnpCS1ROTF81Z3dZcURCWkkwV1ZpVEpxQnI0dzZvOC1fS0p3aGxrZHB3NW4yXzhxLVdQS3UxOHNpbDE1aU1DeDVrNEEwWHgwNEJ2bGtmQ3dTbi15bnhNRkJwRTA1dV9JSEtFMzgwUXZaVDRpdnVZWS1tZm9sMUdFdTFCYm1fLXo3R3hLVVJ5QmxrcmVfSldwQQ?oc=5"
         },
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eF8zVkYzWFRBRXVURVhGRHZOR09ybXlmSGUzLVRjX2t3VHh6SFMtZGh3amhMQ3NkX0k0cDNqV1E5UFR1OXg3SndkemZTRzlQZG5jZXBZbTh6NF9TNlA4TXg4U05qYTlaNU5sag?oc=5"
+        },
+        {
           "outlet": "AOL.com",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmpyVG9mVWhPMVVfUm0xMFhVb3FhVW45X29qRVBEdkRFUTItV2drdVZvNmpET2I4YXA2T2xzUnJCMEtPLVdlZ3I2ejJuS1ZPWjIwS3ZfM29xS3FBOV9HMjJCZnRUOFYwcFBqQnJVQk8tY0lTdkhLQzFTbVVrTEhXaEVpZXo0NkZBLWtXS3pGWm8?oc=5"
         },
         {
           "outlet": "E! News",
@@ -404,16 +405,16 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eF8zVkYzWFRBRXVURVhGRHZOR09ybXlmSGUzLVRjX2t3VHh6SFMtZGh3amhMQ3NkX0k0cDNqV1E5UFR1OXg3SndkemZTRzlQZG5jZXBZbTh6NF9TNlA4TXg4U05qYTlaNU5sag?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51aXBLWmtBMTBNVmd5T2k5cHFvLXhrVmJxTHZpaWlGRDEzalF1ckZGSDdQVmJ4REtMVFFyaktVbk5fTVNiZlpwWkNJOGFfbUVycHFqV2JRei1yU09ha1JsNm9sUE80eXdwblhIb0dQRzRhWk83MUdFQlF0dVc?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 09:11 AM IST",
-      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by 4 outlets, including Red Carpet Fashion Awards and KarloBag.eu.",
+      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by 5 outlets, including Red Carpet Fashion Awards and KarloBag.eu.",
       "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -525,9 +526,9 @@
       "genuineness_label": "Corroborated",
       "published_at_ist": "29 Dec 2026, 11:05 PM IST",
       "brief": "Kylie Jenner Reveals Why She Changed Dresses During Christmas Eve Party. Covered by Harper's Bazaar and People.com.",
-      "image_credit": "Harper's Bazaar",
       "image": "images/kylie-jenner-reveals-why-she-changed-dresses-during-christma.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
@@ -599,53 +600,11 @@
       "image_credit": "Elle"
     },
     {
-      "id": "actor-like-baseball-player-koo-ja-wook-poses-on-mbc-awards-r",
-      "headline": "Actor-Like Baseball Player Koo Ja-wook Poses on MBC Awards Red Carpet [MK Photo] - 매일경제",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tVFpSZ0NaTmJydGNfR3QteG8wbU1VdUN1TUgtQ1VmUUc4UHF0RUNheTRzdF9zd2E5QmlPMUxPQ3FUeUVHQXNlQ21jUUt0cWdHY0ZKUA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52T2d2Uy02cnRkbV9RamxRSWpKMDFDZ0FDTlZka0NQNGxQNG8zVkN6ZWY3Nzk4YWRlVWtWTzdVWG1RQTZkOXJrc2EwTjBFVXY1ODl5UA?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZGhSLS1CNVhyQVRpRXFGQk5MMHVGU1VORklScmxBc28wRUh0N2NiUEJFQVphbnhLRmx1em5mdzRjNkI0NnV6dmtJb2hydkt2M2haeA?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamN4SHFOaVpXblpxVVlpaklhc0tVbm9PLVQ0QkNqS2JwdTR0WGVQOGhCNTVRczhuX3Z2RXFIaGxjQ3Y4eVQyUmZ6MWZyME5yTXl4a2M3TkI1OHJLeDE0UXFqSDRkX2JkTlJHaW9KZXpidmRuLW9iZzJFaDNzWGZvd3VLUdIBlwFBVV95cUxQbUdqUjFpOVF5UE1zWHFCSko5LVUzX01xcjR3ejF0UXJUVnZ6ZWdOcG1PenFsZXMwUTlUb25tZ3RUb1RjTXVTdVN4THpWTjh1NDAyeEZNTHBkWjBDLURaYjJLZ0dJNlV4cXkxSHBVWGZTdWdtR0JpejFyenY1X3pvOGN4Q0dvTUxKcFVjMDJKZlY5ZTB4ZWhJ?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 07:23 PM IST",
-      "brief": "Actor-Like Baseball Player Koo Ja-wook Poses on MBC Awards Red Carpet [MK Photo] - 매일경제. Covered by 매일경제 and Chosunbiz.",
-      "image": "images/actor-like-baseball-player-koo-ja-wook-poses-on-mbc-awards-r.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "justin-timberlake-shares-how-his-sons-react-to-jessica-biel-",
       "headline": "Justin Timberlake Shares How His Sons React to Jessica Biel's Red Carpet Looks - AOL.ca",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
