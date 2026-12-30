@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 12:28 UTC",
+  "generated_at": "2026-12-30 12:58 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "30 Dec 2026, 06:23 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "30 Dec 2026, 06:23 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 58,
+      "items": 60,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:07 PM IST",
-      "newest_age_hours": 4.8,
+      "newest_ist": "30 Dec 2026, 02:05 PM IST",
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 67,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 01:07 PM IST",
-      "newest_age_hours": 4.8,
+      "newest_ist": "30 Dec 2026, 02:05 PM IST",
+      "newest_age_hours": 4.4,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:53 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "30 Dec 2026, 06:26 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 17.1,
+      "newest_age_hours": 17.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 21.0,
+      "newest_ist": "30 Dec 2026, 06:00 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 15.4,
+      "newest_age_hours": 15.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "30 Dec 2026, 05:30 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:55 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 5.5,
+      "newest_age_hours": 6.0,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:59 PM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 05:58 PM IST",
+  "generated_at_ist": "30 Dec 2026, 06:28 PM IST",
   "story_count": 9,
   "us_count": 7,
   "uk_count": 0,
@@ -366,11 +366,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4MHlBS3RnRVQwNlIybnlHeGM0VzljMnRHczdtWF9PZ3JZZVZ3WFFBaF9mM2dld3FUTVBndFBkcmVYZGtGUjJ5Tk5EM3RlM2Z3QUJyQ0c3dEtVM2pudFcxVkxyRktkSWY1Qmhtd08wMXY0RHptOUl6MQ?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eF8zVkYzWFRBRXVURVhGRHZOR09ybXlmSGUzLVRjX2t3VHh6SFMtZGh3amhMQ3NkX0k0cDNqV1E5UFR1OXg3SndkemZTRzlQZG5jZXBZbTh6NF9TNlA4TXg4U05qYTlaNU5sag?oc=5"
-        },
-        {
           "outlet": "KarloBag.eu",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZ4Ml85X0Izc2tQdVlzVWFJLTNLbTRRNU9pRFVHOWxJZUNzbFlSYm5IRnpCS1ROTF81Z3dZcURCWkkwV1ZpVEpxQnI0dzZvOC1fS0p3aGxrZHB3NW4yXzhxLVdQS3UxOHNpbDE1aU1DeDVrNEEwWHgwNEJ2bGtmQ3dTbi15bnhNRkJwRTA1dV9JSEtFMzgwUXZaVDRpdnVZWS1tZm9sMUdFdTFCYm1fLXo3R3hLVVJ5QmxrcmVfSldwQQ?oc=5"
@@ -457,16 +452,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMlNMdGIyTXlqMkxUX0lETzZKQUxXQjI2ckpaN0dOeGdhRXRlajdQX0xfMXZDd042Sy1pc1dPUjJvTTdVam0xeDF1bVdpZ2hFTmpYbVRfYjc5ZGM1MTl2ZVZuRzQwb0ZqMVJBc3R5T3VxcTNINUwzRA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92R3QxM1I1RTdsTnVxVjQteWFaTmRZa2RkVlVEcUdSUVBoRWFTSWwzYkNuSjVkZ29KMmx6Yks4SkJSQlM0c1Y5TmxMS05uRXgtYXpCRndsYWtudU12VDFBMmNHYzhtWmYxMkFwM3dDaWMwZkQ0bmRDbDB3?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9mSlEzZE1pS2Y5RHNLSm55SmpKUFpBRzdYNjNod0RTTHFOYVNZbW5RLV9OSkxVX09mc1FtODlpWVhIYUxCNWZLeTR1U2FTbHBTU0pONEl5d3A3ckQ2VzFwVnRHUjFlRGhuQlBwT0d0cTl6Q1FOTlhJTEk5dw?oc=5"
         },
         {
@@ -477,17 +462,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pXMHRpbjMtalFHcGdmOENNbXJ1V2JlbmVUd1dPNmhPS2pkUkFweG54QmRpeG51RVNDVHlhRFFlVVZaS1RnbnBFMm5KSXlDUmJ0bnJmODIydC1qZ0xNYVFPalZQbHJNYmNQUWRyQVp4alM3ZU96WVZMdFFpWEZXWkVVSQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TcWFVWWxFUEIwT0k5Z05EVXZ0NXhuOWktYXpOZUc5NUhmVUpsa1RoV2ZVUWVYdUY4eHlqbGxDZDlNV09sNFdOUG11ZmdQZmp5NjdxWGZtYms4LTJqWUJ1bC1zSDhFZnZ6Ym9vN3h4bnZuQQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIcG5idXVvbkFJcktETV9JNlBNdG5ETHFqMmtBOEFrUGtVeFkwRGowMXVMUGg4QUJhZHE3VjV3N3lEVlpKS3l2LV9LUV9PYV8yd182Tzh3THlCaHlXWVZ6TlFRUUZVbHY0d1VuRHZzbm5hQkRiZklZ?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -512,7 +487,22 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMlNMdGIyTXlqMkxUX0lETzZKQUxXQjI2ckpaN0dOeGdhRXRlajdQX0xfMXZDd042Sy1pc1dPUjJvTTdVam0xeDF1bVdpZ2hFTmpYbVRfYjc5ZGM1MTl2ZVZuRzQwb0ZqMVJBc3R5T3VxcTNINUwzRA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92R3QxM1I1RTdsTnVxVjQteWFaTmRZa2RkVlVEcUdSUVBoRWFTSWwzYkNuSjVkZ29KMmx6Yks4SkJSQlM0c1Y5TmxMS05uRXgtYXpCRndsYWtudU12VDFBMmNHYzhtWmYxMkFwM3dDaWMwZkQ0bmRDbDB3?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1NpUTlLY2xyLWFSOGRhbGQ3SkE2V0tFaEdNclVibDVfSGZVdHh0QjdqdnhrNUdhOXdwc2JMTnJmeHdSdVNkZ0o0ZzlYX1JhTHctVVI0RTBmZkZUZ01EZDVqcm9xOC15aG1DM1R6a1VyZU96MTNkTW8tUlVxX05sNy1haVpVOF95?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sWl94eXBlMXNYVTJUZFViTk5lay1abG1vZDRHdzdDZ3VpRXBpVUlhWV9yNy1OMXFXa0FoNkx0QW5OZXBoeXo4OHlwODZiU0Jfd1BoSkFVRk5ndmZJU2NOaDJzUHVOeFhzTUZVR01Ua1RUejk4UnRtNA?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -547,11 +537,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUxrel9McDkxTzV6RFBQMXBBUEdmVGZ2dGRJd0tmWkdNV3huREdKelpERlE3ZVJpMnhnenBEcE5MUmxIY2ZJQ3VLMm5zaHJQUnBPRTlVMmlKSXlwdzFZOF83cGxObmlvRkNXZ2xUeEFlbGtQY0ZBY3daQm1OSHJBbkNLU3pidw?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83azE4Zm1VeHp2NkZfZ1Fjcmk1Mk1LRU5RLU1kcmhXM3dBdGprb3hzQWFaUDJDWEFuaGJWX1dENEU3TkoyRXJGbzUzSE1KNDBKalBoLTA1aTJBeWMyMXlJZG5UQ29CRjI0ZWdhSERTS3ZqZE1KbFJaalp5Tmo?oc=5"
         },
         {
@@ -562,7 +547,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBuR2NKVDdhTzU5VWhCVjhLcjI2VGNqa1M4OXM1emxERllGQk1DOGFMMU5id1JHOHZna2l3Z3VKV3NLSDgzdzhPNWRQVGZwUjlVaW5oZVNycnQtOXpUTXRLcUtiQUNkS0dKS2VkWEVLMjdST0ZIdmpfTHRxcWhIZWxZQzU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMlJGdWFPTndXMU5fNXBudGZlSXUxRUdsYkFsVGJ0X3hTcGJseGh4S21tT0tmUE05ZmxSRHh4MmF3azBVRnVtZlZhRGVwOWUxZ0t6d2FsWlZmdkp2SmoxN1dlam92aTVSb2JMSGxLM0NwbXRSZWZYRXZJM01uNzg?oc=5"
         }
       ],
       "source_count": 2,
@@ -575,8 +560,8 @@
       "image_credit": ""
     },
     {
-      "id": "y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes",
-      "headline": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More - WWD",
+      "id": "alison-brie-s-best-red-carpet-looks-see-photos-through-the-y",
+      "headline": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years - Hollywood Life",
       "summary": "",
       "date": "2026-12-30",
       "region": "US",
@@ -597,39 +582,18 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sUXZSOVo4REVQZXpyT05heFc2Uk1QMXZQanRnQ3BaaGdyRlpzaU5ER0w2M0dRc1RYR3JsbVFmSHZRLTUybFBxT2M2SmVidGlhZGxqTXY5cGl4bnd3NU5QcndWMFE0aHJIeE92aVVFWmNRX3Rl0gF6QVVfeXFMTkZkUzZtMHZ0NUp1U0RENWc0OGM5Sko2ZG1iNk5EUFZ5emU4bGhpbXplcjZtam9CNmlNX1kwamFvRlM4QW54a1NwQW1sSW9hN18tZHMyQ0F0QkRTWnZ0bGVidTVxU3BKald5ZFVMTjhhU0dzNXVLVDBVZXc?oc=5"
         },
         {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/sienna-miller-best-beauty-looks"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlBQeS1LdjlEazVWWFQwZUk5ZnBrWmRYZDFCUWNGT0hXWTc3dEJOOGJZa2pRR0o3VmhuQVlWRm1zUFRtUlJOdkdQTGR4TU5PMm00VXlFRk4wbVlvcks0QlVxQ1d5MG9uOUVEOV9VZTUyZ1BKY2VtTi1fUG9QR21ZSVQyeWRjNEtxMmtnd19ib24yRkJJQ1lDZmJVYw?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 11:31 AM IST",
-      "brief": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More. Covered by 3 outlets, including WWD and Hollywood Life.",
-      "image": "images/y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years. Covered by 3 outlets, including WWD and Hollywood Life.",
+      "image": "images/alison-brie-s-best-red-carpet-looks-see-photos-through-the-y.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for",
