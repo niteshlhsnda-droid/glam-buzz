@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 04:58 UTC",
+  "generated_at": "2026-12-30 05:28 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:55 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "30 Dec 2026, 10:33 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:55 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "30 Dec 2026, 10:33 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 41,
+      "items": 42,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 44,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 5.4,
+      "newest_age_hours": 5.9,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 09:35 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "30 Dec 2026, 10:33 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "ok": true,
       "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 09:35 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "30 Dec 2026, 10:33 AM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:26 AM IST",
+      "newest_ist": "30 Dec 2026, 10:57 AM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:47 AM IST",
-      "newest_age_hours": 6.7,
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 9.6,
+      "newest_age_hours": 10.1,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 02:18 AM IST",
-      "newest_age_hours": 8.2,
+      "newest_ist": "30 Dec 2026, 10:31 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 7.9,
+      "newest_age_hours": 8.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:20 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 08:29 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 21.8,
+      "newest_age_hours": 22.3,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:28 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 10:28 AM IST",
+  "generated_at_ist": "30 Dec 2026, 10:58 AM IST",
   "story_count": 9,
   "us_count": 6,
   "uk_count": 0,
@@ -161,11 +161,58 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
+      "id": "how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th",
+      "headline": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "KarloBag.eu",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZ4Ml85X0Izc2tQdVlzVWFJLTNLbTRRNU9pRFVHOWxJZUNzbFlSYm5IRnpCS1ROTF81Z3dZcURCWkkwV1ZpVEpxQnI0dzZvOC1fS0p3aGxrZHB3NW4yXzhxLVdQS3UxOHNpbDE1aU1DeDVrNEEwWHgwNEJ2bGtmQ3dTbi15bnhNRkJwRTA1dV9JSEtFMzgwUXZaVDRpdnVZWS1tZm9sMUdFdTFCYm1fLXo3R3hLVVJ5QmxrcmVfSldwQQ?oc=5"
+        },
+        {
+          "outlet": "E! News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CMDI0MG9VdVZVSEFnV2pEYUZWdzBMSnEwZlpFWERQeDVHdHVHazFGRUlkdnFwS2lEOTNZTmtjVE5pSlRTQUpseG1lcExTRFVzbkdrRFZLTlF1aDN5WGNfTllrMW9nUnc?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eF8zVkYzWFRBRXVURVhGRHZOR09ybXlmSGUzLVRjX2t3VHh6SFMtZGh3amhMQ3NkX0k0cDNqV1E5UFR1OXg3SndkemZTRzlQZG5jZXBZbTh6NF9TNlA4TXg4U05qYTlaNU5sag?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "30 Dec 2026, 09:11 AM IST",
+      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by 4 outlets, including KarloBag.eu and E! News.",
+      "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
       "id": "photo-jung-jun-ha-walks-red-carpet-at-entertainment-awards-f",
       "headline": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while - Chosunbiz",
       "summary": "",
       "date": "2026-12-30",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -213,11 +260,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CdWxMSkRIM1lYeW9acDMyX19RdDBsX1czVmJ4Z25DWGxDNXB5WFFXczI1dlFqUU8ySUlFSFJmN3Q5RUswRVZCd3FydDcwQjNCY2tVcTdfRjJoREdNeWFiRHV6X1BlcFB1aEVKdlNhUTcxTjd1X2Q1VA?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nenFIRlJsVlRGWUFMTkNRcnJXQUxQV1ZHV2F3RTl3LVVSNDRQNjdybUpzNDNvX3p5Wmthc0hoNVFjaUx4V0ZQeFBzRVdrZ2xTRXNEeUNQalVEcTBpZ3haZDJiZ0R2UTlGT2tUOUhSRGFQaFpybkxGeQ?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tVFpSZ0NaTmJydGNfR3QteG8wbU1VdUN1TUgtQ1VmUUc4UHF0RUNheTRzdF9zd2E5QmlPMUxPQ3FUeUVHQXNlQ21jUUt0cWdHY0ZKUA?oc=5"
@@ -246,16 +288,6 @@
           "outlet": "Chosunbiz",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUXRQazFrRk45TzVDRktiOVZrMHVmczNPMVJlWFJSQ2k0VklZOEhyanRmdlFwU2tiazh1azAwYWc2Qno5TjYxaUplV2V5Yi1jSFRIMnJwTVhsMTJjS0RwVTU0eXdxSEJ6SG5tdU02VzFQejBCb053ZVZVV3g1WXd0R2drONIBlwFBVV95cUxNS3FTZUxfV2Z4b0ZsNFZtQVNVX0tyVlVoSG41d1J5MXA4Yy1PYjlaaE1KNHg3V1A3cGt4aE40bDVnbGJLNGgwa1pJbnltQ0Jnd2hXQ1Q4MVVyZkN5Vk95WlF3d2p6NmJOd0JIS0NQejZOV2F2UXVnMU5sVWVNWkNsbDJYakQ5UUZOMllxNXNXNGFaMnVHbWhV?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOFVCUm8teGxtRk0xN1ZsekRieEpuNWZFd21PS2d6Rk5JTWxSQmtNanlXM0szY1R0U2tUcnpzMmxVNGVZZzFZYnJtbUxOZGZucUNzZQ?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRlA1SWl3LUlJLVlhamlzNGR2bGZWWGZNR1VGWHdIbkpxejl6WkhvX0x1Y0dZTWxiQ3l0YXRJa2lBSmlZTmdaa1NRUnpQZ0NVRlV3RmFBeDE0alZvdUNzQjRUcEVEQVR6TEhRb0xfZzF4U1Z5VHdLcEJPWDV0V1FmNkRFb9IBlwFBVV95cUxQZFlVNGVYOXBzTENBbTdTYzl3amRFMUd5Z3pLZXlBZlRDb0p3Nkg4TFg2UXBLcGprRUJxV05MN3ZrRnFuODB1MGpkTk91Y2l6N2FpZ0p5QUFmR3d2Uldjb21IaTZrZlNBWlpDRERKWFFZS2h3WUZrb043VFJBSXd2cE1ZbG5NQ2phVW5SOXJ2cFFHSEhHZzNr?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -355,53 +387,6 @@
       "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th",
-      "headline": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "KarloBag.eu",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjZ4Ml85X0Izc2tQdVlzVWFJLTNLbTRRNU9pRFVHOWxJZUNzbFlSYm5IRnpCS1ROTF81Z3dZcURCWkkwV1ZpVEpxQnI0dzZvOC1fS0p3aGxrZHB3NW4yXzhxLVdQS3UxOHNpbDE1aU1DeDVrNEEwWHgwNEJ2bGtmQ3dTbi15bnhNRkJwRTA1dV9JSEtFMzgwUXZaVDRpdnVZWS1tZm9sMUdFdTFCYm1fLXo3R3hLVVJ5QmxrcmVfSldwQQ?oc=5"
-        },
-        {
-          "outlet": "E! News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eF8zVkYzWFRBRXVURVhGRHZOR09ybXlmSGUzLVRjX2t3VHh6SFMtZGh3amhMQ3NkX0k0cDNqV1E5UFR1OXg3SndkemZTRzlQZG5jZXBZbTh6NF9TNlA4TXg4U05qYTlaNU5sag?oc=5"
-        },
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmpyVG9mVWhPMVVfUm0xMFhVb3FhVW45X29qRVBEdkRFUTItV2drdVZvNmpET2I4YXA2T2xzUnJCMEtPLVdlZ3I2ejJuS1ZPWjIwS3ZfM29xS3FBOV9HMjJCZnRUOFYwcFBqQnJVQk8tY0lTdkhLQzFTbVVrTEhXaEVpZXo0NkZBLWtXS3pGWm8?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "30 Dec 2026, 04:55 AM IST",
-      "brief": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News. Covered by 5 outlets, including KarloBag.eu and E! News.",
-      "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim",
