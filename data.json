@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 00:28 UTC",
+  "generated_at": "2026-12-30 00:58 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:24 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:24 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:02 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 50,
+      "items": 51,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:02 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:55 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "30 Dec 2026, 06:27 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:47 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 5.1,
+      "newest_age_hours": 5.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:18 AM IST",
-      "newest_age_hours": 3.7,
+      "newest_age_hours": 4.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 9.0,
+      "newest_age_hours": 9.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 3.4,
+      "newest_age_hours": 3.9,
       "error": null
     },
     {
@@ -116,7 +116,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:57 AM IST",
+      "newest_ist": "30 Dec 2026, 05:30 AM IST",
       "newest_age_hours": 1.0,
       "error": null
     },
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 04:53 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "30 Dec 2026, 05:26 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 17.3,
+      "newest_age_hours": 17.8,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 11.8,
+      "newest_age_hours": 12.3,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 05:58 AM IST",
-  "story_count": 9,
-  "us_count": 8,
+  "generated_at_ist": "30 Dec 2026, 06:28 AM IST",
+  "story_count": 8,
+  "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 7,
+    "red-carpet": 6,
     "fashion-week": 1,
     "beauty": 1
   },
@@ -215,6 +215,11 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVFPUHJ0UWdaNlZmeFFwbUxGR3ppNVVmbnFTZktzUi11SFJtV2F0azZRejFtV3cyTWlnbzA5WkVYMVdSa0JIZlAwakgxVERfaVlBUk1rX05NTjhleS1IQ01lbXZYb3RadXA5TjZ5OGV2SWx3cUoxcC13WlFEYnZRNzl1RFVrMTdlRkxzc2pSSk9FQ2d0YXFheG9mT2VLd3dRdUlXcjZMZHo5cjFsd2c?oc=5"
+        },
+        {
           "outlet": "E! News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0h3NzdfNXpjQlpWN0JJX0t2WGh3ell3Q1A5dzRYZmRsT3BkQ2ZBTElJVGt2dURpckVqdTZUY2xIYm5zMkJKa3liRGdZOXd3QmowdnZkaW5YOUxZOC1icTB0NFZHRkxxeEplTGZqSVk4RUVPNjR1RHVWdGc3UjZnTTlaa2h5eldJVGxTNE1UMktmaE5IbUhEZElQMjg5THRTZGNnOWpGenI5S29mVWc?oc=5"
@@ -223,29 +228,17 @@
           "outlet": "TMZ",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KR1A1UlZHSGRNWlhubENtRl9IZkt6NmtVWW9ldzNidmwtUk1nU3JXSWNfLWVPUUhzZE9fam0yb0E0OFJHT2JHcWdQNjJHd180YUFNeDRaaXdVaGREUUtIV2tOMjNjVFJuLVVjYUVzUlMzVXE1eURYaA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 04:55 AM IST",
-      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by E! News and TMZ.",
-      "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim",
-      "headline": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time - WWD",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkZjcVVPNTBXV3hwMVVaME1YdklqamJzVGpjd0JxV2ZKWVNDUFBYNUhreHVxNHVLc3V1YjR0aS16MEU5YXF6Q3lzU3V2aTI3bzZZUnpJclE1Rk8tOHRvWWhkZi1xdlRKNjlWSUUyM1oyck1DUHl1VmY2UGZwT3p1anRvaWV6TTFqS25Kd3gtc0JIMWczZVpFcE1pZGJ3Rkw3dk04OEc5dUw?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjdqSFJsT3R4RnpGMUdaZ1Vod3FZWUlhZTR1MG56bzhWYmZmbGRXck8xSHVrYVBMNlRvdXZrNGh3TGlKbEpkdmJtaW5qdGVoU21WdFVKMkJROURreElWN1U2U19MWUJJbzhKQUtCbVNhVkxfNm1YZTZFQzVGNWJncExKYkZuODJGR243ZlJndw?oc=5"
+        },
         {
           "outlet": "WWD",
           "type": "news",
@@ -257,14 +250,14 @@
           "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 12:04 AM IST",
-      "brief": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time. Covered by WWD and Vogue.",
-      "image_credit": "Vogue",
-      "image": "images/the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim.jpg",
-      "image_kind": "photo"
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "30 Dec 2026, 04:55 AM IST",
+      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 5 outlets, including Yahoo and E! News.",
+      "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
@@ -413,11 +406,6 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOFVCUm8teGxtRk0xN1ZsekRieEpuNWZFd21PS2d6Rk5JTWxSQmtNanlXM0szY1R0U2tUcnpzMmxVNGVZZzFZYnJtbUxOZGZucUNzZQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XOE9ZbkJfUUhFcGdRNW9XRTkzSDRkUDgtU29vVkJwUklPaC1yMVJpM2N6SHQ1cnY3Ql9NMGpTdTViUUoybUw3dFd1VUFaVTFVc3MyLWxWRXpCWXc5WWpWdmFud1owci1vY0RZbFhibV93RDYxNmZIdw?oc=5"
         },
         {
           "outlet": "Chosunbiz",
