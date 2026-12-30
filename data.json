@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-30 07:28 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — UK Celebrity Style"
-  ],
+  "generated_at": "2026-12-30 07:58 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:43 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -20,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:43 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 52,
+      "items": 56,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:21 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_ist": "30 Dec 2026, 01:07 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 12:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "30 Dec 2026, 01:07 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -47,25 +45,25 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "30 Dec 2026, 10:36 AM IST",
+      "newest_age_hours": 2.9,
+      "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 12:57 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "30 Dec 2026, 01:24 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 12.1,
+      "newest_age_hours": 12.6,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 16.0,
+      "newest_age_hours": 16.5,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 10.4,
+      "newest_age_hours": 10.9,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:19 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "30 Dec 2026, 11:18 AM IST",
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -128,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:55 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -137,31 +135,72 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 22,
+      "items": 23,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 12:32 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "30 Dec 2026, 12:59 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 12:58 PM IST",
-  "story_count": 9,
-  "us_count": 8,
+  "generated_at_ist": "30 Dec 2026, 01:28 PM IST",
+  "story_count": 10,
+  "us_count": 9,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
+    "fashion-week": 2,
     "editorial": 1,
-    "red-carpet": 7,
-    "fashion-week": 1
+    "red-carpet": 7
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
+      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Lufkin Daily News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 01:07 PM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by The Lufkin Daily News and FashionNetwork France.",
+      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "the-perfect-dress-for-catching-a-crush-s-eye-on-new-year-s-e",
       "headline": "The Perfect Dress For Catching A Crush’s Eye On New Year’s Eve - British Vogue",
@@ -285,9 +324,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 12:30 PM IST",
       "brief": "The Perfect Dress For Catching A Crush’s Eye On New Year’s Eve. Covered by 4 outlets, including Vogue and Glamour.",
-      "image_credit": "Vogue",
       "image": "images/the-perfect-dress-for-catching-a-crush-s-eye-on-new-year-s-e.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes",
@@ -602,7 +641,8 @@
       "published_at_ist": "29 Dec 2026, 07:11 PM IST",
       "brief": "Justin Timberlake Shares How His Sons React to Jessica Biel's Red Carpet Looks. Covered by Yahoo and AOL.ca.",
       "image": "images/justin-timberlake-shares-how-his-sons-react-to-jessica-biel-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     }
   ]
 }
