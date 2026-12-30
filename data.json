@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 01:28 UTC",
+  "generated_at": "2026-12-30 01:58 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 06:17 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 06:17 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 43,
+      "items": 42,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:02 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 51,
+      "items": 45,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:02 AM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 03:44 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_ist": "30 Dec 2026, 04:25 AM IST",
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 61,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 04:25 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 06:55 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "30 Dec 2026, 07:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:47 AM IST",
-      "newest_age_hours": 3.2,
+      "newest_age_hours": 3.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:18 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:42 AM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "30 Dec 2026, 05:25 AM IST",
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:59 AM IST",
+      "newest_ist": "30 Dec 2026, 06:29 AM IST",
       "newest_age_hours": 1.0,
       "error": null
     },
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 18.3,
+      "newest_age_hours": 18.8,
       "error": null
     },
     {
@@ -144,17 +144,17 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 06:09 PM IST",
-      "newest_age_hours": 12.8,
+      "newest_age_hours": 13.3,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 06:58 AM IST",
-  "story_count": 8,
-  "us_count": 5,
+  "generated_at_ist": "30 Dec 2026, 07:28 AM IST",
+  "story_count": 10,
+  "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 6,
+    "red-carpet": 8,
     "fashion-week": 1,
     "beauty": 1
   },
@@ -186,28 +186,13 @@
           "outlet": "TMZ",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KR1A1UlZHSGRNWlhubENtRl9IZkt6NmtVWW9ldzNidmwtUk1nU3JXSWNfLWVPUUhzZE9fam0yb0E0OFJHT2JHcWdQNjJHd180YUFNeDRaaXdVaGREUUtIV2tOMjNjVFJuLVVjYUVzUlMzVXE1eURYaA?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNjdqSFJsT3R4RnpGMUdaZ1Vod3FZWUlhZTR1MG56bzhWYmZmbGRXck8xSHVrYVBMNlRvdXZrNGh3TGlKbEpkdmJtaW5qdGVoU21WdFVKMkJROURreElWN1U2U19MWUJJbzhKQUtCbVNhVkxfNm1YZTZFQzVGNWJncExKYkZuODJGR243ZlJndw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 06:17 AM IST",
-      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 5 outlets, including AOL.com and E! News.",
+      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 3 outlets, including AOL.com and E! News.",
       "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -235,14 +220,14 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0EzTlRaUElZLTdLRVEyWkphTlZhWGVHVWlTZjN3ZlQwZXJ2TFU3QnBlUlRiQjNsUXVPMkx2cFp6dzdkRFctUzNtd1dfYU1abTcwRExaeWgwVEZDZHh1ZFdjOTRPdFJ0UDM2dU0tNEJabjdmdXJfR0hZR093R0dMTld3d2lVempNNV85UVBzeldiSmt0Mk9tQmdqcDNKeklRU3lBdWxSSFo?oc=5"
         },
         {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
-        },
-        {
           "outlet": "E! News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQTRyN3Z5WDJ6S2ZSR1RQOVg1c280N2otb21LOS02WHNGZ0hkNUwxYmJUcDlVeVRXMkEyMmVVSXRkYWo4eHZKMlUwYnZiSmNqanVja3hfaUdab182TWRONnk2eTBVYXhRS25TTm1oSmtScVM0U0hUWFB3VVVSUGZvSkpWZVRkVjJYWTllbWY1d0VZQjdEVnlfc2w5eURmRFhsWlp3YmtBV1JQeHRBbjMxSQ?oc=5"
+        },
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlFZTjBfc0xpeURjU0xGSFVEYndiU2V6aTE5M3hJMm1XYUt4alpDSVp2RW9wYWRuelB1NE1WMFZFa2RVQWV5a2xOX0VhNjE2YzV6U1lwb1czakg3Q2cxZmg2dEU1aG8tRWptYWNId3lDbGQzdmRoamVUdmdvNExNZHl3?oc=5"
         }
       ],
       "source_count": 3,
@@ -253,6 +238,37 @@
       "image": "images/how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim",
+      "headline": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time - WWD",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 12:18 AM IST",
+      "brief": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time. Covered by WWD and Vogue.",
+      "image": "images/the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
@@ -360,7 +376,7 @@
       "headline": "[Photo] Jung jun-ha walks red carpet at Entertainment Awards for first time in a long while - Chosunbiz",
       "summary": "",
       "date": "2026-12-29",
-      "region": "US+UK",
+      "region": "US",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -393,11 +409,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lRTN3S252VS01dkFqT3N0VmtacWlEOUR1azVJV0JpQVY0QXZ3dWl4cDBCM1RIc01KZzNnbWtrZTNhZlZSNVRBSlBqcUN2RzZjTFJraw?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nenFIRlJsVlRGWUFMTkNRcnJXQUxQV1ZHV2F3RTl3LVVSNDRQNjdybUpzNDNvX3p5Wmthc0hoNVFjaUx4V0ZQeFBzRVdrZ2xTRXNEeUNQalVEcTBpZ3haZDJiZ0R2UTlGT2tUOUhSRGFQaFpybkxGeQ?oc=5"
-        },
-        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwOFVCUm8teGxtRk0xN1ZsekRieEpuNWZFd21PS2d6Rk5JTWxSQmtNanlXM0szY1R0U2tUcnpzMmxVNGVZZzFZYnJtbUxOZGZucUNzZQ?oc=5"
@@ -408,9 +419,9 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XOE9ZbkJfUUhFcGdRNW9XRTkzSDRkUDgtU29vVkJwUklPaC1yMVJpM2N6SHQ1cnY3Ql9NMGpTdTViUUoybUw3dFd1VUFaVTFVc3MyLWxWRXpCWXc5WWpWdmFud1owci1vY0RZbFhibV93RDYxNmZIdw?oc=5"
         },
         {
-          "outlet": "스타뉴스",
+          "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CdWxMSkRIM1lYeW9acDMyX19RdDBsX1czVmJ4Z25DWGxDNXB5WFFXczI1dlFqUU8ySUlFSFJmN3Q5RUswRVZCd3FydDcwQjNCY2tVcTdfRjJoREdNeWFiRHV6X1BlcFB1aEVKdlNhUTcxTjd1X2Q1VA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SdmY3X1hPbDBJTzN5SHQ2cHFZbWl3ZUlZZFFHNVppdkpCTm1reU40OVhwczNCbVV5Ri1NejhBaHVWUTlvWW5USlVXZXFBTXdR?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -421,6 +432,11 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhOWZrV1ZJZVVNZm8xa1lYNl9JZFdzR2xiU01GbVdnSm9HbFNrcXo2SVVvNXZZckZXM3NNVFNlbEZvLU5FZEtfdmwxNXNiQnBkcDR1ZA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nenFIRlJsVlRGWUFMTkNRcnJXQUxQV1ZHV2F3RTl3LVVSNDRQNjdybUpzNDNvX3p5Wmthc0hoNVFjaUx4V0ZQeFBzRVdrZ2xTRXNEeUNQalVEcTBpZ3haZDJiZ0R2UTlGT2tUOUhSRGFQaFpybkxGeQ?oc=5"
         },
         {
           "outlet": "Chosunbiz",
@@ -446,6 +462,11 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDWnNfYnQ0M1dSbWNTRk9EaERVeGRWQzEzNjlOdElQSlJCTkJtdjZTQTJ4WmFIN3g5YlpIU3lMQjI1Uk5CalpnbFlpS19fQk1yUEliYkVoUHJsaEtxOXFoaEJKUUttaEM5eGhyWWdESk9KMHloZW1zOA?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CdWxMSkRIM1lYeW9acDMyX19RdDBsX1czVmJ4Z25DWGxDNXB5WFFXczI1dlFqUU8ySUlFSFJmN3Q5RUswRVZCd3FydDcwQjNCY2tVcTdfRjJoREdNeWFiRHV6X1BlcFB1aEVKdlNhUTcxTjd1X2Q1VA?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -511,7 +532,8 @@
       "published_at_ist": "29 Dec 2026, 07:11 PM IST",
       "brief": "Justin Timberlake Shares How His Sons React to Jessica Biel's Red Carpet Looks. Covered by Yahoo and AOL.ca.",
       "image": "images/justin-timberlake-shares-how-his-sons-react-to-jessica-biel-.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
@@ -659,6 +681,37 @@
       "image": "images/from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t.jpg",
       "image_kind": "photo",
       "image_credit": ""
+    },
+    {
+      "id": "10-times-celebrities-had-major-wardrobe-malfunctions-on-the-",
+      "headline": "10 Times Celebrities Had Major Wardrobe Malfunctions on the Red Carpet - People.com",
+      "summary": "",
+      "date": "2026-12-29",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "AOL.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rLXkxQlJ2WjFEMUhTNm5OUmhHMF9CSDc1V3RBMU9ENFhyYW40YktuVjk1UkRuM1RTc05FYmpzZkJFSjFraFJVUnNvNW1xSmFNR2RSR1hwazFwRFJ2UFE5eC0zbWo5NUhIV1lvaThpajgyWkRUU0YxZkRvc2padk0?oc=5"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HZDR5YUxENHJ6SHdlak04eS1OaXF2ZTRhX3ptenRycHRvTFF5VUlpeGtuWXV4SXRNNUd2SkNWaFNMdlhFS25vZU5FVFhuclMzamZYUXY1VG1paFZBWS1CVWQtQUlMOWVnUWk3ajJsZjFOTmJwQVRhVXJB?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "29 Dec 2026, 03:40 PM IST",
+      "brief": "10 Times Celebrities Had Major Wardrobe Malfunctions on the Red Carpet. Covered by AOL.com and People.com.",
+      "image": "images/10-times-celebrities-had-major-wardrobe-malfunctions-on-the-.jpg",
+      "image_kind": "photo"
     }
   ]
 }
