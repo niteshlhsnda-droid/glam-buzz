@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 05:58 UTC",
+  "generated_at": "2026-12-30 06:28 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "30 Dec 2026, 11:27 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -17,35 +17,35 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "30 Dec 2026, 11:27 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 48,
+      "items": 52,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_ist": "30 Dec 2026, 10:21 AM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 49,
+      "items": 54,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 05:04 AM IST",
-      "newest_age_hours": 6.4,
+      "newest_ist": "30 Dec 2026, 10:21 AM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_age_hours": 1.4,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:24 AM IST",
+      "newest_ist": "30 Dec 2026, 11:54 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 03:47 AM IST",
-      "newest_age_hours": 7.7,
+      "newest_age_hours": 8.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 10.6,
+      "newest_age_hours": 11.1,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "30 Dec 2026, 11:30 AM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 09:00 PM IST",
-      "newest_age_hours": 14.5,
+      "newest_age_hours": 15.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 02:36 AM IST",
-      "newest_age_hours": 8.9,
+      "newest_age_hours": 9.4,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:28 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 08:29 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "29 Dec 2026, 12:39 PM IST",
-      "newest_age_hours": 22.8,
+      "newest_age_hours": 23.3,
       "error": null
     },
     {
@@ -143,23 +143,60 @@
       "ok": true,
       "items": 22,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 09:28 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_ist": "30 Dec 2026, 11:44 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 11:28 AM IST",
-  "story_count": 9,
-  "us_count": 8,
+  "generated_at_ist": "30 Dec 2026, 11:58 AM IST",
+  "story_count": 8,
+  "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 1,
   "category_counts": {
-    "red-carpet": 7,
+    "red-carpet": 6,
     "fashion-week": 1,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes",
+      "headline": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 11:30 AM IST",
+      "brief": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More. Covered by WWD and Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eyes.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "how-to-watch-the-critics-choice-awards-2027-e-s-live-from-th",
       "headline": "How to Watch the Critics Choice Awards 2027, E!’s Live From the Red Carpet and Fashion Police - E! News",
@@ -257,14 +294,14 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkdEcU1HZ2V3NWcxZnp0VEdmWXVHN2UxT1p4ckhNVUNwd2lsV2lhSnBmWXhCZ005M0JuT2tjUXptV2tzZjZTZG5TVlI1cUIydVpLc2NRLV9DdGdWekZ0dWNSSzVyOXIxb2dzTEk4SGdFR3RwZjJXRkl2djdsVjAweQ?oc=5"
-        },
-        {
           "outlet": "AOL.co.uk",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclZMb3BQaXR2WU1PSHhqX0Zpb1hMQm0xcmliVGZpdmotS0s5YUFzRGtRQ1BLRUxWeVdpdGxJVkZyTklITjZ5SEprb191RE5uOFRUa085eEwxVnJXdkFfYlc3RGU0SUtQUGF2bmlGd0l6VnBzaGk4am5ncHJRek9TRVdKUQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVFPUHJ0UWdaNlZmeFFwbUxGR3ppNVVmbnFTZktzUi11SFJtV2F0azZRejFtV3cyTWlnbzA5WkVYMVdSa0JIZlAwakgxVERfaVlBUk1rX05NTjhleS1IQ01lbXZYb3RadXA5TjZ5OGV2SWx3cUoxcC13WlFEYnZRNzl1RFVrMTdlRkxzc2pSSk9FQ2d0YXFheG9mT2VLd3dRdUlXcjZMZHo5cjFsd2c?oc=5"
         },
         {
           "outlet": "E! News",
@@ -275,48 +312,26 @@
           "outlet": "TMZ",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KR1A1UlZHSGRNWlhubENtRl9IZkt6NmtVWW9ldzNidmwtUk1nU3JXSWNfLWVPUUhzZE9fam0yb0E0OFJHT2JHcWdQNjJHd180YUFNeDRaaXdVaGREUUtIV2tOMjNjVFJuLVVjYUVzUlMzVXE1eURYaA?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkZjcVVPNTBXV3hwMVVaME1YdklqamJzVGpjd0JxV2ZKWVNDUFBYNUhreHVxNHVLc3V1YjR0aS16MEU5YXF6Q3lzU3V2aTI3bzZZUnpJclE1Rk8tOHRvWWhkZi1xdlRKNjlWSUUyM1oyck1DUHl1VmY2UGZwT3p1anRvaWV6TTFqS25Kd3gtc0JIMWczZVpFcE1pZGJ3Rkw3dk04OEc5dUw?oc=5"
+        },
+        {
+          "outlet": "AOL.ca",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUdsc0d1MmI4aWRkNmRSV3ZsdG5oMjBOcE4yaWdDc3dyQnVBOE5JRFNicDJueEhFSmI5c05EOTlNODhmT2V6Z0pLNm5uVDczdFhkXzI0Nm4zS192ajhsb2dnYS01OThGOVQ3WmlBZ3NUSjdhZkpmMzhmS0xOQmNJQTI2ZjA?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 06:17 AM IST",
-      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 4 outlets, including AOL.com and AOL.co.uk.",
+      "brief": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News. Covered by 5 outlets, including AOL.co.uk and Yahoo.",
       "image": "images/law-roach-reveals-shockingly-low-amount-zendaya-pays-him-for.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim",
-      "headline": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time - WWD",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 12:04 AM IST",
-      "brief": "The 20 Best Golden Globes Red Carpet Beauty Looks of All Time. Covered by WWD and Vogue.",
-      "image": "images/the-20-best-golden-globes-red-carpet-beauty-looks-of-all-tim.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
@@ -445,38 +460,6 @@
       "image_credit": ""
     },
     {
-      "id": "justin-timberlake-shares-how-his-sons-react-to-jessica-biel-",
-      "headline": "Justin Timberlake Shares How His Sons React to Jessica Biel's Red Carpet Looks - AOL.ca",
-      "summary": "",
-      "date": "2026-12-29",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkZjcVVPNTBXV3hwMVVaME1YdklqamJzVGpjd0JxV2ZKWVNDUFBYNUhreHVxNHVLc3V1YjR0aS16MEU5YXF6Q3lzU3V2aTI3bzZZUnpJclE1Rk8tOHRvWWhkZi1xdlRKNjlWSUUyM1oyck1DUHl1VmY2UGZwT3p1anRvaWV6TTFqS25Kd3gtc0JIMWczZVpFcE1pZGJ3Rkw3dk04OEc5dUw?oc=5"
-        },
-        {
-          "outlet": "AOL.ca",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUdsc0d1MmI4aWRkNmRSV3ZsdG5oMjBOcE4yaWdDc3dyQnVBOE5JRFNicDJueEhFSmI5c05EOTlNODhmT2V6Z0pLNm5uVDczdFhkXzI0Nm4zS192ajhsb2dnYS01OThGOVQ3WmlBZ3NUSjdhZkpmMzhmS0xOQmNJQTI2ZjA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 07:11 PM IST",
-      "brief": "Justin Timberlake Shares How His Sons React to Jessica Biel's Red Carpet Looks. Covered by Yahoo and AOL.ca.",
-      "image": "images/justin-timberlake-shares-how-his-sons-react-to-jessica-biel-.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
       "id": "from-shadow-blonde-to-moody-berry-8-hair-colour-trends-set-t",
       "headline": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027 - British Vogue",
       "summary": "",
@@ -557,11 +540,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nOUJ5WGZyYm11Z19TeFZyUUYwY1A4WGpFVjlOY1FJZjhDRXhCVWJnNGEtMXFIdS1adW4tTjJfWXRHQ0tpRjY1VzZYcDQta1NqbVFJSlVFbXo2QlJNOHNOOUN4ZGNFRjY1bElsSEZhTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmazZvQUZTQnIwa2dzUHJJX19BQ3JreHR1YXYwUGtPSkl0dXNMSEl5Q1Q2WlIzTFhQUjgyQUlZY0FFLXgyT0hMbWs2aHlncjU2LTNyR0R5eWNpbE0?oc=5"
         },
         {
           "outlet": "Vogue",
