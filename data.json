@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 18:28 UTC",
+  "generated_at": "2026-12-30 18:58 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,7 +8,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:33 PM IST",
+      "newest_ist": "31 Dec 2026, 12:03 AM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
@@ -17,17 +17,17 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:33 PM IST",
+      "newest_ist": "31 Dec 2026, 12:03 AM IST",
       "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 64,
+      "items": 65,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:01 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "items": 74,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:01 PM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:14 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 10:39 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:56 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "31 Dec 2026, 12:23 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:20 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "31 Dec 2026, 12:17 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 11:46 PM IST",
+      "newest_ist": "31 Dec 2026, 12:14 AM IST",
       "newest_age_hours": 0.2,
       "error": null
     },
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 11:12 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 10:07 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "30 Dec 2026, 11:48 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -144,33 +144,114 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:36 PM IST",
-      "newest_age_hours": 6.4,
+      "newest_age_hours": 6.9,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 11:58 PM IST",
+  "generated_at_ist": "31 Dec 2026, 12:28 AM IST",
   "story_count": 8,
   "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
-    "editorial": 1,
-    "red-carpet": 2,
+    "red-carpet": 3,
     "celebrity-style": 3,
-    "beauty": 1,
-    "fashion-week": 1
+    "fashion-week": 1,
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
-      "headline": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production - British Vogue",
+      "id": "girls-generation-hyoyeon-stunning-red-carpet-look-at-2026-mb",
+      "headline": "Girls Generation Hyoyeon — Stunning Red Carpet Look at 2026 MBC Entertainment Awards - The Korea Daily",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnROVDRiR3ZmckdYazdCcEdLNFlkUVp1UWpjSEdnZWF5WkV3R3VsS2ZIVjc3MWVJVHVIa0JSRVZxd24xbUdod2xwUVhPbDk4YXMzbzRlcTBJaU40RFNWQVUxaERnVVBrbFJsamhfVjdEU3FWWjFBWWhtLXZwVWF2S043ZXFUWFNhYmhIZnRR?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2MyQmVPVExYR21jdUNBZHlNazFRemt4MzlpYXpNOGlWUzdNemVEVE9aNGFZRm9FSE54Rzg0bXpLTmQ0dDEyVmhKekUyOXdEYnhzYmF6cXpuUWhpUTAwbHkwUnhVbGZUU2xSU18zRmVMbld4SzlzSjhONmprbnFIVUQ4b2RmVHhCZUhHRzRn?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUttZ3Q1Ym9lUUpSOWJqQXYxczZHOUYwMS10LXRIdGVKVXpKYU9HQW9mVTRKeEh5WDRKUnFqb0k0VVZMdHFmeVVPOTVEUFZpM21IMFdOWmk5SzBLemx3aUgyenlHTktYNjZPNWVLUmJyejhOMl8zUFNRNnpVSjZEQ3R1TXVlVEcxQi1iLXlR?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjFiMDVPR1hHMnc0bWVabVpCVjE4V2MtQ1JKUzdKdmhTME5BdTEyTG1VSVJNNWpvaVFYbTRXeFB4ZWt6dUgxOUlZc0dlYXlxelVsYjBMRnFXelNBcEhfNVNod3lLNFI4bnNDRlY2OEljVEVQUXZ1Q0E2SndnQWZGaWZDRHpxejhlNjVZYURR?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUphTjh3RFl3VmViR3hMZmNtN3VjM2I0bGktMnNJODJRaWNYYWpSZjdQZTdsbkluRUl1MTlUZnB2QXItMDhSU2pwWElmWVNoczI5QlVvTGdVc1hpT3RNSGM4bGtQeWd0RW9CanF0bjNmUDZidDc2cTZvcy05UVFLSXJSS2Etdm9K0gGcAUFVX3lxTE9CTWl4Y2dZZXR3Z3NGQzd1alRrMUFtX29pVVZzU29tbjlDR284RmtHdlFKYjE4TERBQ0xkbVdmcndkQzc1cjBud0RLOENmdGp6RWFNYnVxZFlYUXpJUGx2b0YxdzdWT2d2TFVlZnJVMHctR3p2ZmZiN3FsWjkteUh3WVBublhGU1QyUlRIQjB1QUlhMlg1T2pqdFJVdA?oc=5"
+        },
+        {
+          "outlet": "The Korea Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ha2FRclpORmVicVBSRE9RbmpYaHVuUTgxWF9HTjA1ajZWMmVBMkpES0QxVlpyZHRoWXZBenVqVjRmYUJJTlA4ZTFheUFZVVFxZ213X1hzNVU2ZjdhYmw4QVNuVU1kMlNvVEd4OTl5aUR0dw?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWJrVnhDZjBQcWdvOG1CeE1ucW5nV1dUNzdwTk1EWHpzcEpIWTg3MWIxODBwY2JmYzFvVUZGdjh0QnNCbmhfNVlyOTZPNTNZVzRNemZxV25TZ19CNU12cm9jTW1DS3V6SVR3Z1EwQS1CTlJPSG5ZdFVwSW1iM3Z6UWtfRmliS0Vr0gGcAUFVX3lxTE9ZTEZiaXllNlFzdlNwNDZPYTlDRW5JTWpTdWpLVzZGbGhDd0pvbDFsNXNxU1NsYXZLakp2SHNacF9uNlk4ekVSVjFVSGU5MkluTjcxZUdCVXVwUl9naEhfWUpHUFNxTVkxZFdDRDBNMFlXZkVBOG5rQ0NPMHhhRUlxbnJWa0FJdTBJazlwcVRrYTZRYXZsdG4tSk9iUg?oc=5"
+        },
+        {
+          "outlet": "The Korea Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHIzeHhfSlhWaThzT0szSDM1UFdLdlhKeFdscnpaRDNZSnpEV1FCb21RNVdIMVlDSXVnZ0pHV0Z0Nzc5dklObnlfMU5IWnB6MlVRcTIzLWVkZFFjaUp2a1c4YUpGRU5oSDVwTkJDN29CanpvLWNRMER3UlZsN1ZpOU9nVTFQY0dw?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFhHWjdQSGZkc3NvYi1NdUtKMEQzRlJkUl9Ib0c1cUVRZUZOQndlMzJ3OU5uQkc3aExEVXZ2V3UxM2EwQWZYcVg0cUxxR0kwdVphbWJTWXdvYVdVaExnOTBlZmpjcUUxUURXUHlHS0x4YjBlNDhhcVpvNVdMZWdBQ1pZUEp4LWpH0gGcAUFVX3lxTE82RVBOUmF6Q0hJYXJlaDBWeUstSTh4QXBMTXNiaWFlbWxoTFdocm9vVUtUcXNYaEJ4Y2M3X2RXb2NBUHNRamJwbnBTWTFuQ3kzZy1uSWRSWGc0cDBvMTMybnhrWk1MUXdJSW5UMU8tLTFxY1VYclp3QXZzOC1icVlDMGhEQWtpYUlXblRBWmVUVHBvVTNCLXNvb21BbQ?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSEswdjJJZHZ5SEVCYjRSc0N0RDNQVE5hRXFHeTlqLUM5YkFuWE1TS0xnZkdlQ0ltUFJjX0lGdnl6LUNpb0pKZ3ZzVUM1TlNWbzMxTDhFYWNoencxT1VheGJ1bXZpZw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lVEhObU1YMWhDdFVHanhzbTF6eVlEWXhfUFRoNzlVSlBwSUpjNUJkTEtsVzhNemlJVmJFS3JIMko2MmNieUlXcHdGV0E1Nk92aDMycw?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDYzcDQxUlpNekNvODFHa1J0ZHA4cnFjbVZwV19QSGRRaVZqX0dMWkNuQVJmX21pb2EtVFZjVGJvallSb0EtTGl3MDdwNUdqbVRBV1RfTHN2OTRxNHh1bW1CMExUZ2phNFg0cXNxSzBvQ1U4Q01QRTJkdUNBVzQyeG9ucV8xSU5yWWY0VVdB?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "31 Dec 2026, 12:03 AM IST",
+      "brief": "Girls Generation Hyoyeon. Covered by 5 outlets, including 조선일보 and Chosunbiz.",
+      "image": "images/girls-generation-hyoyeon-stunning-red-carpet-look-at-2026-mb.jpg",
+      "image_kind": "placeholder",
+      "image_credit": ""
+    },
+    {
+      "id": "y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eye-",
+      "headline": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eye Shadow, Glossy Lips and More - WWD",
       "summary": "",
       "date": "2026-12-30",
       "region": "US+UK",
-      "category": "editorial",
+      "category": "red-carpet",
       "topics": [
-        "editorial"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
@@ -208,11 +289,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmdVOHFwU0ZSUXR0ZnFJUVpES2Z3VVhqUTNNdFpXMllGcFVlbk1IUjExRTR4VnFJbzVQNklQanNSZFhRaGJ4OFBqRW52RUlRbks4dGMwY19RNHhQclMxcFBJaFdUaFBDaDl4dU1yTGJPRTJlOGRjbkpVY2JJcThPTGk0TEdzTlBwWWNZcEFsZ0dNc0hSUEJKQzF5UQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTRMcUFVTUlnLWhIZ0ZNR04wYWRnelJ5R29BSVpLaUNIUUdWRGNpRFQ2T0VGYmxzV1VHNEdzYTY5dkNvaE5fWTZ3UzlZNjd2SjdkQktHNVFlc1VsajRvbjVtaGdNdEtsaXB2MjlSclEyTDRLMjR1ZjJSM0VHSVFUeGVFbzZsRGpwOGtKY0ZSQS0wY0dBX3pCanNpMnNGRjc3THFRWXhYaHFCLUpfZzdXYWVrS0w?oc=5"
         },
         {
           "outlet": "BN Style",
@@ -258,6 +334,16 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMFE2YW9xYVhqODIzZzJ2a0hXT3pOV1o5c2ZxcTZhek9oZjJCUlNjVnp1Vy1rWmlaanN5c0xzaWh3OEh4UURQV3NWMnRIVWhQNVBTMDI1cjlyWXhPdzRXbUlRV19xb0N1bWZOVWZxRFp1OHlRdjAzd0pBZWQ?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHdlMDIyV196UFBFd2RYMy1wdl9MbktfVGRpOV9MUldpRjdwTWMtVDhwNDdWMkU1MHZtMW5MaThranFrOUtJOER2OXdTUEtQQUtaZ3l5QXdpMl9JU3B4UHgwbzJDXzZsVUE0bDdjWkRaRVJydVRRb3VnUXZlUDlFVVN0ZjNqZms2RGlwdTNXMkxSNGNpTy1nVW1Uc3ROaFFZLS1YdzhuWnYwdU43WnRBb1Zab2E4Z2hm?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVlBQeS1LdjlEazVWWFQwZUk5ZnBrWmRYZDFCUWNGT0hXWTc3dEJOOGJZa2pRR0o3VmhuQVlWRm1zUFRtUlJOdkdQTGR4TU5PMm00VXlFRk4wbVlvcks0QlVxQ1d5MG9uOUVEOV9VZTUyZ1BKY2VtTi1fUG9QR21ZSVQyeWRjNEtxMmtnd19ib24yRkJJQ1lDZmJVYw?oc=5"
         },
         {
           "outlet": "W Magazine",
@@ -350,96 +436,14 @@
           "url": "https://www.elle.com/beauty/makeup-skin-care/a74812422/2027-nail-color-trends/"
         }
       ],
-      "source_count": 8,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "30 Dec 2026, 11:33 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 8 outlets, including Yahoo and The Zoe Report.",
-      "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "girls-generation-hyoyeon-stunning-red-carpet-look-at-2026-mb",
-      "headline": "Girls Generation Hyoyeon — Stunning Red Carpet Look at 2026 MBC Entertainment Awards - The Korea Daily",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2MyQmVPVExYR21jdUNBZHlNazFRemt4MzlpYXpNOGlWUzdNemVEVE9aNGFZRm9FSE54Rzg0bXpLTmQ0dDEyVmhKekUyOXdEYnhzYmF6cXpuUWhpUTAwbHkwUnhVbGZUU2xSU18zRmVMbld4SzlzSjhONmprbnFIVUQ4b2RmVHhCZUhHRzRn?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUttZ3Q1Ym9lUUpSOWJqQXYxczZHOUYwMS10LXRIdGVKVXpKYU9HQW9mVTRKeEh5WDRKUnFqb0k0VVZMdHFmeVVPOTVEUFZpM21IMFdOWmk5SzBLemx3aUgyenlHTktYNjZPNWVLUmJyejhOMl8zUFNRNnpVSjZEQ3R1TXVlVEcxQi1iLXlR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnROVDRiR3ZmckdYazdCcEdLNFlkUVp1UWpjSEdnZWF5WkV3R3VsS2ZIVjc3MWVJVHVIa0JSRVZxd24xbUdod2xwUVhPbDk4YXMzbzRlcTBJaU40RFNWQVUxaERnVVBrbFJsamhfVjdEU3FWWjFBWWhtLXZwVWF2S043ZXFUWFNhYmhIZnRR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjFiMDVPR1hHMnc0bWVabVpCVjE4V2MtQ1JKUzdKdmhTME5BdTEyTG1VSVJNNWpvaVFYbTRXeFB4ZWt6dUgxOUlZc0dlYXlxelVsYjBMRnFXelNBcEhfNVNod3lLNFI4bnNDRlY2OEljVEVQUXZ1Q0E2SndnQWZGaWZDRHpxejhlNjVZYURR?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUphTjh3RFl3VmViR3hMZmNtN3VjM2I0bGktMnNJODJRaWNYYWpSZjdQZTdsbkluRUl1MTlUZnB2QXItMDhSU2pwWElmWVNoczI5QlVvTGdVc1hpT3RNSGM4bGtQeWd0RW9CanF0bjNmUDZidDc2cTZvcy05UVFLSXJSS2Etdm9K0gGcAUFVX3lxTE9CTWl4Y2dZZXR3Z3NGQzd1alRrMUFtX29pVVZzU29tbjlDR284RmtHdlFKYjE4TERBQ0xkbVdmcndkQzc1cjBud0RLOENmdGp6RWFNYnVxZFlYUXpJUGx2b0YxdzdWT2d2TFVlZnJVMHctR3p2ZmZiN3FsWjkteUh3WVBublhGU1QyUlRIQjB1QUlhMlg1T2pqdFJVdA?oc=5"
-        },
-        {
-          "outlet": "The Korea Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ha2FRclpORmVicVBSRE9RbmpYaHVuUTgxWF9HTjA1ajZWMmVBMkpES0QxVlpyZHRoWXZBenVqVjRmYUJJTlA4ZTFheUFZVVFxZ213X1hzNVU2ZjdhYmw4QVNuVU1kMlNvVEd4OTl5aUR0dw?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMWJrVnhDZjBQcWdvOG1CeE1ucW5nV1dUNzdwTk1EWHpzcEpIWTg3MWIxODBwY2JmYzFvVUZGdjh0QnNCbmhfNVlyOTZPNTNZVzRNemZxV25TZ19CNU12cm9jTW1DS3V6SVR3Z1EwQS1CTlJPSG5ZdFVwSW1iM3Z6UWtfRmliS0Vr0gGcAUFVX3lxTE9ZTEZiaXllNlFzdlNwNDZPYTlDRW5JTWpTdWpLVzZGbGhDd0pvbDFsNXNxU1NsYXZLakp2SHNacF9uNlk4ekVSVjFVSGU5MkluTjcxZUdCVXVwUl9naEhfWUpHUFNxTVkxZFdDRDBNMFlXZkVBOG5rQ0NPMHhhRUlxbnJWa0FJdTBJazlwcVRrYTZRYXZsdG4tSk9iUg?oc=5"
-        },
-        {
-          "outlet": "The Korea Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHIzeHhfSlhWaThzT0szSDM1UFdLdlhKeFdscnpaRDNZSnpEV1FCb21RNVdIMVlDSXVnZ0pHV0Z0Nzc5dklObnlfMU5IWnB6MlVRcTIzLWVkZFFjaUp2a1c4YUpGRU5oSDVwTkJDN29CanpvLWNRMER3UlZsN1ZpOU9nVTFQY0dw?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFhHWjdQSGZkc3NvYi1NdUtKMEQzRlJkUl9Ib0c1cUVRZUZOQndlMzJ3OU5uQkc3aExEVXZ2V3UxM2EwQWZYcVg0cUxxR0kwdVphbWJTWXdvYVdVaExnOTBlZmpjcUUxUURXUHlHS0x4YjBlNDhhcVpvNVdMZWdBQ1pZUEp4LWpH0gGcAUFVX3lxTE82RVBOUmF6Q0hJYXJlaDBWeUstSTh4QXBMTXNiaWFlbWxoTFdocm9vVUtUcXNYaEJ4Y2M3X2RXb2NBUHNRamJwbnBTWTFuQ3kzZy1uSWRSWGc0cDBvMTMybnhrWk1MUXdJSW5UMU8tLTFxY1VYclp3QXZzOC1icVlDMGhEQWtpYUlXblRBWmVUVHBvVTNCLXNvb21BbQ?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSEswdjJJZHZ5SEVCYjRSc0N0RDNQVE5hRXFHeTlqLUM5YkFuWE1TS0xnZkdlQ0ltUFJjX0lGdnl6LUNpb0pKZ3ZzVUM1TlNWbzMxTDhFYWNoencxT1VheGJ1bXZpZw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lVEhObU1YMWhDdFVHanhzbTF6eVlEWXhfUFRoNzlVSlBwSUpjNUJkTEtsVzhNemlJVmJFS3JIMko2MmNieUlXcHdGV0E1Nk92aDMycw?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbDYzcDQxUlpNekNvODFHa1J0ZHA4cnFjbVZwV19QSGRRaVZqX0dMWkNuQVJmX21pb2EtVFZjVGJvallSb0EtTGl3MDdwNUdqbVRBV1RfTHN2OTRxNHh1bW1CMExUZ2phNFg0cXNxSzBvQ1U4Q01QRTJkdUNBVzQyeG9ucV8xSU5yWWY0VVdB?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "30 Dec 2026, 10:35 PM IST",
-      "brief": "Girls Generation Hyoyeon. Covered by 5 outlets, including 조선일보 and Chosunbiz.",
-      "image": "images/girls-generation-hyoyeon-stunning-red-carpet-look-at-2026-mb.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
+      "brief": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eye Shadow, Glossy Lips and More. Covered by 9 outlets, including Yahoo and The Zoe Report.",
+      "image_credit": "Vogue",
+      "image": "images/y2k-golden-globes-beauty-looks-worth-revisiting-frosted-eye-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
@@ -558,38 +562,6 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
-      "headline": "The Best Hair Products for Women Over 50, According to Hair Experts",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-hair-color-ideas"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 06:30 PM IST",
-      "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Elle and Glamour.",
-      "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
       "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
       "summary": "",
@@ -615,11 +587,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -669,27 +636,27 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2xLOFcxS3BZcjVXNWxMc1F2cE82THFZVjlvaEFhTW1hWG95LTVOSHFyWlFVWFFSSlpTZEJ6a0xNYW1Vc1pGQ0Q4bmxoVW5RNW5wU1hOX1RyYnhFYXhEa3gxZXA5amdHT2FGekktQ0kxQkZMQkxJQWR0SXBFYlJhSw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEc3UUpnUWFUVUxWZWFBaS1kYXA3QjhPV2Ryam5BNk5jREQwQmh6RllpT2IwQjFPOGdVQURuY2NLbVBqYUkyMGktLVpwZ2UyQko4Q1dRc0lkLVgyYjZobk1IZ3R3RkpWeXd1aFhMTW1qYmdqWXdkVThTdGZFV2NZbA?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1NUMl80SnJSallWRlhrWHhmUHRYVU9rd2ZNLVd1M3pOcTNUUWNCVVVnSDdta09RRldNNUlLXzB4bXc4OTRURnZBNEY3ZTZvS25SY1BTckY0VFZxU2g5SlI1dGd5TGlXclVnOGthZS1zWm5EbmdJTm52ajNZNTdMVUVsNHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnRGejN0VUZuMHRySGZuTnRhZ3V0b09XS2VvQi04VVVTb1N6amhmYWpVTElKemRyRDhJcWg2ZmJIMHZpb242UEE1T3l4b0pweDhMZFFTell2WV9tYThjQzNpODV3ME03Uno3bUYwM3BvdmVuNzFONkdLdFRwQ0N5UQ?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGJlWUFjY2syWVA3b0ttY2hmOElBLWhKVEtlREFlNDhNc1B4VExtX0hRWmhfaHZPWFJkY0RoanUxX0k3RC1nY0xYY2phY3RxZDVXb1o1TTlGbF9ReHoyY3p4UVVBVUhKLXl2T0l0ZFVJdEI1STFkRU5QWmlyM016eFBUS3I?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTdodDByOF8wRVktODI5TjcyanRkeTM4NV9JSUpkTTRRMXh4X2JKdE5Walk2U2R0NUxfX2tDV1lSLW12SF8yemJGUU5XanV2VlZkVUhLYndveHBPTVJJb1h1Vl9va3djOW9tVHlwclZSbnFQM29HV2hLSjdlaWowX21R?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmhSRjM3YkJORGpDUzZEZnduYXZobWh2YlVrY3F6NF9NNDR4eG0xUl83T1lHWldmbkVZUFVPUFdUU003VkhQcDFldFNNb0hNSng1YVVFUzdCMzZxcWNRbXdtMXJSODB2cHRIbHFqUUQtdWxrWjhBUTVSNG5mNEFpZHJsc2QzUlE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQThzRzdfVVZSWUFKekRjQTBfc2hLYllvUGo4TldFd21DUVVyLTlSVG1VRWg4YlBLM3ZsUU1FR3NVY08wU3dUMGtaMUFkb2dPQWJ3V1drVUZrSEtPbExDY0I5ZFVTeWxkckk4SW1najZmSWpMcFdmdnVOLXFkTGUxVnAySExSYnBMdXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fQmpKZmJ2eTZQWmVTRU8tTjAzbXNPYkV2al83QW9tdTlWNmx5Tlhmdl9LX1BqaUdRbXZkUFFUZllDNU9vM004MXdXc0o4VnN6ZlhBaE1hM1Z5MnFXUFotZV9uMkJQV3I0OVgyWUdYTnlqTlJnTF91Qm1R?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -699,12 +666,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMlJGdWFPTndXMU5fNXBudGZlSXUxRUdsYkFsVGJ0X3hTcGJseGh4S21tT0tmUE05ZmxSRHh4MmF3azBVRnVtZlZhRGVwOWUxZ0t6d2FsWlZmdkp2SmoxN1dlam92aTVSb2JMSGxLM0NwbXRSZWZYRXZJM01uNzg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQXRrMHZMNWNNcnBkcENtNzBpSkIzZFBZSGoyTE8wMWFsYnlkTjc2NDA2eFFsV2tnZlo1Ulk0andjZGltSk0wSXpqOUF2X245akZlYUEyYWhldWFzcFpqSmFEVHBpNTlvRzVDSlc3Y281Tlpac0ZGTlFB?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -734,11 +706,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbWVZREZEa21fZUNNQUtIMDRmWVFOamtvOFVSS2MyZ0ZPS3JFeFF5ZFNpTzhXaTNpUmx6RUtDRmh4SVFtU1dCOFVUSWRSdnhZLTRrZzBCYkd3c0YzLTV1MzJoQTFobHpoeVJRVUhlM3J0RERLbjA0X3h4b2stV25na1hURQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BWHJ1Tjc3c0xRYWRxcFdHeGtIdmVjWlBEVmNWbWVkcFFNT0Jhb3h3VHE3NDFob193eHE2UGs4cjlyMHFqaDZRQWZCazZPb094dFR4b3A4YlpTYXFkQkg4Ynk5LTJDY2s3cFZWb2xYLWdzRWdwd1IyTmpCenI?oc=5"
         },
         {
@@ -754,12 +721,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuLTdMcGNpbDRZTlh2MzRtdEtycy1xcjdxUzhjVXd0T05fcFZzWVF6Ml9JOEdQbDMtUlktRUpHS2NoelktckgwcHJnWnZqUjlWWE9wN2JPRXFiU2lzaENLZndfcF9IVmpESmljbjdCSm05Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmhSRjM3YkJORGpDUzZEZnduYXZobWh2YlVrY3F6NF9NNDR4eG0xUl83T1lHWldmbkVZUFVPUFdUU003VkhQcDFldFNNb0hNSng1YVVFUzdCMzZxcWNRbXdtMXJSODB2cHRIbHFqUUQtdWxrWjhBUTVSNG5mNEFpZHJsc2QzUlE?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CWkhqdDBFclloVU1Ua0lrYkMwRW11aXdYSXNuSU1JLThvQW9TSmkxb3NfM3dqUTR4azIzVUd3THREVlpGWk83MTJpdU1JYl80LVAycG1KUURsUTluUERVN3JPYTNCOFFhWG5nUy00MjA5cVBKXzYtYmln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FakhkZmU0ek1IcnJlV3JuNkMtaDJSYVl6RTlkM0xrWl9WLUpqTVJobWxNSV9uM2tyYXZ5V1FQMTBBVEhWMk5TSEpza1A1dGVsVjN0aVQxcUktZWhUWlVpc1lIX1VMNWowTUtnS2g3MFlYVHhKWTdr?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -779,15 +746,57 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zMlJGdWFPTndXMU5fNXBudGZlSXUxRUdsYkFsVGJ0X3hTcGJseGh4S21tT0tmUE05ZmxSRHh4MmF3azBVRnVtZlZhRGVwOWUxZ0t6d2FsWlZmdkp2SmoxN1dlam92aTVSb2JMSGxLM0NwbXRSZWZYRXZJM01uNzg?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOVlrVFl0YVBCLVNxU1JSNVJ3OHdhZ0tZdEhsdzRsUS0wLTBnc090ZHlDNW9DS3kycWppOF9La0VKanViUUZTcVBfVzl2SGdSczdvYkpNWUxOTm1OYzlaZkpENF8tVy0yOFBPT2lUa0FiREU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBuR2NKVDdhTzU5VWhCVjhLcjI2VGNqa1M4OXM1emxERllGQk1DOGFMMU5id1JHOHZna2l3Z3VKV3NLSDgzdzhPNWRQVGZwUjlVaW5oZVNycnQtOXpUTXRLcUtiQUNkS0dKS2VkWEVLMjdST0ZIdmpfTHRxcWhIZWxZQzU?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 01:07 PM IST",
+      "published_at_ist": "30 Dec 2026, 08:33 PM IST",
       "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by The Lufkin Daily News and FashionNetwork France.",
       "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
+      "headline": "The Best Hair Products for Women Over 50, According to Hair Experts",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-hair-color-ideas"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 06:30 PM IST",
+      "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Elle and Glamour.",
+      "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
