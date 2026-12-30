@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 14:28 UTC",
+  "generated_at": "2026-12-30 14:58 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:18 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "30 Dec 2026, 07:54 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:18 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "30 Dec 2026, 07:54 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 61,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 66,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:34 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:56 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "30 Dec 2026, 08:24 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:51 AM IST",
-      "newest_age_hours": 19.1,
+      "newest_age_hours": 19.6,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:30 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "30 Dec 2026, 08:13 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:00 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:33 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:10 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "30 Dec 2026, 07:10 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "30 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 20,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -144,11 +144,11 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 05:36 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_age_hours": 2.9,
       "error": null
     }
   ],
-  "generated_at_ist": "30 Dec 2026, 07:58 PM IST",
+  "generated_at_ist": "30 Dec 2026, 08:28 PM IST",
   "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
@@ -162,6 +162,83 @@
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "alison-brie-s-best-red-carpet-looks-see-photos-through-the-y",
+      "headline": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years - Hollywood Life",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1lKWEFFdGEwRUJ5ZEtMR2g5OGctWERmTlpfZVFGYjNTQkhfMDJiSXlaTFFPbEkyOEptNVg5VjBZMlhDU1BUMFdKUjg0Z09DeXN6WTJ0TVMtRnp0RHlHU3ZZUnJEczR4VjJNYzBORHFuUXFYLTdIcHJGUDVscnBRZlhiQTJySUVZSE56ZlFxeWNkQlJIdTJpLUhmcTdhRGZHQXQyQkhoWQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnpoc09UR2tzeXVZRmJHUktsWjhHVGVYc1ptNVN6a2JIWC1UZVpFMWRTQUFaWHljNHM4WEktZ1p2UC1jUWdVSnI1X0xtSnFpMDZCTl9FdTM2TVFJcURjanNidks4d0ZmS2NBTGMyd1A1MExzWkNkRk9XdGpNdjFZZHFIckhFQ1dvcjBJbk9NaG5EQk0?oc=5"
+        },
+        {
+          "outlet": "The Zoe Report",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16WjEyWHV3a0h0SGNHajdzQWt6MEcwdXdqSUgtQVdmMkN0TzNncTVGS3ZVUWJOMmhMNjBzSUkwSXNiVmJfU3FXdUI5SnhhUzBjOGdlcFZ3Q21aTW9TLTh1Q3lNbXpvMy1RckhtRllUUjlfUQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnFNSVloSllkUUFHRnFxTkNXLUNzWnlOZFA0ZmZkLUs1MkpWOVhfUXZnT2RwcExKTEl6VkNIamYxR3hBaERMQkVSQjFvNXd1UFdhSGJTRzJaOF9sX1FvaEx3emhRcGZjcUdJU2hNaVBDMlA1TkV0VjN1dl9SSFNETEdSeVBKWnJpQTBmQ2NUNV9SYk1jZUh6WUgtSFU1dXV5RWVDbFpnM01uUGs?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmdVOHFwU0ZSUXR0ZnFJUVpES2Z3VVhqUTNNdFpXMllGcFVlbk1IUjExRTR4VnFJbzVQNklQanNSZFhRaGJ4OFBqRW52RUlRbks4dGMwY19RNHhQclMxcFBJaFdUaFBDaDl4dU1yTGJPRTJlOGRjbkpVY2JJcThPTGk0TEdzTlBwWWNZcEFsZ0dNc0hSUEJKQzF5UQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPME1TTkY5SVVPUlVOSkZqTy1sQ1ZLMGpRdDFnT1luWmU3WDY1akhzbW1KTFdJNklXdXhYamkzakdvTzlESnNsWGI1eVZrajE2UVNhT3NQR190d3FnVHF3TDdBTnR6bUpGd3JWRWxXTUI3SnQ3aGhULUVfdUNQdmhZYmhZSFJlRjZodHY3QWpzdk1mWXNDUE9CMnNDRVA1NzZYdVQyNlNyVQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFBFR2dGdjhJNUFMV0lHdWF3UzhSOEdGZU9pcmx5N2p1di0wT0VGeG16cjhRdXk3U0Z0Sm1ab3RqR2FzQ0hVdXBqYV9NNExxd1daQXA1WmVkZ2o4QXhHWUZsczcwRXJNMDAzNEdWekxlUzl0SjFEWE1zcW9xeGNLVzEtaTJQblJMczBJYWYzbGltU0l2ODYxY19jdXdlUDNxaEZkQ2V0dXZPNlB4b3Bpelh3?oc=5"
+        },
+        {
+          "outlet": "Hollywood Life",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sUXZSOVo4REVQZXpyT05heFc2Uk1QMXZQanRnQ3BaaGdyRlpzaU5ER0w2M0dRc1RYR3JsbVFmSHZRLTUybFBxT2M2SmVidGlhZGxqTXY5cGl4bnd3NU5QcndWMFE0aHJIeE92aVVFWmNRX3Rl0gF6QVVfeXFMTkZkUzZtMHZ0NUp1U0RENWc0OGM5Sko2ZG1iNk5EUFZ5emU4bGhpbXplcjZtam9CNmlNX1kwamFvRlM4QW54a1NwQW1sSW9hN18tZHMyQ0F0QkRTWnZ0bGVidTVxU3BKald5ZFVMTjhhU0dzNXVLVDBVZXc?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObk51TG5TRHRsZ0x4QVc1REJqeTBBX056RDAxOUhEcG14RXNhdlhsUUl3RTQwTHFobk55YW9jRFVxUHFFejJFN1RPdlUzLW8yVlpPSlNkbGpLZkd0b2RzVHJiQ191Y1BRN2RydW9xWFZOOU9VRW5JdldKNFJ0UzVLY1BQWHdsN0hla0lJOEg0RkdfN1FGd0lxaU56UQ?oc=5"
+        },
+        {
+          "outlet": "W Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGdVhNQW1ldjJUQTBtTE9qdU14VjVPRDVLOXhnajJRNHVNcUNaMHcwR1VnWWVvNnF5SUpYd1VkeXFhWkdLZDU2NmluLTFpMGg2clNacTYyWGJtQUwwUEZaWGZhYlJSNk9JelhkZDI2cw?oc=5"
+        }
+      ],
+      "source_count": 5,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "30 Dec 2026, 07:54 PM IST",
+      "brief": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years. Covered by 5 outlets, including Yahoo and The Zoe Report.",
+      "image": "images/alison-brie-s-best-red-carpet-looks-see-photos-through-the-y.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
     {
       "id": "breakout-star-best-dressed-during-awards-season-of-2026-chas",
       "headline": "Breakout Star & Best Dressed During Awards Season Of 2026 – Chase Infiniti - Yahoo",
@@ -192,104 +269,22 @@
         {
           "outlet": "Yahoo",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUhsemFoMGRPbVZUUG1KWlVLMXdRQklObm9GbVBrTTI0c1VpUC1BclhpNDJ0R21Hb1hfeXZHRFB5Qk1IUmRDc2twck5VVkExdEFiUV90RUQ3eng1dnFyQldJQkhGbWx4RlJCUWJ0cjk1cERzSUJnNTNIZHV6TG1GN053UGJsVFlkb3VqS1lFSDFsUVdwSHdhM3VCRVg5SFBjSFF0ejJJUFdpNXUyZlNR?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGZaWjZtMmM4R1p1aEFDRUN5cVV6Y2JXbjlvWEhQWTR5WnB5a202RklmTHJRM2otZldscWU2RENNTnN5VzYyU1F4VTJIaFNyUzRIV1E0UFcwUGZMbWYwUUVsd1NHNmZ1OXpJUnBYZDN2dE9YV2txSUoxR1NtaXNMbnNzRU5nRTVZZjVTRUlZYldSdHFMUVJOUmtsTkV3NmM3eExYdUJzbXZzUDRlLUYtM0t5VGd3UQ?oc=5"
         },
         {
           "outlet": "VnExpress International",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2V4YkJVU2w4dTdVTU9jdVlLWF9Fb3NoWnhlUHlQcHZpemdyV3Btem1HSFVWSENqNGxlOWdQRGRDQjdPWmd6MUFmc21ZQ0hMTlpOdHZCeUgwa19KeG1aRUFOQVhJaEUyZ2ZlcDZfaW5pNXpuNHdtOTc4OURPanpCZE4zb1kzQXl1WHF3SXFwRks2NGpyYllFRG81aDVUWTh2LWprcUVB?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/model-off-duty-style-2026"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "30 Dec 2026, 07:18 PM IST",
-      "brief": "Breakout Star & Best Dressed During Awards Season Of 2026. Covered by 3 outlets, including Yahoo and VnExpress International.",
-      "image_credit": "Vogue",
+      "brief": "Breakout Star & Best Dressed During Awards Season Of 2026. Covered by Yahoo and VnExpress International.",
       "image": "images/breakout-star-best-dressed-during-awards-season-of-2026-chas.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "alison-brie-s-best-red-carpet-looks-see-photos-through-the-y",
-      "headline": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years - Hollywood Life",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObk51TG5TRHRsZ0x4QVc1REJqeTBBX056RDAxOUhEcG14RXNhdlhsUUl3RTQwTHFobk55YW9jRFVxUHFFejJFN1RPdlUzLW8yVlpPSlNkbGpLZkd0b2RzVHJiQ191Y1BRN2RydW9xWFZOOU9VRW5JdldKNFJ0UzVLY1BQWHdsN0hla0lJOEg0RkdfN1FGd0lxaU56UQ?oc=5"
-        },
-        {
-          "outlet": "W Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGdVhNQW1ldjJUQTBtTE9qdU14VjVPRDVLOXhnajJRNHVNcUNaMHcwR1VnWWVvNnF5SUpYd1VkeXFhWkdLZDU2NmluLTFpMGg2clNacTYyWGJtQUwwUEZaWGZhYlJSNk9JelhkZDI2cw?oc=5"
-        },
-        {
-          "outlet": "The Zoe Report",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16WjEyWHV3a0h0SGNHajdzQWt6MEcwdXdqSUgtQVdmMkN0TzNncTVGS3ZVUWJOMmhMNjBzSUkwSXNiVmJfU3FXdUI5SnhhUzBjOGdlcFZ3Q21aTW9TLTh1Q3lNbXpvMy1RckhtRllUUjlfUQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPME1TTkY5SVVPUlVOSkZqTy1sQ1ZLMGpRdDFnT1luWmU3WDY1akhzbW1KTFdJNklXdXhYamkzakdvTzlESnNsWGI1eVZrajE2UVNhT3NQR190d3FnVHF3TDdBTnR6bUpGd3JWRWxXTUI3SnQ3aGhULUVfdUNQdmhZYmhZSFJlRjZodHY3QWpzdk1mWXNDUE9CMnNDRVA1NzZYdVQyNlNyVQ?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFBFR2dGdjhJNUFMV0lHdWF3UzhSOEdGZU9pcmx5N2p1di0wT0VGeG16cjhRdXk3U0Z0Sm1ab3RqR2FzQ0hVdXBqYV9NNExxd1daQXA1WmVkZ2o4QXhHWUZsczcwRXJNMDAzNEdWekxlUzl0SjFEWE1zcW9xeGNLVzEtaTJQblJMczBJYWYzbGltU0l2ODYxY19jdXdlUDNxaEZkQ2V0dXZPNlB4b3Bpelh3?oc=5"
-        },
-        {
-          "outlet": "Hollywood Life",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sUXZSOVo4REVQZXpyT05heFc2Uk1QMXZQanRnQ3BaaGdyRlpzaU5ER0w2M0dRc1RYR3JsbVFmSHZRLTUybFBxT2M2SmVidGlhZGxqTXY5cGl4bnd3NU5QcndWMFE0aHJIeE92aVVFWmNRX3Rl0gF6QVVfeXFMTkZkUzZtMHZ0NUp1U0RENWc0OGM5Sko2ZG1iNk5EUFZ5emU4bGhpbXplcjZtam9CNmlNX1kwamFvRlM4QW54a1NwQW1sSW9hN18tZHMyQ0F0QkRTWnZ0bGVidTVxU3BKald5ZFVMTjhhU0dzNXVLVDBVZXc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnpoc09UR2tzeXVZRmJHUktsWjhHVGVYc1ptNVN6a2JIWC1UZVpFMWRTQUFaWHljNHM4WEktZ1p2UC1jUWdVSnI1X0xtSnFpMDZCTl9FdTM2TVFJcURjanNidks4d0ZmS2NBTGMyd1A1MExzWkNkRk9XdGpNdjFZZHFIckhFQ1dvcjBJbk9NaG5EQk0?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnFNSVloSllkUUFHRnFxTkNXLUNzWnlOZFA0ZmZkLUs1MkpWOVhfUXZnT2RwcExKTEl6VkNIamYxR3hBaERMQkVSQjFvNXd1UFdhSGJTRzJaOF9sX1FvaEx3emhRcGZjcUdJU2hNaVBDMlA1TkV0VjN1dl9SSFNETEdSeVBKWnJpQTBmQ2NUNV9SYk1jZUh6WUgtSFU1dXV5RWVDbFpnM01uUGs?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmdVOHFwU0ZSUXR0ZnFJUVpES2Z3VVhqUTNNdFpXMllGcFVlbk1IUjExRTR4VnFJbzVQNklQanNSZFhRaGJ4OFBqRW52RUlRbks4dGMwY19RNHhQclMxcFBJaFdUaFBDaDl4dU1yTGJPRTJlOGRjbkpVY2JJcThPTGk0TEdzTlBwWWNZcEFsZ0dNc0hSUEJKQzF5UQ?oc=5"
-        }
-      ],
-      "source_count": 5,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "30 Dec 2026, 07:15 PM IST",
-      "brief": "Alison Brie’s Best Red Carpet Looks: See Photos Through the Years. Covered by 5 outlets, including Yahoo and W Magazine.",
-      "image": "images/alison-brie-s-best-red-carpet-looks-see-photos-through-the-y.jpg",
       "image_kind": "photo",
-      "image_credit": ""
+      "image_credit": "Vogue"
     },
     {
       "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
@@ -460,7 +455,17 @@
         {
           "outlet": "news.sbs.co.kr",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNFlUTkg2dTA1V1lqdG40T2RfM1M3YzF1aXBYWUFHVENRUFlEUzd4MHVnS1p5alFJZFVGM01XdzB3bVFXc3AzUzFGOFFoamxNQ21BeVY4ellGYThudXI5aDE3M1VFVFA3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSEswdjJJZHZ5SEVCYjRSc0N0RDNQVE5hRXFHeTlqLUM5YkFuWE1TS0xnZkdlQ0ltUFJjX0lGdnl6LUNpb0pKZ3ZzVUM1TlNWbzMxTDhFYWNoencxT1VheGJ1bXZpZw?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lVEhObU1YMWhDdFVHanhzbTF6eVlEWXhfUFRoNzlVSlBwSUpjNUJkTEtsVzhNemlJVmJFS3JIMko2MmNieUlXcHdGV0E1Nk92aDMycw?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zRGFnWTU3YU14bDkwdktyUkhzTmZHX3p1aXpGRE50TDhDNzdFX21YTEZ4X29PcmNBYlctMXhTYWFGNFZNQ0JMUVZHd0ZqV3JvTEg3cGhKM0RiZUJfQlAxQWh4QXM1QQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -493,9 +498,9 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MM0VhMHc3c29kU0JZZUF0QzI2U0VBQ1ZNWjFRSUcwMTQ4bmt3emxGZUtqQXBSWUFRU2ZqTnpWV044d0pEMXBIRjJnc2gyRmJpc1ZYMXNzaVF1Z1l0Zlk4aUZTZ2I3d2FOZUtqZkZOSkFyNXk0N3J3bw?oc=5"
         },
         {
-          "outlet": "news.sbs.co.kr",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LSEswdjJJZHZ5SEVCYjRSc0N0RDNQVE5hRXFHeTlqLUM5YkFuWE1TS0xnZkdlQ0ltUFJjX0lGdnl6LUNpb0pKZ3ZzVUM1TlNWbzMxTDhFYWNoencxT1VheGJ1bXZpZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2QxTnVKVVBGRDVtb2NsNUF6UGd4QzRXby11Q3pBZ2RVbkRMZjZmenBCcXZoWTY3Tk1Vc2IyazRmV1h6dGZjSWVxXzIwMjR0QWkxdnNUOUxkNHNHa2NHbHo2aW1EOFFhaUZHbVV3OHZzOVBzV2owQ0dvb3V0R2did0kydTdzN1NRTHZkU3Q0ZkhFZ25GS2NIVFE5QQ?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -569,11 +574,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5TWU3STFGWXV6RThuVU02VEEwMUhjaVloalBFOG9mWWJqZWg2T1g4OFl2dmlBOUtmNnhCSDlBRmVCTHJJblJ0bnhkajdLMFROb2dndTVCMlk4dGhjTUFjWGE0WE1tWHlRU1VWOTVlQldxU3M?oc=5"
         },
         {
@@ -635,6 +635,11 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mVFlVck4ybXNXS0VURGRtOXZ2dEZydmxFbVdzNlBhRkRub3BqM0hldDh4ZDBnZUNQeE9VYkYyODVvQ2N5X0ktYk02bUVBWHRNSXhhWW43R2c2RjYyRHZ0ZEtXOWZKY2RYdmlnZXZwNE9IdXNkX21IbDZR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1McEVFTHdvYXdXLUplYzZ6LW56cThKbDh6aW1TNHFNRHJzUThhbGVOOWtjMWcwMDZDWXFLaHREeVFsZnJQLTEtWWl3ZUNnTDdLNnVEampudVFkNlFpbk9GeUZHYW9oYzBnNGEtRDZyUFZGM2loNDFocFhiV3E?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
