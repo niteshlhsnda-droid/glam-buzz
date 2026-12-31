@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 22:11 UTC",
+  "generated_at": "2026-12-31 22:41 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:17 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:17 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 77,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 83,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 4.2,
+      "newest_age_hours": 4.7,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:30 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 03:30 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 03:37 AM IST",
+      "newest_ist": "01 Jan 2027, 04:06 AM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:22 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 02:56 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "01 Jan 2027, 04:05 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 30.2,
+      "newest_age_hours": 30.7,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:58 AM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:43 AM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 02:03 AM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "01 Jan 2027, 02:42 AM IST",
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -135,33 +135,64 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 6.7,
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:53 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 03:41 AM IST",
-  "story_count": 10,
+  "generated_at_ist": "01 Jan 2027, 04:11 AM IST",
+  "story_count": 11,
   "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
+    "red-carpet": 4,
     "celebrity-style": 4,
-    "red-carpet": 3,
     "editorial": 1,
     "beauty": 1,
     "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp",
+      "headline": "Rita Ora and Taika Waititi have shared so many cute red carpet moments (Video) - Bellingham Herald",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US+UK",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Bellingham Herald",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZUjdhUDYwcDhJRU9Gc3VSTnc1UDdXZVItWERFWXZGenFoTUFyNFJNenpKSnVCZVJ1Tkd1VnQ2VzNuVDZRWktvMC1VeTlTRmVxYjhMenBiZDVZbncxUGF2bGdPSkdsamVxUUZuQnM1ZnpZbFZaX1JR?oc=5"
+        },
+        {
+          "outlet": "Modesto Bee",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ITzY5S0xrdXNGemU2Yy0wSWwtd2Nvd1NIUjYtbEd4VXJQdWNkVkg2TnJxbmFsQ2ZILURvYlFQdzBEaE5INzdhMXZrLWdMRFRVdlBGUHhhZFBrU2VuY2E1c002cm5JQnV1cUE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 03:17 AM IST",
+      "brief": "Rita Ora and Taika Waititi have shared so many cute red carpet moments (Video). Covered by Bellingham Herald and Modesto Bee.",
+      "image": "images/rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp.jpg",
+      "image_kind": "placeholder"
+    },
     {
       "id": "how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter",
       "headline": "How to Style a V-Neck Sweater Like Fashion Experts in Winter 2027",
@@ -242,9 +273,9 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdxeUNqb3ZXOUh3QWdFcENjR1RLaWtmNXZOb3RCTU9xbUVpN2MtUVluSklqbWRkR1JRZTNvZFJnX0hURV8tUUVlYXRJVE53THFtRzhBUlhRbkd0OWxEUDBVVHlOOC1lYjY0cW03SDhWVnpmcVItei1SRzhfbU1qWjZoTQ?oc=5"
         },
         {
-          "outlet": "스포츠조선",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3p1S1lBZVJhWklSWG8wVDRlWUtqd0s4eXVCM0xaZ2ZSMzdWT0QyR3Q1NG1aZ2R5azUyWTdwcVhhbm1KYjB4RE1MZzV1X2p3VUR0MHNGU2E5WHF0NTBmU2RjTFloUnZMSmhqdGlZdWZpbGpsUDd1OFFVRTJMWG0tS3dpcw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -319,11 +350,6 @@
         {
           "outlet": "news.sbs.co.kr",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDSERzOTlhTkxnclFhZXdoN0JNdDlTUHRnakQ1eUZPUlA2RUxlSmRXRlU0RldoaUZZV21fNWJwVnBiNUhQUl9Kd0hRRWVSTm9JS1RtLWxZdF9ualQ3WTdfTWxyZnhwcnVhX0E?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
         },
         {
@@ -382,11 +408,6 @@
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
-        },
-        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
@@ -394,7 +415,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmxTZmdndGhERlowTkpNS0VidWJpajhVYWRpRUl0a0dfTUE4TGoxYkhRX3hBUmlnUXFHanFjVUFWLXNqWUFJUDlSU25Sc1dlb2Z1X2Fsc2RQaGlrQlNXeTVFWTMtVDdwN3FaMDJua2FUQVcydUR5SE1nSHpzelF6R096UjEwOEhzTmFZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2SE9YdW5pRkYtSVFTYW9OanNBcnRJaXNrckxlV1UycmIwdEFmd04zZnhONjNRc0NpamdaNEZXOTZPd1pWRE9TYWNNTVJFRTJydWFhdVBHNVhmYUJFRWtFaW9DeWM0Q0ZRT0xYZUQ5ZDViQjkwZjRR?oc=5"
         }
       ],
       "source_count": 10,
@@ -427,11 +448,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -549,11 +565,11 @@
           "url": "https://www.glamour.com/story/lipstick-trends-2027"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 11:34 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 6 outlets, including Yahoo and IMDb.",
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 5 outlets, including Yahoo and British Vogue.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -587,7 +603,8 @@
       "published_at_ist": "31 Dec 2026, 08:00 PM IST",
       "brief": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top. Covered by AOL.ca and AOL.co.uk.",
       "image": "images/mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
