@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-31 18:05 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — US Fashion Week"
-  ],
+  "generated_at": "2026-12-31 18:35 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "31 Dec 2026, 11:58 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -19,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:00 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "31 Dec 2026, 11:58 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 78,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "31 Dec 2026, 11:28 PM IST",
+      "newest_age_hours": 0.6,
+      "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 83,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 03:26 PM IST",
-      "newest_age_hours": 8.1,
+      "newest_ist": "31 Dec 2026, 11:28 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -46,8 +44,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:21 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "31 Dec 2026, 11:58 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -55,8 +53,8 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:21 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "31 Dec 2026, 11:58 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:32 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 12:03 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 10:30 PM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -91,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:58 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_ist": "31 Dec 2026, 11:54 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 26.1,
+      "newest_age_hours": 26.6,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 10:44 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "31 Dec 2026, 11:06 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -127,132 +125,43 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:49 PM IST",
-      "newest_age_hours": 1.8,
+      "newest_ist": "31 Dec 2026, 11:30 PM IST",
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 22,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 16,
+      "items": 17,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:58 PM IST",
-      "newest_age_hours": 8.6,
+      "newest_age_hours": 9.1,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 11:35 PM IST",
-  "story_count": 10,
-  "us_count": 6,
-  "uk_count": 1,
-  "us_uk_count": 3,
+  "generated_at_ist": "01 Jan 2027, 12:05 AM IST",
+  "story_count": 9,
+  "us_count": 7,
+  "uk_count": 0,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 3,
-    "celebrity-style": 3,
+    "red-carpet": 2,
     "editorial": 2,
     "beauty": 1,
+    "celebrity-style": 3,
     "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
-    {
-      "id": "simone-ashley-ruled-the-red-carpet-in-vintage-fashion-in-202",
-      "headline": "Simone Ashley Ruled the Red Carpet in Vintage Fashion in 2026 - Red Carpet Fashion Awards",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnZhQzlrRTA0Z2JLOHQ2akxsRUwxT05pWXBuaTNLaGVBOC1kY3FjNUJWd3lZay00WGduYW5IMnZyQ2lzenJadXZ0UmtLTUxaa0FVdzFScHZjRkRHTnFuU0xLczFoYkpqSmV0dXFUVjVpWVY2NEo4bEo2M0JXWS0wZ2pzTDNLWGU3aFNLLVhRR3ZqLWxMZ2lZUmlpeTJMUU41VG10dkg2VGN5TXJFamUxSXlYVWJyYUl4eTJhc2R2VE8?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE93Vml0anBxaGlxSzR5eklLVkFUd192MmVHUkFiZzhDbF9PelpwMm5DUmdFRkgxS29fNjFsMW9SWkFyWkdsR2Y5VFdWVzJ5bWY0M1h0ZkZJM2VTVkhxbi1Yb2tqTm5WcUpjS1lJdTU5eVphR09xRGg2SnZNb045VHUwVHVUZWF2azhWMHdBTC1aLW1uWHpWejBacw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGRvdmlRUU1uVTRYM2VkN09vWWlMY1lYRUhVek9nVHRYUXhTN1BqaWNFVEI3UVdYYkU5LXA1WFpwQWJXRTNmT1ZUQllNQjN1Ukh0S1ZLeXk4MzJ2T2dsRjlVY0xIWHFFaFRhVHpYM2FNWlp2cmVfVS1tS1hhdUJINE95akY4UXVqUnk0d2I1OEJQVjdIT3pUaENmMnctYlpIU2EyaTdzeXhSVGZiamZkT01iblFxSXc?oc=5"
-        },
-        {
-          "outlet": "Te Ao Māori News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTS1Nai1ZcTZ5Q1BqLTI1TnlNU0NqalpJRVk5Tll4Zmo5d1dvVGhmeWd1SWEzdXZCS1FIN3ZaaThHWjJaZ1VGM19GOWNUaWdJTFliTmF3U1Rrdm1hTEFwRUJSY3B0VHZqZF9jOGdjSGNhMjBLMksxMkQ2a0pELXVveXJKRmpPQ3dSWnd5M1hETmI4TnVNekhUWDlVdw?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 09:58 PM IST",
-      "brief": "Simone Ashley Ruled the Red Carpet in Vintage Fashion in 2026. Covered by Red Carpet Fashion Awards and Te Ao Māori News.",
-      "image": "images/simone-ashley-ruled-the-red-carpet-in-vintage-fashion-in-202.jpg",
-      "image_kind": "placeholder",
-      "image_credit": ""
-    },
-    {
-      "id": "kylie-jenner-steps-out-in-black-minidress-and-matching-glove",
-      "headline": "Kylie Jenner Steps Out in Black Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet - People.com",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "celebrity-style",
-      "topics": [
-        "celebrity-style"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Marie Claire",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXJpR09ZWmtlWGt3WENXSkZ1Yy1QRGFNU252Nzl1UVZsZDA0ZEdfdF9RUW9yMHprMkV3MUxsVUZwMzJrRS1meFpFcy1WNXJoclFPYmZHT2dDVks4UzdoVm96LXRkVHBlaTFnaU50REdEX1NwNmJfbTJ4ZUJfN1RKbVlnM0kyMndwS3ppcmU5bTJESFBSZzdudjZsSldaMUhZWFBBUHZrQmI4S2hWWFNUcGIzbVZURlZRUVBV?oc=5"
-        },
-        {
-          "outlet": "Harper's Bazaar",
-          "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74817305/kylie-jenner-timothee-chalamet-matching-pink-ski-suits-aspen-colorado-photos/"
-        },
-        {
-          "outlet": "People.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0U5NE1EcnF5SFcxN1Yyb2JvajVkc1J3cUtobFBtNklsWllPQTNjcmdCeFRxNzc0UGNkTjIwTmhIWE83cUw3NmVPYjQ1Q3ZTanBGNDNucnZ4LTlLTmVpcW9zVGxodmNEOVRWX3hRbW1hZ3l4cWJEbVV5UUNXdFJEMTFFQ3E3aGxLeDh1MXF4Zw?oc=5"
-        },
-        {
-          "outlet": "Page Six",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHg4R0xNT3dDQXU1UWlPLVcxdkRfWFA0ZFV2QW43Y1pEb0V3bS13U0IzSzdlWmdyYlVmMUJYdmxXZEhUdDU3QkhtMkFzdWh0NUxZYU5MaWRIbTZScnYyMUV1RFZLZ3VwQ1NMalQzbVdpaWxXRExUNFhyT3VZWnc0RVRmYVNPNVdIcWRlTDY0a081RDhkSXpvV01SbWVJcWpmZldHS1dTQUFIa3UxOXF6VUpFTnN2d2FWazl2QXJR?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 09:33 PM IST",
-      "brief": "Kylie Jenner Steps Out in Black Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet. Covered by 4 outlets, including Marie Claire and Harper's Bazaar.",
-      "image": "images/kylie-jenner-steps-out-in-black-minidress-and-matching-glove.jpg",
-      "image_kind": "photo",
-      "image_credit": "Harper's Bazaar"
-    },
     {
       "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
       "headline": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet | KStarTrend - Howl.Link",
@@ -268,12 +177,22 @@
         {
           "outlet": "WWD",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
         },
         {
           "outlet": "Vogue",
@@ -306,29 +225,44 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOdzQ3VjZKcElqU2FHUXR0ODRfZXk3eHBSc2tOTGdXSGZXdmdic2hhX0tZWWhGRUpRS0p0akRnVWFkY3JZQkZhbVhoNXZqNHBES2VoSA?oc=5"
         },
         {
-          "outlet": "매일경제",
+          "outlet": "Chosunbiz",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUWEtWnJBNy1YR0dpTElQM0loNzNieVRXc21tMzFQMlhHNU5QSkhuczNhZDNHZ1cwT3dFY24xTWc4ZVBYMGNZM3BJUjJ4T1k0Sy1RLQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclNBQzdteFFhci05RklSZzcyUlhMT3VqXy1maFhuQ0ZoTTQwRTFNU0xfMkNCWmxmUnhDWV9nWGdhQ3dsOWlrTHpEVHMxSnBBM1NoZDAxWlRLYUVHMDlMWVpTbl8xMUowQ3lNV3haWGFVYzV5NklPUFpTa3BmX0VORUtCWHY1MHNm0gGcAUFVX3lxTE1lcjdYU21wdFJzVmg2T2JGeDVrbFFLZzZSUVpaQkZjZllVczFvMnREaGVNc29ZZnZoZFltYkhLLUVZWERaZ1YtSGQ1Vko1aTlsYXQtWVdhaE1rdjJOeU5CcmxfY1BhV2VCeUtXTkk4YlEtNmtwQWpoLWVldXVVR0lXZ09Ga1U4YkxQSVVTVkt4Mm80VW5rSDE4TElKZg?oc=5"
         },
         {
-          "outlet": "스포츠조선",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3YTk5Z3pFVl9LVmJrMXNIUFllcjVTTzVmOWxkS0hQMjVaRERDVlYzRDQ3eFJmVlpsbEpMTW14cXRLbVppd0RfbnN2U0tORk5JUTYwZw?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZcDdicUFZd1hZQVFzdGR4X1JCLVNSN19Qc0UtNmlpaUQ4UTROMkU5Ui1TcGZ0a3YteTlyVk1yOWZMazNhN3pUUER1R0tJY1dHV0xmOQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
         },
         {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ycENXZURFY0tpMzE4bVZsWUZHR1I0TEhNTXhtVkxWSWUwLUhBbDJ2TGNFb1BrbkRheUZrTDNWZi03Q01yVGdJZjVoUE1DVnNzbDNySg?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU5aUEJNTE5qQ182bFM1LUJQb1pLVXctU18ya2k0LXc1NFJqLWZpZFJDbWF0MFROSFNRazZtekl6RjBrTFFVcEI0OVhFUnRLY2ZLVEQ5QzVGcXNWZEJ4b2RuRkZLRks3N1JBRWxBSDRvdE1xcXNpVzB1djFpeHppY2tUZEk4cFE5cGVFanFfSWpvTVJId3IteTZ3?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGRvdmlRUU1uVTRYM2VkN09vWWlMY1lYRUhVek9nVHRYUXhTN1BqaWNFVEI3UVdYYkU5LXA1WFpwQWJXRTNmT1ZUQllNQjN1Ukh0S1ZLeXk4MzJ2T2dsRjlVY0xIWHFFaFRhVHpYM2FNWlp2cmVfVS1tS1hhdUJINE95akY4UXVqUnk0d2I1OEJQVjdIT3pUaENmMnctYlpIU2EyaTdzeXhSVGZiamZkT01iblFxSXc?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnZhQzlrRTA0Z2JLOHQ2akxsRUwxT05pWXBuaTNLaGVBOC1kY3FjNUJWd3lZay00WGduYW5IMnZyQ2lzenJadXZ0UmtLTUxaa0FVdzFScHZjRkRHTnFuU0xLczFoYkpqSmV0dXFUVjVpWVY2NEo4bEo2M0JXWS0wZ2pzTDNLWGU3aFNLLVhRR3ZqLWxMZ2lZUmlpeTJMUU41VG10dkg2VGN5TXJFamUxSXlYVWJyYUl4eTJhc2R2VE8?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE93Vml0anBxaGlxSzR5eklLVkFUd192MmVHUkFiZzhDbF9PelpwMm5DUmdFRkgxS29fNjFsMW9SWkFyWkdsR2Y5VFdWVzJ5bWY0M1h0ZkZJM2VTVkhxbi1Yb2tqTm5WcUpjS1lJdTU5eVphR09xRGg2SnZNb045VHUwVHVUZWF2azhWMHdBTC1aLW1uWHpWejBacw?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
         },
         {
           "outlet": "Soompi",
@@ -381,34 +315,9 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DOGF4Q1BNQnVjcHJCaEJCenFrT3llOU9sWDZxUTJxSnhUMlhscmpIZEl6YVp5SG1BM05aTXh3Nzl0ZkdxelItLXhLdEFrUUtp?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE95bXRzZENoWHVRMUowQUJhRWVtSFVmVjdKX0txam1BWV9ZQmx2b2l2aXBCMDRJZXhwQ0NhaHBwWjI4RmZYQXAwcUxDdXpzWEJM?oc=5"
-        },
-        {
           "outlet": "조선일보",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTZwVTNQcVNwYkpNeldxNF83S0JLaUtVX3JTcGNwbjBoUDQzUU9Ka3VVX1hFVmxiaW0tbmtJR3VGamFtVTN0bVZCWjRqWF9YcWJyV0dpV1RlREF2QjNqMU1tSXYwUXZaMERqZ3Y1WlV2S1JqVWF5ZTJUWWluUGsxQWdIekhob3NLdm9PeU5R?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclNBQzdteFFhci05RklSZzcyUlhMT3VqXy1maFhuQ0ZoTTQwRTFNU0xfMkNCWmxmUnhDWV9nWGdhQ3dsOWlrTHpEVHMxSnBBM1NoZDAxWlRLYUVHMDlMWVpTbl8xMUowQ3lNV3haWGFVYzV5NklPUFpTa3BmX0VORUtCWHY1MHNm0gGcAUFVX3lxTE1lcjdYU21wdFJzVmg2T2JGeDVrbFFLZzZSUVpaQkZjZllVczFvMnREaGVNc29ZZnZoZFltYkhLLUVZWERaZ1YtSGQ1Vko1aTlsYXQtWVdhaE1rdjJOeU5CcmxfY1BhV2VCeUtXTkk4YlEtNmtwQWpoLWVldXVVR0lXZ09Ga1U4YkxQSVVTVkt4Mm80VW5rSDE4TElKZg?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWd2SWlYakUzTlQtUlV0QVk1RkF5STJzaHlDdkNxOF8xVldFMFcxOEtjR0h3aWFvV1lmaklCeWc3THpfdWNycmh0Vk9wX3NEMjJWNmExS1NieFdiRTJYVC1VSXphSFVYeFUwQXVvNmhKY05sd2xzNkhiU0xxYjVHQXdfMNIBlwFBVV95cUxPZFNsUWE5WU5GaFI3aVNaNWpOS0FtY24zQUpreXgzSFFLVmZBbGhTVkVOVngxUFhZa2lQTUdqOGJPUFc5VEhIdFROQ2JPUW0zVWw3OGo3bkxkZTlMZFBEM1lwVGp6Njd2dFZadlZwT2NXY3B2MVM2OWxVZzJNYzJ5ZmI0UHJOdWRjQ0phVk00dnhfWm43MDJF?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2SE9YdW5pRkYtSVFTYW9OanNBcnRJaXNrckxlV1UycmIwdEFmd04zZnhONjNRc0NpamdaNEZXOTZPd1pWRE9TYWNNTVJFRTJydWFhdVBHNVhmYUJFRWtFaW9DeWM0Q0ZRT0xYZUQ5ZDViQjkwZjRR?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -416,14 +325,19 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdGdrRWd4Y3hqREpZb3V0U0QxY2ZKVHRDc21RNms3elpna2w0VFh2LVozQl9panhVYlA4MVBKQXZjTVJSSGlzUHJnaFFZX1Nhd3I4ZA?oc=5"
         },
         {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWZIb1A0eU9kd3RKM3NpWlJjOFVnQ1NybWsxb3QyejQ4SGZaREpCVG01NFJoN2tid2dkQXFqa1VyWlotYzZvTEdESWM2SUt2WkpwRTVnQXdobjRCSlNqR0tIVDVqOEl6TWNLX0RiamNYNndscEhSTjFlTkw3SE1HamVIUQ?oc=5"
+        },
+        {
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKdWRUa2w0RFB2ZDRrOGpOTjRDY2hobTRlS1ZFZWVra21hVGFjdEk4RVFaVEZPamZiOUNLZUxDYVc2UmhTaEs3cDhDZV9aZlBoS3YzTA?oc=5"
         },
         {
-          "outlet": "매일경제",
+          "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UZ0JfSGlsYTRSRTI5aDZQelFqRnpTLVRTV2RXcXdQaTJMSmpSQ3FGN3FsZ05JXzFHTi1vTDJHRjZIbExIRWZHbjZpclVnLXJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlVSaEc2a2V0RndrR08zWUxvNHRmRDZaeXVCVnRUMWZrdlVvREhxZmJLNW1md0JDLXFpQ0hBbHpKdDl4cmI4X2VRaEh0TkkxSndTcW5mSkxpbTVoVG1yT3V0dHY5VjkydGNUeTRQc2ZUVHlydDQzZjUwRS1LbWRzNTc5RQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -431,9 +345,9 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6R3l6blh6U3pVVXEzSzlyemRsUmt4dXJOUEgtUk9PMEVpMUtXUjkzdGxnSzZLaUZqUmViZThqUC03TmVxTDlKd1JpRTJsbUJyNjFaNA?oc=5"
         },
         {
-          "outlet": "스타뉴스",
+          "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -441,25 +355,20 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyYkNmS19PMC1HQlNMQmJQYzVnT1YwdDAxbmxGMmFwcElZa2ZGeW5pZmFna2hWRWhIVFphd0xmSmZrQzFkZDI4eUdUcnFuYWdXRWpEMA?oc=5"
-        },
-        {
           "outlet": "Howl.Link",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
         },
         {
-          "outlet": "매일경제",
+          "outlet": "Te Ao Māori News",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVEZ3V0Z2b2ZTM1BZd1hoYm45d0ZGYW1JOUdFaHZpZFhNVjd2M3hFSV9Semp0T0JwRFJsYkVhVF9SZHNQU1pHREVxOUtRaTFsSnVHbQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTS1Nai1ZcTZ5Q1BqLTI1TnlNU0NqalpJRVk5Tll4Zmo5d1dvVGhmeWd1SWEzdXZCS1FIN3ZaaThHWjJaZ1VGM19GOWNUaWdJTFliTmF3U1Rrdm1hTEFwRUJSY3B0VHZqZF9jOGdjSGNhMjBLMksxMkQ2a0pELXVveXJKRmpPQ3dSWnd5M1hETmI4TnVNekhUWDlVdw?oc=5"
         }
       ],
       "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 09:11 PM IST",
+      "published_at_ist": "31 Dec 2026, 11:58 PM IST",
       "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 13 outlets, including WWD and Vogue.",
       "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
       "image_kind": "photo",
@@ -477,6 +386,21 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVNhZDFGelhGZGlKdlgtWU5FUmxQT3dTZ1JVLTVFTVdxb1BEZ1pLYVU2eUJ6Uzk0ZVREZHZJYW42cUw1cmh3UEtKdHhtczRIaFFUdFBmeWpuVmx5b3I1M3Z2bWhvOHRucFBjb1JhNGpSMG9vWTh6SkoxdnM2Ukx6ajc0TWtEcFRlSmRRNE1DazFaWTJpV09obTB1b2x3dGp0MGJhZzI3dERhOENMQ0E?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
+        },
         {
           "outlet": "GQ Middle East",
           "type": "news",
@@ -563,11 +487,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOUZWSWVsRW1GLXlVTUczcTg2QTZJZDhibllPb2d1OU1ENVpDYk1kNHRGbjduNW5OWlp1QWFSM1F5aGM2SzloX3hwZlVHWmJCVzMw?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years"
@@ -598,11 +517,11 @@
           "url": "https://www.glamour.com/story/lipstick-trends-2027"
         }
       ],
-      "source_count": 5,
+      "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 08:57 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 5 outlets, including GQ Middle East and British Vogue.",
+      "published_at_ist": "31 Dec 2026, 11:34 PM IST",
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 7 outlets, including Yahoo and IMDb.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -729,6 +648,48 @@
       "image_credit": "Elle"
     },
     {
+      "id": "kylie-jenner-steps-out-in-black-minidress-and-matching-glove",
+      "headline": "Kylie Jenner Steps Out in Black Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet - People.com",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXJpR09ZWmtlWGt3WENXSkZ1Yy1QRGFNU252Nzl1UVZsZDA0ZEdfdF9RUW9yMHprMkV3MUxsVUZwMzJrRS1meFpFcy1WNXJoclFPYmZHT2dDVks4UzdoVm96LXRkVHBlaTFnaU50REdEX1NwNmJfbTJ4ZUJfN1RKbVlnM0kyMndwS3ppcmU5bTJESFBSZzdudjZsSldaMUhZWFBBUHZrQmI4S2hWWFNUcGIzbVZURlZRUVBV?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74817305/kylie-jenner-timothee-chalamet-matching-pink-ski-suits-aspen-colorado-photos/"
+        },
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0U5NE1EcnF5SFcxN1Yyb2JvajVkc1J3cUtobFBtNklsWllPQTNjcmdCeFRxNzc0UGNkTjIwTmhIWE83cUw3NmVPYjQ1Q3ZTanBGNDNucnZ4LTlLTmVpcW9zVGxodmNEOVRWX3hRbW1hZ3l4cWJEbVV5UUNXdFJEMTFFQ3E3aGxLeDh1MXF4Zw?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHg4R0xNT3dDQXU1UWlPLVcxdkRfWFA0ZFV2QW43Y1pEb0V3bS13U0IzSzdlWmdyYlVmMUJYdmxXZEhUdDU3QkhtMkFzdWh0NUxZYU5MaWRIbTZScnYyMUV1RFZLZ3VwQ1NMalQzbVdpaWxXRExUNFhyT3VZWnc0RVRmYVNPNVdIcWRlTDY0a081RDhkSXpvV01SbWVJcWpmZldHS1dTQUFIa3UxOXF6VUpFTnN2d2FWazl2QXJR?oc=5"
+        }
+      ],
+      "source_count": 4,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "31 Dec 2026, 03:32 AM IST",
+      "brief": "Kylie Jenner Steps Out in Black Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet. Covered by 4 outlets, including Marie Claire and Harper's Bazaar.",
+      "image": "images/kylie-jenner-steps-out-in-black-minidress-and-matching-glove.jpg",
+      "image_kind": "photo",
+      "image_credit": "Harper's Bazaar"
+    },
+    {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
       "headline": "6 Skin Care Trends That Will Define 2027, According to Dermatologists and Facialists",
       "summary": "",
@@ -775,7 +736,7 @@
       "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
       "summary": "",
       "date": "2026-12-30",
-      "region": "UK",
+      "region": "US",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -791,6 +752,16 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
         }
       ],
       "source_count": 2,
@@ -799,7 +770,8 @@
       "published_at_ist": "30 Dec 2026, 01:07 PM IST",
       "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by The Lufkin Daily News and FashionNetwork France.",
       "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
