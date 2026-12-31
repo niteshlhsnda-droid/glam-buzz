@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 19:35 UTC",
+  "generated_at": "2026-12-31 20:05 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 100,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 85,
+      "items": 79,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 1.6,
+      "newest_age_hours": 2.1,
       "error": null
     },
     {
@@ -44,17 +44,17 @@
       "ok": true,
       "items": 64,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "01 Jan 2027, 12:51 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_ist": "01 Jan 2027, 12:51 AM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 01:04 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "01 Jan 2027, 01:30 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 01:00 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 01:22 AM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:42 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 27.6,
+      "newest_age_hours": 28.1,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 11:38 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_ist": "01 Jan 2027, 12:45 AM IST",
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:27 AM IST",
+      "newest_ist": "01 Jan 2027, 12:58 AM IST",
       "newest_age_hours": 0.6,
       "error": null
     },
@@ -135,33 +135,70 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 18,
+      "items": 17,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:53 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 01:05 AM IST",
-  "story_count": 9,
-  "us_count": 7,
+  "generated_at_ist": "01 Jan 2027, 01:35 AM IST",
+  "story_count": 10,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
+    "celebrity-style": 4,
     "red-carpet": 2,
     "editorial": 2,
     "beauty": 1,
-    "celebrity-style": 3,
     "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter",
+      "headline": "How to Style a V-Neck Sweater Like Fashion Experts in Winter 2027",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/fashion/shopping/a74771726/how-to-style-animal-print-jeans-outfits/"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74718044/how-to-style-hiking-boots-winter-outfits/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/how-to-style-a-v-neck-sweater"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "01 Jan 2027, 01:22 AM IST",
+      "brief": "How to Style a V-Neck Sweater Like Fashion Experts in Winter 2027. Covered by 3 outlets, including Elle and Harper's Bazaar.",
+      "image_credit": "Elle",
+      "image": "images/how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
       "headline": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet | KStarTrend - Howl.Link",
@@ -232,6 +269,11 @@
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkRfUndvNXBGNjJ3cHZqX0xkOE50QXQ3Z1FFQ2ZXaXhEdGVOVnFRMVpnY0dEdjE3OGxwY2pRN3RfeDhiSXU4WHI1WGI4N2pya2JGVUozZWZDbnJvVE0wYWswczlmMmRMeWFWN0hYa2ZkZFhZTDZhRHVTMzJBc04yclhyclh0anAxRFgxMTNsOWdQRE94b3c?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU5aUEJNTE5qQ182bFM1LUJQb1pLVXctU18ya2k0LXc1NFJqLWZpZFJDbWF0MFROSFNRazZtekl6RjBrTFFVcEI0OVhFUnRLY2ZLVEQ5QzVGcXNWZEJ4b2RuRkZLRks3N1JBRWxBSDRvdE1xcXNpVzB1djFpeHppY2tUZEk4cFE5cGVFanFfSWpvTVJId3IteTZ3?oc=5"
         },
         {
@@ -270,6 +312,11 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlQ1dWdfWVMzOElNS21BSmU4VnJYUVN3Z29zeXVtbndGMjFRaE9pMk4xX3FHQ3V4ZHRYWW9uTjlidENMNkkzTG9kWjVTMGhMMm9BTC1lVWxrbEtkMHZ0ME1sYXFYdUw0VXRMQ3haX1JGajc2VkVMdGNVY29TSjlkakJ0V0w5Y093SC12SkpCSklMeTR0OC1pY2ZQejdtd2N6RmYtaDNsa0hKUDJ2SGYydnlUaklPTWQwVlE?oc=5"
         },
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
+        },
+        {
           "outlet": "조선일보",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFVGYzJnV2lPSDFfRVZmQzVZNmY1YkpjZ1ZnVlQza3hPd1lQYUxod3VzU3VTYkpvMjg4TDVXazZmU2pMWVB2UUpjSEIyWXdFOEVqSFlBWTZSN3FtSkRnQTgxSXFHV1p5REtlOURGLW44aDI3NDJET2JIZzE1bFdjWnZHdHZtMDl4VTd5OGdR?oc=5"
@@ -283,6 +330,11 @@
           "outlet": "Soompi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGJJZHZLRUloN3FhT1dIWmhpeXRyWDZlb2ZOcFVDVURwR01kbzBjVHlkSXdOOXZRSkFBNDRTV2xrQVlyVV9XX3h5azVLcnUtSkUzUjdiOWRGYnZGdVZ0eXpscTBKWld6VzBxYzg2Qmh5OEdEQjdWQmhfU2R4RjI2b3JmNFlPTnlhdjYtdlRHNjJqZXJrcVVsS1FQd0xQNnRPVC0tRFZSWGgyZ2JsMWQtZTBIa1hJT1NrSVNCaUNB?oc=5"
         },
         {
           "outlet": "news.sbs.co.kr",
@@ -335,6 +387,11 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
         },
         {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZndQc0pRY0xHbEtob0p6ZGZoZGwtaVNfWUZvRll0OW9SR05HSnhiM0V4NXVFc2pVYjh4aFVyV3dackN1ZnpSZFEwQ3ZmbXhJTm5JVnh5aWxoQ0NBV2R2ZkF0eDA4dEVGeDBzSi1qRHlab3FTTFRSc0VKVlhRTGlTcWs5ZDRydk1pTHFEV1E1ZnVtRlJ2Yk1Ca2xB?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
@@ -350,21 +407,16 @@
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
         },
         {
-          "outlet": "Te Ao Māori News",
+          "outlet": "WWD",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTS1Nai1ZcTZ5Q1BqLTI1TnlNU0NqalpJRVk5Tll4Zmo5d1dvVGhmeWd1SWEzdXZCS1FIN3ZaaThHWjJaZ1VGM19GOWNUaWdJTFliTmF3U1Rrdm1hTEFwRUJSY3B0VHZqZF9jOGdjSGNhMjBLMksxMkQ2a0pELXVveXJKRmpPQ3dSWnd5M1hETmI4TnVNekhUWDlVdw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2SE9YdW5pRkYtSVFTYW9OanNBcnRJaXNrckxlV1UycmIwdEFmd04zZnhONjNRc0NpamdaNEZXOTZPd1pWRE9TYWNNTVJFRTJydWFhdVBHNVhmYUJFRWtFaW9DeWM0Q0ZRT0xYZUQ5ZDViQjkwZjRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
         }
       ],
-      "source_count": 11,
+      "source_count": 9,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 12:26 AM IST",
-      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 14 outlets, including WWD and Vogue.",
+      "published_at_ist": "01 Jan 2027, 12:51 AM IST",
+      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 12 outlets, including WWD and Vogue.",
       "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -638,10 +690,10 @@
       "image_credit": "Elle"
     },
     {
-      "id": "roy-rogers-fashion-week-collection-kidswear-fall-winter-2026",
-      "headline": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence - FashionNetwork France",
+      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
+      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
       "summary": "",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "region": "US",
       "category": "fashion-week",
       "topics": [
@@ -650,23 +702,43 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Kitsap Sun",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
+        },
+        {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
         },
         {
           "outlet": "The Lufkin Daily News",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 04:15 PM IST",
-      "brief": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence. Covered by FashionNetwork France and The Lufkin Daily News.",
-      "image": "images/roy-rogers-fashion-week-collection-kidswear-fall-winter-2026.jpg",
-      "image_kind": "placeholder"
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "31 Dec 2026, 04:45 AM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by 3 outlets, including Kitsap Sun and FashionNetwork France.",
+      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-steps-out-in-latex-minidress-and-matching-glove",
@@ -707,7 +779,8 @@
       "published_at_ist": "31 Dec 2026, 03:32 AM IST",
       "brief": "Kylie Jenner Steps Out in Latex Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet. Covered by 4 outlets, including Marie Claire and Harper's Bazaar.",
       "image": "images/kylie-jenner-steps-out-in-latex-minidress-and-matching-glove.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
