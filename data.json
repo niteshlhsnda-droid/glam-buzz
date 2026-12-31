@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 10:59 UTC",
+  "generated_at": "2026-12-31 11:29 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:00 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_ist": "31 Dec 2026, 04:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:12 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "31 Dec 2026, 04:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 75,
+      "items": 72,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:50 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 81,
+      "items": 76,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:50 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:27 PM IST",
+      "newest_ist": "31 Dec 2026, 04:57 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:55 AM IST",
-      "newest_age_hours": 14.6,
+      "newest_age_hours": 15.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:30 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 19.0,
+      "newest_age_hours": 19.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 04:28 AM IST",
-      "newest_age_hours": 12.0,
+      "newest_age_hours": 12.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 7.7,
+      "newest_age_hours": 8.2,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -144,18 +144,18 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:58 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 04:29 PM IST",
-  "story_count": 12,
+  "generated_at_ist": "31 Dec 2026, 04:59 PM IST",
+  "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
     "editorial": 2,
+    "red-carpet": 4,
     "fashion-week": 1,
     "celebrity-style": 3,
     "beauty": 1
@@ -163,17 +163,37 @@
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "photo-actor-ahn-eun-jin-walks-kbs-drama-awards-red-carpet-in",
-      "headline": "[Photo] Actor Ahn Eun-jin Walks KBS Drama Awards Red Carpet in Elegant Black - 매일경제",
+      "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
+      "headline": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production - British Vogue",
       "summary": "",
       "date": "2026-12-31",
       "region": "US+UK",
-      "category": "red-carpet",
+      "category": "editorial",
       "topics": [
-        "red-carpet"
+        "editorial"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTZwVTNQcVNwYkpNeldxNF83S0JLaUtVX3JTcGNwbjBoUDQzUU9Ka3VVX1hFVmxiaW0tbmtJR3VGamFtVTN0bVZCWjRqWF9YcWJyV0dpV1RlREF2QjNqMU1tSXYwUXZaMERqZ3Y1WlV2S1JqVWF5ZTJUWWluUGsxQWdIekhob3NLdm9PeU5R?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOclNBQzdteFFhci05RklSZzcyUlhMT3VqXy1maFhuQ0ZoTTQwRTFNU0xfMkNCWmxmUnhDWV9nWGdhQ3dsOWlrTHpEVHMxSnBBM1NoZDAxWlRLYUVHMDlMWVpTbl8xMUowQ3lNV3haWGFVYzV5NklPUFpTa3BmX0VORUtCWHY1MHNm0gGcAUFVX3lxTE1lcjdYU21wdFJzVmg2T2JGeDVrbFFLZzZSUVpaQkZjZllVczFvMnREaGVNc29ZZnZoZFltYkhLLUVZWERaZ1YtSGQ1Vko1aTlsYXQtWVdhaE1rdjJOeU5CcmxfY1BhV2VCeUtXTkk4YlEtNmtwQWpoLWVldXVVR0lXZ09Ga1U4YkxQSVVTVkt4Mm80VW5rSDE4TElKZg?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKdWRUa2w0RFB2ZDRrOGpOTjRDY2hobTRlS1ZFZWVra21hVGFjdEk4RVFaVEZPamZiOUNLZUxDYVc2UmhTaEs3cDhDZV9aZlBoS3YzTA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6R3l6blh6U3pVVXEzSzlyemRsUmt4dXJOUEgtUk9PMEVpMUtXUjkzdGxnSzZLaUZqUmViZThqUC03TmVxTDlKd1JpRTJsbUJyNjFaNA?oc=5"
+        },
         {
           "outlet": "스타뉴스",
           "type": "news",
@@ -185,9 +205,14 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
         },
         {
-          "outlet": "스타뉴스",
+          "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XNmZsNHRpdWF4MXZjTFVaZDlqWlViODVfOGd6cDRVSUc4Sk51bTA2aUhPNkhXa1VVODBfdEszbEEwZGM5NktSZFo2dnctVV94bE5pV2hlZG9Vb2N1NjZWX25UX2pKdFpUMmVEYmx3b3NfNnlHSThoZg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdxeUNqb3ZXOUh3QWdFcENjR1RLaWtmNXZOb3RCTU9xbUVpN2MtUVluSklqbWRkR1JRZTNvZFJnX0hURV8tUUVlYXRJVE53THFtRzhBUlhRbkd0OWxEUDBVVHlOOC1lYjY0cW03SDhWVnpmcVItei1SRzhfbU1qWjZoTQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3p1S1lBZVJhWklSWG8wVDRlWUtqd0s4eXVCM0xaZ2ZSMzdWT0QyR3Q1NG1aZ2R5azUyWTdwcVhhbm1KYjB4RE1MZzV1X2p3VUR0MHNGU2E5WHF0NTBmU2RjTFloUnZMSmhqdGlZdWZpbGpsUDd1OFFVRTJMWG0tS3dpcw?oc=5"
         },
         {
           "outlet": "스포츠조선",
@@ -207,32 +232,7 @@
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tdFFtbW9EcmlhTnlicHdzdUN2QnVFUEtGM0o1RWVEZ0U0amFzYlhUc21IbGp0S2NJNk4zSUU4RVctT2FnSWcwVG9hb1BWaWlV?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZbmVJQmgxb2lESHJ1bGZrTm0tQVVmcHRGYklIUUpjZmkyV2ktUmo4MHNYTWdlaEtZeng2UEVUVUdteWs5VHNKaHJJTmNZV3JWcGo3cXZtMEZ6Skp4N3dramU2NGVmSERndmdHUER0VzZXVFJpX1ZBVg?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNVFY3VmhOUFJieWNjemh5ZjZlWFBtQWE4VXB6cDgwSzZtSGJzdXlDSy1jMTBHMGNEd05Mbmdfa3RxQlNHWFg0aGFfeXAxb25k?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Va2d3WDdqcm1WMExHY2Uxal9kX0pIdC1nclJaLXA3T3dmRzAxTFpxbVp3cmg0a0Q5cE80bE1YM3UwUGpBUXUwWDJyNFBKTlBUNlk1UHB1ZFVnVGhLNzRET3dBTmNlVTBzdzQzUVhWRzczaXlRLXpLMg?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qRXMzNlJxTEVzbkR5SVAwaUZlZ1I4V0dYQXRKaFZSSGt1UUh3UWNFdHhXbkJvczNwdFpxQ3BPc1c5YVhxVk4yNlJmc1VhTDFGalUxX3ZyNy1YS3FYUHJwbmJSVzFtdlZISGh3Tjl2V2Jud2paUGxaZQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DclV5RFVtT0Z3Z1RURnJ2WVRTWGdfa0o0Y2hWcnBFc29YS1dQdjFaNzJkTGd0WkVtLVVERzVuRW1yT0tBdzJXaGNYbmhYSEZn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtcHdTcXdYb3doeF9YZF9sUk4yMEFuY1E0MzI2R2oyNi1jX3JkUUFOSHVKV3V5bjJ1c0VVUHRHQmNIdFFtYXBwS0M3dXhvRU55?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -242,12 +242,17 @@
         {
           "outlet": "매일경제",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82ZDNCa0JSV1FMVWNheW5td1J6TUVLb0ZLc2NsWXRqVFU1YThGUy16VElPZGc4RU8xMTloQjlocTNKcFdJbWFLWG9XUDY4RzV0U1ZaWA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HUHBwRDI2ZFJCYUdiSVhxWEVrSnVocmxJWG5NU1ZUYXd4bzZ3R2ZVRXBIdVZabVkxa29qdjZqVXlwUEo5dTNpSTdyOGJqdV9R?oc=5"
         },
         {
-          "outlet": "스포츠조선",
+          "outlet": "스타뉴스",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3p1S1lBZVJhWklSWG8wVDRlWUtqd0s4eXVCM0xaZ2ZSMzdWT0QyR3Q1NG1aZ2R5azUyWTdwcVhhbm1KYjB4RE1MZzV1X2p3VUR0MHNGU2E5WHF0NTBmU2RjTFloUnZMSmhqdGlZdWZpbGpsUDd1OFFVRTJMWG0tS3dpcw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16c1dRY3d4aDY0TkpfVVQ0SVFqYld2LUpvb1Q1UW9wUTNZT0FZeS03QUFTTVkwZXE2VFNvM25aODlSaFJfUzdfbFZHeG1XcUlhVE5fOC05YV8xN0NjUHZIblRPOUhNVjM3SGNsa2Q3VmpJZ2dodGxqTQ?oc=5"
         },
         {
           "outlet": "스타뉴스",
@@ -255,70 +260,44 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sUVJPNFk3eWVqMVAxNXU1SXFEWDlqa1MyMTNFSk5RU3hLNnp3SDROdnRwcVNSNERTVnRRYnF3M205QkZpNDhKby16N1lDQTM3UzdzN3FhRlJocHNoZDBqNFVNZXlKS042TlQ2U25RTzVHMXE2MUE5LQ?oc=5"
         },
         {
-          "outlet": "조선일보",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2MyQmVPVExYR21jdUNBZHlNazFRemt4MzlpYXpNOGlWUzdNemVEVE9aNGFZRm9FSE54Rzg0bXpLTmQ0dDEyVmhKekUyOXdEYnhzYmF6cXpuUWhpUTAwbHkwUnhVbGZUU2xSU18zRmVMbld4SzlzSjhONmprbnFIVUQ4b2RmVHhCZUhHRzRn?oc=5"
+          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
         },
         {
-          "outlet": "조선일보",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUttZ3Q1Ym9lUUpSOWJqQXYxczZHOUYwMS10LXRIdGVKVXpKYU9HQW9mVTRKeEh5WDRKUnFqb0k0VVZMdHFmeVVPOTVEUFZpM21IMFdOWmk5SzBLemx3aUgyenlHTktYNjZPNWVLUmJyejhOMl8zUFNRNnpVSjZEQ3R1TXVlVEcxQi1iLXlR?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjFiMDVPR1hHMnc0bWVabVpCVjE4V2MtQ1JKUzdKdmhTME5BdTEyTG1VSVJNNWpvaVFYbTRXeFB4ZWt6dUgxOUlZc0dlYXlxelVsYjBMRnFXelNBcEhfNVNod3lLNFI4bnNDRlY2OEljVEVQUXZ1Q0E2SndnQWZGaWZDRHpxejhlNjVZYURR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVGNHcXpSRkJyRFBXSWVQT3RpX1pfSk1CYWhvV1liSXJfbk1sQkF5U3BHdTNwal9GRk9TQ3A4dDl5QzZ1TG15V1c5U2lvN3BKTmFlQkV0WmRqeVNmZU9lWUFLTzlkZmNZR05GWXRtVktiSVI3VjJDYg?oc=5"
         },
         {
           "outlet": "Chosunbiz",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc1d5UjZVdU9JMjNabE01emhGcUd5T1ZRRkVjX2JsZHlVN3gxWDR1TjRkQWc0UkpOV2FwREpfZDQxbkVPR2YyMnRKNXlWR1RsN2FuWGtBbllkbVNJMmp1bDMwQUlPd3Y3QkJEMlN0R0xaZnQ1Y1M0UWZkOFdiMGZOMllKd9IBlwFBVV95cUxOX01iaHIxLVBqeF8wd3RKWEQ4VDVDMTZRc0xyVkh5Z2tNQjYyMWdleDljSlM4cHYtVkRIY0JJRDc2STNxckJhQ09haUROMm5MWFFuVnVsR0N3SFJ3bjh0Vmc4ZVM2UXF1djFlWGdGeTJTNnhiLVdGSElnd1ZoUmV1Vm9RbEJGT2V5bkctTGxYdWVjTDl4VDA4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWd2SWlYakUzTlQtUlV0QVk1RkF5STJzaHlDdkNxOF8xVldFMFcxOEtjR0h3aWFvV1lmaklCeWc3THpfdWNycmh0Vk9wX3NEMjJWNmExS1NieFdiRTJYVC1VSXphSFVYeFUwQXVvNmhKY05sd2xzNkhiU0xxYjVHQXdfMNIBlwFBVV95cUxPZFNsUWE5WU5GaFI3aVNaNWpOS0FtY24zQUpreXgzSFFLVmZBbGhTVkVOVngxUFhZa2lQTUdqOGJPUFc5VEhIdFROQ2JPUW0zVWw3OGo3bkxkZTlMZFBEM1lwVGp6Njd2dFZadlZwT2NXY3B2MVM2OWxVZzJNYzJ5ZmI0UHJOdWRjQ0phVk00dnhfWm43MDJF?oc=5"
         },
         {
-          "outlet": "조선일보",
+          "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnROVDRiR3ZmckdYazdCcEdLNFlkUVp1UWpjSEdnZWF5WkV3R3VsS2ZIVjc3MWVJVHVIa0JSRVZxd24xbUdod2xwUVhPbDk4YXMzbzRlcTBJaU40RFNWQVUxaERnVVBrbFJsamhfVjdEU3FWWjFBWWhtLXZwVWF2S043ZXFUWFNhYmhIZnRR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 04:00 PM IST",
-      "brief": "[Photo] Actor Ahn Eun-jin Walks KBS Drama Awards Red Carpet in Elegant Black - 매일경제. Covered by 5 outlets, including 스타뉴스 and 스포츠조선.",
-      "image": "images/photo-actor-ahn-eun-jin-walks-kbs-drama-awards-red-carpet-in.jpg",
-      "image_kind": "placeholder"
-    },
-    {
-      "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
-      "headline": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production - British Vogue",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UZ0JfSGlsYTRSRTI5aDZQelFqRnpTLVRTV2RXcXdQaTJMSmpSQ3FGN3FsZ05JXzFHTi1vTDJHRjZIbExIRWZHbjZpclVnLXJB?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ycENXZURFY0tpMzE4bVZsWUZHR1I0TEhNTXhtVkxWSWUwLUhBbDJ2TGNFb1BrbkRheUZrTDNWZi03Q01yVGdJZjVoUE1DVnNzbDNySg?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdG1XcVZPaExFSk9UaDRGQ1RQcGE1Sm5GaWEzdWQyVDM0OVc1QjRVaktyS2FiaG1OYmJqLTdNR0IydFBjQWR6eWY3dDJ5Vms5YnhwcEt2b3gxSzR0Q3VOaGZhZUM2cEw5WVppS2c1b3JYRUFPR0lzZU1GSnEyZFY0cw?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWZJSTZNMksxMkZITWh5MU1FaWxMQzQxNEFXclY1SzhpMEl3SmVQa0hCTHloWGVYVUZBT29BRmRla0o5SVktbGMyaGlVZTR2aV9hbjFyc25sMVpwZm5IM2FWVkNFYW5kdXdmVENxTUhZQU0xM1owRmNNaFNCTUh1SUhrTnc?oc=5"
+        },
         {
           "outlet": "GQ Middle East",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43a1g1OWVuZ00xbTlVcFZDd25SZF9CRlM0MzJ6d0VFN3hna2IyV3poVjJLZ2pzaHZYamduZTQxMjgzdFM2Q1RkY0JETEt5S0hkanJaM18wc2NCVndFOUlpRDFqWEx6WkZpYnU3VTJIX2E?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdPNkQyMjRCNHFsMHN5M29oVTNaNDZhbHV1VGdQRlZXdWNsUkNkdWtfQjhCNksxaFNLYWE0NDNuMFFSUjBkdmpBMGRWVHlLSWdtMWpwOEtWaWhYWk5WSWdlZXdtdjFOeFlkVGc5bHNhZllYb0xfamNHeE5jeThJSXJhNUxqaWhlX3owNEV1SWpabWNBQ3R0NjBwRlF2ekQwTU0tdmo2UklLenJJQXZB?oc=5"
-        },
-        {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNF9EVEtXdmVTeGRsTkJKSmJ5dHhDZXphN3J2cXNCdEhkdm9LWkF5YXZucGtxWGdaWk5kXzc5TFpQWE5kMW9HemQ5aWtIZFVHRzRxR3NBd1l1WHl1REpCZk1NZ3diZ05iRUc4cmhTYUZFdlJQc0VQb1drWUg2TEZ3MUVHUnh5cW1qdk82UURucjktaUFFc0QtbWVuMUkwcnJIWTdSamxHUFNKUkZGajE4?oc=5"
-        },
-        {
-          "outlet": "BN Style",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXgzOTJxMDlmc3BiQk1acDRGSGNzSURzRWRCRkpsNFZ4V2NyNlJhbmJvdFl4ODZjcGVWMTVUMjRTY1VFbGhkb0gzcWFRT0czTkt1dW1ISVhOM09zUnF4M2t5cVlpNjdSOHpjc3A4b2YybFhsTFp3bWpOdnZMY1RiVVBR?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -331,19 +310,14 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLW5GRDZ6SFFVbm9BNF9oQjlPV2tBb1o1UGs5YlpkSlVnUlh2WU1PRG5NaVRFaVlWSFlqQUU2c1hwWU11blBuNU4tc3dhZUtQTmpydGctZFhPWVk1TjY4MW5hMV9hWmtnUGR3R21zYllncEVxdktqN2hsc3RZNHFtM2x6N3FRbGpwMUEwMVJxWHpaQQ?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkhLS0pYWDV3RWJsNXRfdjIzRkJiUm9pRVpGbVFFalpFeWlFX2plenVRTXFZYmRzT1VucVF5YmVsdUhGVTJDNHdzNV9WNlZjODktYkI4MUxRVGRpcXNwQkxjSDdPM3JNWnU0Y0Q0U0RGZ2h2dDl2RUxRM2dPZlVXOWoyVUxBVnBjaVk3alhZcnk?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTV1MXZ3a0pOTExrTERZcUg0ajkzbGtvWWRPUHM1RlNOZC1CajltUkxPN0lSVGhRcExXazhydXhrZ1FlSWk4S1d6Vm9WZDU4QlJVNEx3WEpYVy1CZGhHNVAzaFJGR0JSZVlZQ0luUlNyVGdfX3dkdUJJQVVQS1VjRXhDU3VFcmxaUURoNmVfLUN2N2dwZzBucGFFVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQlE3T2xKVmNYM1VYclpLRE1aSUx2aEpON3BpTklfWkVaYWc1UE9mNTdLVTU4eDlBMGM5TlI5M2hRemJzZHpySVM1eEVZckxnNm9TQ2dTZFJ4VEp4eEdaQ3UzcTRycnZr?oc=5"
         },
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQlE3T2xKVmNYM1VYclpLRE1aSUx2aEpON3BpTklfWkVaYWc1UE9mNTdLVTU4eDlBMGM5TlI5M2hRemJzZHpySVM1eEVZckxnNm9TQ2dTZFJ4VEp4eEdaQ3UzcTRycnZr?oc=5"
+          "url": "https://www.vogue.com/article/best-sleepwear-brands"
         },
         {
           "outlet": "Vogue",
@@ -419,15 +393,21 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSlZVNHRzcFhxTXV0LUlpdmNjNjRYWEd3Rlp0UWpxNXRKcmNncGI2X0pqUTVaaHFoR0JsdlRGb1NMbXNGS04wVXg0b2ZCMmJTUTdUQUMySDVaU2hqV3pWNW9wQkp3V3RG?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years"
         }
       ],
       "source_count": 7,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 01:27 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 7 outlets, including GQ Middle East and Yahoo.",
+      "published_at_ist": "31 Dec 2026, 04:33 PM IST",
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 10 outlets, including 조선일보 and Chosunbiz.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "law-roach-reveals-the-surprisingly-low-rate-zendaya-pays-him",
