@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 20:05 UTC",
+  "generated_at": "2026-12-31 20:35 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "01 Jan 2027, 12:55 AM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:26 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_ist": "01 Jan 2027, 12:55 AM IST",
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 75,
+      "items": 79,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 79,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 11:28 PM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:51 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:51 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 01:30 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 02:03 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:22 AM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:42 AM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "01 Jan 2027, 01:48 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 28.1,
+      "newest_age_hours": 28.6,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 5.1,
+      "newest_ist": "01 Jan 2027, 01:58 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:45 AM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:58 AM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -135,28 +135,28 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:53 AM IST",
-      "newest_age_hours": 0.7,
+      "newest_age_hours": 1.2,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 01:35 AM IST",
-  "story_count": 10,
-  "us_count": 8,
+  "generated_at_ist": "01 Jan 2027, 02:05 AM IST",
+  "story_count": 9,
+  "us_count": 7,
   "uk_count": 0,
   "us_uk_count": 2,
   "category_counts": {
     "celebrity-style": 4,
     "red-carpet": 2,
-    "editorial": 2,
+    "editorial": 1,
     "beauty": 1,
     "fashion-week": 1
   },
@@ -195,9 +195,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 01:22 AM IST",
       "brief": "How to Style a V-Neck Sweater Like Fashion Experts in Winter 2027. Covered by 3 outlets, including Elle and Harper's Bazaar.",
-      "image_credit": "Elle",
       "image": "images/how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Elle"
     },
     {
       "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
@@ -257,14 +257,14 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3p1S1lBZVJhWklSWG8wVDRlWUtqd0s4eXVCM0xaZ2ZSMzdWT0QyR3Q1NG1aZ2R5azUyWTdwcVhhbm1KYjB4RE1MZzV1X2p3VUR0MHNGU2E5WHF0NTBmU2RjTFloUnZMSmhqdGlZdWZpbGpsUDd1OFFVRTJMWG0tS3dpcw?oc=5"
         },
         {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmFBYnJ6empoYzl6MVdSRmlUblc1UVNOa1JVR011VXpXWG1RSmtsTDRaMUNxb2JKNGlkTzcwdmQtQ2w0UkY3SEczOXdwclBNSzhVaWJxX1dRT3JjYjRnN3JoSFBYcm5KTGVXOTlKdGhjaEdnTkZjbTBzWm1JTTd3ZjJhQQ?oc=5"
-        },
-        {
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmFBYnJ6empoYzl6MVdSRmlUblc1UVNOa1JVR011VXpXWG1RSmtsTDRaMUNxb2JKNGlkTzcwdmQtQ2w0UkY3SEczOXdwclBNSzhVaWJxX1dRT3JjYjRnN3JoSFBYcm5KTGVXOTlKdGhjaEdnTkZjbTBzWm1JTTd3ZjJhQQ?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -397,11 +397,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOdzQ3VjZKcElqU2FHUXR0ODRfZXk3eHBSc2tOTGdXSGZXdmdic2hhX0tZWWhGRUpRS0p0akRnVWFkY3JZQkZhbVhoNXZqNHBES2VoSA?oc=5"
-        },
-        {
           "outlet": "Howl.Link",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
@@ -410,13 +405,18 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2SE9YdW5pRkYtSVFTYW9OanNBcnRJaXNrckxlV1UycmIwdEFmd04zZnhONjNRc0NpamdaNEZXOTZPd1pWRE9TYWNNTVJFRTJydWFhdVBHNVhmYUJFRWtFaW9DeWM0Q0ZRT0xYZUQ5ZDViQjkwZjRR?oc=5"
         }
       ],
-      "source_count": 9,
+      "source_count": 10,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 12:51 AM IST",
-      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 12 outlets, including WWD and Vogue.",
+      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 13 outlets, including WWD and Vogue.",
       "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -442,11 +442,6 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
-        },
-        {
-          "outlet": "GQ Middle East",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43a1g1OWVuZ00xbTlVcFZDd25SZF9CRlM0MzJ6d0VFN3hna2IyV3poVjJLZ2pzaHZYamduZTQxMjgzdFM2Q1RkY0JETEt5S0hkanJaM18wc2NCVndFOUlpRDFqWEx6WkZpYnU3VTJIX2E?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -559,11 +554,11 @@
           "url": "https://www.glamour.com/story/lipstick-trends-2027"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 11:34 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 6 outlets, including Yahoo and GQ Middle East.",
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 5 outlets, including Yahoo and British Vogue.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -606,58 +601,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "from-celebrity-row-to-the-podium-the-sports-style-moments-th",
-      "headline": "From Celebrity Row to the Podium: The Sports Style Moments That Defined 2026 - EUPHORIA. Magazine",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ncVhYUU5ial91Y09adGk3TkdrVnVrWlhvTnhDTUtsSWNBWVYxeUtxV1BPS3NUOFZqQTZKZkw5bm51WDk5M0xRaG1HTUtUek5renhxZmpUbGV1N1QwZzNsZC1MS0FlbkxqUTlRRGVhWFB2cG1iZVYzMg?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aXzFNNDBEZFdyQ255dEtZaTdoajlsYW4zZHJPNExGR1N0TGtEcUEycFNSX0ppQkcyenotczgyTERYbEFvWGdLTjN4azRCaTFxUHhKSkJkS0dWbU1FZmczN0Ffc0oxVXVyWmZhMlZHYzM?oc=5"
-        },
-        {
-          "outlet": "EUPHORIA. Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcjNaNm01STM0dFZDQ1JwWndWTHNVcFVLRjFsRGJuWlFPRmVWQ19FQVhNQ3VDUFA5U3N1Rm1zcE1nWXRiMTJtX015eUxRLXBRU2l0dVpUNVJfcjBZcHFGMXNaUmVoWTNLeE92LUVHWHhzOGNWdkZPRlM4T2pWYzlDU0ZIZFVzc1pPQjZmdHFNYlB6S0kxMGpINXQ4amNxamVJSkR4ejI2ZlZ1aklmbkpaRGVWZ0h0ZUM0VUZ4MkZKei04eU1a?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 06:30 PM IST",
-      "brief": "From Celebrity Row to the Podium: The Sports Style Moments That Defined 2026. Covered by Vogue and EUPHORIA. Magazine.",
-      "image": "images/from-celebrity-row-to-the-podium-the-sports-style-moments-th.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "sweaters-and-jeans-are-a-classic-pairing-here-s-how-to-style",
       "headline": "Sweaters and Jeans Are a Classic Pairing—Here’s How to Style Them in 2027",
       "summary": "",
@@ -690,10 +633,10 @@
       "image_credit": "Elle"
     },
     {
-      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
-      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
+      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
+      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
       "summary": "",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "region": "US",
       "category": "fashion-week",
       "topics": [
@@ -702,24 +645,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
-        },
-        {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
         },
         {
           "outlet": "The Lufkin Daily News",
@@ -732,12 +660,12 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 04:45 AM IST",
-      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by 3 outlets, including Kitsap Sun and FashionNetwork France.",
-      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 04:15 PM IST",
+      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by FashionNetwork France and The Lufkin Daily News.",
+      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
       "image_kind": "photo"
     },
     {
