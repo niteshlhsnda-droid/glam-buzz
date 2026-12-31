@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 15:59 UTC",
+  "generated_at": "2026-12-31 16:29 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:11 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -18,43 +18,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:11 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 81,
+      "items": 77,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:15 PM IST",
-      "newest_age_hours": 5.2,
+      "newest_ist": "31 Dec 2026, 02:50 PM IST",
+      "newest_age_hours": 7.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 83,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:15 PM IST",
-      "newest_age_hours": 5.2,
+      "newest_ist": "31 Dec 2026, 07:03 PM IST",
+      "newest_age_hours": 2.9,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:17 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 64,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:17 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:23 PM IST",
+      "newest_ist": "31 Dec 2026, 09:55 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:07 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_ist": "31 Dec 2026, 09:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:08 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_ist": "31 Dec 2026, 09:58 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 24.0,
+      "newest_age_hours": 24.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_age_hours": 1.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -125,8 +125,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 08:34 PM IST",
-      "newest_age_hours": 0.9,
+      "newest_ist": "31 Dec 2026, 08:59 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -135,20 +135,20 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:58 PM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 09:29 PM IST",
+  "generated_at_ist": "31 Dec 2026, 09:59 PM IST",
   "story_count": 9,
   "us_count": 7,
   "uk_count": 0,
@@ -227,17 +227,17 @@
         {
           "outlet": "매일경제",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZcDdicUFZd1hZQVFzdGR4X1JCLVNSN19Qc0UtNmlpaUQ4UTROMkU5Ui1TcGZ0a3YteTlyVk1yOWZMazNhN3pUUER1R0tJY1dHV0xmOQ?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82ZDNCa0JSV1FMVWNheW5td1J6TUVLb0ZLc2NsWXRqVFU1YThGUy16VElPZGc4RU8xMTloQjlocTNKcFdJbWFLWG9XUDY4RzV0U1ZaWA?oc=5"
         },
         {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZcDdicUFZd1hZQVFzdGR4X1JCLVNSN19Qc0UtNmlpaUQ4UTROMkU5Ui1TcGZ0a3YteTlyVk1yOWZMazNhN3pUUER1R0tJY1dHV0xmOQ?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -273,6 +273,11 @@
           "outlet": "Soompi",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDSERzOTlhTkxnclFhZXdoN0JNdDlTUHRnakQ1eUZPUlA2RUxlSmRXRlU0RldoaUZZV21fNWJwVnBiNUhQUl9Kd0hRRWVSTm9JS1RtLWxZdF9ualQ3WTdfTWxyZnhwcnVhX0E?oc=5"
         },
         {
           "outlet": "news.sbs.co.kr",
@@ -391,6 +396,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWZJSTZNMksxMkZITWh5MU1FaWxMQzQxNEFXclY1SzhpMEl3SmVQa0hCTHloWGVYVUZBT29BRmRla0o5SVktbGMyaGlVZTR2aV9hbjFyc25sMVpwZm5IM2FWVkNFYW5kdXdmVENxTUhZQU0xM1owRmNNaFNCTUh1SUhrTnc?oc=5"
+        },
         {
           "outlet": "GQ Middle East",
           "type": "news",
@@ -520,18 +530,13 @@
           "outlet": "Glamour",
           "type": "news",
           "url": "https://www.glamour.com/story/lipstick-trends-2027"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/2027-makeup-trends"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 08:57 PM IST",
-      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 5 outlets, including GQ Middle East and British Vogue.",
+      "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 6 outlets, including IMDb and GQ Middle East.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -663,10 +668,10 @@
       "image_credit": "Elle"
     },
     {
-      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
-      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
+      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
+      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
       "summary": "",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "region": "US",
       "category": "fashion-week",
       "topics": [
@@ -675,9 +680,24 @@
       "is_trailer_launch": false,
       "sources": [
         {
+          "outlet": "Kitsap Sun",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
+        },
+        {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
         },
         {
           "outlet": "The Lufkin Daily News",
@@ -688,26 +708,15 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
         }
       ],
       "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 04:15 PM IST",
-      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by 3 outlets, including FashionNetwork France and The Lufkin Daily News.",
-      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "published_at_ist": "31 Dec 2026, 04:45 AM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by 3 outlets, including Kitsap Sun and FashionNetwork France.",
+      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "kylie-jenner-steps-out-in-latex-minidress-and-matching-glove",
