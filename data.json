@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 13:59 UTC",
+  "generated_at": "2026-12-31 14:29 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 07:28 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 07:28 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -26,17 +26,17 @@
       "ok": true,
       "items": 73,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:15 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_ist": "31 Dec 2026, 02:50 PM IST",
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 77,
+      "items": 73,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 04:15 PM IST",
-      "newest_age_hours": 3.2,
+      "newest_ist": "31 Dec 2026, 02:50 PM IST",
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 65,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 07:10 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 07:10 PM IST",
-      "newest_age_hours": 0.3,
+      "newest_age_hours": 0.8,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 07:27 PM IST",
+      "newest_ist": "31 Dec 2026, 07:58 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -71,8 +71,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "31 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -80,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 01:55 AM IST",
-      "newest_age_hours": 17.6,
+      "newest_ist": "31 Dec 2026, 07:55 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -89,8 +89,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 07:16 PM IST",
-      "newest_age_hours": 0.2,
+      "newest_ist": "31 Dec 2026, 07:30 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 22.0,
+      "newest_age_hours": 22.5,
       "error": null
     },
     {
@@ -107,8 +107,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 06:30 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "31 Dec 2026, 07:33 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -116,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 05:36 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_ist": "31 Dec 2026, 07:00 PM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -126,42 +126,79 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 06:05 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 21,
+      "items": 20,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 12:30 PM IST",
-      "newest_age_hours": 7.0,
+      "newest_age_hours": 7.5,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 16,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 02:58 PM IST",
-      "newest_age_hours": 4.5,
+      "newest_age_hours": 5.0,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 07:29 PM IST",
-  "story_count": 12,
+  "generated_at_ist": "31 Dec 2026, 07:59 PM IST",
+  "story_count": 11,
   "us_count": 9,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 3,
+    "beauty": 1,
+    "red-carpet": 2,
     "editorial": 2,
     "celebrity-style": 5,
-    "fashion-week": 1,
-    "beauty": 1
+    "fashion-week": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
+      "headline": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/beauty/hair/a74666760/best-beauty-treatments-2026-editors-picks/"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026"
+        },
+        {
+          "outlet": "Fashionista",
+          "type": "news",
+          "url": "https://fashionista.com/2026/12/fashionista-editors-best-purchases-december-2026"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 07:30 PM IST",
+      "brief": "The 14 Best Beauty Products Fashionista Editors Tried in December. Covered by Elle and Fashionista.",
+      "image_credit": "Elle",
+      "image": "images/the-14-best-beauty-products-fashionista-editors-tried-in-dec.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
       "headline": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet | KStarTrend - Howl.Link",
@@ -232,7 +269,22 @@
         {
           "outlet": "매일경제",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdGdrRWd4Y3hqREpZb3V0U0QxY2ZKVHRDc21RNms3elpna2w0VFh2LVozQl9panhVYlA4MVBKQXZjTVJSSGlzUHJnaFFZX1Nhd3I4ZA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Wdm9vQTlpdTc5a0kyaU1Rc1VQRlNBWmVpLWFhOTh2TGNZbDFPcWh0eUZ1NS1zSDFmNnNuYjhKbDh4bEtmUDBZOTAxMnI5aHZa?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKdWRUa2w0RFB2ZDRrOGpOTjRDY2hobTRlS1ZFZWVra21hVGFjdEk4RVFaVEZPamZiOUNLZUxDYVc2UmhTaEs3cDhDZV9aZlBoS3YzTA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QS1Y2SWNxRUJ4LVJxN25UNlJIc2xtQkdVeEFrcFBYWXNaR3hMSnpBSnM1Z2VYdzIwLVdmRElLQXZuc3FzTUhYZzZOSVlpZDdI?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -287,6 +339,11 @@
         {
           "outlet": "매일경제",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyYkNmS19PMC1HQlNMQmJQYzVnT1YwdDAxbmxGMmFwcElZa2ZGeW5pZmFna2hWRWhIVFphd0xmSmZrQzFkZDI4eUdUcnFuYWdXRWpEMA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUWEtWnJBNy1YR0dpTElQM0loNzNieVRXc21tMzFQMlhHNU5QSkhuczNhZDNHZ1cwT3dFY24xTWc4ZVBYMGNZM3BJUjJ4T1k0Sy1RLQ?oc=5"
         },
         {
@@ -298,6 +355,16 @@
           "outlet": "매일경제",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82ZDNCa0JSV1FMVWNheW5td1J6TUVLb0ZLc2NsWXRqVFU1YThGUy16VElPZGc4RU8xMTloQjlocTNKcFdJbWFLWG9XUDY4RzV0U1ZaWA?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVEZ3V0Z2b2ZTM1BZd1hoYm45d0ZGYW1JOUdFaHZpZFhNVjd2M3hFSV9Semp0T0JwRFJsYkVhVF9SZHNQU1pHREVxOUtRaTFsSnVHbQ?oc=5"
+        },
+        {
+          "outlet": "매일경제",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IbjFHQ3A1NnBLVTZoVzc1aE5zbHRmT2hDd2J4Qjl0V3p1WFE3cmRNaWJRWjZvd3NzcGhlSjlZaWg5N2JnemFIN2tSRDYwc0lPQnBFcQ?oc=5"
         },
         {
           "outlet": "Howl.Link",
@@ -313,11 +380,6 @@
           "outlet": "스타뉴스",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16c1dRY3d4aDY0TkpfVVQ0SVFqYld2LUpvb1Q1UW9wUTNZT0FZeS03QUFTTVkwZXE2VFNvM25aODlSaFJfUzdfbFZHeG1XcUlhVE5fOC05YV8xN0NjUHZIblRPOUhNVjM3SGNsa2Q3VmpJZ2dodGxqTQ?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kWVBSc1hMbEtfSmVCcC1CNGxCejJ0TFJaZ2hfR1pPRnExQ1ozN2VxMWZJUjZ0dHpTVVZzWXpTSlIzSm84LXlHNHBNT0JlZ3k4Z3drVzM5blVzdmR6Z0ctM1VONjVRaTB2dEwwazkxVDBvaUk4T3FFbA?oc=5"
         },
         {
           "outlet": "매일경제",
@@ -345,11 +407,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qeWg0M3BYNmJKQmd4SGtMVE1ja0FOZ29jZ1UtTW5zVmxNTUlhTklQX1JkYzJSVkNudnlYX1FNbUl2SjJWS0dDUGJoRGlaNVJSWEgwbm85cjRTR2RiWHJNMUszUzNkSFY5MFE?oc=5"
         },
         {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DOGF4Q1BNQnVjcHJCaEJCenFrT3llOU9sWDZxUTJxSnhUMlhscmpIZEl6YVp5SG1BM05aTXh3Nzl0ZkdxelItLXhLdEFrUUtp?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVGNHcXpSRkJyRFBXSWVQT3RpX1pfSk1CYWhvV1liSXJfbk1sQkF5U3BHdTNwal9GRk9TQ3A4dDl5QzZ1TG15V1c5U2lvN3BKTmFlQkV0WmRqeVNmZU9lWUFLTzlkZmNZR05GWXRtVktiSVI3VjJDYg?oc=5"
@@ -360,9 +417,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 07:28 PM IST",
       "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 12 outlets, including Soompi and 조선일보.",
-      "image_credit": "Vogue",
       "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Vogue"
     },
     {
       "id": "from-celebrity-row-to-the-podium-the-sports-style-moments-th",
@@ -471,6 +528,11 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40ZWNRUlpSc0EwSlJFUXhZdXlWYUV2a0swaTBGRy1SMTdkcFRzR2ZxMHMzbnpUYnhMalpLaE1PMk5wcTNUVmRUMWw3VkJzdHByQXM1bUI0bjNKMG5iV3lIbXJYcXVmWUl6OXc?oc=5"
         },
         {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlp1cjFqYXJBS1k4bFNSTkQ4eUE2ZG9hSEUxb1owV3ZnQk1KMHJ6US13bUZMNGE4N1dlN050TWsyLTlGNjc2eFlQbzlTQnV2ZG41UG1XWDJPYWp2ZHpYbzhqeXd3MmdNNjZEU0gzY0tRZGlkN3VWNXFnNlltaG5wM1czYm16eWxacFEyTWtiMDFJdw?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwQlE3T2xKVmNYM1VYclpLRE1aSUx2aEpON3BpTklfWkVaYWc1UE9mNTdLVTU4eDlBMGM5TlI5M2hRemJzZHpySVM1eEVZckxnNm9TQ2dTZFJ4VEp4eEdaQ3UzcTRycnZr?oc=5"
@@ -488,6 +550,21 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85YVpmMDVta1FHYXNSY3JNVV82ZTRiN1hROEtXS1hDcVNQYzNha212a3BIZUtRYU9YcHU3Tndld1hlTE1pMENHWEVPWEw2Zlo1ZVFteUhFaEIwWjcyZnNKMjNFc1FnNE9yLUVzNi02X2xrZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOV9ZV2RLTVUxbmNQTEFPUmpXLVVCSUg3UnJsRFBSTXFfcXNoNnVyNjctcWVpeVh3YVoxdmdMYkdrVmg0UGhyeFZfLXc0WUpXZnVSeERncWt5ektoclRTd29n?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tdDVTcTF2V3FtazIwSEd2MzFSSERHQTVHYzBkOGkydjZtTjhvNlBReG5SOFRaSzNtM1BqekZYOWR6QVNEQnlUcXVEa2xSTnpKRU1DLTZ3?oc=5"
         },
         {
@@ -498,7 +575,7 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSlZVNHRzcFhxTXV0LUlpdmNjNjRYWEd3Rlp0UWpxNXRKcmNncGI2X0pqUTVaaHFoR0JsdlRGb1NMbXNGS04wVXg0b2ZCMmJTUTdUQUMySDVaU2hqV3pWNW9wQkp3V3RG?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -536,26 +613,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucGpVWGxXb0Nud2hCMGRXM1g5S1ZXcmV4Y3VNcE81UWxBT2JjZ245NnhRWFl5UWtWSkFrTk1nVzJ1bVJzWktGVHlDcEFFZ2t2Ukh6Wkl4MFRhcVZPV2tMQXRzalNseXJHaUE?oc=5"
         },
         {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85YVpmMDVta1FHYXNSY3JNVV82ZTRiN1hROEtXS1hDcVNQYzNha212a3BIZUtRYU9YcHU3Tndld1hlTE1pMENHWEVPWEw2Zlo1ZVFteUhFaEIwWjcyZnNKMjNFc1FnNE9yLUVzNi02X2xrZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOV9ZV2RLTVUxbmNQTEFPUmpXLVVCSUg3UnJsRFBSTXFfcXNoNnVyNjctcWVpeVh3YVoxdmdMYkdrVmg0UGhyeFZfLXc0WUpXZnVSeERncWt5ektoclRTd29n?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSlZVNHRzcFhxTXV0LUlpdmNjNjRYWEd3Rlp0UWpxNXRKcmNncGI2X0pqUTVaaHFoR0JsdlRGb1NMbXNGS04wVXg0b2ZCMmJTUTdUQUMySDVaU2hqV3pWNW9wQkp3V3RG?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years"
@@ -567,90 +624,6 @@
       "published_at_ist": "31 Dec 2026, 04:30 PM IST",
       "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 3 outlets, including GQ Middle East and British Vogue.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
-      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
-        },
-        {
-          "outlet": "The Lufkin Daily News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 04:15 PM IST",
-      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by FashionNetwork France and The Lufkin Daily News.",
-      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o",
-      "headline": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFM2QUpESXIzbFNqbm0wMjIyTGFQd3I3MmlyRVJlbUFZdGtFV0VfOHV4Y1ZEel91U21xeFM3c0hMZXhTSmx5TjlRa19WcmYtYi1UWG1RaVFwOXR3UTNNWjBvZW94NVpkTmpWWktabVpLU1lEQ0hFWkJQaTBKbXE3YUVPUkFheUduUWItMzdubWlBbkc3Z1ZOU1oxcmNObFhNdGJzZWN0MHFFdlJLNDR4VnVB?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 11:30 AM IST",
-      "brief": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026. Covered by WWD and Vogue.",
-      "image": "images/smoky-eyes-and-sleek-ponytails-the-best-royal-beauty-looks-o.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
@@ -791,38 +764,6 @@
       "image_credit": ""
     },
     {
-      "id": "the-best-hair-products-for-women-over-50-according-to-hair-e",
-      "headline": "The Best Hair Products for Women Over 50, According to Hair Experts",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US",
-      "category": "beauty",
-      "topics": [
-        "beauty"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/hair/a74746786/best-mature-hair-products-for-women-over-50/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-hair-color-ideas"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "30 Dec 2026, 06:30 PM IST",
-      "brief": "The Best Hair Products for Women Over 50, According to Hair Experts. Covered by Elle and Glamour.",
-      "image": "images/the-best-hair-products-for-women-over-50-according-to-hair-e.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "zendaya-s-stylist-law-roach-reveals-how-much-dune-actress-re",
       "headline": "Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’ - Page Six",
       "summary": "",
@@ -851,6 +792,53 @@
       "published_at_ist": "30 Dec 2026, 03:30 PM IST",
       "brief": "Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’. Covered by Yahoo Lifestyle Canada and Page Six.",
       "image": "images/zendaya-s-stylist-law-roach-reveals-how-much-dune-actress-re.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
+      "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Lufkin Daily News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NVk9Ib2dtblJLWnZGVTBtRFdqVkxEdy00bkJFYUZKbmFHQkdKbGRtZFl0N18yTDMzY29GR3hDVGd5RTduMFktOG9FcTBjVnVBVkpLdDRoSHE4Ql9KSjJRMzVCV0oxWTdya1hlTzBsMGVHNTdpN0ZF?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVFwODFac0pEamJMVlZrUVVYU2xYMk9ZS2J5ZWw4bloyMzVQaHhQd2JaYjFQYWFzay1kMDFDNVNlLWhtYy1pb3ZSc2NfbWt1czFSanhmcmxDVGxEUkJKSEFTWnVWYi00QWwwRV8xdU4wbElEUjRlX212Y0JKeEwtRnJR?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 01:07 PM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by The Lufkin Daily News and FashionNetwork France.",
+      "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
