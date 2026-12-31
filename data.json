@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 05:29 UTC",
+  "generated_at": "2026-12-31 05:59 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 10:36 AM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 68,
+      "items": 67,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:13 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 73,
+      "items": 74,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:13 AM IST",
-      "newest_age_hours": 2.8,
+      "newest_age_hours": 3.3,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 06:20 AM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 06:20 AM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 10:56 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "31 Dec 2026, 11:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 03:30 AM IST",
-      "newest_age_hours": 7.5,
+      "newest_age_hours": 8.0,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 01:55 AM IST",
-      "newest_age_hours": 9.1,
+      "newest_age_hours": 9.6,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 10:31 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 13.5,
+      "newest_age_hours": 14.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 04:28 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 03:33 AM IST",
-      "newest_age_hours": 7.4,
+      "newest_age_hours": 7.9,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:45 AM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 07:56 PM IST",
-      "newest_age_hours": 15.0,
+      "newest_age_hours": 15.5,
       "error": null
     },
     {
@@ -144,24 +144,56 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:40 AM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     }
   ],
-  "generated_at_ist": "31 Dec 2026, 10:59 AM IST",
-  "story_count": 10,
-  "us_count": 7,
+  "generated_at_ist": "31 Dec 2026, 11:29 AM IST",
+  "story_count": 11,
+  "us_count": 8,
   "uk_count": 0,
   "us_uk_count": 3,
   "category_counts": {
+    "red-carpet": 5,
     "fashion-week": 1,
     "celebrity-style": 2,
-    "red-carpet": 4,
     "editorial": 2,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
+    {
+      "id": "wwd-to-debut-red-carpet-on-rodeo-drive-pop-up-ahead-of-golde",
+      "headline": "WWD to Debut Red Carpet on Rodeo Drive Pop-Up Ahead of Golden Globes Weekend - Yahoo",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONm5VNFdDZmQ3SFVaNWhKWHVQdnBGQ2Y1Y3BuT2lCOXM5WF9QNXRwSWNxMVBmdXFQd1lJZ18yR0s5WWxZUXoxb0l3S0YtSi1uOFBycmszdzN2ZHJDVl9PWHItNkhHTTdXS1V1X0hITC1XYWdVUGhZQWZTVV9MblRjLVg5NEhhb0FLYmhwOXFMM0JoaUR2MnZJejdkR0UzYmFzNWxhdkdzcw?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/fashion-news/fashion-features/wwd-ed-carpet-on-rodeo-drive-popup-golden-globes-weekend-1239515963/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 10:31 AM IST",
+      "brief": "WWD to Debut Red Carpet on Rodeo Drive Pop-Up Ahead of Golden Globes Weekend. Covered by Yahoo and WWD.",
+      "image_credit": "WWD",
+      "image": "images/wwd-to-debut-red-carpet-on-rodeo-drive-pop-up-ahead-of-golde.jpg",
+      "image_kind": "photo"
+    },
     {
       "id": "michelle-helene-fashion-week-collection-womenswear-fall-wint",
       "headline": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York - FashionNetwork France",
@@ -175,9 +207,9 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "El Paso Times",
+          "outlet": "Democrat and Chronicle",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSFlDYUJZOUMyMV9PclA5MlFIUWpLQ2pObU9NaEZmbW5fc3VEWEpwNFo3S0JPOVltdGpJZjd2TzlhcVF6dHRKOHhaTnhCck5ZNzBUN1BCb1Z2aXNfWENmaVF4SF9SVHZFSkQ4aGJHbXJSZi1ZYlNyVXJ2LU9wUWJhczN4NmZUNFFZdGpSZXhHcVZ0NVZZX3lBa3ZYTldwMUZVOHNuWHVQeHpGYVQ0RVBTSGpjcHFYaHY0TnVhVEJ4aEZHNWtnNnEyNnNQOXBlY3d1?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSkN5SGoxTG5RVDJpblpCbWlqaFJHcGM4NWtZWDR0XzYwMGl3ZFVCSDJoM09uckhPWDdCdEZHVGRSV3Eyai1CcWJmUF9uRjVNR2JnZzZjakF3WWxaQWpsbWFrQkhhZVVfQUpVY0s2a2pVck8zbThiei1CeVFySTJhM3RoMkxzOV9VY1owS3lEeWZIM2ZXRm1INmpuYVExczYwekk0eVFMUi0xTkNGZnlfVERzTXhGUmZoWGlVbVdQRHBiNDlHLV96bDRBWDRGOFp4NUt2S0dZcG9xYkQ5?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -198,6 +230,11 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92R3QxM1I1RTdsTnVxVjQteWFaTmRZa2RkVlVEcUdSUVBoRWFTSWwzYkNuSjVkZ29KMmx6Yks4SkJSQlM0c1Y5TmxMS05uRXgtYXpCRndsYWtudU12VDFBMmNHYzhtWmYxMkFwM3dDaWMwZkQ0bmRDbDB3?oc=5"
+        },
+        {
+          "outlet": "The Journal News | lohud.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUS1FWXR3cWdjZURDb3lrNjJjS2l0a1IzRDhrRUdUM0VtVFVGOVJSY2ZoNmplbklCLUR5bDV5NDRQenFoN2JobVJZMjN3NEROZWZPTnozcHRldXd3bXJYTGVYLWtiS1RyTW9PZ0o2OWc4eXhJT3U5dGU1M2VmWUFTYWJ4NTVYNGN5bWQ0Xy1ZSHhiekdEYjRpZElkTFQ1OGRnTWpGbi1helhMRno4QlZUM2EyUXZLLW15LW5jY1Z0S3daYkhLd3o1Rg?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -267,7 +304,7 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZk1WZVVFZG9NQ1BNeE9mN2Z4VXZCdHF4aWJaZjhURUs4OTFyOXlyOWJQOXd6RHRDeXJHNy1hby1oMDdmMEFEM1FJM0RQOXU1eEtXTHBjWmxNeTlKaGZ5QU1oOHZuN2tLV0ZuN3lvY1RBdWt2a0JIQg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xbDhKeTdrT0dSSUxwUlFZeXZsOC1UQjdkWlIzSEJKUkRveG00ZG9XeU9TdnAxZzlBOG0zdDY1Zmo3TzEySk5fV05XRGVabGx0NnRzbG45NGdWd1lOZVVodGp2LVIydERITlUxWERTR1BiOU9PTjBrQw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -365,11 +402,11 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVVBuR2NKVDdhTzU5VWhCVjhLcjI2VGNqa1M4OXM1emxERllGQk1DOGFMMU5id1JHOHZna2l3Z3VKV3NLSDgzdzhPNWRQVGZwUjlVaW5oZVNycnQtOXpUTXRLcUtiQUNkS0dKS2VkWEVLMjdST0ZIdmpfTHRxcWhIZWxZQzU?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 04:58 AM IST",
-      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by 3 outlets, including El Paso Times and FashionNetwork France.",
+      "published_at_ist": "31 Dec 2026, 04:49 AM IST",
+      "brief": "Michelle Helene - Fashion Week - Collection - Womenswear - Fall-Winter 2016/2017 - New York. Covered by 4 outlets, including Democrat and Chronicle and FashionNetwork France.",
       "image": "images/michelle-helene-fashion-week-collection-womenswear-fall-wint.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -590,9 +627,9 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1lKWEFFdGEwRUJ5ZEtMR2g5OGctWERmTlpfZVFGYjNTQkhfMDJiSXlaTFFPbEkyOEptNVg5VjBZMlhDU1BUMFdKUjg0Z09DeXN6WTJ0TVMtRnp0RHlHU3ZZUnJEczR4VjJNYzBORHFuUXFYLTdIcHJGUDVscnBRZlhiQTJySUVZSE56ZlFxeWNkQlJIdTJpLUhmcTdhRGZHQXQyQkhoWQ?oc=5"
         },
         {
-          "outlet": "Yahoo",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1pEMnNpQ3N4cGFERUJldzlReGphM2czOENZdlc5UWM0N3dqZUhGX011c0N6MTJWMEpvN0l4UXR4dmgxRF9nSUNNdDBPWkp6SkkwUjVDdktoMTF2a0d1cU1xVEQ0djJWVXRMRTIzMlpiUldOaDRCXzJncDktVWtJclEwaERNUXZFU212R3BlWTVQMDEyTThUZWw1WjNSeTFfaENIdkNycENVdndaQ1Nr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnRtSm5YdFAxcE1UZmVqTnp6aXY4T1BNZGdMOFpFd3laVGZSR2Z2blRUQmI0ZnYzN0wxTXJ4VTVpdUNzZFNQLXZSOUVyekV0N1kxRXZtdjdqT0huZ2pDdnJQNmh0U01qZ3c1WVhDNnNpTnU3anNhZS1iRDRNLUg4ektBUmhMdU9rUVJxMnRqLXJnUzIwYUVjOXg0Nno0TURi?oc=5"
         },
         {
           "outlet": "Yahoo",
@@ -715,9 +752,9 @@
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 12:16 AM IST",
       "brief": "From The Leopard To Transatlantic , 12 Of The Most Sumptuous Period Dramas On Netflix. Covered by 7 outlets, including Red Carpet Fashion Awards and Yahoo.",
-      "image_credit": "Glamour",
       "image": "images/from-the-leopard-to-transatlantic-12-of-the-most-sumptuous-p.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": "Glamour"
     },
     {
       "id": "girls-generation-hyoyeon-stunning-red-carpet-look-at-2026-mb",
