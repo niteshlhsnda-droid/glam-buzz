@@ -1,9 +1,7 @@
 {
-  "generated_at": "2027-01-01 10:59 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News — UK Celebrity Style"
-  ],
+  "generated_at": "2027-01-01 11:29 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -20,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 74,
+      "items": 79,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:37 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 76,
+      "items": 84,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:37 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -46,25 +44,25 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 01:30 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_ist": "01 Jan 2027, 04:37 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 62,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "newest_ist": "01 Jan 2027, 04:37 PM IST",
+      "newest_age_hours": 0.4,
+      "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:23 PM IST",
+      "newest_ist": "01 Jan 2027, 04:56 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 19.0,
+      "newest_age_hours": 19.5,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:31 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 43.0,
+      "newest_age_hours": 43.5,
       "error": null
     },
     {
@@ -110,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:30 AM IST",
-      "newest_age_hours": 6.0,
+      "newest_age_hours": 6.5,
       "error": null
     },
     {
@@ -118,8 +116,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 02:45 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_ist": "01 Jan 2027, 05:28 AM IST",
+      "newest_age_hours": 11.5,
       "error": null
     },
     {
@@ -128,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:26 AM IST",
-      "newest_age_hours": 9.1,
+      "newest_age_hours": 9.6,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 22,
+      "items": 23,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
@@ -146,20 +144,19 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:54 PM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 04:29 PM IST",
-  "story_count": 14,
-  "us_count": 9,
+  "generated_at_ist": "01 Jan 2027, 04:59 PM IST",
+  "story_count": 12,
+  "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 5,
+  "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 6,
+    "red-carpet": 5,
     "editorial": 1,
     "celebrity-style": 4,
-    "fashion-week": 1,
     "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
@@ -197,11 +194,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFVGYzJnV2lPSDFfRVZmQzVZNmY1YkpjZ1ZnVlQza3hPd1lQYUxod3VzU3VTYkpvMjg4TDVXazZmU2pMWVB2UUpjSEIyWXdFOEVqSFlBWTZSN3FtSkRnQTgxSXFHV1p5REtlOURGLW44aDI3NDJET2JIZzE1bFdjWnZHdHZtMDl4VTd5OGdR?oc=5"
         },
         {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
@@ -215,16 +207,6 @@
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWZIb1A0eU9kd3RKM3NpWlJjOFVnQ1NybWsxb3QyejQ4SGZaREpCVG01NFJoN2tid2dkQXFqa1VyWlotYzZvTEdESWM2SUt2WkpwRTVnQXdobjRCSlNqR0tIVDVqOEl6TWNLX0RiamNYNndscEhSTjFlTkw3SE1HamVIUQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlVSaEc2a2V0RndrR08zWUxvNHRmRDZaeXVCVnRUMWZrdlVvREhxZmJLNW1md0JDLXFpQ0hBbHpKdDl4cmI4X2VRaEh0TkkxSndTcW5mSkxpbTVoVG1yT3V0dHY5VjkydGNUeTRQc2ZUVHlydDQzZjUwRS1LbWRzNTc5RQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
         },
         {
           "outlet": "EBONY Magazine",
@@ -242,11 +224,11 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmxTZmdndGhERlowTkpNS0VidWJpajhVYWRpRUl0a0dfTUE4TGoxYkhRX3hBUmlnUXFHanFjVUFWLXNqWUFJUDlSU25Sc1dlb2Z1X2Fsc2RQaGlrQlNXeTVFWTMtVDdwN3FaMDJua2FUQVcydUR5SE1nSHpzelF6R096UjEwOEhzTmFZ?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 02:32 PM IST",
-      "brief": "Girls Generation Sooyoung. Covered by 8 outlets, including 조선일보 and Chosunbiz.",
+      "brief": "Girls Generation Sooyoung. Covered by 7 outlets, including 조선일보 and Chosunbiz.",
       "image": "images/girls-generation-sooyoung-stunning-red-carpet-appearance-at-.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
@@ -281,7 +263,32 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczVERmFNc015dVpPNXVNcDIyTUl3S1NVNE5keFVfams5REJCTG80U0FneUh2MndlSmtHLUZKQUtFbjNuc3RpdC01VkRGTnBTTXZpbl84NEtlMDMxbFV4RkZZMzg2dGRSYUNDT0JoY0FPNDR4Y3FjcDBJQUlSU3ktc2MtQlR4QQ?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GcjNEY3F1UXBJVV9XYTJSOEN2OHp0MXV4ZkxhdEk1RWw5cEFNSnV4Y0pyNHQ0b0kwREVYYjhiSEVlRnllM1lseVJjejEzVWlMWGdmLWZDYlExLVhOSm95enhB?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOV9ZV2RLTVUxbmNQTEFPUmpXLVVCSUg3UnJsRFBSTXFfcXNoNnVyNjctcWVpeVh3YVoxdmdMYkdrVmg0UGhyeFZfLXc0WUpXZnVSeERncWt5ektoclRTd29n?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tdDVTcTF2V3FtazIwSEd2MzFSSERHQTVHYzBkOGkydjZtTjhvNlBReG5SOFRaSzNtM1BqekZYOWR6QVNEQnlUcXVEa2xSTnpKRU1DLTZ3?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOUZWSWVsRW1GLXlVTUczcTg2QTZJZDhibllPb2d1OU1ENVpDYk1kNHRGbjduNW5OWlp1QWFSM1F5aGM2SzloX3hwZlVHWmJCVzMw?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -297,6 +304,26 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QcmIwTDhtWHhLdU9Oc1JYYjNFb0MtTTVYTlZ6WUxuOVpHYVhGZFMwcGp3emRYeHM5dnFDUkNrSzRwOUJmNmFRZEwzeF9QZTZ3ZU1xN3kxa2wtci1CV0xRY1BMYXlNLTQ?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/article/nail-color-trends-2027"
+        },
+        {
+          "outlet": "Elle",
+          "type": "news",
+          "url": "https://www.elle.com/beauty/makeup-skin-care/a74812422/2027-nail-color-trends/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/lipstick-trends-2027"
         },
         {
           "outlet": "British Vogue",
@@ -327,51 +354,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Qzc4SUo2NkNhZGhKM2NKaml3emN3RTFFZ1BTZl8wdFAyVkg4ekF1cW1kTGVaVks0OUJTNEEzNzBRVVNCSGVLTVp6bFZGMXFCZ0Y5RmJ5dzAybVIyX051Z3VkeEZJeS1TVU85VE9n?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GcjNEY3F1UXBJVV9XYTJSOEN2OHp0MXV4ZkxhdEk1RWw5cEFNSnV4Y0pyNHQ0b0kwREVYYjhiSEVlRnllM1lseVJjejEzVWlMWGdmLWZDYlExLVhOSm95enhB?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOV9ZV2RLTVUxbmNQTEFPUmpXLVVCSUg3UnJsRFBSTXFfcXNoNnVyNjctcWVpeVh3YVoxdmdMYkdrVmg0UGhyeFZfLXc0WUpXZnVSeERncWt5ektoclRTd29n?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tdDVTcTF2V3FtazIwSEd2MzFSSERHQTVHYzBkOGkydjZtTjhvNlBReG5SOFRaSzNtM1BqekZYOWR6QVNEQnlUcXVEa2xSTnpKRU1DLTZ3?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOUZWSWVsRW1GLXlVTUczcTg2QTZJZDhibllPb2d1OU1ENVpDYk1kNHRGbjduNW5OWlp1QWFSM1F5aGM2SzloX3hwZlVHWmJCVzMw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/nail-color-trends-2027"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/makeup-skin-care/a74812422/2027-nail-color-trends/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/lipstick-trends-2027"
         }
       ],
       "source_count": 4,
@@ -382,37 +364,6 @@
       "image": "images/as-i-start-2027-single-the-5-relationship-habits-i-m-leaving.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "elon-musk-hegseth-walk-red-carpet-at-trump-s-new-year-s-eve-",
-      "headline": "Elon Musk, Hegseth walk red carpet at Trump's New Year's Eve party at Mar-a-Lago - Detroit Free Press",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Detroit Free Press",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUxEd1ExWnloblpYNWdJRWF5Z1ptZ3hYSWpFclJDVW5zNkFtd0xSZTJCRHAteTBhSU0zU3RDZHVQOEJaQUxNZUs1R2ljbjlvTXF3THVMR1pTN2VMWDZCMlFGaU5HYWhnMEh1aE5VUE9YSk1MaThfR3dxWGg1c1VfZEJnMWdlNUZ4QXdUZ3Rxc255Q2UwTUExV0s0VnluM29rS20tNU9XVm5zN0VQV1JYVV91akJ4M0tjbWx3REIyTWI2alpteldSOUI0OU03cTk0MTNDNg?oc=5"
-        },
-        {
-          "outlet": "USA Today",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObGRBeUJ3SkhBanBRMFNhYmFvYXdhdklSNWYwSlhVSjA2TjlVVUVHZ0paeldwYnRJcTdzX3hjVEZrZ25DalZIUko3Z2Z1dmJERmtHT3JhWF9qd1lzblJiSE91UVNDeTM5ZC01SWsxQ3UxNnAwWW5KaF9aaVNweFRhNFZJZkRTYi0wblBKZ3pEUlZsa0RFczdlaldBUXJOZ3M0ZmhCVWw2MHNLRzRpRHJoU3BERG10aThuNUlJR1BFMkNNYTVTOGlQLUlKemlXeW1TVUR6MVNLazA?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 09:20 AM IST",
-      "brief": "Elon Musk, Hegseth walk red carpet at Trump's New Year's Eve party at Mar-a-Lago. Covered by Detroit Free Press and USA Today.",
-      "image": "images/elon-musk-hegseth-walk-red-carpet-at-trump-s-new-year-s-eve-.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout",
@@ -577,43 +528,6 @@
       "published_at_ist": "01 Jan 2027, 12:51 AM IST",
       "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by 4 outlets, including NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
       "image": "images/anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "roy-rogers-fashion-week-collection-kidswear-fall-winter-2026",
-      "headline": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence - FashionNetwork France",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUT1h5ZWZxX1BSYWpMMGVQaEh1NDRTVFI3S2xObDNnZjR5dHhEU3E5bEIyZkRadEZKSVozaTBOY0d3emQ5SjdJQlVMV3prSjBYOTRDUE45NFllRHlHdEgtT3p2el9XVC1PRWRMcEZFZE95bFk?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
-        },
-        {
-          "outlet": "The Lufkin Daily News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:39 AM IST",
-      "brief": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence. Covered by FashionNetwork France and The Lufkin Daily News.",
-      "image": "images/roy-rogers-fashion-week-collection-kidswear-fall-winter-2026.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
