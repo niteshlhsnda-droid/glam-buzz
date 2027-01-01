@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01 14:46 UTC",
+  "generated_at": "2027-01-01 15:16 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "Google News — UK Fashion Week"
+    "Google News — US Fashion Week"
   ],
   "feed_health": [
     {
@@ -11,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 5.7,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
@@ -20,20 +20,11 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 5.7,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
-      "ok": true,
-      "items": 85,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:09 PM IST",
-      "newest_age_hours": 1.1,
-      "error": null
-    },
-    {
-      "feed": "Google News — UK Fashion Week",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -42,21 +33,30 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "feed": "Google News — UK Fashion Week",
+      "ok": true,
+      "items": 88,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 07:09 PM IST",
+      "newest_age_hours": 1.6,
+      "error": null
+    },
+    {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "01 Jan 2027, 08:18 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 62,
+      "items": 61,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "01 Jan 2027, 08:18 PM IST",
+      "newest_age_hours": 0.5,
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:13 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 08:45 PM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -82,8 +82,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 22.8,
+      "newest_ist": "01 Jan 2027, 08:40 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -92,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 46.8,
+      "newest_age_hours": 47.3,
       "error": null
     },
     {
@@ -109,8 +109,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 10:30 AM IST",
-      "newest_age_hours": 9.8,
+      "newest_ist": "01 Jan 2027, 08:30 PM IST",
+      "newest_age_hours": 0.3,
       "error": null
     },
     {
@@ -118,8 +118,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 05:52 PM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "01 Jan 2027, 07:10 PM IST",
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -127,8 +127,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:32 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "01 Jan 2027, 07:51 PM IST",
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "items": 23,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 7.8,
+      "newest_age_hours": 8.3,
       "error": null
     },
     {
@@ -146,11 +146,11 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:44 PM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 08:16 PM IST",
+  "generated_at_ist": "01 Jan 2027, 08:46 PM IST",
   "story_count": 11,
   "us_count": 7,
   "uk_count": 0,
@@ -318,6 +318,11 @@
         {
           "outlet": "British Vogue",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95dVExb2NsUlZ2WUZBMGhzREs0amNTYnNWSnJFSlVHMDdIbjFLcUNiVEEtbGVOS054ZWtuYWRpNWtnWFhNSTl4ZU5xbERWTHdmOXpXRVpKMHk4WGNoWUxGQkhfeGNLMXN1S1ItcWt2UWhfdjBD?oc=5"
+        },
+        {
+          "outlet": "British Vogue",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tZEc0NTlDeGNxR2w2ZUdyVXNicGNzMDFNQ1Q2UGQ0c2I3YUpTLTN0WXF2Vzd5NGd3am93cWtmZTRPMWxjWDRic1o0NDNUZ0pBLU9FaXVXbGl4d1JEUW1rZ0w2TQ?oc=5"
         },
         {
@@ -333,11 +338,6 @@
         {
           "outlet": "British Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95dVExb2NsUlZ2WUZBMGhzREs0amNTYnNWSnJFSlVHMDdIbjFLcUNiVEEtbGVOS054ZWtuYWRpNWtnWFhNSTl4ZU5xbERWTHdmOXpXRVpKMHk4WGNoWUxGQkhfeGNLMXN1S1ItcWt2UWhfdjBD?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Qzc4SUo2NkNhZGhKM2NKaml3emN3RTFFZ1BTZl8wdFAyVkg4ekF1cW1kTGVaVks0OUJTNEEzNzBRVVNCSGVLTVp6bFZGMXFCZ0Y5RmJ5dzAybVIyX051Z3VkeEZJeS1TVU85VE9n?oc=5"
         }
       ],
@@ -347,7 +347,8 @@
       "published_at_ist": "01 Jan 2027, 05:30 PM IST",
       "brief": "As I Start 2027 Single, The 5 Relationship Habits I’m Leaving Behind. Covered by 4 outlets, including Vogue and British Vogue.",
       "image": "images/as-i-start-2027-single-the-5-relationship-habits-i-m-leaving.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "girls-generation-sooyoung-stunning-red-carpet-appearance-at-",
@@ -451,7 +452,7 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
         },
         {
           "outlet": "Yahoo",
@@ -462,6 +463,11 @@
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
         },
         {
           "outlet": "NewsBreak: Local News & Alerts",
@@ -517,11 +523,6 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkRfUndvNXBGNjJ3cHZqX0xkOE50QXQ3Z1FFQ2ZXaXhEdGVOVnFRMVpnY0dEdjE3OGxwY2pRN3RfeDhiSXU4WHI1WGI4N2pya2JGVUozZWZDbnJvVE0wYWswczlmMmRMeWFWN0hYa2ZkZFhZTDZhRHVTMzJBc04yclhyclh0anAxRFgxMTNsOWdQRE94b3c?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGJJZHZLRUloN3FhT1dIWmhpeXRyWDZlb2ZOcFVDVURwR01kbzBjVHlkSXdOOXZRSkFBNDRTV2xrQVlyVV9XX3h5azVLcnUtSkUzUjdiOWRGYnZGdVZ0eXpscTBKWld6VzBxYzg2Qmh5OEdEQjdWQmhfU2R4RjI2b3JmNFlPTnlhdjYtdlRHNjJqZXJrcVVsS1FQd0xQNnRPVC0tRFZSWGgyZ2JsMWQtZTBIa1hJT1NrSVNCaUNB?oc=5"
         }
       ],
       "source_count": 5,
@@ -603,8 +604,8 @@
       "image_credit": "Elle"
     },
     {
-      "id": "hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p",
-      "headline": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos - WWD",
+      "id": "julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo",
+      "headline": "Julianne Moore’s Golden Globe Awards Style Evolution: Y2K Looks to 2020s Style and More, Photos - WWD",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -623,6 +624,11 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnZfaFhtUm4wTU4zQU1qem03S0l2LTFoZ0RnQ2VqeDZIYUpRSU9Db2FyN2tLcnJBMjRkVlRScDA5YkNMSHhpcGV6ajdzOWNuY3NkdXFuOHZGbmZpeW5TOUhYcWR3eUh6eHhIaFdhcExVR3duVVZhdmlWYTNRZFJkdVUyUkhvd0FHYTB1RzlBMkI4NmZhY0xNNUh4MXZDWl9EVFF0Wmd2WQ?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -644,10 +650,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 12:26 AM IST",
-      "brief": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos. Covered by WWD and Vogue.",
-      "image": "images/hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
+      "brief": "Julianne Moore’s Golden Globe Awards Style Evolution: Y2K Looks to 2020s Style and More, Photos. Covered by WWD and Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "north-west-13-rocks-all-black-outfit-goth-glam-makeup-and-bl",
