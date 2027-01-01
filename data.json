@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01 16:16 UTC",
+  "generated_at": "2027-01-01 16:46 UTC",
   "feeds_ok": 15,
   "feeds_failed": [
-    "People Style"
+    "Google News — UK Fashion Week"
   ],
   "feed_health": [
     {
@@ -11,7 +11,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 7.2,
+      "newest_age_hours": 7.7,
       "error": null
     },
     {
@@ -20,26 +20,26 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 7.2,
+      "newest_age_hours": 7.7,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 72,
+      "items": 83,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:09 PM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": true,
-      "items": 83,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 04:42 PM IST",
-      "newest_age_hours": 5.1,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — US Celebrity Style",
@@ -47,7 +47,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -56,7 +56,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:45 PM IST",
+      "newest_ist": "01 Jan 2027, 10:15 PM IST",
       "newest_age_hours": 0.0,
       "error": null
     },
@@ -74,7 +74,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 0.4,
+      "newest_age_hours": 0.9,
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:13 PM IST",
+      "newest_ist": "01 Jan 2027, 09:48 PM IST",
       "newest_age_hours": 0.5,
       "error": null
     },
@@ -92,7 +92,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 48.3,
+      "newest_age_hours": 48.8,
       "error": null
     },
     {
@@ -110,17 +110,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 08:30 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "01 Jan 2027, 09:30 PM IST",
+      "newest_age_hours": 0.8,
+      "error": null
     },
     {
       "feed": "Page Six Style",
@@ -128,7 +128,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:51 PM IST",
-      "newest_age_hours": 1.9,
+      "newest_age_hours": 2.4,
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 9.3,
+      "newest_age_hours": 9.8,
       "error": null
     },
     {
@@ -146,21 +146,20 @@
       "items": 15,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:44 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 09:46 PM IST",
+  "generated_at_ist": "01 Jan 2027, 10:16 PM IST",
   "story_count": 11,
-  "us_count": 6,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 5,
+  "us_uk_count": 4,
   "category_counts": {
     "editorial": 1,
     "red-carpet": 4,
     "celebrity-style": 4,
-    "beauty": 1,
-    "fashion-week": 1
+    "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -205,11 +204,6 @@
           "outlet": "Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13WmxoeXZ4SVB6YjJ2QjItaVJLZmdQU09UM2NHSURiNGdZbXRrdmJhWWJlYnQ0dkhDZ0hjcWxPUzBKcTduazRIamRJYW5rNC12QW5zeVZoTUpGUnBTd1g3bm5WY19iR0U?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aXzFNNDBEZFdyQ255dEtZaTdoajlsYW4zZHJPNExGR1N0TGtEcUEycFNSX0ppQkcyenotczgyTERYbEFvWGdLTjN4azRCaTFxUHhKSkJkS0dWbU1FZmczN0Ffc0oxVXVyWmZhMlZHYzM?oc=5"
         },
         {
           "outlet": "Vogue",
@@ -348,7 +342,8 @@
       "published_at_ist": "01 Jan 2027, 05:30 PM IST",
       "brief": "As I Start 2027 Single, The 5 Relationship Habits I’m Leaving Behind. Covered by 4 outlets, including Vogue and British Vogue.",
       "image": "images/as-i-start-2027-single-the-5-relationship-habits-i-m-leaving.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa",
@@ -395,24 +390,14 @@
         {
           "outlet": "스포츠조선",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWZIb1A0eU9kd3RKM3NpWlJjOFVnQ1NybWsxb3QyejQ4SGZaREpCVG01NFJoN2tid2dkQXFqa1VyWlotYzZvTEdESWM2SUt2WkpwRTVnQXdobjRCSlNqR0tIVDVqOEl6TWNLX0RiamNYNndscEhSTjFlTkw3SE1HamVIUQ?oc=5"
-        },
-        {
-          "outlet": "EBONY Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjdGcm4tUFFzM2FuaEFSQl9xRldNZ3paazdYMzB3ZmRqSlY2Mkdac0gwUEtqZ1haekFMOTZuTnpkN3pEWFlwb1JRRE5zcGlreDB4akdNSW1SNTYyazZfc1VPZWw0cjVlaHhOSXpvc1JsODlJUUN2bWp5ZmR6Q255dmU5Wkw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmxTZmdndGhERlowTkpNS0VidWJpajhVYWRpRUl0a0dfTUE4TGoxYkhRX3hBUmlnUXFHanFjVUFWLXNqWUFJUDlSU25Sc1dlb2Z1X2Fsc2RQaGlrQlNXeTVFWTMtVDdwN3FaMDJua2FUQVcydUR5SE1nSHpzelF6R096UjEwOEhzTmFZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlVSaEc2a2V0RndrR08zWUxvNHRmRDZaeXVCVnRUMWZrdlVvREhxZmJLNW1md0JDLXFpQ0hBbHpKdDl4cmI4X2VRaEh0TkkxSndTcW5mSkxpbTVoVG1yT3V0dHY5VjkydGNUeTRQc2ZUVHlydDQzZjUwRS1LbWRzNTc5RQ?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 02:32 PM IST",
-      "brief": "Hanni wins two awards after red carpet fall at KBS Drama Awards. Covered by 6 outlets, including 조선일보 and Chosunbiz.",
+      "brief": "Hanni wins two awards after red carpet fall at KBS Drama Awards. Covered by 4 outlets, including 조선일보 and Chosunbiz.",
       "image": "images/hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -470,6 +455,11 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
         },
         {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
@@ -478,11 +468,6 @@
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZndQc0pRY0xHbEtob0p6ZGZoZGwtaVNfWUZvRll0OW9SR05HSnhiM0V4NXVFc2pVYjh4aFVyV3dackN1ZnpSZFEwQ3ZmbXhJTm5JVnh5aWxoQ0NBV2R2ZkF0eDA4dEVGeDBzSi1qRHlab3FTTFRSc0VKVlhRTGlTcWs5ZDRydk1pTHFEV1E1ZnVtRlJ2Yk1Ca2xB?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -599,6 +584,37 @@
       "image_credit": "Elle"
     },
     {
+      "id": "north-west-13-rocks-all-black-outfit-goth-glam-makeup-and-bl",
+      "headline": "North West, 13, Rocks All-Black Outfit, Goth-Glam Makeup and Blue Dreadlocks in Aspen - People.com",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "beauty",
+      "topics": [
+        "beauty"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "People.com",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ2ZxeVVmQldURktzcDY0di1LRnZhUjhDVkRRd0tQMWdQVlZ5ZEpXaWE0NzB6cDJJRGZkZi00MGMwUHA5OHI1UHUwdkx0cEg5RG9aMVNOQ21jR2I2Z3NxVUdoSGsweEJ2NlBURFZCSm9tVHg1Vy0tdTFhdWtyd0FjNjVTUFM?oc=5"
+        },
+        {
+          "outlet": "Page Six",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnZXQmdSSnJTVlN3YlhpdU5SWmV2RklLUTltZ2FSMmlqb0REekpad3FPOEp4Qk1tSTYxZmVESmFpcXliXzdtaDI4c3BmUWFGNUs0bmNBaVd1QWJmS1hORjhwZllCYktld0U0N0RSRk1uZTBWeDBIOUF6ZzlCNUR5Yl9jOWRWMjRYWVRJSnhWU1E2SHZGc1ZHaWNGczR5aGtRMy0xcnVIZ1JlR0hQ?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 12:05 AM IST",
+      "brief": "North West, 13, Rocks All-Black Outfit, Goth-Glam Makeup and Blue Dreadlocks in Aspen. Covered by People.com and Page Six.",
+      "image": "images/north-west-13-rocks-all-black-outfit-goth-glam-makeup-and-bl.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo",
       "headline": "Julianne Moore’s Golden Globe Awards Style Evolution: Y2K Looks to 2020s Style and More, Photos - WWD",
       "summary": "",
@@ -644,7 +660,7 @@
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:26 AM IST",
+      "published_at_ist": "31 Dec 2026, 11:58 PM IST",
       "brief": "Julianne Moore’s Golden Globe Awards Style Evolution: Y2K Looks to 2020s Style and More, Photos. Covered by WWD and Vogue.",
       "image": "images/julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo.jpg",
       "image_kind": "photo",
@@ -679,7 +695,8 @@
       "published_at_ist": "31 Dec 2026, 08:00 PM IST",
       "brief": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top. Covered by AOL.com and AOL.co.uk.",
       "image": "images/mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-.jpg",
-      "image_kind": "photo"
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
@@ -749,37 +766,6 @@
       "image": "images/sweaters-and-jeans-are-a-classic-pairing-here-s-how-to-style.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "st-louis-fashion-week-announces-over-30-designers-for-spring",
-      "headline": "St. Louis Fashion Week Announces Over 30 Designers for Spring/Summer 2027 Season - Worcester Telegram",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
-        },
-        {
-          "outlet": "Worcester Telegram",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWhSMTNWTzRYYWhXMVFfdTNYS3hwNFZ6LTlubWFsWi1KRDZVR2tVWWIzdHUzR0ltc2lnOFZwSlRLN0FMVE9JLS1aVXQ4QU8yMmJaNUxacktHc3UyRkV4bzNJSnAzNkltMGhST3lFSHFwZlU0X2ZUd0h5LXd1bVg2cWNZYm5IV1YzVkVFSXJpOFQ5SmpuLXNGYkJ6c01GejlJQ0ZZcmVWczFFTFp3NEstN1VVUmJEdWVZSUhMTG1lcjFYbFNzY0FycnFyMXk?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 04:57 AM IST",
-      "brief": "St. Louis Fashion Week Announces Over 30 Designers for Spring/Summer 2027 Season. Covered by Kitsap Sun and Worcester Telegram.",
-      "image": "images/st-louis-fashion-week-announces-over-30-designers-for-spring.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
