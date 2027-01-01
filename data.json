@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 01:29 UTC",
+  "generated_at": "2027-01-01 01:59 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:20 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
@@ -18,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:20 AM IST",
-      "newest_age_hours": 2.6,
+      "newest_age_hours": 3.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 74,
+      "items": 77,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:10 AM IST",
-      "newest_age_hours": 1.8,
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 85,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 02:36 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_ist": "01 Jan 2027, 05:10 AM IST",
+      "newest_age_hours": 2.3,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 61,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:56 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 62,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:56 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_age_hours": 2.6,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:55 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 07:26 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:22 AM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 9.5,
+      "newest_age_hours": 10.0,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:05 AM IST",
-      "newest_age_hours": 2.9,
+      "newest_age_hours": 3.4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 33.5,
+      "newest_age_hours": 34.0,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:58 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:30 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -125,40 +125,40 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 05:28 AM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "01 Jan 2027, 06:25 AM IST",
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 22,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 10.0,
+      "newest_age_hours": 10.5,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 17,
+      "items": 18,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 12:53 AM IST",
-      "newest_age_hours": 6.1,
+      "newest_age_hours": 6.6,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 06:59 AM IST",
-  "story_count": 12,
+  "generated_at_ist": "01 Jan 2027, 07:29 AM IST",
+  "story_count": 11,
   "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 4,
+  "us_uk_count": 3,
   "category_counts": {
-    "red-carpet": 5,
+    "red-carpet": 4,
     "celebrity-style": 4,
+    "fashion-week": 1,
     "editorial": 1,
-    "beauty": 1,
-    "fashion-week": 1
+    "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
@@ -193,37 +193,6 @@
       "image": "images/rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp.jpg",
       "image_kind": "placeholder",
       "image_credit": ""
-    },
-    {
-      "id": "zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout",
-      "headline": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzFHNFhoM3R1cGR4VTJmcUMxYV9xR1NnaS1hTURXT0lQbFBaOGRYNDhDSGNtWnFwV25sN1NnY1QtYXRONl95bnRRLWtaRkpBWmRvelV3bTJlTFlYTzZJVFJ5d3k3OHhTckNoZXVwYkpERUk4eXI3YVRES1dsOUY3Ykg5aExMREkyVE9nQmh1SmI1cUV0dkpid0ZkM1BfU0tmeVlWN2VBRXpRQ0xZWEFF0gG0AUFVX3lxTE5oWFEwdWVaVWRZYlZ5T0NMcVV5QTRBMGpCdFp6T1gzbXJ3SzAtZGdoaGJqRlFvTkRDZGxyLUI4RVgzY0EySkI5YjUyR1JOQWlNTzhtVjJKSlMzdUNQTVdWNlZMUl9jQzBJamxNcTVTTFJZSU9qVGZmWDRPRERxOWMzaTl4R2ZDSHZTeVZtMlNaZ1F5WUExYzlaWUNTQUR4YjRGUlBkcUUxM1JvMDY1YndWT2ZFNw?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXF6U0V6aThLZ0Q4OWdqc253TnNxOWZHQU1FQnVoRGwxeE1xenMxYVlGUVc4YkZjSEN0eXh3TmFWVzg4QUFUeTUxWjlHS2NFMmdveWxtV1VJelhyV0Y2dHRyRnZHUFpMNUN5RGZDclMtQlMxTXhpTmZJSXczTVp2ZnQ1aTRDRzVI?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 02:30 AM IST",
-      "brief": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks. Covered by Fox News and AOL.co.uk.",
-      "image": "images/zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout.jpg",
-      "image_kind": "placeholder"
     },
     {
       "id": "how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter",
@@ -328,25 +297,62 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
-        },
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 12:51 AM IST",
-      "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by 3 outlets, including Red Carpet Fashion Awards and WWD.",
+      "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by Red Carpet Fashion Awards and WWD.",
       "image": "images/anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
     {
-      "id": "hunter-schafer-s-style-through-the-years-fashion-futurism-cl",
-      "headline": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More - WWD",
+      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
+      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUT1h5ZWZxX1BSYWpMMGVQaEh1NDRTVFI3S2xObDNnZjR5dHhEU3E5bEIyZkRadEZKSVozaTBOY0d3emQ5SjdJQlVMV3prSjBYOTRDUE45NFllRHlHdEgtT3p2el9XVC1PRWRMcEZFZE95bFk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
+        },
+        {
+          "outlet": "The Lufkin Daily News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 12:39 AM IST",
+      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by FashionNetwork France and The Lufkin Daily News.",
+      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "julianne-moore-s-golden-globe-awards-style-through-the-years",
+      "headline": "Julianne Moore’s Golden Globe Awards Style Through the Years: Red Bottega Veneta, Pops of Pink in Lanvin and More",
       "summary": "",
       "date": "2026-12-31",
       "region": "US",
@@ -367,6 +373,11 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
         },
         {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnZfaFhtUm4wTU4zQU1qem03S0l2LTFoZ0RnQ2VqeDZIYUpRSU9Db2FyN2tLcnJBMjRkVlRScDA5YkNMSHhpcGV6ajdzOWNuY3NkdXFuOHZGbmZpeW5TOUhYcWR3eUh6eHhIaFdhcExVR3duVVZhdmlWYTNRZFJkdVUyUkhvd0FHYTB1RzlBMkI4NmZhY0xNNUh4MXZDWl9EVFF0Wmd2WQ?oc=5"
+        },
+        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
@@ -375,6 +386,11 @@
           "outlet": "WWD",
           "type": "news",
           "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/feature/julianne-moore-golden-globe-red-carpet-style-1236089708/"
         },
         {
           "outlet": "Vogue",
@@ -386,10 +402,10 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 12:26 AM IST",
-      "brief": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More. Covered by WWD and Vogue.",
-      "image": "images/hunter-schafer-s-style-through-the-years-fashion-futurism-cl.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "brief": "Julianne Moore’s Golden Globe Awards Style Through the Years: Red Bottega Veneta, Pops of Pink in Lanvin and More. Covered by WWD and Vogue.",
+      "image_credit": "Vogue",
+      "image": "images/julianne-moore-s-golden-globe-awards-style-through-the-years.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
@@ -422,11 +438,6 @@
           "outlet": "British Vogue",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40ZWNRUlpSc0EwSlJFUXhZdXlWYUV2a0swaTBGRy1SMTdkcFRzR2ZxMHMzbnpUYnhMalpLaE1PMk5wcTNUVmRUMWw3VkJzdHByQXM1bUI0bjNKMG5iV3lIbXJYcXVmWUl6OXc?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wYm1qOEtIMG5Qc3ZueDZKMnRUM0dyMDY4YVVPemwzdk9WS1ZQYktBdHFSQno5OS1hc3U0X2poVzdjbHR3WG1zd3hWV0x4VTBTOGF2SlZUZ1o5dkNWM2tiTThPVk9udWpJUDl1bDRsRXhMS2c?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -581,14 +592,14 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
         },
         {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
-        },
-        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
         },
         {
           "outlet": "Soompi",
@@ -626,6 +637,11 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
         },
         {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmxTZmdndGhERlowTkpNS0VidWJpajhVYWRpRUl0a0dfTUE4TGoxYkhRX3hBUmlnUXFHanFjVUFWLXNqWUFJUDlSU25Sc1dlb2Z1X2Fsc2RQaGlrQlNXeTVFWTMtVDdwN3FaMDJua2FUQVcydUR5SE1nSHpzelF6R096UjEwOEhzTmFZ?oc=5"
+        },
+        {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
@@ -646,11 +662,11 @@
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
         }
       ],
-      "source_count": 7,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "31 Dec 2026, 11:34 PM IST",
-      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 10 outlets, including EBONY Magazine and 스포츠조선.",
+      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 11 outlets, including EBONY Magazine and 스포츠조선.",
       "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
@@ -723,53 +739,6 @@
       "image": "images/sweaters-and-jeans-are-a-classic-pairing-here-s-how-to-style.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
-      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
-        },
-        {
-          "outlet": "The Lufkin Daily News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 04:15 PM IST",
-      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by 3 outlets, including Kitsap Sun and FashionNetwork France.",
-      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
