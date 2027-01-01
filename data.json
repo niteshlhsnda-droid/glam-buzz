@@ -1,19 +1,21 @@
 {
-  "generated_at": "2027-01-01 17:16 UTC",
-  "feeds_ok": 14,
+  "generated_at": "2027-01-01 17:46 UTC",
+  "feeds_ok": 12,
   "feeds_failed": [
+    "Google News — US Red Carpet",
     "Google News — US Fashion Week",
-    "People Style"
+    "Google News — UK Celebrity Style",
+    "Page Six Style"
   ],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
-      "ok": true,
-      "items": 100,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:36 PM IST",
-      "newest_age_hours": 1.2,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Red Carpet",
@@ -21,7 +23,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 09:36 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -36,10 +38,10 @@
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 80,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:09 PM IST",
-      "newest_age_hours": 3.6,
+      "newest_age_hours": 4.1,
       "error": null
     },
     {
@@ -47,25 +49,25 @@
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_ist": "01 Jan 2027, 11:09 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": true,
-      "items": 62,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 1.5,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 10:41 PM IST",
+      "newest_ist": "01 Jan 2027, 11:11 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -75,7 +77,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 09:19 PM IST",
-      "newest_age_hours": 1.4,
+      "newest_age_hours": 1.9,
       "error": null
     },
     {
@@ -83,8 +85,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 09:48 PM IST",
-      "newest_age_hours": 1.0,
+      "newest_ist": "01 Jan 2027, 10:51 PM IST",
+      "newest_age_hours": 0.4,
       "error": null
     },
     {
@@ -93,7 +95,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:30 PM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -102,7 +104,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 49.3,
+      "newest_age_hours": 49.8,
       "error": null
     },
     {
@@ -111,11 +113,20 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 08:30 PM IST",
-      "newest_age_hours": 2.3,
+      "newest_age_hours": 2.8,
       "error": null
     },
     {
       "feed": "People Style",
+      "ok": true,
+      "items": 100,
+      "undated_dropped": 0,
+      "newest_ist": "01 Jan 2027, 09:30 PM IST",
+      "newest_age_hours": 1.8,
+      "error": null
+    },
+    {
+      "feed": "Page Six Style",
       "ok": false,
       "items": 0,
       "undated_dropped": 0,
@@ -124,52 +135,75 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "feed": "Page Six Style",
-      "ok": true,
-      "items": 100,
-      "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:54 PM IST",
-      "newest_age_hours": 1.9,
-      "error": null
-    },
-    {
       "feed": "Vogue UK",
       "ok": true,
       "items": 24,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 06:43 PM IST",
-      "newest_age_hours": 4.0,
+      "newest_age_hours": 4.5,
       "error": null
     },
     {
       "feed": "Elle UK",
       "ok": true,
-      "items": 15,
+      "items": 16,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 05:44 PM IST",
-      "newest_age_hours": 5.0,
+      "newest_ist": "01 Jan 2027, 11:05 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 10:46 PM IST",
-  "story_count": 10,
-  "us_count": 7,
-  "uk_count": 0,
-  "us_uk_count": 3,
+  "generated_at_ist": "01 Jan 2027, 11:16 PM IST",
+  "story_count": 11,
+  "us_count": 5,
+  "uk_count": 4,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 5,
-    "editorial": 1,
-    "celebrity-style": 3,
+    "editorial": 2,
+    "red-carpet": 4,
+    "celebrity-style": 4,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
+      "id": "hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl",
+      "headline": "Hailey Bieber Rocks Bikini on Snow-Covered Mountain - Marie Claire",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNlVPeWpXVDdxb19FLU9fcHUybTZ0cF9tdTRXbnhLckF0TDMxb1k0UkIzejk2NjRRT3RKbWhmYTR2WERHaEZCNjVqNWdEbjdURWlOSVVZamY2ZTFPM0o3UGRhbjcyZ01QaUlHeVRQVmVGdw?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74826772/hailey-bieber-aspen-bikini-2026/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 11:09 PM IST",
+      "brief": "Hailey Bieber Rocks Bikini on Snow-Covered Mountain. Covered by Marie Claire and Harper's Bazaar.",
+      "image_credit": "Harper's Bazaar",
+      "image": "images/hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "bettina-trump-leads-best-dressed-maga-wags-at-mar-a-lago-new",
       "headline": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara wears sparkles - NewsBreak: Local News & Alerts",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -197,24 +231,9 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
         },
         {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
-        },
-        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
         },
         {
           "outlet": "IMDb",
@@ -225,50 +244,16 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU5aUEJNTE5qQ182bFM1LUJQb1pLVXctU18ya2k0LXc1NFJqLWZpZFJDbWF0MFROSFNRazZtekl6RjBrTFFVcEI0OVhFUnRLY2ZLVEQ5QzVGcXNWZEJ4b2RuRkZLRks3N1JBRWxBSDRvdE1xcXNpVzB1djFpeHppY2tUZEk4cFE5cGVFanFfSWpvTVJId3IteTZ3?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGRvdmlRUU1uVTRYM2VkN09vWWlMY1lYRUhVek9nVHRYUXhTN1BqaWNFVEI3UVdYYkU5LXA1WFpwQWJXRTNmT1ZUQllNQjN1Ukh0S1ZLeXk4MzJ2T2dsRjlVY0xIWHFFaFRhVHpYM2FNWlp2cmVfVS1tS1hhdUJINE95akY4UXVqUnk0d2I1OEJQVjdIT3pUaENmMnctYlpIU2EyaTdzeXhSVGZiamZkT01iblFxSXc?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnZhQzlrRTA0Z2JLOHQ2akxsRUwxT05pWXBuaTNLaGVBOC1kY3FjNUJWd3lZay00WGduYW5IMnZyQ2lzenJadXZ0UmtLTUxaa0FVdzFScHZjRkRHTnFuU0xLczFoYkpqSmV0dXFUVjVpWVY2NEo4bEo2M0JXWS0wZ2pzTDNLWGU3aFNLLVhRR3ZqLWxMZ2lZUmlpeTJMUU41VG10dkg2VGN5TXJFamUxSXlYVWJyYUl4eTJhc2R2VE8?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE93Vml0anBxaGlxSzR5eklLVkFUd192MmVHUkFiZzhDbF9PelpwMm5DUmdFRkgxS29fNjFsMW9SWkFyWkdsR2Y5VFdWVzJ5bWY0M1h0ZkZJM2VTVkhxbi1Yb2tqTm5WcUpjS1lJdTU5eVphR09xRGg2SnZNb045VHUwVHVUZWF2azhWMHdBTC1aLW1uWHpWejBacw?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlQ1dWdfWVMzOElNS21BSmU4VnJYUVN3Z29zeXVtbndGMjFRaE9pMk4xX3FHQ3V4ZHRYWW9uTjlidENMNkkzTG9kWjVTMGhMMm9BTC1lVWxrbEtkMHZ0ME1sYXFYdUw0VXRMQ3haX1JGajc2VkVMdGNVY29TSjlkakJ0V0w5Y093SC12SkpCSklMeTR0OC1pY2ZQejdtd2N6RmYtaDNsa0hKUDJ2SGYydnlUaklPTWQwVlE?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkRfUndvNXBGNjJ3cHZqX0xkOE50QXQ3Z1FFQ2ZXaXhEdGVOVnFRMVpnY0dEdjE3OGxwY2pRN3RfeDhiSXU4WHI1WGI4N2pya2JGVUozZWZDbnJvVE0wYWswczlmMmRMeWFWN0hYa2ZkZFhZTDZhRHVTMzJBc04yclhyclh0anAxRFgxMTNsOWdQRE94b3c?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 09:36 PM IST",
-      "brief": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara wears sparkles - NewsBreak: Local News & Alerts. Covered by 5 outlets, including NewsBreak: Local News & Alerts and Yahoo.",
+      "brief": "Bettina Trump leads best dressed MAGA WAGs at Mar-a-Lago New Year's Eve party as Lara wears sparkles - NewsBreak: Local News & Alerts. Covered by 3 outlets, including NewsBreak: Local News & Alerts and Yahoo.",
       "image": "images/bettina-trump-leads-best-dressed-maga-wags-at-mar-a-lago-new.jpg",
-      "image_kind": "placeholder"
+      "image_kind": "placeholder",
+      "image_credit": ""
     },
     {
       "id": "as-i-start-2027-single-the-5-relationship-habits-i-m-leaving",
@@ -290,17 +275,7 @@
         {
           "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ncVhYUU5ial91Y09adGk3TkdrVnVrWlhvTnhDTUtsSWNBWVYxeUtxV1BPS3NUOFZqQTZKZkw5bm51WDk5M0xRaG1HTUtUek5renhxZmpUbGV1N1QwZzNsZC1MS0FlbkxqUTlRRGVhWFB2cG1iZVYzMg?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
           "url": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026"
         },
         {
           "outlet": "Vogue",
@@ -453,11 +428,11 @@
       "image_credit": ""
     },
     {
-      "id": "so-ji-sub-strikes-a-pose-on-the-red-carpet-at-the-2026-sbs-d",
-      "headline": "So Ji-sub Strikes a Pose on the Red Carpet at the '2026 SBS Drama Awards' - news.sbs.co.kr",
+      "id": "hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa",
+      "headline": "Hanni wins two awards after red carpet fall at KBS Drama Awards - Chosunbiz",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -485,35 +460,30 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFVGYzJnV2lPSDFfRVZmQzVZNmY1YkpjZ1ZnVlQza3hPd1lQYUxod3VzU3VTYkpvMjg4TDVXazZmU2pMWVB2UUpjSEIyWXdFOEVqSFlBWTZSN3FtSkRnQTgxSXFHV1p5REtlOURGLW44aDI3NDJET2JIZzE1bFdjWnZHdHZtMDl4VTd5OGdR?oc=5"
         },
         {
-          "outlet": "news.sbs.co.kr",
+          "outlet": "Soompi",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
         },
         {
           "outlet": "스포츠조선",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
-        },
-        {
-          "outlet": "Soompi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 02:32 PM IST",
-      "brief": "So Ji-sub Strikes a Pose on the Red Carpet at the '2026 SBS Drama Awards' - news.sbs.co.kr. Covered by 5 outlets, including 조선일보 and Chosunbiz.",
-      "image": "images/so-ji-sub-strikes-a-pose-on-the-red-carpet-at-the-2026-sbs-d.jpg",
-      "image_kind": "placeholder"
+      "brief": "Hanni wins two awards after red carpet fall at KBS Drama Awards. Covered by 4 outlets, including 조선일보 and Chosunbiz.",
+      "image": "images/hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout",
       "headline": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks - AOL.co.uk",
       "summary": "",
       "date": "2026-12-31",
-      "region": "US+UK",
+      "region": "UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -521,21 +491,21 @@
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Fox News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzFHNFhoM3R1cGR4VTJmcUMxYV9xR1NnaS1hTURXT0lQbFBaOGRYNDhDSGNtWnFwV25sN1NnY1QtYXRONl95bnRRLWtaRkpBWmRvelV3bTJlTFlYTzZJVFJ5d3k3OHhTckNoZXVwYkpERUk4eXI3YVRES1dsOUY3Ykg5aExMREkyVE9nQmh1SmI1cUV0dkpid0ZkM1BfU0tmeVlWN2VBRXpRQ0xZWEFF0gG0AUFVX3lxTE5oWFEwdWVaVWRZYlZ5T0NMcVV5QTRBMGpCdFp6T1gzbXJ3SzAtZGdoaGJqRlFvTkRDZGxyLUI4RVgzY0EySkI5YjUyR1JOQWlNTzhtVjJKSlMzdUNQTVdWNlZMUl9jQzBJamxNcTVTTFJZSU9qVGZmWDRPRERxOWMzaTl4R2ZDSHZTeVZtMlNaZ1F5WUExYzlaWUNTQUR4YjRGUlBkcUUxM1JvMDY1YndWT2ZFNw?oc=5"
-        },
-        {
           "outlet": "AOL.co.uk",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXF6U0V6aThLZ0Q4OWdqc253TnNxOWZHQU1FQnVoRGwxeE1xenMxYVlGUVc4YkZjSEN0eXh3TmFWVzg4QUFUeTUxWjlHS2NFMmdveWxtV1VJelhyV0Y2dHRyRnZHUFpMNUN5RGZDclMtQlMxTXhpTmZJSXczTVp2ZnQ1aTRDRzVI?oc=5"
+        },
+        {
+          "outlet": "Fox News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzFHNFhoM3R1cGR4VTJmcUMxYV9xR1NnaS1hTURXT0lQbFBaOGRYNDhDSGNtWnFwV25sN1NnY1QtYXRONl95bnRRLWtaRkpBWmRvelV3bTJlTFlYTzZJVFJ5d3k3OHhTckNoZXVwYkpERUk4eXI3YVRES1dsOUY3Ykg5aExMREkyVE9nQmh1SmI1cUV0dkpid0ZkM1BfU0tmeVlWN2VBRXpRQ0xZWEFF0gG0AUFVX3lxTE5oWFEwdWVaVWRZYlZ5T0NMcVV5QTRBMGpCdFp6T1gzbXJ3SzAtZGdoaGJqRlFvTkRDZGxyLUI4RVgzY0EySkI5YjUyR1JOQWlNTzhtVjJKSlMzdUNQTVdWNlZMUl9jQzBJamxNcTVTTFJZSU9qVGZmWDRPRERxOWMzaTl4R2ZDSHZTeVZtMlNaZ1F5WUExYzlaWUNTQUR4YjRGUlBkcUUxM1JvMDY1YndWT2ZFNw?oc=5"
         }
       ],
       "source_count": 2,
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 02:30 AM IST",
-      "brief": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks. Covered by Fox News and AOL.co.uk.",
+      "brief": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks. Covered by AOL.co.uk and Fox News.",
       "image": "images/zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -578,11 +548,77 @@
       "image_credit": "Elle"
     },
     {
+      "id": "anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando",
+      "headline": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments - WWD",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "UK",
+      "category": "celebrity-style",
+      "topics": [
+        "celebrity-style"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkRfUndvNXBGNjJ3cHZqX0xkOE50QXQ3Z1FFQ2ZXaXhEdGVOVnFRMVpnY0dEdjE3OGxwY2pRN3RfeDhiSXU4WHI1WGI4N2pya2JGVUozZWZDbnJvVE0wYWswczlmMmRMeWFWN0hYa2ZkZFhZTDZhRHVTMzJBc04yclhyclh0anAxRFgxMTNsOWdQRE94b3c?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU5aUEJNTE5qQ182bFM1LUJQb1pLVXctU18ya2k0LXc1NFJqLWZpZFJDbWF0MFROSFNRazZtekl6RjBrTFFVcEI0OVhFUnRLY2ZLVEQ5QzVGcXNWZEJ4b2RuRkZLRks3N1JBRWxBSDRvdE1xcXNpVzB1djFpeHppY2tUZEk4cFE5cGVFanFfSWpvTVJId3IteTZ3?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGRvdmlRUU1uVTRYM2VkN09vWWlMY1lYRUhVek9nVHRYUXhTN1BqaWNFVEI3UVdYYkU5LXA1WFpwQWJXRTNmT1ZUQllNQjN1Ukh0S1ZLeXk4MzJ2T2dsRjlVY0xIWHFFaFRhVHpYM2FNWlp2cmVfVS1tS1hhdUJINE95akY4UXVqUnk0d2I1OEJQVjdIT3pUaENmMnctYlpIU2EyaTdzeXhSVGZiamZkT01iblFxSXc?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnZhQzlrRTA0Z2JLOHQ2akxsRUwxT05pWXBuaTNLaGVBOC1kY3FjNUJWd3lZay00WGduYW5IMnZyQ2lzenJadXZ0UmtLTUxaa0FVdzFScHZjRkRHTnFuU0xLczFoYkpqSmV0dXFUVjVpWVY2NEo4bEo2M0JXWS0wZ2pzTDNLWGU3aFNLLVhRR3ZqLWxMZ2lZUmlpeTJMUU41VG10dkg2VGN5TXJFamUxSXlYVWJyYUl4eTJhc2R2VE8?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWE93Vml0anBxaGlxSzR5eklLVkFUd192MmVHUkFiZzhDbF9PelpwMm5DUmdFRkgxS29fNjFsMW9SWkFyWkdsR2Y5VFdWVzJ5bWY0M1h0ZkZJM2VTVkhxbi1Yb2tqTm5WcUpjS1lJdTU5eVphR09xRGg2SnZNb045VHUwVHVUZWF2azhWMHdBTC1aLW1uWHpWejBacw?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlQ1dWdfWVMzOElNS21BSmU4VnJYUVN3Z29zeXVtbndGMjFRaE9pMk4xX3FHQ3V4ZHRYWW9uTjlidENMNkkzTG9kWjVTMGhMMm9BTC1lVWxrbEtkMHZ0ME1sYXFYdUw0VXRMQ3haX1JGajc2VkVMdGNVY29TSjlkakJ0V0w5Y093SC12SkpCSklMeTR0OC1pY2ZQejdtd2N6RmYtaDNsa0hKUDJ2SGYydnlUaklPTWQwVlE?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 12:51 AM IST",
+      "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by Red Carpet Fashion Awards and WWD.",
+      "image": "images/anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando.jpg",
+      "image_kind": "photo"
+    },
+    {
       "id": "julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo",
       "headline": "Julianne Moore’s Golden Globe Awards Style Evolution: Y2K Looks to 2020s Style and More, Photos - WWD",
       "summary": "",
       "date": "2026-12-31",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -628,38 +664,6 @@
       "image": "images/julianne-moore-s-golden-globe-awards-style-evolution-y2k-loo.jpg",
       "image_kind": "photo",
       "image_credit": "Vogue"
-    },
-    {
-      "id": "mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-",
-      "headline": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1pOYXYzTUFVVkpSVThjclN2bGhXbXcyZnhEUUFYUXRTaVpYWUhpMFk4SFh0TEMtemdSYUdzYTJDMmFyUDJ5RTQ3U3N2UFo0blpfbVJBNXBFXzhxMUo5UktwTUhjcUYtUGIzTFpsdUVNYXh5ck0wTUlpYlVXOVN2U0Vn?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjAtV3Y0bVFqcDdobVNBX0EweWp5M0U4WFMyUlY1YjcyRWlLdzhYTjV4WVd6THNnWnUtRVlWRXdDQlJId2RjRWlWSFh3d2N2c2lKTWhvcjA5a1BjOXRRUFdJeERmZldfSzM1TmgxdG9SZkZkcmhsVGJMMzJTOGpjd0Y1V0k?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 08:00 PM IST",
-      "brief": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top. Covered by AOL.com and AOL.co.uk.",
-      "image": "images/mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
