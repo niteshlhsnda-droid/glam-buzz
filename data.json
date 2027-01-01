@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 02:59 UTC",
+  "generated_at": "2027-01-01 03:29 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -9,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:20 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
@@ -18,16 +18,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:20 AM IST",
-      "newest_age_hours": 4.1,
+      "newest_age_hours": 4.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 74,
+      "items": 75,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:10 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
@@ -36,25 +36,25 @@
       "items": 80,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:10 AM IST",
-      "newest_age_hours": 3.3,
+      "newest_age_hours": 3.8,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 60,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:58 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 60,
+      "items": 59,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:58 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 30,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 08:24 AM IST",
-      "newest_age_hours": 0.1,
+      "newest_ist": "01 Jan 2027, 08:59 AM IST",
+      "newest_age_hours": 0.0,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:22 AM IST",
-      "newest_age_hours": 7.1,
+      "newest_age_hours": 7.6,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 11.0,
+      "newest_age_hours": 11.5,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:05 AM IST",
-      "newest_age_hours": 4.4,
+      "newest_age_hours": 4.9,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 35.0,
+      "newest_age_hours": 35.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 01:58 AM IST",
-      "newest_age_hours": 6.5,
+      "newest_age_hours": 7.0,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:30 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:26 AM IST",
-      "newest_age_hours": 1.1,
+      "newest_age_hours": 1.6,
       "error": null
     },
     {
@@ -135,7 +135,7 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 08:57 PM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
@@ -143,19 +143,19 @@
       "ok": true,
       "items": 18,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:53 AM IST",
-      "newest_age_hours": 7.6,
+      "newest_ist": "01 Jan 2027, 08:40 AM IST",
+      "newest_age_hours": 0.3,
       "error": null
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 08:29 AM IST",
-  "story_count": 12,
-  "us_count": 8,
+  "generated_at_ist": "01 Jan 2027, 08:59 AM IST",
+  "story_count": 10,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 4,
   "category_counts": {
-    "red-carpet": 5,
-    "celebrity-style": 4,
+    "red-carpet": 4,
+    "celebrity-style": 3,
     "editorial": 1,
     "beauty": 1,
     "fashion-week": 1
@@ -264,17 +264,52 @@
       "image_credit": "Elle"
     },
     {
-      "id": "anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando",
-      "headline": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments - WWD",
+      "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
+      "headline": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet | KStarTrend - Howl.Link",
       "summary": "",
       "date": "2026-12-31",
-      "region": "US",
-      "category": "celebrity-style",
+      "region": "US+UK",
+      "category": "red-carpet",
       "topics": [
-        "celebrity-style"
+        "red-carpet"
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVGNHcXpSRkJyRFBXSWVQT3RpX1pfSk1CYWhvV1liSXJfbk1sQkF5U3BHdTNwal9GRk9TQ3A4dDl5QzZ1TG15V1c5U2lvN3BKTmFlQkV0WmRqeVNmZU9lWUFLTzlkZmNZR05GWXRtVktiSVI3VjJDYg?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbTdxeUNqb3ZXOUh3QWdFcENjR1RLaWtmNXZOb3RCTU9xbUVpN2MtUVluSklqbWRkR1JRZTNvZFJnX0hURV8tUUVlYXRJVE53THFtRzhBUlhRbkd0OWxEUDBVVHlOOC1lYjY0cW03SDhWVnpmcVItei1SRzhfbU1qWjZoTQ?oc=5"
+        },
+        {
+          "outlet": "스타뉴스",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
+        },
         {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
@@ -306,6 +341,16 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
         },
         {
+          "outlet": "Soompi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeG9idUQ0Q1FpSEVtbURyV2puNGQ3ZDFrZGh2M0FuUUdPOVZUZXBIaThXa1hwd3haUUpTcC0xa0ZBOFNjQjJDNzF5SXBmcGpPeXFpOEVWS2t5QnY2WVBLMVBHLTNBajgtVURuWVl4OGJHWDNXNU95YTAzSDVOYVNFVUtMVWkxUGl6YlItOVhDMVFOdlJXbmlfcQ?oc=5"
+        },
+        {
+          "outlet": "The Korea Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42SUpPMGNNanhNRlFJSjRZMkFjTlExckJBclNHcUd3dDJvbjZFYk0zVlpOUE1oMktQOGdFOGpfLUJTVTd4VUpZOHBCUHVvaWd5VzVCNjgwc3hfUXQ3bVI0ejk3R1EtRE9rZXdsMm9XdUxPTGtDNDEtbA?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlQ1dWdfWVMzOElNS21BSmU4VnJYUVN3Z29zeXVtbndGMjFRaE9pMk4xX3FHQ3V4ZHRYWW9uTjlidENMNkkzTG9kWjVTMGhMMm9BTC1lVWxrbEtkMHZ0ME1sYXFYdUw0VXRMQ3haX1JGajc2VkVMdGNVY29TSjlkakJ0V0w5Y093SC12SkpCSklMeTR0OC1pY2ZQejdtd2N6RmYtaDNsa0hKUDJ2SGYydnlUaklPTWQwVlE?oc=5"
@@ -316,9 +361,59 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
         },
         {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFVGYzJnV2lPSDFfRVZmQzVZNmY1YkpjZ1ZnVlQza3hPd1lQYUxod3VzU3VTYkpvMjg4TDVXazZmU2pMWVB2UUpjSEIyWXdFOEVqSFlBWTZSN3FtSkRnQTgxSXFHV1p5REtlOURGLW44aDI3NDJET2JIZzE1bFdjWnZHdHZtMDl4VTd5OGdR?oc=5"
+        },
+        {
+          "outlet": "Chosunbiz",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazdtcHh4QUxGdHluNmgxRXVGcER4b1pMYVJpT2NkZS1MeHBnbDQ0Z3hVVkdRYkh3VjdZVmpwQ0ZxTXlWN2ZDNEhqNkNQX2RMYXNYWkY3OUN6NWRpY0h5cEdpempQaEI4Q053ZlhJbXl1OW8zRlNEU2o2ZDJ2eUtnU3I5ZGwtTEVD0gGcAUFVX3lxTE9oQmRkNG0wbWRQUmY2QjlQX2RhMkJoRnd0N0E0aXRfLTd2WHdEaHBOV2k3X0FqckpZSUREZW5xLTFheFRxaWVaYjRDb0NiQlc3bFJXR1ZSOVJUSlhoQWR1UlNoTld2cDVncVl0SmJzWHp3V1pOTnNsTFNBcllFaDVCTWxaSE5YQ0N1bkpfS2UyeHlXLWRFREhTc0p6ZQ?oc=5"
+        },
+        {
+          "outlet": "Soompi",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGJJZHZLRUloN3FhT1dIWmhpeXRyWDZlb2ZOcFVDVURwR01kbzBjVHlkSXdOOXZRSkFBNDRTV2xrQVlyVV9XX3h5azVLcnUtSkUzUjdiOWRGYnZGdVZ0eXpscTBKWld6VzBxYzg2Qmh5OEdEQjdWQmhfU2R4RjI2b3JmNFlPTnlhdjYtdlRHNjJqZXJrcVVsS1FQd0xQNnRPVC0tRFZSWGgyZ2JsMWQtZTBIa1hJT1NrSVNCaUNB?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tNEZ6SmUxUE1DbTJSR0o3NzRWZzJDUGJVaHIzTEo4aEFNOWtQRlpEdS0zVjNyaGpmQkZlMnVXVjVlQ0JmSzFmRnd3cUpBRTUyYzUySVFkcFVBdWNaSVlYUEtmZ1NXZw?oc=5"
+        },
+        {
+          "outlet": "news.sbs.co.kr",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTZwVTNQcVNwYkpNeldxNF83S0JLaUtVX3JTcGNwbjBoUDQzUU9Ka3VVX1hFVmxiaW0tbmtJR3VGamFtVTN0bVZCWjRqWF9YcWJyV0dpV1RlREF2QjNqMU1tSXYwUXZaMERqZ3Y1WlV2S1JqVWF5ZTJUWWluUGsxQWdIekhob3NLdm9PeU5R?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWZIb1A0eU9kd3RKM3NpWlJjOFVnQ1NybWsxb3QyejQ4SGZaREpCVG01NFJoN2tid2dkQXFqa1VyWlotYzZvTEdESWM2SUt2WkpwRTVnQXdobjRCSlNqR0tIVDVqOEl6TWNLX0RiamNYNndscEhSTjFlTkw3SE1HamVIUQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlVSaEc2a2V0RndrR08zWUxvNHRmRDZaeXVCVnRUMWZrdlVvREhxZmJLNW1md0JDLXFpQ0hBbHpKdDl4cmI4X2VRaEh0TkkxSndTcW5mSkxpbTVoVG1yT3V0dHY5VjkydGNUeTRQc2ZUVHlydDQzZjUwRS1LbWRzNTc5RQ?oc=5"
+        },
+        {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -326,9 +421,29 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZndQc0pRY0xHbEtob0p6ZGZoZGwtaVNfWUZvRll0OW9SR05HSnhiM0V4NXVFc2pVYjh4aFVyV3dackN1ZnpSZFEwQ3ZmbXhJTm5JVnh5aWxoQ0NBV2R2ZkF0eDA4dEVGeDBzSi1qRHlab3FTTFRSc0VKVlhRTGlTcWs5ZDRydk1pTHFEV1E1ZnVtRlJ2Yk1Ca2xB?oc=5"
         },
         {
+          "outlet": "스포츠조선",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
+        },
+        {
+          "outlet": "Howl.Link",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2SE9YdW5pRkYtSVFTYW9OanNBcnRJaXNrckxlV1UycmIwdEFmd04zZnhONjNRc0NpamdaNEZXOTZPd1pWRE9TYWNNTVJFRTJydWFhdVBHNVhmYUJFRWtFaW9DeWM0Q0ZRT0xYZUQ5ZDViQjkwZjRR?oc=5"
+        },
+        {
           "outlet": "WWD",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVwMzRRUWc4c3VXQUlybDMyWnBpUlJJVGNIbk9vQS1CWWZFSDlkZVhRa1dSUkcydmNKZXowOWxjTk43bEhOeVVlVEViSHd1MEZYVXVuMFNaMDJDZHNRX1pUaWhfRFZtam5SMFhySFY2WHUyV080MHExNEQ5bWN5VFFmeGZaZm9lX0dUSUFsUUFtejM3NFJPREF6VFFkdk1jRUM4TW14aEo?oc=5"
+        },
+        {
+          "outlet": "EBONY Magazine",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjdGcm4tUFFzM2FuaEFSQl9xRldNZ3paazdYMzB3ZmRqSlY2Mkdac0gwUEtqZ1haekFMOTZuTnpkN3pEWFlwb1JRRE5zcGlreDB4akdNSW1SNTYyazZfc1VPZWw0cjVlaHhOSXpvc1JsODlJUUN2bWp5ZmR6Q255dmU5Wkw?oc=5"
         },
         {
           "outlet": "NewsBreak: Local News & Alerts",
@@ -336,61 +451,14 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
         }
       ],
-      "source_count": 3,
+      "source_count": 12,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 12:51 AM IST",
-      "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by 3 outlets, including Red Carpet Fashion Awards and WWD.",
-      "image": "images/anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando.jpg",
+      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 14 outlets, including WWD and Vogue.",
+      "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
       "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
-      "id": "hunter-schafer-s-style-through-the-years-fashion-futurism-cl",
-      "headline": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More - WWD",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVGNHcXpSRkJyRFBXSWVQT3RpX1pfSk1CYWhvV1liSXJfbk1sQkF5U3BHdTNwal9GRk9TQ3A4dDl5QzZ1TG15V1c5U2lvN3BKTmFlQkV0WmRqeVNmZU9lWUFLTzlkZmNZR05GWXRtVktiSVI3VjJDYg?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:26 AM IST",
-      "brief": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More. Covered by WWD and Vogue.",
-      "image": "images/hunter-schafer-s-style-through-the-years-fashion-futurism-cl.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
+      "image_credit": "Vogue"
     },
     {
       "id": "these-are-the-best-radio-frequency-devices-to-stimulate-coll",
@@ -418,6 +486,11 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
         },
         {
           "outlet": "British Vogue",
@@ -543,118 +616,11 @@
       "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 11:34 PM IST",
+      "published_at_ist": "31 Dec 2026, 11:36 PM IST",
       "brief": "These Are The Best Radio-Frequency Devices To Stimulate Collagen Production. Covered by 6 outlets, including Yahoo and IMDb.",
       "image": "images/these-are-the-best-radio-frequency-devices-to-stimulate-coll.jpg",
       "image_kind": "photo",
       "image_credit": ""
-    },
-    {
-      "id": "ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th",
-      "headline": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet | KStarTrend - Howl.Link",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "EBONY Magazine",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjdGcm4tUFFzM2FuaEFSQl9xRldNZ3paazdYMzB3ZmRqSlY2Mkdac0gwUEtqZ1haekFMOTZuTnpkN3pEWFlwb1JRRE5zcGlreDB4akdNSW1SNTYyazZfc1VPZWw0cjVlaHhOSXpvc1JsODlJUUN2bWp5ZmR6Q255dmU5Wkw?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWZIb1A0eU9kd3RKM3NpWlJjOFVnQ1NybWsxb3QyejQ4SGZaREpCVG01NFJoN2tid2dkQXFqa1VyWlotYzZvTEdESWM2SUt2WkpwRTVnQXdobjRCSlNqR0tIVDVqOEl6TWNLX0RiamNYNndscEhSTjFlTkw3SE1HamVIUQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlVSaEc2a2V0RndrR08zWUxvNHRmRDZaeXVCVnRUMWZrdlVvREhxZmJLNW1md0JDLXFpQ0hBbHpKdDl4cmI4X2VRaEh0TkkxSndTcW5mSkxpbTVoVG1yT3V0dHY5VjkydGNUeTRQc2ZUVHlydDQzZjUwRS1LbWRzNTc5RQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmdtMTFuNGVMY3JHNjNDSmVHTGN0RnVfbU16eUwzcE9zNWlDSUcxYWpWWlpnNG9DNkJXSFV0OGxxSnVCSHVIX1c0OG1LUjZnQ1VGUHFDRzNXUFR5UkQ4VXFUSUxwcEFveXdRMDNZclYxckJ6aTVqUGFzVTNiU0IzMXJWTQ?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnJNTUNKZG5lYlE2YVJKNE0yb2U0TGZpNmNsNEU1dXY0X3djYkhZNG1RTDFRNDhmd1ptX0VNRExobERNVWhRRmhxTlhKYWllVGo1MXlyVGN6N0ZPWmtqSEdCQWh3U25FcW1QOFNqOE9qalFYNVJxS0EyeGE1SVdvbDlFbw?oc=5"
-        },
-        {
-          "outlet": "스타뉴스",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pVUZpY1BSSmhub29SLUY1eXRiU1hwRkoydElHZkkxMDRxZnBxVG55cllXOEx4d3g4d085OUhuQ0pOZFBVV1M5dll0dEg0cURiVVl0bGQxeWFCM2ptVC1aZFc2SmQ0YnhVLVVQVkNrTG9mbVNyOGhB?oc=5"
-        },
-        {
-          "outlet": "Soompi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeG9idUQ0Q1FpSEVtbURyV2puNGQ3ZDFrZGh2M0FuUUdPOVZUZXBIaThXa1hwd3haUUpTcC0xa0ZBOFNjQjJDNzF5SXBmcGpPeXFpOEVWS2t5QnY2WVBLMVBHLTNBajgtVURuWVl4OGJHWDNXNU95YTAzSDVOYVNFVUtMVWkxUGl6YlItOVhDMVFOdlJXbmlfcQ?oc=5"
-        },
-        {
-          "outlet": "The Korea Daily",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42SUpPMGNNanhNRlFJSjRZMkFjTlExckJBclNHcUd3dDJvbjZFYk0zVlpOUE1oMktQOGdFOGpfLUJTVTd4VUpZOHBCUHVvaWd5VzVCNjgwc3hfUXQ3bVI0ejk3R1EtRE9rZXdsMm9XdUxPTGtDNDEtbA?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFVGYzJnV2lPSDFfRVZmQzVZNmY1YkpjZ1ZnVlQza3hPd1lQYUxod3VzU3VTYkpvMjg4TDVXazZmU2pMWVB2UUpjSEIyWXdFOEVqSFlBWTZSN3FtSkRnQTgxSXFHV1p5REtlOURGLW44aDI3NDJET2JIZzE1bFdjWnZHdHZtMDl4VTd5OGdR?oc=5"
-        },
-        {
-          "outlet": "Chosunbiz",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazdtcHh4QUxGdHluNmgxRXVGcER4b1pMYVJpT2NkZS1MeHBnbDQ0Z3hVVkdRYkh3VjdZVmpwQ0ZxTXlWN2ZDNEhqNkNQX2RMYXNYWkY3OUN6NWRpY0h5cEdpempQaEI4Q053ZlhJbXl1OW8zRlNEU2o2ZDJ2eUtnU3I5ZGwtTEVD0gGcAUFVX3lxTE9oQmRkNG0wbWRQUmY2QjlQX2RhMkJoRnd0N0E0aXRfLTd2WHdEaHBOV2k3X0FqckpZSUREZW5xLTFheFRxaWVaYjRDb0NiQlc3bFJXR1ZSOVJUSlhoQWR1UlNoTld2cDVncVl0SmJzWHp3V1pOTnNsTFNBcllFaDVCTWxaSE5YQ0N1bkpfS2UyeHlXLWRFREhTc0p6ZQ?oc=5"
-        },
-        {
-          "outlet": "Soompi",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDJEbGV4UU5xal8tVTdhTHJMREtaUkE4ZTRLU0U4VDkzZzI2UkEtblFOOHZ5aHNyb2I2OWk5YkRFVXk0S3pIR0tEV180bUxpcUhlcktHRGRERzU2N0Fvd3pDdXJnTW9WWDkwN3ZDUVhLdV9VM2hwc243RjNIbElHU2xycTJWOFF4UWxPbHlPdWhST3FxQTBv?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tNEZ6SmUxUE1DbTJSR0o3NzRWZzJDUGJVaHIzTEo4aEFNOWtQRlpEdS0zVjNyaGpmQkZlMnVXVjVlQ0JmSzFmRnd3cUpBRTUyYzUySVFkcFVBdWNaSVlYUEtmZ1NXZw?oc=5"
-        },
-        {
-          "outlet": "news.sbs.co.kr",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YeDJRSkpBSFpFTmljNWNDYzVyVmd1TWJ6LWNMdzdKTVcwUGNyM2JFdEMwSXdyd2I5eUYzcFpVYlZxZHdyM2VsN1FaWUEzNU00LXZocWUteXVZdVU1bEo5dWNSN2hLdw?oc=5"
-        },
-        {
-          "outlet": "스포츠조선",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3RSVjhGVDFaYVhWak9VVUI3MzRITWRMWVZTOVdneTNzcnRiM1V4QWV6aTFGNTlyLUllTnVGQU04RVJEQkMxeHY1UnViVGN2RHU4anROX0NIUmFQR1RmNHctZUJOenh0d01SeEMwSWtDWVZGN0oyYTNmbE9rYTkwNU5kZw?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTZwVTNQcVNwYkpNeldxNF83S0JLaUtVX3JTcGNwbjBoUDQzUU9Ka3VVX1hFVmxiaW0tbmtJR3VGamFtVTN0bVZCWjRqWF9YcWJyV0dpV1RlREF2QjNqMU1tSXYwUXZaMERqZ3Y1WlV2S1JqVWF5ZTJUWWluUGsxQWdIekhob3NLdm9PeU5R?oc=5"
-        },
-        {
-          "outlet": "매일경제",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJdGdrRWd4Y3hqREpZb3V0U0QxY2ZKVHRDc21RNms3elpna2w0VFh2LVozQl9panhVYlA4MVBKQXZjTVJSSGlzUHJnaFFZX1Nhd3I4ZA?oc=5"
-        },
-        {
-          "outlet": "Howl.Link",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkNE9URFEwNXNlSFFuUFFuUGFwTlRPUG1LX1hHOXg3WFYyQ3A5RUxaUzlDb0hZdUdmYm9R?oc=5"
-        }
-      ],
-      "source_count": 7,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 11:34 PM IST",
-      "brief": "Ha Seok Jin rushes to help EXID's Hani after she falls on the KBS Drama Awards red carpet. Covered by 10 outlets, including EBONY Magazine and 스포츠조선.",
-      "image": "images/ha-seok-jin-rushes-to-help-exid-s-hani-after-she-falls-on-th.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
@@ -726,48 +692,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
-      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bzNMTDI2TDgwanB4RVlhWEZMenhDdlMteEx5bFR5M25IYlRJdGlUdG9ZZG50czJ4Y3pPXzhTUjE4aWVvTkFDZ1F1ZUI1VlJqYjFxV2NUemN1SHZLc3dpa2YzNGctNWx4VmsyMzhmb3FpR1kydlJ1dA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
-        },
-        {
-          "outlet": "The Lufkin Daily News",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
-        }
-      ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "31 Dec 2026, 04:45 AM IST",
-      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by 3 outlets, including Kitsap Sun and FashionNetwork France.",
-      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
       "headline": "6 Skin Care Trends That Will Define 2027, According to Dermatologists and Facialists",
       "summary": "",
@@ -808,6 +732,38 @@
       "image": "images/6-skin-care-trends-that-will-define-2027-according-to-dermat.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
+    },
+    {
+      "id": "stine-goya-fashion-week-collection-womenswear-pre-fall-2025-",
+      "headline": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen - FashionNetwork France",
+      "summary": "",
+      "date": "2026-12-30",
+      "region": "US",
+      "category": "fashion-week",
+      "topics": [
+        "fashion-week"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "The Lufkin Daily News",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOVJETnd2YU1BY3pGZXhjMWNWY3BJY0ozNncxZFhFZlNyaTJZb2tkRUl3bUV0Zm1mUEFrT28weWxTajczamJmQ3JqRWctanhXcDJlYVdlRy1CaWJ4b0xScTZPM3p4eW1hYkRCS24wZF9xU0pkSEQ5Q1NiZ2lMZENKNVlBeXp1em9vMl9NSlRfbTVjSjBSRXBxV3dwZHJrY1lDb2x6SWdBb3FHcHpuMU1zVHpFTkFobG9fNXJaaWwxdDRBQUJZWERkU212VjQtNnhZUFdRMm5aTTBhT0tJSDAyVDdsNDJabG8tVHJReHNiSkt0aW5NdWpnalNuZWxUd1BfZnpRV3RB?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kejk3MXExcWJaSnV2cDBBR3ZTSFVwMklzd0xram9UUUFmaTd3ZTEtWDZyTjFuQng2T3BSSUw0YU5pQmZ5Mlg2VGIwOFZFZHJqbnhqVmhOY1N0ODBDTFdsMWdRS1NRWEItV2VHaWFZXzlHZVozWVE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "30 Dec 2026, 01:07 PM IST",
+      "brief": "Stine Goya - Fashion Week - Collection - Womenswear - Pre-Fall 2025/2026 - Copenhagen. Covered by The Lufkin Daily News and FashionNetwork France.",
+      "image": "images/stine-goya-fashion-week-collection-womenswear-pre-fall-2025-.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
     },
     {
       "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
