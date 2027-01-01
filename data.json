@@ -1,7 +1,9 @@
 {
-  "generated_at": "2027-01-01 13:40 UTC",
-  "feeds_ok": 15,
+  "generated_at": "2027-01-01 14:10 UTC",
+  "feeds_ok": 13,
   "feeds_failed": [
+    "Google News — US Celebrity Style",
+    "Vogue UK",
     "Elle UK"
   ],
   "feed_health": [
@@ -11,7 +13,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
@@ -20,43 +22,43 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 02:34 PM IST",
-      "newest_age_hours": 4.6,
+      "newest_age_hours": 5.1,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 78,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:11 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 04:11 PM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": true,
-      "items": 62,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:23 PM IST",
-      "newest_age_hours": 0.8,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
       "items": 62,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:23 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_ist": "01 Jan 2027, 07:30 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -64,7 +66,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 07:05 PM IST",
+      "newest_ist": "01 Jan 2027, 07:37 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -73,8 +75,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:30 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "01 Jan 2027, 07:30 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -83,7 +85,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "31 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 21.7,
+      "newest_age_hours": 22.2,
       "error": null
     },
     {
@@ -91,8 +93,8 @@
       "ok": true,
       "items": 10,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 06:30 PM IST",
-      "newest_age_hours": 0.7,
+      "newest_ist": "01 Jan 2027, 07:30 PM IST",
+      "newest_age_hours": 0.2,
       "error": null
     },
     {
@@ -101,7 +103,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 45.7,
+      "newest_age_hours": 46.2,
       "error": null
     },
     {
@@ -110,7 +112,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:30 AM IST",
-      "newest_age_hours": 8.7,
+      "newest_age_hours": 9.2,
       "error": null
     },
     {
@@ -119,7 +121,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 05:50 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_age_hours": 1.8,
       "error": null
     },
     {
@@ -128,17 +130,17 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:52 AM IST",
-      "newest_age_hours": 11.3,
+      "newest_age_hours": 11.8,
       "error": null
     },
     {
       "feed": "Vogue UK",
-      "ok": true,
-      "items": 22,
+      "ok": false,
+      "items": 0,
       "undated_dropped": 0,
-      "newest_ist": "01 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 6.7,
-      "error": null
+      "newest_ist": null,
+      "newest_age_hours": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "Elle UK",
@@ -150,210 +152,21 @@
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   ],
-  "generated_at_ist": "01 Jan 2027, 07:10 PM IST",
-  "story_count": 13,
+  "generated_at_ist": "01 Jan 2027, 07:40 PM IST",
+  "story_count": 11,
   "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 5,
+  "us_uk_count": 3,
   "category_counts": {
-    "editorial": 1,
-    "red-carpet": 5,
-    "celebrity-style": 4,
-    "beauty": 2,
-    "fashion-week": 1
+    "red-carpet": 4,
+    "celebrity-style": 5,
+    "beauty": 2
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
     {
-      "id": "as-i-start-2027-single-the-5-relationship-habits-i-m-leaving",
-      "headline": "As I Start 2027 Single, The 5 Relationship Habits I’m Leaving Behind – And Why - British Vogue",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US+UK",
-      "category": "editorial",
-      "topics": [
-        "editorial"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUEtYTmdKelprT0FBcVNzUmJrUmVqNHhCXzNYN1BSUVROSEF6OEk1ZDlNSTZZQ3lsemVjbHhWUFhiaWxZT2x1QXF0MXVzZkZHQ0VIbHJIQVl4OHR0a1RfWWlnUjVjeTZHT2ktM2FMcw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ncVhYUU5ial91Y09adGk3TkdrVnVrWlhvTnhDTUtsSWNBWVYxeUtxV1BPS3NUOFZqQTZKZkw5bm51WDk5M0xRaG1HTUtUek5renhxZmpUbGV1N1QwZzNsZC1MS0FlbkxqUTlRRGVhWFB2cG1iZVYzMg?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13WmxoeXZ4SVB6YjJ2QjItaVJLZmdQU09UM2NHSURiNGdZbXRrdmJhWWJlYnQ0dkhDZ0hjcWxPUzBKcTduazRIamRJYW5rNC12QW5zeVZoTUpGUnBTd1g3bm5WY19iR0U?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aXzFNNDBEZFdyQ255dEtZaTdoajlsYW4zZHJPNExGR1N0TGtEcUEycFNSX0ppQkcyenotczgyTERYbEFvWGdLTjN4azRCaTFxUHhKSkJkS0dWbU1FZmczN0Ffc0oxVXVyWmZhMlZHYzM?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/what-vogue-editors-purchased"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/vogue-beauty-board-favorite-purchase-2026"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14TUdYQzNJcG04dWR2TmZVMDJuUE13TFFKdDRpQ3pRdjhHZWxkdy1aQkhDaHZoN2tUQ0JYNHdRY2RiWUlDa2dRZ2ZwVm0wOEtPRlRBbW1GQ00yeG9uLUF5dnEtaEwwTjlPYXZXazBhQWpNVzd3?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblNCY2JrVEsxZS1ZUFZBNTRyZlIzS18zTUNBZms2RUp3eENraFEyNWQ1OWJHdnJ2SlFqWjhsRU1CMlZKRlpvZFM3NmRmUVFMd3l2dnRILUplVm9BUG85R2RYaWN1cmZCbzNROFFHdmg2SThYcmlqbWh2a21xeFJtSE1fandNaTcyWnJXNUE2ZnRSZjVRNHlMYl9fRWEwZkNhYjRQaFN0NFA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wak1VdEg5TEZqazRweHFHSkFqR0ttS1RiVUFFaXZ6UGU4bC1xSWlnWmtkRzhVRzhxRnM2NHBYTmlxX0JxNmdHaXZEMGFDUDhkbkJMTzVZWDZqbFpicUZ4RWRsMA?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IYWFhYmx4WnVER1dWbzJWaHh0bEJ4Ny0zWld1QjZsRUFsTGVqTWFmYlJxS2ZIWjZfUWUtbktaeW15S1RhYjB4akJReFFJank2RlA1RDNSWVZZaWUtZm9pYXd4b3c?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QcmIwTDhtWHhLdU9Oc1JYYjNFb0MtTTVYTlZ6WUxuOVpHYVhGZFMwcGp3emRYeHM5dnFDUkNrSzRwOUJmNmFRZEwzeF9QZTZ3ZU1xN3kxa2wtci1CV0xRY1BMYXlNLTQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tZEc0NTlDeGNxR2w2ZUdyVXNicGNzMDFNQ1Q2UGQ0c2I3YUpTLTN0WXF2Vzd5NGd3am93cWtmZTRPMWxjWDRic1o0NDNUZ0pBLU9FaXVXbGl4d1JEUW1rZ0w2TQ?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zMlRGNkxBTW43WTJUM2xwRlpJM2NxQ3FlaERNeTZVNEJaVXp5Mk1iZnhZbkZtTWptNWd0VHUySng4QVMxWUxpRTNMdDVhY29JSzNLOEhETUtZMGw4cEJ1NTFzVkU3cVY2dlZiUVlEcWw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yMmFnMzlmZlRnNGVkR1huTmJOOVZxcTNhZ3ZwSHZiNDdfNFJLaldFMHg3TkxxazBfc0I1YUpyNW1vbjJCNXhBX0xlcVVrYjAycnlSM2hqdkdseHBpZHh5eVFlTWhhYUU5dzNKTWwydmRfSzVNMnZqdUxR?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95dVExb2NsUlZ2WUZBMGhzREs0amNTYnNWSnJFSlVHMDdIbjFLcUNiVEEtbGVOS054ZWtuYWRpNWtnWFhNSTl4ZU5xbERWTHdmOXpXRVpKMHk4WGNoWUxGQkhfeGNLMXN1S1ItcWt2UWhfdjBD?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1Qzc4SUo2NkNhZGhKM2NKaml3emN3RTFFZ1BTZl8wdFAyVkg4ekF1cW1kTGVaVks0OUJTNEEzNzBRVVNCSGVLTVp6bFZGMXFCZ0Y5RmJ5dzAybVIyX051Z3VkeEZJeS1TVU85VE9n?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GcjNEY3F1UXBJVV9XYTJSOEN2OHp0MXV4ZkxhdEk1RWw5cEFNSnV4Y0pyNHQ0b0kwREVYYjhiSEVlRnllM1lseVJjejEzVWlMWGdmLWZDYlExLVhOSm95enhB?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOV9ZV2RLTVUxbmNQTEFPUmpXLVVCSUg3UnJsRFBSTXFfcXNoNnVyNjctcWVpeVh3YVoxdmdMYkdrVmg0UGhyeFZfLXc0WUpXZnVSeERncWt5ektoclRTd29n?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSlZVNHRzcFhxTXV0LUlpdmNjNjRYWEd3Rlp0UWpxNXRKcmNncGI2X0pqUTVaaHFoR0JsdlRGb1NMbXNGS04wVXg0b2ZCMmJTUTdUQUMySDVaU2hqV3pWNW9wQkp3V3RG?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85YVpmMDVta1FHYXNSY3JNVV82ZTRiN1hROEtXS1hDcVNQYzNha212a3BIZUtRYU9YcHU3Tndld1hlTE1pMENHWEVPWEw2Zlo1ZVFteUhFaEIwWjcyZnNKMjNFc1FnNE9yLUVzNi02X2xrZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tdDVTcTF2V3FtazIwSEd2MzFSSERHQTVHYzBkOGkydjZtTjhvNlBReG5SOFRaSzNtM1BqekZYOWR6QVNEQnlUcXVEa2xSTnpKRU1DLTZ3?oc=5"
-        },
-        {
-          "outlet": "British Vogue",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hOUZWSWVsRW1GLXlVTUczcTg2QTZJZDhibllPb2d1OU1ENVpDYk1kNHRGbjduNW5OWlp1QWFSM1F5aGM2SzloX3hwZlVHWmJCVzMw?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/article/nail-color-trends-2027"
-        },
-        {
-          "outlet": "Elle",
-          "type": "news",
-          "url": "https://www.elle.com/beauty/makeup-skin-care/a74812422/2027-nail-color-trends/"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
-        },
-        {
-          "outlet": "Glamour",
-          "type": "news",
-          "url": "https://www.glamour.com/story/lipstick-trends-2027"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "01 Jan 2027, 05:30 PM IST",
-      "brief": "As I Start 2027 Single, The 5 Relationship Habits I’m Leaving Behind. Covered by 4 outlets, including Vogue and British Vogue.",
-      "image": "images/as-i-start-2027-single-the-5-relationship-habits-i-m-leaving.jpg",
-      "image_kind": "photo",
-      "image_credit": "Vogue"
-    },
-    {
-      "id": "hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa",
-      "headline": "Hanni wins two awards after red carpet fall at KBS Drama Awards - Chosunbiz",
+      "id": "girls-generation-sooyoung-stunning-red-carpet-appearance-at-",
+      "headline": "Girls Generation Sooyoung — Stunning Red Carpet Appearance at KBS Drama Awards - The Korea Daily",
       "summary": "",
       "date": "2027-01-01",
       "region": "US+UK",
@@ -409,18 +222,23 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjdGcm4tUFFzM2FuaEFSQl9xRldNZ3paazdYMzB3ZmRqSlY2Mkdac0gwUEtqZ1haekFMOTZuTnpkN3pEWFlwb1JRRE5zcGlreDB4akdNSW1SNTYyazZfc1VPZWw0cjVlaHhOSXpvc1JsODlJUUN2bWp5ZmR6Q255dmU5Wkw?oc=5"
         },
         {
+          "outlet": "The Korea Daily",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42SUpPMGNNanhNRlFJSjRZMkFjTlExckJBclNHcUd3dDJvbjZFYk0zVlpOUE1oMktQOGdFOGpfLUJTVTd4VUpZOHBCUHVvaWd5VzVCNjgwc3hfUXQ3bVI0ejk3R1EtRE9rZXdsMm9XdUxPTGtDNDEtbA?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmxTZmdndGhERlowTkpNS0VidWJpajhVYWRpRUl0a0dfTUE4TGoxYkhRX3hBUmlnUXFHanFjVUFWLXNqWUFJUDlSU25Sc1dlb2Z1X2Fsc2RQaGlrQlNXeTVFWTMtVDdwN3FaMDJua2FUQVcydUR5SE1nSHpzelF6R096UjEwOEhzTmFZ?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "genuineness": "verified",
       "genuineness_label": "Verified",
       "published_at_ist": "01 Jan 2027, 02:32 PM IST",
-      "brief": "Hanni wins two awards after red carpet fall at KBS Drama Awards. Covered by 6 outlets, including 조선일보 and Chosunbiz.",
-      "image": "images/hanni-wins-two-awards-after-red-carpet-fall-at-kbs-drama-awa.jpg",
-      "image_kind": "placeholder"
+      "brief": "Girls Generation Sooyoung. Covered by 7 outlets, including 조선일보 and Chosunbiz.",
+      "image": "images/girls-generation-sooyoung-stunning-red-carpet-appearance-at-.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "zendaya-margot-robbie-and-nicole-kidman-lead-2026-s-standout",
@@ -509,11 +327,6 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcW51eFE3dkdod2ZvcjFQbXQxM0hISFBnQVE4NlVOZ0d1RGhJM3FPTDRZNFJuN3RpRFZuSEFRWmxlLVRXOHpWWm5tb2Z0ZG1felBLejVNTFFQMngzTkZuTlZ4ak1YM1N2VVFLWnVHSUV5YlBuT2hVRXp6Z3VrWjRtOFh2ZGZNaHNjSzk0eWxycjRrRHhxY1JQUDRyMUNfNHd0WXdISGdhQXR5ZEd6X0sySVBB?oc=5"
         },
         {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDRlMFdXNGlSellURE9jZkpTd2xkRThXVTE5Y1lWdUJfbmQwNS1UYUVrSDBHbk5TMnhwVDVEUUxSVnItUXU2MjFBSzVjRVV6b3ZBdjF0Y1hKaWZXd2xvSVRkenVmanpHWE9zR3ZtdDVEQmtaQUZlMmtoc2syWGQyYjY5YVhmLXhsMWxGMEU5cTVYbFVpbU84Y1k1WWVaRThWd1ljNUN1cXVJcUNmcXR2RU5IS1gzazRJQWNjVzc2UjZMbGxlWE96WA?oc=5"
-        },
-        {
           "outlet": "Yahoo",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVNhZDFGelhGZGlKdlgtWU5FUmxQT3dTZ1JVLTVFTVdxb1BEZ1pLYVU2eUJ6Uzk0ZVREZHZJYW42cUw1cmh3UEtKdHhtczRIaFFUdFBmeWpuVmx5b3I1M3Z2bWhvOHRucFBjb1JhNGpSMG9vWTh6SkoxdnM2Ukx6ajc0TWtEcFRlSmRRNE1DazFaWTJpV09obTB1b2x3dGp0MGJhZzI3dERhOENMQ0E?oc=5"
@@ -524,14 +337,24 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
         },
         {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
+        },
+        {
+          "outlet": "Red Carpet Fashion Awards",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
+        },
+        {
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
         },
         {
-          "outlet": "NewsBreak: Local News & Alerts",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZndQc0pRY0xHbEtob0p6ZGZoZGwtaVNfWUZvRll0OW9SR05HSnhiM0V4NXVFc2pVYjh4aFVyV3dackN1ZnpSZFEwQ3ZmbXhJTm5JVnh5aWxoQ0NBV2R2ZkF0eDA4dEVGeDBzSi1qRHlab3FTTFRSc0VKVlhRTGlTcWs5ZDRydk1pTHFEV1E1ZnVtRlJ2Yk1Ca2xB?oc=5"
         },
         {
           "outlet": "WWD",
@@ -542,16 +365,6 @@
           "outlet": "IMDb",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZndQc0pRY0xHbEtob0p6ZGZoZGwtaVNfWUZvRll0OW9SR05HSnhiM0V4NXVFc2pVYjh4aFVyV3dackN1ZnpSZFEwQ3ZmbXhJTm5JVnh5aWxoQ0NBV2R2ZkF0eDA4dEVGeDBzSi1qRHlab3FTTFRSc0VKVlhRTGlTcWs5ZDRydk1pTHFEV1E1ZnVtRlJ2Yk1Ca2xB?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -784,37 +597,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "st-louis-fashion-week-announces-over-30-designers-for-spring",
-      "headline": "St. Louis Fashion Week Announces Over 30 Designers for Spring/Summer 2027 Season - Worcester Telegram",
-      "summary": "",
-      "date": "2026-12-30",
-      "region": "US+UK",
-      "category": "fashion-week",
-      "topics": [
-        "fashion-week"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Kitsap Sun",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjB4cE9jd3hNb2FXekFhVGhONURFRHI1OVhYUzlSbEoyb1E3X2dDTHJZajJfcjZoaHVnbnBYY0xoWkx2SDJ5X3dVanlLY3dpMTN6alJfZGM1bzI5NXk4SlpGWHJDZ1N1Y0F3dVFlRkd1cVpoQndfZzdQODlFWG5jU0VqV3NnbzA4QjhoRmZsOW9MSDliWFRjNEpDZ2trRVJKLWpyWUVRSnQ1TW91S0hYVl9HTlF5TWtEZWJraWVRaUZxSG4wZDBfRTliT1hOUQ?oc=5"
-        },
-        {
-          "outlet": "Worcester Telegram",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYWhSMTNWTzRYYWhXMVFfdTNYS3hwNFZ6LTlubWFsWi1KRDZVR2tVWWIzdHUzR0ltc2lnOFZwSlRLN0FMVE9JLS1aVXQ4QU8yMmJaNUxacktHc3UyRkV4bzNJSnAzNkltMGhST3lFSHFwZlU0X2ZUd0h5LXd1bVg2cWNZYm5IV1YzVkVFSXJpOFQ5SmpuLXNGYkJ6c01GejlJQ0ZZcmVWczFFTFp3NEstN1VVUmJEdWVZSUhMTG1lcjFYbFNzY0FycnFyMXk?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 04:57 AM IST",
-      "brief": "St. Louis Fashion Week Announces Over 30 Designers for Spring/Summer 2027 Season. Covered by Kitsap Sun and Worcester Telegram.",
-      "image": "images/st-louis-fashion-week-announces-over-30-designers-for-spring.jpg",
-      "image_kind": "placeholder"
-    },
-    {
       "id": "6-skin-care-trends-that-will-define-2027-according-to-dermat",
       "headline": "6 Skin Care Trends That Will Define 2027, According to Dermatologists and Facialists",
       "summary": "",
@@ -857,36 +639,46 @@
       "image_credit": "Elle"
     },
     {
-      "id": "katy-perry-and-justin-trudeau-coordinate-in-matching-christm",
-      "headline": "Katy Perry and Justin Trudeau Coordinate in Matching Christmas Looks in New Photos",
+      "id": "2027-s-biggest-nail-color-trends-are-all-about-drama-shine-a",
+      "headline": "2027’s Biggest Nail Color Trends Are All About Drama, Shine, and Individuality",
       "summary": "",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "region": "US",
-      "category": "red-carpet",
+      "category": "celebrity-style",
       "topics": [
-        "red-carpet"
+        "celebrity-style"
       ],
       "is_trailer_launch": false,
       "sources": [
         {
-          "outlet": "Elle",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://www.elle.com/culture/celebrities/a74811237/katy-perry-justin-trudeau-christmas-holiday-instagram-photos-2026/"
+          "url": "https://www.vogue.com/article/nail-color-trends-2027"
         },
         {
-          "outlet": "Harper's Bazaar",
+          "outlet": "Elle",
           "type": "news",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74810719/katy-perry-justin-trudeau-matching-christmas-pajamas-photos/"
+          "url": "https://www.elle.com/beauty/makeup-skin-care/a74812422/2027-nail-color-trends/"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/gallery/best-trending-nail-designs"
+        },
+        {
+          "outlet": "Glamour",
+          "type": "news",
+          "url": "https://www.glamour.com/story/lipstick-trends-2027"
         }
       ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "29 Dec 2026, 10:02 PM IST",
-      "brief": "Katy Perry and Justin Trudeau Coordinate in Matching Christmas Looks in New Photos. Covered by Elle and Harper's Bazaar.",
-      "image": "images/katy-perry-and-justin-trudeau-coordinate-in-matching-christm.jpg",
-      "image_kind": "photo",
-      "image_credit": "Elle"
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "30 Dec 2026, 11:30 PM IST",
+      "brief": "2027’s Biggest Nail Color Trends Are All About Drama, Shine, and Individuality. Covered by 3 outlets, including Vogue and Elle.",
+      "image_credit": "Vogue",
+      "image": "images/2027-s-biggest-nail-color-trends-are-all-about-drama-shine-a.jpg",
+      "image_kind": "photo"
     }
   ]
 }
