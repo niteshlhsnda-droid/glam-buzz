@@ -1,9 +1,7 @@
 {
-  "generated_at": "2027-01-02 16:40 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "People Style"
-  ],
+  "generated_at": "2027-01-02 17:10 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:25 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
@@ -20,25 +18,25 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:25 PM IST",
-      "newest_age_hours": 0.8,
+      "newest_age_hours": 1.3,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 55,
+      "items": 73,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 06:30 PM IST",
-      "newest_age_hours": 3.7,
+      "newest_ist": "02 Jan 2027, 09:36 AM IST",
+      "newest_age_hours": 13.1,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 73,
+      "items": 75,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 02:58 PM IST",
-      "newest_age_hours": 7.2,
+      "newest_ist": "02 Jan 2027, 09:36 AM IST",
+      "newest_age_hours": 13.1,
       "error": null
     },
     {
@@ -47,7 +45,7 @@
       "items": 65,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:36 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -56,7 +54,7 @@
       "items": 64,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:36 PM IST",
-      "newest_age_hours": 0.6,
+      "newest_age_hours": 1.1,
       "error": null
     },
     {
@@ -64,7 +62,7 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 10:06 PM IST",
+      "newest_ist": "02 Jan 2027, 10:36 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 10:07 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -82,8 +80,8 @@
       "ok": true,
       "items": 50,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 08:53 PM IST",
-      "newest_age_hours": 1.3,
+      "newest_ist": "02 Jan 2027, 10:36 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 08:01 PM IST",
-      "newest_age_hours": 2.2,
+      "newest_age_hours": 2.7,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 72.7,
+      "newest_age_hours": 73.2,
       "error": null
     },
     {
@@ -110,17 +108,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 08:30 PM IST",
-      "newest_age_hours": 1.7,
+      "newest_age_hours": 2.2,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 09:30 PM IST",
+      "newest_age_hours": 1.2,
+      "error": null
     },
     {
       "feed": "Page Six Style",
@@ -128,7 +126,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 08:43 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -137,7 +135,7 @@
       "items": 21,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 05:30 PM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -146,116 +144,24 @@
       "items": 17,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 04:34 PM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     }
   ],
-  "generated_at_ist": "02 Jan 2027, 10:10 PM IST",
-  "story_count": 11,
-  "us_count": 8,
+  "generated_at_ist": "02 Jan 2027, 10:40 PM IST",
+  "story_count": 9,
+  "us_count": 7,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 2,
   "category_counts": {
-    "red-carpet": 3,
     "editorial": 2,
+    "red-carpet": 1,
     "fashion-week": 1,
     "celebrity-style": 4,
     "beauty": 1
   },
   "method": "RSS (Google News US/UK glam + direct fashion outlet feeds) + hand-verified collection; genuineness = count of independent outlets per story; region badge from carrying feeds",
   "stories": [
-    {
-      "id": "the-future-of-watches-as-seen-on-the-2026-red-carpet-wwd",
-      "headline": "The Future of Watches, as Seen on the 2026 Red Carpet - WWD",
-      "summary": "",
-      "date": "2027-01-02",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUDl0RVIwUGpQeUlKTTNPSjZnZjRfRWF4X0xNSVA2M0tTVzVhLThEVkRWaDJORXJwRURlWkg5U21DSXU1U3dzeGtjNDRwOWV1ZXJ2T3VvQlJVcjRiaE5FN3dONU1FbTVfQUJlOFdMWldiWVhsaDdtM2xTdzNhb0g2aElCakZBWHBfUlRuYWo1RjJ6d1AyYU1YbHg4Yw?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtvX2NheTJ3Y3pPa0pGMjlGcGFDUHFzNE1LOGV0eWRrYmZEbUgyUGx4WThZMmhKVnBBUFRvU3RaRC1Sc2xoMlB1ejhobEdhYWNKdmc4MUMzY3RreUNROTZ4QmpFTHFiOVhIaVV4V0ZEQWZCa1B2b25VSklpWWd3Q2oxMDlWd1JjWExETDkzXzBlYi1jYlE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wMGJsNnh3d0ttNXJXUXh0YmF6Q0xjbE1rU19jaGJXTnQtdFBSRFlGSjdNd01JMnVRcWVHZU5BNDdnazVMTmhJZndHSjVWc1NiWkgwV3d1cVFmLTMxdUJxcDJYamhzQQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EOVlrb1ZSV0NHaVJPbWgwWTZJV0ZlWGE2MGJGN254V0M1eU5PMS1JeGJNZEQ1a2VSaDdUT0taclJuWGprQ282SnZiZHlCM29MQk9ZZ09paEFOemIya1hwMkxiVHBBN1dGZEFYOTFPOE9sd0lzVjFwRTg1Q3g?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzS3JhdE1VU3dxUzdfNHV4enZCRVlKaFFldHNxWnloSG41MEtLdTZQMGx5Yms5QWlUTVc3YkV1VEgxTXl2MzN4RXhfdTZsMEZsX1ZRLWFhR0UtYUVBMDRpR0pvcWlWUjNwd0RxZU0xemttZnk2Q283YVl3?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vRjJvM1pPdmVKa3V6M2I5X1JrdmlpcF8zVWtGWXNiLWRHUFJWbWxObDl6TE5YbDBwcUEtWHUtU0dTSUlucEZ5bXJITXdYdi0yblcwdGFsQVVFM0J2U2g3bXVSTzVpa0NOa2Jya1gyWHI2ekx0YlIzTw?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xb1BzSnJULWVKVG9CSXRlNmo4QXY3My1MWDY2ZE44R2FsbWVJMVc5ZzZ0bXM1TmdlX0pQendTWUxTMTJER05LM0V5LUt6Tmh5anpzVEhDNHJ6bGlucTZPOUIwRVN0Y2Za?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xWMF93Q0VUdFpicU82TDF1dlNVZWFYS0x3cGh3QlRrU2UzTzZ1blNJbDhxNXA0WmhBcmY3LWZadF96SkZqMkJKYTF5WENMbXliQnVONUY5dmNwSmRfa2JzdlF0U1dUcTg4clREWW5ZOTN6Z2NONzBXSFE4ZEp6YTNDVzU?oc=5"
-        },
-        {
-          "outlet": "조선일보",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXFZamRoM2hWYnJqVEt3VjA1dVJOWDJqdUN4NG00clc1ak1rU2JMdENWTWZ6eEF2ekF2ZDktNnA1SGo1S0VVSmdrbVZLaHlMWHZheDNNbDJjMXFLTXk5N1NxYk8xZ2dBMmowLW1EQzFPa1Z2T0tFaGF6cXhjTG5CSzRlTDFyZmduQWF5OFBn?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSTkyZEE2Y3A0bjE3X3FrQ3FXSDRxTGY5Q3IySFUtN0ZOMkgyQWlNUmhOYllhTHZPdGU1VFRfWktIdlZmcHlFM2EzbUdMZjdXR0s2clRHMkdtLVdkRDNVOHJPX3NaV0V5V0NsZDhUUmJUdWhs?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xRWRLcUlSTWN5VlE3RzNhSGRLVlpWSWxrTkhJOEp0QVBOdlAwUkpkeVNrb1pSLUV3YUVfTlp4ajNxNW1vWHFGNUNMczNHcnk3clQxckMzb1pBakl1TG4zcGxCbDBJTFpsRTJETmdGTEV6UDlaeEtNMHJfLUk?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzhJell5YWdzZFhVUFZxa2pkOFZGRFF0RHdpZ1JoMlNORjZVUzFkbGFsMzlvc1BjVTQxX2FfdFdFVjRQTEpOTnhQc25YTU9uaVVwUmRBMHFtalRIeTBjaDYzd01SSEZzSms2YVI0MXVRQVhjbU9oRm9mN0hHNlp2TnFqa04yNDh2a2hHandKTEc?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaldqVGJTRGdpRzZZc1lhYmtSajkyRHIyMmdLQ0VqamFJSFBJc2xyVG5QVHZ0d3hENFdOVDgwMmxMRW1hQjFvNmx0Zk5kYWFQZlFkMF8tNmlZVTE0NXFhdEJMRmgxV2FlNXU3elBYTmlES05u?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "02 Jan 2027, 07:31 PM IST",
-      "brief": "The Future of Watches, as Seen on the 2026 Red Carpet. Covered by 4 outlets, including WWD and IMDb.",
-      "image_credit": "Vogue",
-      "image": "images/the-future-of-watches-as-seen-on-the-2026-red-carpet-wwd.jpg",
-      "image_kind": "photo"
-    },
     {
       "id": "as-i-start-2027-single-the-5-relationship-habits-i-m-leaving",
       "headline": "As I Start 2027 Single, The 5 Relationship Habits I’m Leaving Behind – And Why - British Vogue",
@@ -394,11 +300,87 @@
       "image_credit": ""
     },
     {
-      "id": "brioni-fashion-week-collection-womenswear-fall-winter-2024-2",
-      "headline": "Brioni - Fashion Week - Collection - Womenswear - Fall-Winter 2024/2025 - Milan - FashionNetwork France",
+      "id": "exid-hani-falls-on-red-carpet-at-kbs-drama-awards",
+      "headline": "EXID Hani Falls on Red Carpet at KBS Drama Awards - 조선일보",
+      "summary": "",
+      "date": "2027-01-02",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WRHZ3eWFkWTlBY3Y0SDhiSkRPZVV6QUVjZDlxRnA2a2twMDR2ZDRwM2hLNzFsN05qbHdJczZXTWxrTnpUSnRSYlByN2ZNVkJPdzk1ZkpyckRBd2trWVdpUlpGaU1tZVFWS0VUN1JlNGxWZzA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xRWRLcUlSTWN5VlE3RzNhSGRLVlpWSWxrTkhJOEp0QVBOdlAwUkpkeVNrb1pSLUV3YUVfTlp4ajNxNW1vWHFGNUNMczNHcnk3clQxckMzb1pBakl1TG4zcGxCbDBJTFpsRTJETmdGTEV6UDlaeEtNMHJfLUk?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WFRGYkRDY2FHd0hGbjYzMUk1bzlNVlR2N2hCSTJGaDBqZ3VMaFU3QjdhczlaZmZXcHk0VjdPdWVoQ1FUR3RZY1k0aTVmeTVJMkdVT3ZYaU5LbUx6Y19lbnlzVkE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaldqVGJTRGdpRzZZc1lhYmtSajkyRHIyMmdLQ0VqamFJSFBJc2xyVG5QVHZ0d3hENFdOVDgwMmxMRW1hQjFvNmx0Zk5kYWFQZlFkMF8tNmlZVTE0NXFhdEJMRmgxV2FlNXU3elBYTmlES05u?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzS3JhdE1VU3dxUzdfNHV4enZCRVlKaFFldHNxWnloSG41MEtLdTZQMGx5Yms5QWlUTVc3YkV1VEgxTXl2MzN4RXhfdTZsMEZsX1ZRLWFhR0UtYUVBMDRpR0pvcWlWUjNwd0RxZU0xemttZnk2Q283YVl3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzhJell5YWdzZFhVUFZxa2pkOFZGRFF0RHdpZ1JoMlNORjZVUzFkbGFsMzlvc1BjVTQxX2FfdFdFVjRQTEpOTnhQc25YTU9uaVVwUmRBMHFtalRIeTBjaDYzd01SSEZzSms2YVI0MXVRQVhjbU9oRm9mN0hHNlp2TnFqa04yNDh2a2hHandKTEc?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xb1BzSnJULWVKVG9CSXRlNmo4QXY3My1MWDY2ZE44R2FsbWVJMVc5ZzZ0bXM1TmdlX0pQendTWUxTMTJER05LM0V5LUt6Tmh5anpzVEhDNHJ6bGlucTZPOUIwRVN0Y2Za?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xWMF93Q0VUdFpicU82TDF1dlNVZWFYS0x3cGh3QlRrU2UzTzZ1blNJbDhxNXA0WmhBcmY3LWZadF96SkZqMkJKYTF5WENMbXliQnVONUY5dmNwSmRfa2JzdlF0U1dUcTg4clREWW5ZOTN6Z2NONzBXSFE4ZEp6YTNDVzU?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXFZamRoM2hWYnJqVEt3VjA1dVJOWDJqdUN4NG00clc1ak1rU2JMdENWTWZ6eEF2ekF2ZDktNnA1SGo1S0VVSmdrbVZLaHlMWHZheDNNbDJjMXFLTXk5N1NxYk8xZ2dBMmowLW1EQzFPa1Z2T0tFaGF6cXhjTG5CSzRlTDFyZmduQWF5OFBn?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSTkyZEE2Y3A0bjE3X3FrQ3FXSDRxTGY5Q3IySFUtN0ZOMkgyQWlNUmhOYllhTHZPdGU1VFRfWktIdlZmcHlFM2EzbUdMZjdXR0s2clRHMkdtLVdkRDNVOHJPX3NaV0V5V0NsZDhUUmJUdWhs?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
+        }
+      ],
+      "source_count": 3,
+      "genuineness": "verified",
+      "genuineness_label": "Verified",
+      "published_at_ist": "02 Jan 2027, 04:33 PM IST",
+      "brief": "EXID Hani Falls on Red Carpet at KBS Drama Awards - 조선일보. Covered by 3 outlets, including IMDb and 조선일보.",
+      "image": "images/exid-hani-falls-on-red-carpet-at-kbs-drama-awards.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "roy-rogers-fashion-week-collection-kidswear-fall-winter-2026",
+      "headline": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence - FashionNetwork France",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -408,17 +390,172 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZmkxUHBvUFYwbExkRVRYM0c0YVViTm5ZODl4ekwwSUVsc3ZXd2NmYnFwMUU1WW9FY0tVMEtfTUhrUHZBemtycmx3MUFRamRCb3pnWGJ5bVVwTTRoazFuempYZFpuWDZJRzVlcDdqU2Q2d2xQbXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GbDVUMmJ6cnRMVlVIUFZpNzlzTmhhczNTUnUtemxsSG9yaUxwZVQ4cmhXTF9fU1JJdkFwVWVONlFJcTNzNEU5cmdud2d4YXFlamZhV1lza2xIWGJvc2FWc0dJNFF5cDJUOFFKLXNYVEE2T3BYeXBMem9UZldNaTA?oc=5"
         },
         {
-          "outlet": "FashionNetwork India",
+          "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BRWVVRzRUUWZLUUhnYW9jR0ZvNjVHTWVuRDBSTi14bUJ0ZGtlaDZUWmw2VkZ3aHROcEJWV1pieVl3UndVZHJVdXI3NUxRcDZ0aGp0Z0hHZGtNdFdCRnl0OGlla3BidTJ4c0RsYjF3Z0hyMjJHT25F?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zLWVaQVpWYnZhUzBKXzRWSXlCRnBZX2dYdmxjVTMtWkUzSG5QTTZ1aW5ucHFzOGtLODQ2ZnI4a05OMzFBcFNhNUVJM2FxRnhRck9DS29uV1FsQ1lMZzI4LWl4S2VjblZqeE9iQkoxRXJ5SXRKRFk1djN3?oc=5"
         },
         {
-          "outlet": "graziamagazine.com",
+          "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fc2VXb3VvMnlDTVJ5VllDUWIweGw2RkZoMHozN3Z6aXpsbnRIU01ZRWNEUFVfU0pETUl5V25INTl5d0JHNjhyZGdDdFl0cmszLXp6US1SOTFsd3ppR1p2WmFrNmplZlB4c2laVG1LOA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUjJQYW9Pc3d0RFNmQ0dMNFM1dTd1MDdmaUFVaWtkSlBoYTZ3dTd1Qk4td1c5MDBJWHBTYjhabUtNcno0SGRKcHhMc0ItVTN4MG05ZTJFSDdYbzZXTWg2b0dZaF9BVWNZSXd1VDAwaW1rT2xrU2tyRkt2N3c?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KWUJWRXN3UWZYSXlVaDNsM3d1OFZaVmk3VzZIV20za2Z1UFFwc2dERVJHcnRYeEsyQjFpYTRpOWU1NHZLbEZ1NGFpemNXSld5MzJGTDlzdDR0S1ZvZG81YlU1OGdENHI0eEZMd25WMW5NeThGTEYxbmtn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JLVd1MGJmcU9EVW9DUVFKd29YeXh5RW5VUmtBSUdFQndxMVRBaVVoTHVqclJxcHVKYXV0X0xhejJxckk2cTg5T1JuY1dLdE1tUE1sUzNSdXZHUTJ6YWVsaDdJWno4TGQ4RU9NR3VCcnRjN092aWc?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRm1WQjJfaXpaRDNuUHdSME1TSnRIdGxvcVZVTHp1aFdmSkFHOU8yQjgyT2lhVHhuN0kxOUVBTmhWTkVnYi1XU1JXU1gwY3BKSXFKUk50eGZIUXJvcU9PWEpXMTczN3BBdFFNaldJREZHZWludWQ4LXdMV2E?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZR1VFVF9KcnlBbGw5WjNDWWl3NFdIdnRLd245eHd6cGIxNTR6NnVnMW5tUEMxSTNxNGg5SmN6enVBdEx0aU1iQklKTmhMQVQxd205dFlxaXc3azR5ZG1mYjNIQmpsY1ROSDNtUlgxNDJWdw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBbG5yQ2VIUWhTSkdJSjFLTllSeDdzT09jYjRoMVFnVDlCVElBTEJBdldXbW5SX3lueVVvSE91aDhNS1l2XzEtc045bmw3QWx0MkF4SFpxTkxoblFLRXRjUlY0UTVRSWVJOG00dnpWcGQweWpTRTZxUjNQVTE5UQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xYmlISVVYM3Z4ZU1UN21jam5tV1VEV1ZEbmR4NEtEX2k2bUdBdlhsOU1yNVhoQzl0WklQTV9jRXdBNXZWOVRHTTVvRmQyV2NYdEJKZGFKeTBMazZsazdwM21wb1JLNTdPMDVXZGRKTS00WjBV?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXNENGxvTWwyUkFmb1IzSUs5amNZX0lTeHQtTjVJUDhhby1tRFVCWTZQRlpZMFRhLXdCNWVZUEhkclJhX1BwUUViamJ0al9PNm04clZ3S0R5WlQzc3lvTWViay1wSVM1UnZXazdvY1JneHJza19mYk04Tm92UzVPN0dR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YUXJ5TC1nQlVzNzRsV0ZaYl9TS29TSDEzN1JScW94R0t6TVpkOHBnOEwwWUIwRDFJUHZUTWpIZFEyVFh5LXc1cERkREJQRjJpWFpjNTJUQUM1MVhfUUVhV3Y1bXhkenNkQmdUZ1l1Mnl5M29RclRaQkVNWQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFRLdUFNVTcxTGxDSmZGOUt2bE5KR2ktY0NKdnZJeTJ0Z1IyM1drUC1sX1Z0NEIzR0pzY21VLTlPS05lNHcyYjNfMDlhMXNUa3Z5UENuZ1lSaEJUTzV1ZWpqZk5nTUF2bEZ3aE1vaHl4RmRCU2FxbU10Z1VMejdiVTVkbGowd2V1dVZBX2lHeU9NQ2x1V3BETnVzcTU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU04yZERhVnhRSExJUFI1SzdmWGc2d3MxbkVHTlRyVkJtQ1FFLTFOZVlRSlJ1RExDTmktVmgxbUotVlo3ZUFqai1wRWVpTm1HeF9pbEFMdWk1YVREdXpxSlNJYnVfZElxbUZWaWthZXZ1TWkyVVhFZVFWUENHSjA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEFrTWNIeXBjYmowY2xtMnFaV0FoN1BYX2tLNWhUZFFQWjNYRWZZalNCSnJOcVJfQnFuRVZOVzFMY3JiRzhBaXZ1M29TdzJ4Sm1KTGY0NWVrYmhGdm5wdEIzc2Q4X3A1VUZkdldCM3RXZlRJVEJPODNqUVBlSjlUS0Nn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45ZjhsNmVGRlA4elZyTWZ4dzQwUGQ5VWFLTDdpR1hwRVBPaGQ2aW9QRWs0MkR1THBXYlRReEVDa05rSzh1bWhYeDdYTms0VlgtLXhCcWN0QS1TVUt3MXdZc09pZjZteHZiblRKMno2SWlSTXZ1UlA3Ni1HOA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ydHZGQ0JHT1BWcU9HZUtnRklYdXBlWHpTcmlQb0xQd2JMM1pFODJxU0s2SWxHb09PT3djTXE2dmR1Ul8yNFNHSWo1S1lLU2pULVJzVzFpQUR3Zy04cXJwOHp5QXo1VEx2Zkl2UmV2OERNYVlXY1E?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6S2dES1RQTldrS3BZTGNXVURNMVcwNUN4bWh6ZzFWQm9jeDhTNkZnTnVjMGhyN0otc3ctQXNrVDZyRGl0SnFoalVmUFk1eG81NnFoUHVSNVpudU1OLVFaZzl3SUlxc21fbFk2ZkdKLVA0QklCbHc?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9udGRPM0tTN3ZUNmViaVBGYU1KWWJkTTdQbXRmTkRBWVFuRm0yc2tPUWluVGJkZWZ2X0xHbTg4Q0k1WGM2RzN3QUJ6RmdkcDFQX3R0czctdzNqZ0EzaUdsanN4Ny1HeU1WVFZHdlc2OS1hSHZmQ2VOckhrZTk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU0ZwSXNZOFZuel8yTTFZaldzNkswNFhEQnhVbmFtWVFodkxCR3BSQ1ZjZHBpNU1uZUZ6eHB1VVU3VHJEMzVtUjV6U0Z6SDYzZ0UzcjlVazA5RGtaZHRFY1d3amZkeE1rcUFDOTM1MmRVZ3JRRF9CSGFqdTc2NkJQcnI2MA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOTDlIQWJpSzZzZ0RpZHY0M2pROGM0TTVVUWc3RnVhTHFDMVNfWDRCUm0xLXdveDh1cWpyRVY1NzJpd1JnZjgzalJaVFE3eG1qWm9HNXFEOHBmRWhZYW1MWWxXdkVQSFBUaHdMcEk0SVliMDkxd3ZGRXp0Z1Q?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHBNYTRFNlJubHF6MjlpQy0tbFItSHQtVms3eW05WEJhUUVvcllWODZvY3pOcE0tTTNTb1Rwb2dWSjhuX2FYYmlESlpfMGt5Zjc1a2hHSDFlSmZtQnQyc0Q0X2dsbW8yMVp1ckFCUlZROHdOUFVXMmlLOHdtdV9WdHpCNA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1dDVG5IV3pjQzVCdWVEdXlwRmwwZjFIdVhHaHJndUtvYkIzSXJzZWh1T2JJWlBLZlJ5YnJYYjdYT1dMd1VVbVB5c1dxdkRXd2VmLXNZbkFqbGUydDJCZlluQkJwZnh4a1pUMVlhSlRUNUVkenlvSERLWkRJeWlyZg?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzhNVzBrQUQ2bG9Bc19EYkhzdzh3RF9iMzFNYlQtSi12d0RWajZ0aGppRzNuVXF3VXQ0aWVESkZESGlsNE9neS1HR0xuWVpMb253WjlYdGhnVGRoSzN5bXVmVHkwQzhGVWZnRDZIdjlQRUFrUWFXSFd2UERVWFU2bzJn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDZMQVUwR1R0SnlBMWxxUy1aZXBFUlRpREQ5bWgyZWhFei1DU3VhTXRDclhNbVdhTEZlUm8wR2ZLRG5ROExONkxoblp1OWhYMWlxanRwdGRZTGIyRDBIVWNpdXc4bnZwR1N1SkVwVEF4X0E2aU5BM2FNbEJJeThEVTdMSmx3UTQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlNZTW93VEY2anlhSW16WGJmcHR0UUY2c3h3SU9FZTdpQ1BFeWt1U1J4X1ZReE5hVFN5eUMyOHUxLXFFbVFUTk5uejUteVMxa2ZFSmV2ZmZvSFFqQjltLXhxMllFMEhLV1RtTThzZXhBZWJtTDNBTmRwMlNPMEhXSkxGY0U0T2s?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15cjZTbHI0S0ptLVNWQm5lajZGaTFnOXVVbEpJOGQzTzc4ampHaU16emh1cmYxd0tENUs3N1puY2czTGV1bWtydkU3SmM5X3NZWFE3SlcybXYtRzZYR1VPYmdBbkkweTExZFdienJXM1lFb05YVXMxODdR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnFuTG5FTXMwb0xzX3VvNHVMWlljakktcWlFT0xyQXA2UHRCRzhoQWpPaHZFN29oNG5PMEFVYUh1akhhWTRqb3BzN2ltdEdzRFIyOGlzcTZZb08zakhoRExzR0VvZkltRmJSWjBhX2FSdHVMQ2lTYllHV3U0dW5fZ01CZw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCanlIc0xQSXVJVVJlcXE1RE83M0ZEMVc0RTdFSlFOSjl0YzVmTDl4cHEzWm1RYmYxY0ozYzNNVlloMk9zTXJ4UEU3LUhWeHh6cGFlcDNPbjBfZUtyM25FcXZaUjcyV1U5SEJoYjJIRTk1UQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45ZnZVZEtSWHIwN0hydHg2OUg5eThJOE5VUHpDa2RvXzUwQ3VTMlNrdkYyVGZYTng2Nllad0VMdnItRUVhOGlpVG5EcG5aTndPZlExMWt6WV9OOVg1c0k1YmZkaHZxZFdvVjRja0gtUkJYUFVvSzBEOQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16QmY5U1R1TlczZEtudTd2NlpVdGMzRjB0LUZ0dWhPcml1cEozdDhwMGpmcXo0WEhnajlqUWtycVpRQnhRTVdUVkJ0b1hCQ2xEVUU0bjVxOFVYRS02Y295cHhpQUl2UE41RHV6UWFUR0dLdnJIQXk2ZF9CMA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWjV2QncwZURMWmo5akJsSVFCNURkYVlPbkg4UWloZEJMVWo5SGJURVhBOHk4UmhLeG85SWUtdTF2QWhybzFfaFhIXzcxUlJ5U2hXdU9yTklEbXVXQkYzMHBNUVdHV1NuVU00cDNOVXJTSzZ2OXJLVlNVSEN3Mmc?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ES0xFTFpZb1RyOEJSVzFQc3dMR0JtbG9pX29iWTlUeEpCWmFxQjJEbHBFbUsxV2hVU3FsVkZ4bFNsN1hUWnhfWHU4bWFkQmlNVkVJSGtRdmZzUUtxQ0ZBd2ZKLXdlS2VTb3IzT2RrQjdGUXk2TVRwaFhR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUT1h5ZWZxX1BSYWpMMGVQaEh1NDRTVFI3S2xObDNnZjR5dHhEU3E5bEIyZkRadEZKSVozaTBOY0d3emQ5SjdJQlVMV3prSjBYOTRDUE45NFllRHlHdEgtT3p2el9XVC1PRWRMcEZFZE95bFk?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
         },
         {
           "outlet": "FashionNetwork India",
@@ -426,13 +563,13 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmbUVZamdaRTJZYkxlRTJlVFFOeWQ1eEtRMUdCNFdnbW5nWjNaa2JGV3VHS0JlLWpncFdaM0NyeW9GQXFjYk9HQWU5R09weU9MQmlnN0EzUW1qNk1mUmNOdkdfSk03V2w4dUotUVNibFhKRVZsX1E?oc=5"
         }
       ],
-      "source_count": 3,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "02 Jan 2027, 04:21 AM IST",
-      "brief": "Brioni - Fashion Week - Collection - Womenswear - Fall-Winter 2024/2025 - Milan. Covered by 3 outlets, including FashionNetwork France and FashionNetwork India.",
-      "image": "images/brioni-fashion-week-collection-womenswear-fall-winter-2024-2.jpg",
-      "image_kind": "placeholder"
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "02 Jan 2027, 03:11 AM IST",
+      "brief": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence. Covered by FashionNetwork France and FashionNetwork India.",
+      "image": "images/roy-rogers-fashion-week-collection-kidswear-fall-winter-2026.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "hailey-and-justin-bieber-put-their-own-spin-on-new-year-s-ev",
@@ -504,38 +641,6 @@
       "image_credit": ""
     },
     {
-      "id": "rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp",
-      "headline": "Rita Ora and Taika Waititi have shared so many cute red carpet moments (Video) - Belleville News-Democrat",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Belleville News-Democrat",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aRzZZV2Yybk1PaXBEbkJXaVpHclV0anJMWXR6b2R6dTBhQ1NzTFl1MGpyWV80TzRwRXBRNk1ibFdJaDFoVnVZR0VxSlhfS05JUlNWY0J1dERHdGFfcUswX1JvRnFCdw?oc=5"
-        },
-        {
-          "outlet": "Sun Herald",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcTIxR0lhbkxmTlQ5X2dfNWJJZHBpdHhQYU9ENUJ0QmctWVNsa2t6emFBTFZkbExKLWkyemRUajdtNi02UVU0TGQyLW5KVVhZUW9rVWs3YnR5SGtUMkMtUjJReUtBMmFVdU1KcUZR?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 03:17 AM IST",
-      "brief": "Rita Ora and Taika Waititi have shared so many cute red carpet moments (Video) - Belleville News-Democrat. Covered by Belleville News-Democrat and Sun Herald.",
-      "image": "images/rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter",
       "headline": "How to Style a V-Neck Sweater Like Fashion Experts in Winter 2027",
       "summary": "",
@@ -571,37 +676,6 @@
       "image": "images/how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "critic-s-choice-best-dressed-of-2026-newsbreak-local-news-al",
-      "headline": "Critic’s Choice Best Dressed of 2026 - NewsBreak: Local News & Alerts",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "NewsBreak: Local News & Alerts",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcW51eFE3dkdod2ZvcjFQbXQxM0hISFBnQVE4NlVOZ0d1RGhJM3FPTDRZNFJuN3RpRFZuSEFRWmxlLVRXOHpWWm5tb2Z0ZG1felBLejVNTFFQMngzTkZuTlZ4ak1YM1N2VVFLWnVHSUV5YlBuT2hVRXp6Z3VrWjRtOFh2ZGZNaHNjSzk0eWxycjRrRHhxY1JQUDRyMUNfNHd0WXdISGdhQXR5ZEd6X0sySVBB?oc=5"
-        },
-        {
-          "outlet": "Red Carpet Fashion Awards",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVlfcXVYeGFjMnBwVXNFYnU3YzFPdHJwS0FYd2djZkl0YWlPcldub0RPc21GWFlFRkRJU3lTUm9STjQ2Y3l4SUc5U3JoaVhRTC1aWUVaQlA3cTdSb3dCRWxlTHo2a2RXeUczU3BwYzE1VFhaZWRkTTNVSG9XdGNfTC1PRDlPNzE1YzJiTG9Wcmo?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 12:24 AM IST",
-      "brief": "Critic’s Choice Best Dressed of 2026 - NewsBreak: Local News & Alerts. Covered by NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
-      "image": "images/critic-s-choice-best-dressed-of-2026-newsbreak-local-news-al.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
