@@ -1,9 +1,7 @@
 {
-  "generated_at": "2027-01-02 08:29 UTC",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "People Style"
-  ],
+  "generated_at": "2027-01-02 08:59 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -11,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 01:53 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
@@ -20,34 +18,34 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 01:53 PM IST",
-      "newest_age_hours": 0.1,
+      "newest_age_hours": 0.6,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 81,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 07:42 AM IST",
-      "newest_age_hours": 6.3,
+      "newest_age_hours": 6.8,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 84,
+      "items": 82,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 07:42 AM IST",
-      "newest_age_hours": 6.3,
+      "newest_age_hours": 6.8,
       "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
       "ok": true,
-      "items": 63,
+      "items": 64,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:17 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -56,7 +54,7 @@
       "items": 62,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:17 AM IST",
-      "newest_age_hours": 4.7,
+      "newest_age_hours": 5.2,
       "error": null
     },
     {
@@ -64,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 01:58 PM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "02 Jan 2027, 02:24 PM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -74,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -83,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:51 PM IST",
-      "newest_age_hours": 15.1,
+      "newest_age_hours": 15.6,
       "error": null
     },
     {
@@ -92,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 11:30 AM IST",
-      "newest_age_hours": 2.5,
+      "newest_age_hours": 3.0,
       "error": null
     },
     {
@@ -101,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 64.5,
+      "newest_age_hours": 65.0,
       "error": null
     },
     {
@@ -110,17 +108,17 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 02:29 AM IST",
-      "newest_age_hours": 11.5,
+      "newest_age_hours": 12.0,
       "error": null
     },
     {
       "feed": "People Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 12:45 PM IST",
+      "newest_age_hours": 1.7,
+      "error": null
     },
     {
       "feed": "Page Six Style",
@@ -128,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 08:24 AM IST",
-      "newest_age_hours": 5.6,
+      "newest_age_hours": 6.1,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 20,
+      "items": 21,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 1.5,
+      "newest_age_hours": 2.0,
       "error": null
     },
     {
@@ -145,19 +143,19 @@
       "ok": true,
       "items": 17,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 11:54 AM IST",
-      "newest_age_hours": 2.1,
+      "newest_ist": "02 Jan 2027, 11:53 AM IST",
+      "newest_age_hours": 2.6,
       "error": null
     }
   ],
-  "generated_at_ist": "02 Jan 2027, 01:59 PM IST",
-  "story_count": 14,
-  "us_count": 9,
+  "generated_at_ist": "02 Jan 2027, 02:29 PM IST",
+  "story_count": 11,
+  "us_count": 6,
   "uk_count": 0,
   "us_uk_count": 5,
   "category_counts": {
     "editorial": 2,
-    "red-carpet": 6,
+    "red-carpet": 3,
     "fashion-week": 1,
     "celebrity-style": 4,
     "beauty": 1
@@ -301,7 +299,7 @@
       "headline": "Readers’ Choice – The 10 Most Memorable Fashion Moments Of The Year - Red Carpet Fashion Awards",
       "summary": "",
       "date": "2027-01-02",
-      "region": "US",
+      "region": "US+UK",
       "category": "red-carpet",
       "topics": [
         "red-carpet"
@@ -311,17 +309,47 @@
         {
           "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzM3NlNXFpTV84cmFJd21MWEp0WWxWOTB1d1FFTDI0Mm04bHgtVktMSlhCcmdqQmhCaU5fN09KY3VZTGlLZFFvVWVFcXFkcnlwV0hUbjdvczBqNnFxWlJKRldUXzFPZE1NbXBJdU1JQWRxMWdfbGtDTEdQam02QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0WFRGYkRDY2FHd0hGbjYzMUk1bzlNVlR2N2hCSTJGaDBqZ3VMaFU3QjdhczlaZmZXcHk0VjdPdWVoQ1FUR3RZY1k0aTVmeTVJMkdVT3ZYaU5LbUx6Y19lbnlzVkE?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVlfcXVYeGFjMnBwVXNFYnU3YzFPdHJwS0FYd2djZkl0YWlPcldub0RPc21GWFlFRkRJU3lTUm9STjQ2Y3l4SUc5U3JoaVhRTC1aWUVaQlA3cTdSb3dCRWxlTHo2a2RXeUczU3BwYzE1VFhaZWRkTTNVSG9XdGNfTC1PRDlPNzE1YzJiTG9Wcmo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBieTdjMEFwdVJSNmgzeW9ybTNtM1pULUF6WUY2RHd5U1F6b0p0VG5hVGt3bXdyWFJfUUE3ck1HQ0p1TGxEOW1uOUdZdWJLZGp6ckZPMlF6MDhodzVoRkFWZWFoRXBlQUNMRmQ5X2JKTDZPMjM5?oc=5"
         },
         {
-          "outlet": "NewsBreak: Local News & Alerts",
+          "outlet": "IMDb",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDRlMFdXNGlSellURE9jZkpTd2xkRThXVTE5Y1lWdUJfbmQwNS1UYUVrSDBHbk5TMnhwVDVEUUxSVnItUXU2MjFBSzVjRVV6b3ZBdjF0Y1hKaWZXd2xvSVRkenVmanpHWE9zR3ZtdDVEQmtaQUZlMmtoc2syWGQyYjY5YVhmLXhsMWxGMEU5cTVYbFVpbU84Y1k1WWVaRThWd1ljNUN1cXVJcUNmcXR2RU5IS1gzazRJQWNjVzc2UjZMbGxlWE96WA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzhJell5YWdzZFhVUFZxa2pkOFZGRFF0RHdpZ1JoMlNORjZVUzFkbGFsMzlvc1BjVTQxX2FfdFdFVjRQTEpOTnhQc25YTU9uaVVwUmRBMHFtalRIeTBjaDYzd01SSEZzSms2YVI0MXVRQVhjbU9oRm9mN0hHNlp2TnFqa04yNDh2a2hHandKTEc?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xb1BzSnJULWVKVG9CSXRlNmo4QXY3My1MWDY2ZE44R2FsbWVJMVc5ZzZ0bXM1TmdlX0pQendTWUxTMTJER05LM0V5LUt6Tmh5anpzVEhDNHJ6bGlucTZPOUIwRVN0Y2Za?oc=5"
+        },
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeG01RTBLNjEycGZadkVQWU5qRktSN21OcDQ2TUJZaTBFeVdlNVVDSzRSbE1Pb040bWhxMGU5Zk1WLWVobVd5b0lPVkRNLU9aaWZtWTdEYTE4a0hZODFFM1E3UHhfdF9QZmZ5SGNHSUVUY3MwZURpdDZOOA?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xWMF93Q0VUdFpicU82TDF1dlNVZWFYS0x3cGh3QlRrU2UzTzZ1blNJbDhxNXA0WmhBcmY3LWZadF96SkZqMkJKYTF5WENMbXliQnVONUY5dmNwSmRfa2JzdlF0U1dUcTg4clREWW5ZOTN6Z2NONzBXSFE4ZEp6YTNDVzU?oc=5"
+        },
+        {
+          "outlet": "조선일보",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXFZamRoM2hWYnJqVEt3VjA1dVJOWDJqdUN4NG00clc1ak1rU2JMdENWTWZ6eEF2ekF2ZDktNnA1SGo1S0VVSmdrbVZLaHlMWHZheDNNbDJjMXFLTXk5N1NxYk8xZ2dBMmowLW1EQzFPa1Z2T0tFaGF6cXhjTG5CSzRlTDFyZmduQWF5OFBn?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtvX2NheTJ3Y3pPa0pGMjlGcGFDUHFzNE1LOGV0eWRrYmZEbUgyUGx4WThZMmhKVnBBUFRvU3RaRC1Sc2xoMlB1ejhobEdhYWNKdmc4MUMzY3RreUNROTZ4QmpFTHFiOVhIaVV4V0ZEQWZCa1B2b25VSklpWWd3Q2oxMDlWd1JjWExETDkzXzBlYi1jYlE?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSTkyZEE2Y3A0bjE3X3FrQ3FXSDRxTGY5Q3IySFUtN0ZOMkgyQWlNUmhOYllhTHZPdGU1VFRfWktIdlZmcHlFM2EzbUdMZjdXR0s2clRHMkdtLVdkRDNVOHJPX3NaV0V5V0NsZDhUUmJUdWhs?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -329,14 +357,19 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkRfUndvNXBGNjJ3cHZqX0xkOE50QXQ3Z1FFQ2ZXaXhEdGVOVnFRMVpnY0dEdjE3OGxwY2pRN3RfeDhiSXU4WHI1WGI4N2pya2JGVUozZWZDbnJvVE0wYWswczlmMmRMeWFWN0hYa2ZkZFhZTDZhRHVTMzJBc04yclhyclh0anAxRFgxMTNsOWdQRE94b3c?oc=5"
         },
         {
-          "outlet": "Yahoo",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
-        },
-        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOU5aUEJNTE5qQ182bFM1LUJQb1pLVXctU18ya2k0LXc1NFJqLWZpZFJDbWF0MFROSFNRazZtekl6RjBrTFFVcEI0OVhFUnRLY2ZLVEQ5QzVGcXNWZEJ4b2RuRkZLRks3N1JBRWxBSDRvdE1xcXNpVzB1djFpeHppY2tUZEk4cFE5cGVFanFfSWpvTVJId3IteTZ3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzM3NlNXFpTV84cmFJd21MWEp0WWxWOTB1d1FFTDI0Mm04bHgtVktMSlhCcmdqQmhCaU5fN09KY3VZTGlLZFFvVWVFcXFkcnlwV0hUbjdvczBqNnFxWlJKRldUXzFPZE1NbXBJdU1JQWRxMWdfbGtDTEdQam02QQ?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
         },
         {
           "outlet": "Red Carpet Fashion Awards",
@@ -359,26 +392,46 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVW1JRlRFWVlQZWtNM2szamZzX2FRY3hBeXUxYnNCYXFMaVZBeEJNbW84TDBaQWdQUnhZUG1SNWRwRm9jUjQ2cW5ReWh6ckR1T0V3cHhPVDh5UjJQNDJNbms5dWdxMEdManRscVF1M0ladDVtWVp4Y29LU1R5SC00Slc3TkE4dFBzT0Eydl9rS2FGS3RhcWpaX0pB?oc=5"
         },
         {
-          "outlet": "Red Carpet Fashion Awards",
+          "outlet": "Vogue",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SZWtiM2VJZnpJZ2l2aFgzM1BYNERPZTE0WjljeXRlYUpkYXVoc2h3ajVQSGlHdTg4b05rZlVhRnQzSjROZHNwN0c2ak9xZVd4YUVITWhKUGJiVjhDaV9VR0pXd0gtajA?oc=5"
+          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
         },
         {
-          "outlet": "조선일보",
+          "outlet": "Red Carpet Fashion Awards",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXFZamRoM2hWYnJqVEt3VjA1dVJOWDJqdUN4NG00clc1ak1rU2JMdENWTWZ6eEF2ekF2ZDktNnA1SGo1S0VVSmdrbVZLaHlMWHZheDNNbDJjMXFLTXk5N1NxYk8xZ2dBMmowLW1EQzFPa1Z2T0tFaGF6cXhjTG5CSzRlTDFyZmduQWF5OFBn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVlfcXVYeGFjMnBwVXNFYnU3YzFPdHJwS0FYd2djZkl0YWlPcldub0RPc21GWFlFRkRJU3lTUm9STjQ2Y3l4SUc5U3JoaVhRTC1aWUVaQlA3cTdSb3dCRWxlTHo2a2RXeUczU3BwYzE1VFhaZWRkTTNVSG9XdGNfTC1PRDlPNzE1YzJiTG9Wcmo?oc=5"
+        },
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDRlMFdXNGlSellURE9jZkpTd2xkRThXVTE5Y1lWdUJfbmQwNS1UYUVrSDBHbk5TMnhwVDVEUUxSVnItUXU2MjFBSzVjRVV6b3ZBdjF0Y1hKaWZXd2xvSVRkenVmanpHWE9zR3ZtdDVEQmtaQUZlMmtoc2syWGQyYjY5YVhmLXhsMWxGMEU5cTVYbFVpbU84Y1k1WWVaRThWd1ljNUN1cXVJcUNmcXR2RU5IS1gzazRJQWNjVzc2UjZMbGxlWE96WA?oc=5"
+        },
+        {
+          "outlet": "Yahoo",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONF90bDJ1WDF6a050X1hVYUFYdlVfRms2UnJqbE1jTWFJdzRwWGFDYVI5STNjRDdlYmt3RVpWanowWkRaMWVBa1RuaENRM0JQUUF6SVBnRTlwbWVpdEhWWXlUbWNjVkEwcHlsWHg3OWtMY2F2blRad3RiM0RQVWlzNDJNdkVhcF9raE9DNC0wX01PVW1nTC1yZUo4QTZMMVZzbkFEQ0I0TUFrazNDcnc?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
         },
         {
           "outlet": "NewsBreak: Local News & Alerts",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcW51eFE3dkdod2ZvcjFQbXQxM0hISFBnQVE4NlVOZ0d1RGhJM3FPTDRZNFJuN3RpRFZuSEFRWmxlLVRXOHpWWm5tb2Z0ZG1felBLejVNTFFQMngzTkZuTlZ4ak1YM1N2VVFLWnVHSUV5YlBuT2hVRXp6Z3VrWjRtOFh2ZGZNaHNjSzk0eWxycjRrRHhxY1JQUDRyMUNfNHd0WXdISGdhQXR5ZEd6X0sySVBB?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
         }
       ],
-      "source_count": 5,
+      "source_count": 8,
       "genuineness": "verified",
       "genuineness_label": "Verified",
-      "published_at_ist": "02 Jan 2027, 07:06 AM IST",
-      "brief": "Readers’ Choice. Covered by 5 outlets, including IMDb and Red Carpet Fashion Awards.",
+      "published_at_ist": "02 Jan 2027, 08:12 AM IST",
+      "brief": "Readers’ Choice. Covered by 8 outlets, including IMDb and Variety.",
       "image": "images/readers-choice-the-10-most-memorable-fashion-moments-of-the-.jpg",
       "image_kind": "photo",
       "image_credit": ""
@@ -414,11 +467,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JLVd1MGJmcU9EVW9DUVFKd29YeXh5RW5VUmtBSUdFQndxMVRBaVVoTHVqclJxcHVKYXV0X0xhejJxckk2cTg5T1JuY1dLdE1tUE1sUzNSdXZHUTJ6YWVsaDdJWno4TGQ4RU9NR3VCcnRjN092aWc?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRm1WQjJfaXpaRDNuUHdSME1TSnRIdGxvcVZVTHp1aFdmSkFHOU8yQjgyT2lhVHhuN0kxOUVBTmhWTkVnYi1XU1JXU1gwY3BKSXFKUk50eGZIUXJvcU9PWEpXMTczN3BBdFFNaldJREZHZWludWQ4LXdMV2E?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -543,11 +591,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWjV2QncwZURMWmo5akJsSVFCNURkYVlPbkg4UWloZEJMVWo5SGJURVhBOHk4UmhLeG85SWUtdTF2QWhybzFfaFhIXzcxUlJ5U2hXdU9yTklEbXVXQkYzMHBNUVdHV1NuVU00cDNOVXJTSzZ2OXJLVlNVSEN3Mmc?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FQWVOSmZPaWdwZlJNU2ZBNmhDVmFlSjd4YjkwMnRhOTFoRV9NXzFiSGpxTDNQa1RGaHEzdmI5Y2VGVmJjdUc0emxIRzhjWDFnaGhJMTNpVS1kZ3p0ZXBrN2NoOTJTanEtZ2VHUERibTVIVjk0c3NJ?oc=5"
         },
         {
@@ -559,6 +602,16 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LcTg1UXhOYldOSUFvbTJPNk1FUDdzYXl3YzZpelo0OE4wN3ROd2ZQemF2ZjdQWmZrTVhheUYweFB3MnA0VU9xQzNGcDNFVmd5b2g2cmlLSUJoSlI5UGNsb1BzUlh0WTNXeGF6cUFwSktJMWR5d2xiUQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PZ0g2QXhkekI3R0EyOVE0U294VUtDbjRlTXRIc3FMQVZYWl9jN19RdldlQ1hmSEdETmc4enktQUJnX2JvT1BFamJ3R2xnZnY2a05sMHlFcVhnZlozVzNGOXlrR1RNVFVSQXZveGIwbjNSX1BUR0w4?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzM3TUlRVV9ySjh4dUZHS3NrclVCeUQ3OGRkTzBvTFNGUmN0S2ppaHJlN09IUXc0Z0lCVkxvVWRtZkkzWG1wZGRsVmJ2ekx6ZGRraUJUTlFuQUFsZlUtNUZjQjJXLUxPcjJYdGRUeVVSU2hOZzdTbmlOVzRIRFBidG0ydTRha3c?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -658,37 +711,6 @@
       "image": "images/hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl.jpg",
       "image_kind": "photo",
       "image_credit": "Harper's Bazaar"
-    },
-    {
-      "id": "best-celebrity-red-carpet-photos-of-december-2026-variety",
-      "headline": "Best Celebrity Red Carpet Photos of December 2026 - Variety",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeG01RTBLNjEycGZadkVQWU5qRktSN21OcDQ2TUJZaTBFeVdlNVVDSzRSbE1Pb040bWhxMGU5Zk1WLWVobVd5b0lPVkRNLU9aaWZtWTdEYTE4a0hZODFFM1E3UHhfdF9QZmZ5SGNHSUVUY3MwZURpdDZOOA?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtvX2NheTJ3Y3pPa0pGMjlGcGFDUHFzNE1LOGV0eWRrYmZEbUgyUGx4WThZMmhKVnBBUFRvU3RaRC1Sc2xoMlB1ejhobEdhYWNKdmc4MUMzY3RreUNROTZ4QmpFTHFiOVhIaVV4V0ZEQWZCa1B2b25VSklpWWd3Q2oxMDlWd1JjWExETDkzXzBlYi1jYlE?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "01 Jan 2027, 10:50 PM IST",
-      "brief": "Best Celebrity Red Carpet Photos of December 2026. Covered by Variety and WWD.",
-      "image": "images/best-celebrity-red-carpet-photos-of-december-2026-variety.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "rita-ora-and-taika-waititi-have-shared-so-many-cute-red-carp",
@@ -795,73 +817,6 @@
       "image": "images/how-to-style-a-v-neck-sweater-like-fashion-experts-in-winter.jpg",
       "image_kind": "photo",
       "image_credit": "Elle"
-    },
-    {
-      "id": "hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p",
-      "headline": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos - WWD",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 11:58 PM IST",
-      "brief": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos. Covered by WWD and Vogue.",
-      "image": "images/hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p.jpg",
-      "image_kind": "photo"
-    },
-    {
-      "id": "mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-",
-      "headline": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top - AOL.co.uk",
-      "summary": "",
-      "date": "2026-12-31",
-      "region": "US+UK",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "AOL.com",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1pOYXYzTUFVVkpSVThjclN2bGhXbXcyZnhEUUFYUXRTaVpYWUhpMFk4SFh0TEMtemdSYUdzYTJDMmFyUDJ5RTQ3U3N2UFo0blpfbVJBNXBFXzhxMUo5UktwTUhjcUYtUGIzTFpsdUVNYXh5ck0wTUlpYlVXOVN2U0Vn?oc=5"
-        },
-        {
-          "outlet": "AOL.co.uk",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjAtV3Y0bVFqcDdobVNBX0EweWp5M0U4WFMyUlY1YjcyRWlLdzhYTjV4WVd6THNnWnUtRVlWRXdDQlJId2RjRWlWSFh3d2N2c2lKTWhvcjA5a1BjOXRRUFdJeERmZldfSzM1TmgxdG9SZkZkcmhsVGJMMzJTOGpjd0Y1V0k?oc=5"
-        }
-      ],
-      "source_count": 2,
-      "genuineness": "corroborated",
-      "genuineness_label": "Corroborated",
-      "published_at_ist": "31 Dec 2026, 08:00 PM IST",
-      "brief": "Mckenna Grace Makes Best Dressed in Miu Miu Micro Miniskirt & Strappy Cami Top. Covered by AOL.com and AOL.co.uk.",
-      "image": "images/mckenna-grace-makes-best-dressed-in-miu-miu-micro-miniskirt-.jpg",
-      "image_kind": "photo"
     },
     {
       "id": "the-14-best-beauty-products-fashionista-editors-tried-in-dec",
