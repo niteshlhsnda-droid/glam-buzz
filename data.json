@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 01:59 UTC",
+  "generated_at": "2027-01-02 02:29 UTC",
   "feeds_ok": 16,
   "feeds_failed": [],
   "feed_health": [
@@ -8,8 +8,8 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 05:04 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "02 Jan 2027, 07:00 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -17,26 +17,26 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 05:04 AM IST",
-      "newest_age_hours": 2.4,
+      "newest_ist": "02 Jan 2027, 07:00 AM IST",
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — US Fashion Week",
       "ok": true,
-      "items": 55,
+      "items": 89,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 07:00 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
       "ok": true,
-      "items": 82,
+      "items": 83,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 07:00 AM IST",
-      "newest_age_hours": 0.5,
+      "newest_age_hours": 1.0,
       "error": null
     },
     {
@@ -45,16 +45,16 @@
       "items": 63,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 04:28 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
       "ok": true,
-      "items": 61,
+      "items": 63,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 04:28 AM IST",
-      "newest_age_hours": 3.0,
+      "newest_age_hours": 3.5,
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 07:29 AM IST",
-      "newest_age_hours": 0.0,
+      "newest_ist": "02 Jan 2027, 07:56 AM IST",
+      "newest_age_hours": 0.1,
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 01:48 AM IST",
-      "newest_age_hours": 5.7,
+      "newest_age_hours": 6.2,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:51 PM IST",
-      "newest_age_hours": 8.6,
+      "newest_age_hours": 9.1,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 04:20 AM IST",
-      "newest_age_hours": 3.1,
+      "newest_age_hours": 3.6,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 58.0,
+      "newest_age_hours": 58.5,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 02:29 AM IST",
-      "newest_age_hours": 5.0,
+      "newest_age_hours": 5.5,
       "error": null
     },
     {
@@ -117,7 +117,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 03:58 AM IST",
-      "newest_age_hours": 3.5,
+      "newest_age_hours": 4.0,
       "error": null
     },
     {
@@ -126,16 +126,16 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 05:27 AM IST",
-      "newest_age_hours": 2.0,
+      "newest_age_hours": 2.5,
       "error": null
     },
     {
       "feed": "Vogue UK",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 07:41 PM IST",
-      "newest_age_hours": 11.8,
+      "newest_age_hours": 12.3,
       "error": null
     },
     {
@@ -144,19 +144,19 @@
       "items": 19,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 12:54 AM IST",
-      "newest_age_hours": 6.6,
+      "newest_age_hours": 7.1,
       "error": null
     }
   ],
-  "generated_at_ist": "02 Jan 2027, 07:29 AM IST",
-  "story_count": 14,
-  "us_count": 9,
+  "generated_at_ist": "02 Jan 2027, 07:59 AM IST",
+  "story_count": 15,
+  "us_count": 10,
   "uk_count": 0,
   "us_uk_count": 5,
   "category_counts": {
     "celebrity-style": 5,
-    "red-carpet": 5,
     "editorial": 2,
+    "red-carpet": 6,
     "fashion-week": 1,
     "beauty": 1
   },
@@ -200,78 +200,6 @@
       "image_credit": "Elle"
     },
     {
-      "id": "hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p",
-      "headline": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos - WWD",
-      "summary": "",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "red-carpet",
-      "topics": [
-        "red-carpet"
-      ],
-      "is_trailer_launch": false,
-      "sources": [
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vRjJvM1pPdmVKa3V6M2I5X1JrdmlpcF8zVWtGWXNiLWRHUFJWbWxObDl6TE5YbDBwcUEtWHUtU0dTSUlucEZ5bXJITXdYdi0yblcwdGFsQVVFM0J2U2g3bXVSTzVpa0NOa2Jya1gyWHI2ekx0YlIzTw?oc=5"
-        },
-        {
-          "outlet": "Variety",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeG01RTBLNjEycGZadkVQWU5qRktSN21OcDQ2TUJZaTBFeVdlNVVDSzRSbE1Pb040bWhxMGU5Zk1WLWVobVd5b0lPVkRNLU9aaWZtWTdEYTE4a0hZODFFM1E3UHhfdF9QZmZ5SGNHSUVUY3MwZURpdDZOOA?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtvX2NheTJ3Y3pPa0pGMjlGcGFDUHFzNE1LOGV0eWRrYmZEbUgyUGx4WThZMmhKVnBBUFRvU3RaRC1Sc2xoMlB1ejhobEdhYWNKdmc4MUMzY3RreUNROTZ4QmpFTHFiOVhIaVV4V0ZEQWZCa1B2b25VSklpWWd3Q2oxMDlWd1JjWExETDkzXzBlYi1jYlE?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSTkyZEE2Y3A0bjE3X3FrQ3FXSDRxTGY5Q3IySFUtN0ZOMkgyQWlNUmhOYllhTHZPdGU1VFRfWktIdlZmcHlFM2EzbUdMZjdXR0s2clRHMkdtLVdkRDNVOHJPX3NaV0V5V0NsZDhUUmJUdWhs?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXhnQVEwWGxyVldUMnp5Y3NzT3ZFZHNLbDlhNmplWmlxV1dIaEpXV2R4dEVaNGl6b0RmcXJQbjNUNV90aU9LZzUwMUtGUEJXNGFTOUFfV3pSRjVQX0RWRndtMURVZ1MydF92MEhKaXZGS1dyNVpDSHZmY3R1OTFmenRlSzQ?oc=5"
-        },
-        {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hWjRpSTlfZmJlbkFKazJXREx2WjBFbTRaRzJ5ejdxbHBtOU9XdDgxTFFWSkEzOFRPWFVTc2xvZFRpYW5kaUhTN2dLVlp6aTdXeTZWQlZaWm1KX3ZRenRzQmxVeUxObFpiWVhHUGk2UG1XRTI2?oc=5"
-        },
-        {
-          "outlet": "Vogue",
-          "type": "news",
-          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
-        },
-        {
-          "outlet": "WWD",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
-        }
-      ],
-      "source_count": 4,
-      "genuineness": "verified",
-      "genuineness_label": "Verified",
-      "published_at_ist": "02 Jan 2027, 12:21 AM IST",
-      "brief": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos. Covered by 4 outlets, including IMDb and Variety.",
-      "image": "images/hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p.jpg",
-      "image_kind": "photo",
-      "image_credit": ""
-    },
-    {
       "id": "hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl",
       "headline": "Hailey Bieber Rocks Bikini on Snow-Covered Mountain - Marie Claire",
       "summary": "",
@@ -304,8 +232,39 @@
       "image_credit": "Harper's Bazaar"
     },
     {
-      "id": "tokyo-fashion-showcase-fashion-week-fashion-shows-menswear-f",
-      "headline": "Tokyo Fashion Showcase - Fashion Week - Fashion shows - Menswear - Fall-Winter 2025/2026 - Paris - FashionNetwork France",
+      "id": "best-celebrity-red-carpet-photos-of-december-2026-variety",
+      "headline": "Best Celebrity Red Carpet Photos of December 2026 - Variety",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Variety",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeG01RTBLNjEycGZadkVQWU5qRktSN21OcDQ2TUJZaTBFeVdlNVVDSzRSbE1Pb040bWhxMGU5Zk1WLWVobVd5b0lPVkRNLU9aaWZtWTdEYTE4a0hZODFFM1E3UHhfdF9QZmZ5SGNHSUVUY3MwZURpdDZOOA?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUtvX2NheTJ3Y3pPa0pGMjlGcGFDUHFzNE1LOGV0eWRrYmZEbUgyUGx4WThZMmhKVnBBUFRvU3RaRC1Sc2xoMlB1ejhobEdhYWNKdmc4MUMzY3RreUNROTZ4QmpFTHFiOVhIaVV4V0ZEQWZCa1B2b25VSklpWWd3Q2oxMDlWd1JjWExETDkzXzBlYi1jYlE?oc=5"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 10:50 PM IST",
+      "brief": "Best Celebrity Red Carpet Photos of December 2026. Covered by Variety and WWD.",
+      "image": "images/best-celebrity-red-carpet-photos-of-december-2026-variety.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "roy-rogers-fashion-week-collection-kidswear-fall-winter-2026",
+      "headline": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence - FashionNetwork France",
       "summary": "",
       "date": "2027-01-01",
       "region": "US+UK",
@@ -328,11 +287,6 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZVjdLM0VVVUk0ZDEyTXpuLVNZVnFUbFJVSS12OXdmaVFmRDJvR3AyMzlyRGRNeGZHWVkwdnVzZlRuN05tcUpkVWVEM1lHY05ISnVIbnF5d0hnejJPd2FUbW8tellwcURyRVlENXFKb0VRazYyeHFhRzRlQXU?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KWUJWRXN3UWZYSXlVaDNsM3d1OFZaVmk3VzZIV20za2Z1UFFwc2dERVJHcnRYeEsyQjFpYTRpOWU1NHZLbEZ1NGFpemNXSld5MzJGTDlzdDR0S1ZvZG81YlU1OGdENHI0eEZMd25WMW5NeThGTEYxbmtn?oc=5"
         },
         {
@@ -344,6 +298,11 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRm1WQjJfaXpaRDNuUHdSME1TSnRIdGxvcVZVTHp1aFdmSkFHOU8yQjgyT2lhVHhuN0kxOUVBTmhWTkVnYi1XU1JXU1gwY3BKSXFKUk50eGZIUXJvcU9PWEpXMTczN3BBdFFNaldJREZHZWludWQ4LXdMV2E?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZR1VFVF9KcnlBbGw5WjNDWWl3NFdIdnRLd245eHd6cGIxNTR6NnVnMW5tUEMxSTNxNGg5SmN6enVBdEx0aU1iQklKTmhMQVQxd205dFlxaXc3azR5ZG1mYjNIQmpsY1ROSDNtUlgxNDJWdw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -368,12 +327,22 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFRLdUFNVTcxTGxDSmZGOUt2bE5KR2ktY0NKdnZJeTJ0Z1IyM1drUC1sX1Z0NEIzR0pzY21VLTlPS05lNHcyYjNfMDlhMXNUa3Z5UENuZ1lSaEJUTzV1ZWpqZk5nTUF2bEZ3aE1vaHl4RmRCU2FxbU10Z1VMejdiVTVkbGowd2V1dVZBX2lHeU9NQ2x1V3BETnVzcTU?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU04yZERhVnhRSExJUFI1SzdmWGc2d3MxbkVHTlRyVkJtQ1FFLTFOZVlRSlJ1RExDTmktVmgxbUotVlo3ZUFqai1wRWVpTm1HeF9pbEFMdWk1YVREdXpxSlNJYnVfZElxbUZWaWthZXZ1TWkyVVhFZVFWUENHSjA?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSEFrTWNIeXBjYmowY2xtMnFaV0FoN1BYX2tLNWhUZFFQWjNYRWZZalNCSnJOcVJfQnFuRVZOVzFMY3JiRzhBaXZ1M29TdzJ4Sm1KTGY0NWVrYmhGdm5wdEIzc2Q4X3A1VUZkdldCM3RXZlRJVEJPODNqUVBlSjlUS0Nn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sbmgxMkgzSlMweXBtNEdIN2NnZGJwX2l0OHdQWjVBLUpaNU1Pa1ZHenNWN2VJU1BXZUhIZTYwV0U1czVId2FyWE9PYkZnWDJyTXV4SjdpbmF1MVpDVktPNUdMNHoxVGJ1R29ya00zYWk1VzFscnc?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -403,32 +372,12 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb1JYX2FrZ01qazVLZm0zamFzYUotazNVRXpSRHZMQXZibDZzUzktSzFvX1lWOUZvbTlITzlmR040dE9wWW9uOHRrbXNVTjZ5TXlOeGNfbU4xRU0tU2JfTElwLVMySG12aFZ1aFZtV2lEc3BvcUtQcHFMVVMtV2lGQmlKMlFHUGJPSlVR?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOTDlIQWJpSzZzZ0RpZHY0M2pROGM0TTVVUWc3RnVhTHFDMVNfWDRCUm0xLXdveDh1cWpyRVY1NzJpd1JnZjgzalJaVFE3eG1qWm9HNXFEOHBmRWhZYW1MWWxXdkVQSFBUaHdMcEk0SVliMDkxd3ZGRXp0Z1Q?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
           "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YN2x3THp3d2ZNVldTX1MwS25MeTJqYmw5UnI2WUJxRGJFSjVWbXdtQ3poSGlHb0VwWHFZM05yWFBXX0xpTEowd3VmQTI3dmVNZ0NOb1RfSDhMUWJrRDdvSDhFakx5ejhxZDJuRjVEY0l2a2pRTFBSYQ?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUT1h5ZWZxX1BSYWpMMGVQaEh1NDRTVFI3S2xObDNnZjR5dHhEU3E5bEIyZkRadEZKSVozaTBOY0d3emQ5SjdJQlVMV3prSjBYOTRDUE45NFllRHlHdEgtT3p2el9XVC1PRWRMcEZFZE95bFk?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHBNYTRFNlJubHF6MjlpQy0tbFItSHQtVms3eW05WEJhUUVvcllWODZvY3pOcE0tTTNTb1Rwb2dWSjhuX2FYYmlESlpfMGt5Zjc1a2hHSDFlSmZtQnQyc0Q0X2dsbW8yMVp1ckFCUlZROHdOUFVXMmlLOHdtdV9WdHpCNA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YM2hPZXEtc0hLMzNqSG9DX0hkQWZMZUZKUTEzN0FTdlQtU29fb29ZZERSa0ZNTDREQ29RdUFrV19OUlRxUFVGbmVzMVNHc1FXNTJYSW1yUXI4c2dUMVlnRHFOSzYzSEZrckNQV2RwZEdhMjEyQ0llYWlwTVptQQ?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -443,7 +392,17 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDZMQVUwR1R0SnlBMWxxUy1aZXBFUlRpREQ5bWgyZWhFei1DU3VhTXRDclhNbVdhTEZlUm8wR2ZLRG5ROExONkxoblp1OWhYMWlxanRwdGRZTGIyRDBIVWNpdXc4bnZwR1N1SkVwVEF4X0E2aU5BM2FNbEJJeThEVTdMSmx3UTQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHBNYTRFNlJubHF6MjlpQy0tbFItSHQtVms3eW05WEJhUUVvcllWODZvY3pOcE0tTTNTb1Rwb2dWSjhuX2FYYmlESlpfMGt5Zjc1a2hHSDFlSmZtQnQyc0Q0X2dsbW8yMVp1ckFCUlZROHdOUFVXMmlLOHdtdV9WdHpCNA?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -459,11 +418,6 @@
           "outlet": "FashionNetwork France",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16QmY5U1R1TlczZEtudTd2NlpVdGMzRjB0LUZ0dWhPcml1cEozdDhwMGpmcXo0WEhnajlqUWtycVpRQnhRTVdUVkJ0b1hCQ2xEVUU0bjVxOFVYRS02Y295cHhpQUl2UE41RHV6UWFUR0dLdnJIQXk2ZF9CMA?oc=5"
-        },
-        {
-          "outlet": "FashionNetwork France",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uakc0ZVREVFFzTVFxWk5qNHR5bWgyM2hjWmc5bTFxa1V4REk3eWs1dGRzc2tuMm83aS1JcGFNa2NyZFA2UTBWM2VCbzV1eHVuVUp6ZFBENUhjeXR4ai1TWFdyODZmY0V2UFFvWjAxTk1LYzZRV1p0SFlMaw?oc=5"
         },
         {
           "outlet": "FashionNetwork France",
@@ -515,9 +469,9 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "01 Jan 2027, 07:57 PM IST",
-      "brief": "Tokyo Fashion Showcase - Fashion Week - Fashion shows - Menswear - Fall-Winter 2025/2026 - Paris. Covered by FashionNetwork India and FashionNetwork France.",
-      "image": "images/tokyo-fashion-showcase-fashion-week-fashion-shows-menswear-f.jpg",
-      "image_kind": "placeholder"
+      "brief": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence. Covered by FashionNetwork India and FashionNetwork France.",
+      "image": "images/roy-rogers-fashion-week-collection-kidswear-fall-winter-2026.jpg",
+      "image_kind": "photo"
     },
     {
       "id": "as-i-start-2027-single-the-5-relationship-habits-i-m-leaving",
@@ -872,6 +826,11 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVlQ1dWdfWVMzOElNS21BSmU4VnJYUVN3Z29zeXVtbndGMjFRaE9pMk4xX3FHQ3V4ZHRYWW9uTjlidENMNkkzTG9kWjVTMGhMMm9BTC1lVWxrbEtkMHZ0ME1sYXFYdUw0VXRMQ3haX1JGajc2VkVMdGNVY29TSjlkakJ0V0w5Y093SC12SkpCSklMeTR0OC1pY2ZQejdtd2N6RmYtaDNsa0hKUDJ2SGYydnlUaklPTWQwVlE?oc=5"
         },
         {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9KV3ZTQTV0SmptYW1sRnRzNlRydzFncXJkNHNwWGp5bmtrUU9BSTRqRElwUjlBb0p2bVFRY09kZnE1Um9ocndBd2ZaeS1NaVB4N2ttUWdIN25ka0dDNjNsU1NoVzhVUlpueUQ5OHFnQ3dGcDNIWGpUTTZ2NjlqTEVmWjRCaVlmR3JmRlAzcWYyYXBuYi1hbl9DRXhTUWdPdGh6UjY2dHJyQWpubVpwaGF2Q1dYd1pmREE?oc=5"
+        },
+        {
           "outlet": "Red Carpet Fashion Awards",
           "type": "news",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzVJeURmSWpEdk1kQmI5QXh4Ry1iZ1JHbmZ1VW1yYV96RVp2dmczZEl0Ump3OWlUakxoLUJFWmNwcWQ0ZXR5SENMbk93SDBXcWlyZ0xzeWx0RXBkZDRBeHE2ZUV0Q2JIeUJmUXlKeE1JMDhja2I1QzlYUWsxZndnQk1PcF9lNzRRSFh0ZmRYZFhfOUdCNXBJd3d3?oc=5"
@@ -888,6 +847,48 @@
       "published_at_ist": "01 Jan 2027, 12:51 AM IST",
       "brief": "Anne Hathaway, Barbara Palvin, Ciara and More of 2026’s Standout Celebrity Maternity Style Moments. Covered by 4 outlets, including NewsBreak: Local News & Alerts and Red Carpet Fashion Awards.",
       "image": "images/anne-hathaway-barbara-palvin-ciara-and-more-of-2026-s-stando.jpg",
+      "image_kind": "photo",
+      "image_credit": ""
+    },
+    {
+      "id": "hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p",
+      "headline": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos - WWD",
+      "summary": "",
+      "date": "2026-12-31",
+      "region": "US",
+      "category": "red-carpet",
+      "topics": [
+        "red-carpet"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdXZTTzduM2o2cVFkb1d5OEttVGdtZGRHLVVaVzRycWdZQmgzZ0RPV1V1ZHJKZjZIR3h6SlJrcmRhbWV2cjZrdWVwQzFqM2Z3NTN2YlczOHFwRF9NNGhYbm8zQncxRmZhcm5fSXl3VjhtOUJkYUJSdTR4TjNVNVZQUVlTMjNTanZMU2pQdUlTSGh1M1JuTWNZTzFNMlBNY2hqUXBvQWNZQQ?oc=5"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEdjaGxMY0xhQk9YSmktRWlnRkxoR1FnOU9KUlMzY0hRS0R5bVVsS0tMVmh4THF4YVBwODlSeVVCbEM2SERuTzlpNEFqYmZSSWFVc2hVVF9Tb0NzYUNrQ1pDVHlTcDlqQUZmbWFaVGtGNk9MOTNpMHkxb2dGTFFYY05RZzNzLV94RVV3eTE0NFdGb21Gd2o3R0M4cXhEcWdqSG5R?oc=5"
+        },
+        {
+          "outlet": "Vogue",
+          "type": "news",
+          "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
+        },
+        {
+          "outlet": "WWD",
+          "type": "news",
+          "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "31 Dec 2026, 11:58 PM IST",
+      "brief": "Hunter Schafer’s Style Evolution: From Red Carpet Debuts to Press Tours and More, Photos. Covered by WWD and Vogue.",
+      "image": "images/hunter-schafer-s-style-evolution-from-red-carpet-debuts-to-p.jpg",
       "image_kind": "photo",
       "image_credit": ""
     },
