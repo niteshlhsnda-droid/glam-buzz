@@ -1,13 +1,7 @@
 {
-  "generated_at": "2027-01-02 13:10 UTC",
-  "feeds_ok": 11,
-  "feeds_failed": [
-    "Google News — UK Fashion Week",
-    "Google News — US Celebrity Style",
-    "Google News — UK Celebrity Style",
-    "Page Six Style",
-    "Elle UK"
-  ],
+  "generated_at": "2027-01-02 13:40 UTC",
+  "feeds_ok": 16,
+  "feeds_failed": [],
   "feed_health": [
     {
       "feed": "Google News — US Red Carpet",
@@ -15,7 +9,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 05:30 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -24,7 +18,7 @@
       "items": 100,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 05:30 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
@@ -33,42 +27,42 @@
       "items": 81,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 09:36 AM IST",
-      "newest_age_hours": 9.1,
+      "newest_age_hours": 9.6,
       "error": null
     },
     {
       "feed": "Google News — UK Fashion Week",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 83,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 09:36 AM IST",
+      "newest_age_hours": 9.6,
+      "error": null
     },
     {
       "feed": "Google News — US Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 64,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 05:19 PM IST",
+      "newest_age_hours": 1.9,
+      "error": null
     },
     {
       "feed": "Google News — UK Celebrity Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 63,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 05:19 PM IST",
+      "newest_age_hours": 1.9,
+      "error": null
     },
     {
       "feed": "Vogue",
       "ok": true,
       "items": 29,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 06:36 PM IST",
+      "newest_ist": "02 Jan 2027, 07:07 PM IST",
       "newest_age_hours": 0.1,
       "error": null
     },
@@ -78,7 +72,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 12:30 PM IST",
-      "newest_age_hours": 6.2,
+      "newest_age_hours": 6.7,
       "error": null
     },
     {
@@ -87,7 +81,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "01 Jan 2027, 10:51 PM IST",
-      "newest_age_hours": 19.8,
+      "newest_age_hours": 20.3,
       "error": null
     },
     {
@@ -96,7 +90,7 @@
       "items": 10,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 11:30 AM IST",
-      "newest_age_hours": 7.2,
+      "newest_age_hours": 7.7,
       "error": null
     },
     {
@@ -105,7 +99,7 @@
       "items": 50,
       "undated_dropped": 0,
       "newest_ist": "30 Dec 2026, 09:30 PM IST",
-      "newest_age_hours": 69.2,
+      "newest_age_hours": 69.7,
       "error": null
     },
     {
@@ -114,7 +108,7 @@
       "items": 30,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 02:29 AM IST",
-      "newest_age_hours": 16.2,
+      "newest_age_hours": 16.7,
       "error": null
     },
     {
@@ -122,18 +116,18 @@
       "ok": true,
       "items": 100,
       "undated_dropped": 0,
-      "newest_ist": "02 Jan 2027, 05:30 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_ist": "02 Jan 2027, 06:30 PM IST",
+      "newest_age_hours": 0.7,
       "error": null
     },
     {
       "feed": "Page Six Style",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 100,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 08:24 AM IST",
+      "newest_age_hours": 10.8,
+      "error": null
     },
     {
       "feed": "Vogue UK",
@@ -141,26 +135,26 @@
       "items": 22,
       "undated_dropped": 0,
       "newest_ist": "02 Jan 2027, 05:30 PM IST",
-      "newest_age_hours": 1.2,
+      "newest_age_hours": 1.7,
       "error": null
     },
     {
       "feed": "Elle UK",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 17,
       "undated_dropped": 0,
-      "newest_ist": null,
-      "newest_age_hours": null,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "newest_ist": "02 Jan 2027, 04:29 PM IST",
+      "newest_age_hours": 2.7,
+      "error": null
     }
   ],
-  "generated_at_ist": "02 Jan 2027, 06:40 PM IST",
-  "story_count": 11,
+  "generated_at_ist": "02 Jan 2027, 07:10 PM IST",
+  "story_count": 12,
   "us_count": 8,
   "uk_count": 0,
-  "us_uk_count": 3,
+  "us_uk_count": 4,
   "category_counts": {
-    "editorial": 1,
+    "editorial": 2,
     "red-carpet": 4,
     "fashion-week": 1,
     "celebrity-style": 4,
@@ -335,6 +329,11 @@
         {
           "outlet": "IMDb",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzS3JhdE1VU3dxUzdfNHV4enZCRVlKaFFldHNxWnloSG41MEtLdTZQMGx5Yms5QWlUTVc3YkV1VEgxTXl2MzN4RXhfdTZsMEZsX1ZRLWFhR0UtYUVBMDRpR0pvcWlWUjNwd0RxZU0xemttZnk2Q283YVl3?oc=5"
+        },
+        {
+          "outlet": "IMDb",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzhJell5YWdzZFhVUFZxa2pkOFZGRFF0RHdpZ1JoMlNORjZVUzFkbGFsMzlvc1BjVTQxX2FfdFdFVjRQTEpOTnhQc25YTU9uaVVwUmRBMHFtalRIeTBjaDYzd01SSEZzSms2YVI0MXVRQVhjbU9oRm9mN0hHNlp2TnFqa04yNDh2a2hHandKTEc?oc=5"
         },
         {
@@ -358,11 +357,6 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSTkyZEE2Y3A0bjE3X3FrQ3FXSDRxTGY5Q3IySFUtN0ZOMkgyQWlNUmhOYllhTHZPdGU1VFRfWktIdlZmcHlFM2EzbUdMZjdXR0s2clRHMkdtLVdkRDNVOHJPX3NaV0V5V0NsZDhUUmJUdWhs?oc=5"
         },
         {
-          "outlet": "IMDb",
-          "type": "news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzS3JhdE1VU3dxUzdfNHV4enZCRVlKaFFldHNxWnloSG41MEtLdTZQMGx5Yms5QWlUTVc3YkV1VEgxTXl2MzN4RXhfdTZsMEZsX1ZRLWFhR0UtYUVBMDRpR0pvcWlWUjNwd0RxZU0xemttZnk2Q283YVl3?oc=5"
-        },
-        {
           "outlet": "Vogue",
           "type": "news",
           "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year"
@@ -382,7 +376,7 @@
       "headline": "Roy Rogers - Fashion Week - Collection - Kidswear - Fall-Winter 2026/2027 - Florence - FashionNetwork France",
       "summary": "",
       "date": "2027-01-01",
-      "region": "US",
+      "region": "US+UK",
       "category": "fashion-week",
       "topics": [
         "fashion-week"
@@ -492,6 +486,61 @@
         {
           "outlet": "FashionNetwork France",
           "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzhNVzBrQUQ2bG9Bc19EYkhzdzh3RF9iMzFNYlQtSi12d0RWajZ0aGppRzNuVXF3VXQ0aWVESkZESGlsNE9neS1HR0xuWVpMb253WjlYdGhnVGRoSzN5bXVmVHkwQzhGVWZnRDZIdjlQRUFrUWFXSFd2UERVWFU2bzJn?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDZMQVUwR1R0SnlBMWxxUy1aZXBFUlRpREQ5bWgyZWhFei1DU3VhTXRDclhNbVdhTEZlUm8wR2ZLRG5ROExONkxoblp1OWhYMWlxanRwdGRZTGIyRDBIVWNpdXc4bnZwR1N1SkVwVEF4X0E2aU5BM2FNbEJJeThEVTdMSmx3UTQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWHBNYTRFNlJubHF6MjlpQy0tbFItSHQtVms3eW05WEJhUUVvcllWODZvY3pOcE0tTTNTb1Rwb2dWSjhuX2FYYmlESlpfMGt5Zjc1a2hHSDFlSmZtQnQyc0Q0X2dsbW8yMVp1ckFCUlZROHdOUFVXMmlLOHdtdV9WdHpCNA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlNZTW93VEY2anlhSW16WGJmcHR0UUY2c3h3SU9FZTdpQ1BFeWt1U1J4X1ZReE5hVFN5eUMyOHUxLXFFbVFUTk5uejUteVMxa2ZFSmV2ZmZvSFFqQjltLXhxMllFMEhLV1RtTThzZXhBZWJtTDNBTmRwMlNPMEhXSkxGY0U0T2s?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15cjZTbHI0S0ptLVNWQm5lajZGaTFnOXVVbEpJOGQzTzc4ampHaU16emh1cmYxd0tENUs3N1puY2czTGV1bWtydkU3SmM5X3NZWFE3SlcybXYtRzZYR1VPYmdBbkkweTExZFdienJXM1lFb05YVXMxODdR?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNnFuTG5FTXMwb0xzX3VvNHVMWlljakktcWlFT0xyQXA2UHRCRzhoQWpPaHZFN29oNG5PMEFVYUh1akhhWTRqb3BzN2ltdEdzRFIyOGlzcTZZb08zakhoRExzR0VvZkltRmJSWjBhX2FSdHVMQ2lTYllHV3U0dW5fZ01CZw?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCanlIc0xQSXVJVVJlcXE1RE83M0ZEMVc0RTdFSlFOSjl0YzVmTDl4cHEzWm1RYmYxY0ozYzNNVlloMk9zTXJ4UEU3LUhWeHh6cGFlcDNPbjBfZUtyM25FcXZaUjcyV1U5SEJoYjJIRTk1UQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45ZnZVZEtSWHIwN0hydHg2OUg5eThJOE5VUHpDa2RvXzUwQ3VTMlNrdkYyVGZYTng2Nllad0VMdnItRUVhOGlpVG5EcG5aTndPZlExMWt6WV9OOVg1c0k1YmZkaHZxZFdvVjRja0gtUkJYUFVvSzBEOQ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16QmY5U1R1TlczZEtudTd2NlpVdGMzRjB0LUZ0dWhPcml1cEozdDhwMGpmcXo0WEhnajlqUWtycVpRQnhRTVdUVkJ0b1hCQ2xEVUU0bjVxOFVYRS02Y295cHhpQUl2UE41RHV6UWFUR0dLdnJIQXk2ZF9CMA?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWjV2QncwZURMWmo5akJsSVFCNURkYVlPbkg4UWloZEJMVWo5SGJURVhBOHk4UmhLeG85SWUtdTF2QWhybzFfaFhIXzcxUlJ5U2hXdU9yTklEbXVXQkYzMHBNUVdHV1NuVU00cDNOVXJTSzZ2OXJLVlNVSEN3Mmc?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FQWVOSmZPaWdwZlJNU2ZBNmhDVmFlSjd4YjkwMnRhOTFoRV9NXzFiSGpxTDNQa1RGaHEzdmI5Y2VGVmJjdUc0emxIRzhjWDFnaGhJMTNpVS1kZ3p0ZXBrN2NoOTJTanEtZ2VHUERibTVIVjk0c3NJ?oc=5"
+        },
+        {
+          "outlet": "FashionNetwork France",
+          "type": "news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ES0xFTFpZb1RyOEJSVzFQc3dMR0JtbG9pX29iWTlUeEpCWmFxQjJEbHBFbUsxV2hVU3FsVkZ4bFNsN1hUWnhfWHU4bWFkQmlNVkVJSGtRdmZzUUtxQ0ZBd2ZKLXdlS2VTb3IzT2RrQjdGUXk2TVRwaFhR?oc=5"
         },
         {
@@ -520,8 +569,8 @@
       "image_credit": ""
     },
     {
-      "id": "hailey-bieber-set-the-edgiest-2027-jewelry-trend-in-stone-on",
-      "headline": "Hailey Bieber Set the Edgiest 2027 Jewelry Trend in Stone on New Year's Eve",
+      "id": "hailey-and-justin-bieber-put-their-own-spin-on-new-year-s-ev",
+      "headline": "Hailey and Justin Bieber Put Their Own Spin on New Year’s Eve Dressing - ELLE",
       "summary": "",
       "date": "2027-01-01",
       "region": "US",
@@ -531,6 +580,11 @@
       ],
       "is_trailer_launch": false,
       "sources": [
+        {
+          "outlet": "ELLE",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbmxzeFhxR3N6OXFxOHRteXQ2ZTU2VFM0OVdxTjlrNmt5RkoxUFR1eTZzM2I5WU9jM25sUzcyQTNjdG8xOTg0a1ZFZzZtRndDRTFVek1OcVFFYjhpYlBCZ2d2Sk9rcHgxVThaVnA4a1VMTnF3Ul90VzhrRU5Zc1FtR0lWR2djdXNJUG5XY0V1ZUkwOHRVNE1TVV9USzlhbmFI?oc=5"
+        },
         {
           "outlet": "Elle",
           "type": "news",
@@ -546,9 +600,39 @@
       "genuineness": "corroborated",
       "genuineness_label": "Corroborated",
       "published_at_ist": "02 Jan 2027, 01:02 AM IST",
-      "brief": "Hailey Bieber Set the Edgiest 2027 Jewelry Trend in Stone on New Year's Eve. Covered by Elle and Glamour.",
-      "image_credit": "Elle",
-      "image": "images/hailey-bieber-set-the-edgiest-2027-jewelry-trend-in-stone-on.jpg",
+      "brief": "Hailey and Justin Bieber Put Their Own Spin on New Year’s Eve Dressing. Covered by 3 outlets, including ELLE and Elle.",
+      "image": "images/hailey-and-justin-bieber-put-their-own-spin-on-new-year-s-ev.jpg",
+      "image_kind": "photo"
+    },
+    {
+      "id": "hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl",
+      "headline": "Hailey Bieber Rocks Bikini on Snow-Covered Mountain - Marie Claire",
+      "summary": "",
+      "date": "2027-01-01",
+      "region": "US",
+      "category": "editorial",
+      "topics": [
+        "editorial"
+      ],
+      "is_trailer_launch": false,
+      "sources": [
+        {
+          "outlet": "Marie Claire",
+          "type": "news",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNlVPeWpXVDdxb19FLU9fcHUybTZ0cF9tdTRXbnhLckF0TDMxb1k0UkIzejk2NjRRT3RKbWhmYTR2WERHaEZCNjVqNWdEbjdURWlOSVVZamY2ZTFPM0o3UGRhbjcyZ01QaUlHeVRQVmVGdw?oc=5"
+        },
+        {
+          "outlet": "Harper's Bazaar",
+          "type": "news",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74826772/hailey-bieber-aspen-bikini-2026/"
+        }
+      ],
+      "source_count": 2,
+      "genuineness": "corroborated",
+      "genuineness_label": "Corroborated",
+      "published_at_ist": "01 Jan 2027, 11:09 PM IST",
+      "brief": "Hailey Bieber Rocks Bikini on Snow-Covered Mountain. Covered by Marie Claire and Harper's Bazaar.",
+      "image": "images/hailey-bieber-rocks-bikini-on-snow-covered-mountain-marie-cl.jpg",
       "image_kind": "photo"
     },
     {
